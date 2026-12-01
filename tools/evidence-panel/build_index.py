@@ -181,6 +181,16 @@ def main() -> None:
             by_dom[row["domain"]] = row  # более поздний срез заменяет строку раннего
     rows = list(by_dom.values())
 
+    # Отзыв жалобы: strike/withdrawals.csv (или withdrawals.csv в корне среза), дата в колонке withdrawn —
+    # пустая, если отзыв запущен, но день не записан.
+    withdrawn = {}
+    for root in roots:
+        for p in (root / "strike" / "withdrawals.csv", root / "withdrawals.csv"):
+            for r in load_csv(p):
+                withdrawn[r["domain"]] = {"date": r.get("withdrawn") or ""}
+    for row in rows:
+        row["withdrawn"] = withdrawn.get(row["domain"])
+
     # Обратная связь: «через этот домен снято N роликов в пакете».
     through = {}
     for row in rows:
@@ -195,7 +205,8 @@ def main() -> None:
     out.write_text(json.dumps({"rows": rows, "classes": CLASSES}, ensure_ascii=False), encoding="utf-8")
     acc = sum(1 for x in rows if x["video"] and x["video"]["accepted"])
     pages = sum(1 for x in rows if x["page"])
-    print(f"{len(rows)} доменов, роликов в пакете {acc}, сохранённых страниц {pages} → {out}")
+    wd = sum(1 for x in rows if x["withdrawn"])
+    print(f"{len(rows)} доменов, роликов в пакете {acc}, сохранённых страниц {pages}, отзывов {wd} → {out}")
 
 
 if __name__ == "__main__":
