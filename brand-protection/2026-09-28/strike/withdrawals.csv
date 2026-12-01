@@ -1,6 +1,6 @@
-domain,website_id,was,requested,partner_says,check_2026_11_30_rs
-mostbet-kg.kg,3208938,Corsearch Label Phishing с 19.01.2026; в strike-list не входил,Сэм просил отозвать энфорсинг (до 30.11.2026),нарушения убраны,Cloudflare 403 Attention Required из RS и Протона; под Googlebot-UA тоже 403; Wayback 11.10/26.10/12.11 — ссылок 1win нет
-mostbet41254.help,29256847,strike-07-mono-hidden,отозвать (просьба партнёра 30.11.2026),нарушения убраны,NXDOMAIN — реестр поставил clientHold
-mostbet42299.help,29256854,strike-07-mono-hidden,отозвать (просьба партнёра 30.11.2026),нарушения убраны,NXDOMAIN — реестр поставил clientHold
-mostbet76914.help,28774102,strike-07-mono-hidden,отозвать (просьба партнёра 30.11.2026),нарушения убраны,301 на mostbet41254.help — мёртвый
-mostbet96810.help,28875016,strike-07-mono-hidden,отозвать (просьба партнёра 30.11.2026),нарушения убраны,301 на mostbet42299.help — мёртвый
+domain,website_id,withdrawn,was,requested,partner_says,check_2026_11_30_rs
+mostbet-kg.kg,3208938,,Corsearch Label Phishing с 19.01.2026; в strike-list не входил,Сэм просил отозвать энфорсинг (до 30.11.2026),нарушения убраны,Cloudflare 403 Attention Required из RS и Протона; под Googlebot-UA тоже 403; Wayback 11.10/26.10/12.11 — ссылок 1win нет
+mostbet41254.help,29256847,2026-11-30,strike-07-mono-hidden,отозвать (просьба партнёра 30.11.2026),нарушения убраны,NXDOMAIN — реестр поставил clientHold
+mostbet42299.help,29256854,2026-11-30,strike-07-mono-hidden,отозвать (просьба партнёра 30.11.2026),нарушения убраны,NXDOMAIN — реестр поставил clientHold
+mostbet76914.help,28774102,2026-11-30,strike-07-mono-hidden,отозвать (просьба партнёра 30.11.2026),нарушения убраны,301 на mostbet41254.help — мёртвый
+mostbet96810.help,28875016,2026-11-30,strike-07-mono-hidden,отозвать (просьба партнёра 30.11.2026),нарушения убраны,301 на mostbet42299.help — мёртвый
