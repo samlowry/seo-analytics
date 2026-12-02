@@ -1,10 +1,13 @@
 #!/usr/bin/env python3
 """Добавляет в niche-scan/data/dr.json DR из ответов batch-analysis, найденных в транскрипте сессии Claude Code
 (основной или субагента) — и пришедших в ответ целиком, и сохранённых в tool-results.
-Запуск: python3 tools/niche-dr-from-session.py <transcript.jsonl>..."""
+Запуск: python3 tools/niche-dr-from-session.py [--field org_traffic] <transcript.jsonl>...
+--field org_traffic пишет трафик в data/traffic.json вместо DR в dr.json."""
 import sys, json, os, re
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-out = f'{ROOT}/niche-scan/data/dr.json'
+FIELD, OUT = 'domain_rating', 'dr.json'
+if sys.argv[1] == '--field': FIELD = sys.argv[2]; OUT = {'org_traffic': 'traffic.json'}.get(FIELD, FIELD + '.json'); sys.argv[1:3] = []
+out = f'{ROOT}/niche-scan/data/{OUT}'
 dr = json.load(open(out)) if os.path.exists(out) else {}
 before, calls, units, n = len(dr), set(), 0, 0
 def take(t):
@@ -12,7 +15,7 @@ def take(t):
     for m in re.finditer(r'\{\s*"targets":\s*\[.*?\]\s*\}', t, re.S):
         for x in json.loads(m.group(0))['targets']:
             dom = x['url'].replace('https://', '').replace('http://', '').strip('/').removeprefix('www.')
-            dr[dom] = x.get('domain_rating')
+            dr[dom] = x.get(FIELD)
     for m in re.finditer(r'"units-cost-total-actual":\s*(\d+)', t): units += int(m.group(1))
 for src in sys.argv[1:]:
     for l in open(src):

@@ -74,7 +74,7 @@ def score(g, low_dr, q, lang, docs, missing):
                 if dr is None and not re.fullmatch(r'[\d.]+', h): missing.add(rd)
                 why = []
                 if g['UGC'].search(h) or g['FORUM'].search(h + urllib.parse.urlsplit(d['url']).path.lower()): why.append('ugc')
-                if dr is not None and dr < low_dr: why.append('low_dr')
+                if g['low_dr'](h, rd, dr): why.append('low_dr')
                 if g['mismatch'](q, lang, d['title']) and (dr is None or dr < g['HIGH_DR']): why.append('lang')
                 pos.append(dict(p=p + 1, host=h, dr=dr, weak=why))
             return pos
