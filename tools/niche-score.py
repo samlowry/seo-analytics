@@ -5,7 +5,11 @@
 
 Слабый результат в топ-10 — любое из:
   ugc     форум, вопросы-ответы, блог-платформа (список UGC ниже); соцсети не считаются — там официальные аккаунты;
-  low_dr  DR домена < LOW_DR по Ahrefs (домены без DR не считаются слабыми по этому признаку);
+  low_dr  DR домена < LOW_DR по Ahrefs (домены без DR не считаются слабыми по этому признаку) И органический трафик домена
+          (Ahrefs org_traffic, весь домен, все страны — data/traffic.json) < LOW_TRAFFIC; трафик не известен — хватает DR.
+          По умолчанию трафик выключен (NICHE_LOW_TRAFFIC=inf). Гипотеза Сэма: у партнёрских сайтов букмекеров с DR 0–18 DR занижен,
+          потому что сетка доноров закрыта от AhrefsBot (ссылки не мерились). Проверка 2.12.2026 — раздел «Порог трафика» в 01-niches.md:
+          беттинг-контроль трафик почти не закрывает, а оценки ниш режет в 3–6 раз — у слабого сайта ниши трафик идёт с той же ниши;
   lang    страница не на языке запроса: локальный запрос (uz/az с местными буквами) — заголовок кириллицей;
           русский запрос — заголовок без кириллицы; не считается у доменов с DR >= HIGH_DR (Google Translate, Википедия).
 Тонкие и старые страницы не мерились.
@@ -34,11 +38,13 @@ UGC = re.compile(r'(^|\.)(reddit\.com|quora\.com|pinterest\.[a-z.]+|'
 FORUM = re.compile(r'(^forum\.|\.forum\.|/forum|/threads?/|/topic[/-]\d|showtopic|/questions?/|/viewtopic)')
 OWNER = re.compile(r'(\.gov\.[a-z]{2}$|^gov\.[a-z]{2}$|\.gov$|egov\.kz$|e-gov\.az$|turkiye\.gov\.tr$|play\.google\.com$|apps\.apple\.com$|\.edu\.[a-z]{2}$|\.k12\.tr$|\.bel\.tr$|\.mil\.)')
 SUF2 = {'com.tr', 'gov.tr', 'org.tr', 'net.tr', 'edu.tr', 'k12.tr', 'gen.tr', 'bel.tr', 'av.tr', 'gov.uz', 'co.uz', 'com.uz', 'org.uz', 'edu.uz', 'gov.kz', 'com.kz', 'edu.kz', 'org.kz',
-        'gov.az', 'com.az', 'edu.az', 'org.az', 'net.az', 'gov.kg', 'com.kg', 'org.kg', 'edu.kg', 'co.uk', 'com.ua', 'org.ua', 'com.ru', 'msk.ru', 'spb.ru', 'com.br', 'co.in', 'com.au', 'org.ru', 'com.ng', 'gov.in', 'com.pk', 'gov.pk', 'edu.pk', 'org.pk', 'net.pk', 'web.pk', 'gov.md', 'org.md', 'com.md'}
+        'gov.az', 'com.az', 'edu.az', 'org.az', 'net.az', 'gov.kg', 'com.kg', 'org.kg', 'edu.kg', 'co.uk', 'com.ua', 'org.ua', 'com.ru', 'msk.ru', 'spb.ru', 'com.br', 'co.in', 'com.au', 'org.ru', 'com.ng', 'gov.in', 'com.pk', 'gov.pk', 'edu.pk', 'org.pk', 'net.pk', 'web.pk', 'gov.md', 'org.md', 'com.md',
+        'co.zw', 'com.ai', 'com.am', 'com.bd', 'com.in', 'com.pa', 'com.ro', 'com.sa', 'com.sg'}  # без них betus.com.pa сводился к com.pa
 def host(u): return urllib.parse.urlsplit(u).netloc.lower().split(':')[0].removeprefix('www.')
+SLD = re.compile(r'(com|co|org|net|gov|edu|ac|or|ne|go|gob|biz|info|nic)\.[a-z]{2}')  # зоны второго уровня вида com.co, org.uk, ac.pk
 def regdom(h):
     p = h.split('.')
-    return '.'.join(p[-3:]) if len(p) >= 3 and '.'.join(p[-2:]) in SUF2 else '.'.join(p[-2:])
+    return '.'.join(p[-3:]) if len(p) >= 3 and ('.'.join(p[-2:]) in SUF2 or SLD.fullmatch('.'.join(p[-2:]))) else '.'.join(p[-2:])
 def cyr(s): return len(re.findall('[а-яё]', s.lower()))
 def lat(s): return len(re.findall('[a-z]', s.lower()))
 LOCAL = {'uz': re.compile(r"[ʻ'‘’]|\b(va|uchun|bilan|qanday|yangi|kun|yil|haqida|olish|narxi|bugun|ertangi|sinf|ish|qo|o'z|ozbek|o'zbek|tilida|kino|ob-havo|namoz|vaqti)\b|sh|ch|q"),
@@ -51,6 +57,12 @@ def mismatch(q, qlang, title):
     # en (PK): не проверяется — страница на урду для пакистанского англоязычного запроса не считается чужой
     return False
 from niche_brand import BRAND, NAV, brand  # noqa: E402
+LOW_TRAFFIC = float(os.environ.get('NICHE_LOW_TRAFFIC', 'inf'))
+TRAFFIC = json.load(open(f'{D}/traffic.json')) if os.path.exists(f'{D}/traffic.json') else {}
+def low_dr(h, rd, dr):
+    if dr is None or dr >= LOW_DR: return False
+    t = TRAFFIC.get(rd, TRAFFIC.get(h))
+    return t is None or t < LOW_TRAFFIC
 seeds = {n['id']: n for n in json.load(open(f'{ROOT}/niche-scan/seeds.json'))['niches']}
 DR = json.load(open(f'{D}/dr.json')) if os.path.exists(f'{D}/dr.json') else {}
 KW_ALL = [json.loads(l) for l in open(f'{D}/keywords.jsonl')]
@@ -84,7 +96,7 @@ for s in SAMPLE:
             h = host(d['url']); rd = regdom(h); dr = DR.get(rd, DR.get(h))
             why = []
             if UGC.search(h) or FORUM.search(h + urllib.parse.urlsplit(d['url']).path.lower()): why.append('ugc')
-            if dr is not None and dr < LOW_DR: why.append('low_dr')
+            if low_dr(h, rd, dr): why.append('low_dr')
             if mismatch(s['keyword'], s['lang'], d['title']) and (dr is None or dr < HIGH_DR): why.append('lang')
             pos.append(dict(p=i + 1, host=h, dom=rd, dr=dr, owner=bool(OWNER.search(h)), weak=why))
         return pos
