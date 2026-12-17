@@ -11,7 +11,9 @@ strike/strike-list.csv, метка Corsearch из all.csv, сохранённа�
 Срезов может быть несколько: первый — основной (2026-09-28), следующие — добавленные позже
 (например, 2026-11-20 — ручная проверка двух доменов). Список на снос в срезе — либо
 brand-scan/report/takedown-send.csv, либо takedown-send.csv в корне; strike/ и all.csv необязательны,
-метка Corsearch ищется во всех срезах. Строка помнит свой срез (`src`), по нему сервер ищет файлы.
+метка Corsearch ищется во всех срезах.
+Срез может быть и отчётом Corsearch о снятых (domains.csv с колонкой taken_down, например
+2026-12-16-corsearch): его домены получают метку «снят <дата среза>», кроме тех, где запущен отзыв. Строка помнит свой срез (`src`), по нему сервер ищет файлы.
 
 Запуск: python3 build_index.py <срез> [<срез> …] <выходной data.json>
 """
@@ -191,6 +193,16 @@ def main() -> None:
     for row in rows:
         row["withdrawn"] = withdrawn.get(row["domain"])
 
+    # Снятые: отчёт Corsearch domains.csv в срезе (колонка taken_down), дата — из имени среза.
+    # Если по домену запущен отзыв жалобы, метку «снят» не ставим: статус отзыва остаётся.
+    removed = {}
+    for root in roots:
+        for r in load_csv(root / "domains.csv"):
+            if r.get("taken_down") == "True":
+                removed[r["domain_name"].lower().removeprefix("www.")] = {"date": root.name[:10]}
+    for row in rows:
+        row["removed"] = None if row["withdrawn"] else removed.get(row["domain"])
+
     # Обратная связь: «через этот домен снято N роликов в пакете».
     through = {}
     for row in rows:
@@ -206,7 +218,11 @@ def main() -> None:
     acc = sum(1 for x in rows if x["video"] and x["video"]["accepted"])
     pages = sum(1 for x in rows if x["page"])
     wd = sum(1 for x in rows if x["withdrawn"])
-    print(f"{len(rows)} доменов, роликов в пакете {acc}, сохранённых страниц {pages}, отзывов {wd} → {out}")
+    rm = sum(1 for x in rows if x["removed"])
+    print(f"{len(rows)} доменов, роликов в пакете {acc}, сохранённых страниц {pages}, отзывов {wd}, снято {rm} → {out}")
+    miss = sorted(set(removed) - {x["domain"] for x in rows})
+    if miss:
+        print(f"снятых нет в списке на снос: {len(miss)} — {', '.join(miss)}")
 
 
 if __name__ == "__main__":

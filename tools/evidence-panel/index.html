@@ -58,6 +58,12 @@ ul.links{margin:0;padding-left:18px;font-size:13px;columns:2}
       <option value="rej">Ролик в отказе</option>
       <option value="none">Без ролика</option>
     </select>
+    <select id="st">
+      <option value="">Любой статус</option>
+      <option value="removed">Снят</option>
+      <option value="strike">В страйке, не снят</option>
+      <option value="withdrawn">Отзыв жалобы</option>
+    </select>
   </div>
   <div class="stat" id="stat">Загрузка…</div>
 </header>
@@ -95,7 +101,8 @@ function chips(r, q){
   else if (v === "rej") out.push(`<span class="c warn">ролик в отказе</span>`);
   if (r.through.length) out.push(`<span class="c ok">через него: ${r.through.length} роликов</span>`);
   if (r.page) out.push(`<span class="c">страница</span>`);
-  if (r.strike) out.push(`<span class="c">в страйке</span>`);
+  if (r.removed) out.push(`<span class="c ok">снят ${esc(ruDate(r.removed.date))}, жалоба отработана</span>`);
+  else if (r.strike) out.push(`<span class="c">в страйке</span>`);
   if (r.withdrawn) out.push(`<span class="c warn">отзыв жалобы запущен${r.withdrawn.date ? " " + esc(ruDate(r.withdrawn.date)) : ""}</span>`);
   if (r.sent) out.push(`<span class="c ok">отправлен в Corsearch на снос ${esc(ruDate(r.sent))}</span>`);
   else if (r.added) out.push(`<span class="c warn">добавлен ${esc(ruDate(r.added))}, не в страйке</span>`);
@@ -107,7 +114,7 @@ function chips(r, q){
 
 function filter(){
   const q = document.getElementById("q").value.trim().toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/.*$/, "");
-  const cls = document.getElementById("cls").value, vid = document.getElementById("vid").value;
+  const cls = document.getElementById("cls").value, vid = document.getElementById("vid").value, st = document.getElementById("st").value;
   shown = rows.filter(r => {
     if (cls && r.cls !== cls) return false;
     if (q) {
@@ -115,6 +122,9 @@ function filter(){
       if (!own && !chain) return false;
       if (own) return true;              // сам домен показываем всегда, даже без ролика
     }
+    if (st === "removed" && !r.removed) return false;
+    if (st === "strike" && (!r.strike || r.removed || r.withdrawn)) return false;
+    if (st === "withdrawn" && !r.withdrawn) return false;
     return !vid || vstate(r) === vid;
   });
   if (q) shown.sort((a, b) => (b.domain === q) - (a.domain === q) || (b.domain.includes(q)) - (a.domain.includes(q)));
@@ -167,6 +177,7 @@ function open(dom){
   const dl = [["Конечный адрес", r.final_url], ["Цепочка", r.via.join(" → ")], ["Уверенность проверки", r.conf]];
   if (r.strike) dl.push(["Страйк", `${r.strike.tag} · ${r.strike.label}`]);
   if (r.added) dl.push(["Добавлен", ruDate(r.added)]);
+  if (r.removed) dl.push(["Снят", ruDate(r.removed.date) + ", по отчёту Corsearch"]);
   if (r.withdrawn) dl.push(["Отзыв жалобы", "запущен" + (r.withdrawn.date ? " " + ruDate(r.withdrawn.date) : ", дата не записана")]);
   if (r.sent) dl.push(["Отправлен в Corsearch", ruDate(r.sent) + ", на снос"]);
   if (r.corsearch) dl.push(["Corsearch", `${r.corsearch.label || "без метки"}${r.corsearch.moderated ? ", модерация " + r.corsearch.moderated : ""}${r.corsearch.taken_down ? ", снят" : ""}`]);
@@ -186,7 +197,7 @@ document.getElementById("detail").addEventListener("click", e => {
 });
 document.getElementById("more").onclick = () => { limit += 100; render(); };
 let t; document.getElementById("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(filter, 120); });
-document.getElementById("cls").onchange = filter; document.getElementById("vid").onchange = filter;
+document.getElementById("cls").onchange = filter; document.getElementById("vid").onchange = filter; document.getElementById("st").onchange = filter;
 
 fetch("data.json").then(r => r.json()).then(d => {
   rows = d.rows; rows.forEach(r => byDom[r.domain] = r);

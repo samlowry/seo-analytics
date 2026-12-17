@@ -5,7 +5,12 @@
 - ролик, если есть: из пакета (1 814) или из отказа (723, помечен «не доказательство»);
 - сохранённая главная: просмотр без скриптов и скачивание исходника;
 - метка Corsearch и строка страйка;
-- метка «отзыв жалобы запущен <дата>» из `strike/withdrawals.csv` среза (колонка `withdrawn`, пустая — дата не записана).
+- метка «отзыв жалобы запущен <дата>» из `strike/withdrawals.csv` среза (колонка `withdrawn`, пустая — дата не записана);
+- метка «снят <дата>, жалоба отработана» из отчёта Corsearch о снятых: срез с `domains.csv`
+  (колонка `taken_down`), дата — из имени среза. Первый такой срез — `2026-12-16-corsearch` (581 домен).
+  У доменов с отзывом жалобы метка «снят» не ставится, остаётся «отзыв жалобы запущен».
+
+Фильтр статуса: «Снят», «В страйке, не снят», «Отзыв жалобы».
 
 Поиск находит домен и там, где он стоит в середине цепочки. Пример: у `mostbet-kg.kg` своего ролика
 нет, но через него проходят 120 роликов редиректоров.
@@ -22,7 +27,8 @@ mostbet-czechia.cz и dobirkazdarma.cz (ветка `cz-takedown-2026-11-20`). У
 ```bash
 A=~/Developer/seo-analytics@brand-scan-2026-09-28/brand-protection/2026-09-28
 B=~/Developer/seo-analytics@cz-takedown-2026-11-20/brand-protection/2026-11-20
-python3 tools/evidence-panel/build_index.py $A $B tools/evidence-panel/data/data.json
+C=~/Developer/seo-analytics@evidence-panel/brand-protection/2026-12-16-corsearch   # отчёт о снятых, файлов не даёт
+python3 tools/evidence-panel/build_index.py $A $B $C tools/evidence-panel/data/data.json
 python3 tools/evidence-panel/server.py $A $B --port 8790   # http://127.0.0.1:8790/
 ```
 
@@ -43,13 +49,14 @@ python3 tools/evidence-panel/server.py $A $B --port 8790   # http://127.0.0.1:87
   `/evidence/*` → `127.0.0.1:8085` со снятием префикса, мимо `require_login`. Конфиг и юнит лежат
   в fair-pages-kit, `infra/vps/files/` (ветка `infra/vps-evidence-panel`).
 
-Обновить данные (с мака). Новый срез — ещё одно имя в `ROOTS`, плюс тот же путь в `ExecStart` юнита
+Обновить данные (с мака). Отчёт о снятых (`2026-12-16-corsearch`) передаётся только в `build_index.py`:
+файлов для показа в нём нет, в `ROOTS` и в юнит его не добавлять. Новый срез — ещё одно имя в `ROOTS`, плюс тот же путь в `ExecStart` юнита
 (`~/.config/systemd/user/evidence-panel.service` и fair-pages-kit `infra/vps/files/systemd/`):
 
 ```bash
 ROOTS=(~/Developer/seo-analytics@brand-scan-2026-09-28/brand-protection/2026-09-28 ~/Developer/seo-analytics@cz-takedown-2026-11-20/brand-protection/2026-11-20)
 P=tools/evidence-panel
-python3 $P/build_index.py "${ROOTS[@]}" $P/data/data.json
+python3 $P/build_index.py "${ROOTS[@]}" brand-protection/2026-12-16-corsearch $P/data/data.json
 for D in "${ROOTS[@]}"; do
   n=$(basename $D)
   python3 -c "import json,sys;d=json.load(open('$P/data/data.json'));print('\n'.join(sorted({f'{r[\"domain\"]}.{k}.html.gz' for r in d['rows'] if r['page'] and r['src']=='$n' for k in r['page']['all']})))" > /tmp/html-list-$n.txt
