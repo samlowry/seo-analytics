@@ -1,0 +1,732 @@
+[
+ {
+  "url": "https://mostbet-app.cz/",
+  "landed": "https://mostbetcze.cz/download-app/",
+  "clicks": [
+   {
+    "text": "Registrace",
+    "sameTab": [
+     "https://mostbetcze.cz/registration/"
+    ],
+    "finalSame": "https://mostbetcze.cz/registration/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Bonusy",
+    "sameTab": [
+     "https://mostbetcze.cz/bonus/"
+    ],
+    "finalSame": "https://mostbetcze.cz/bonus/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "STÁHNĚTE SI APLIKACI",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbetcze.cz/download-app/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "STÁHNOUT PRO ANDROID",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbetcze.cz/download-app/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "STÁHNOUT PRO IOS",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbetcze.cz/download-app/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Bonusy a propagační akce",
+    "sameTab": [
+     "https://mostbetcze.cz/download-app/",
+     "noclick"
+    ],
+    "finalSame": "https://mostbetcze.cz/download-app/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "STÁHNOUT APK",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbetcze.cz/download-app/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "možnosti registrace",
+    "sameTab": [
+     "https://mostbets-cz.it.com/registration/"
+    ],
+    "finalSame": "https://mostbets-cz.it.com/registration/",
+    "popup": [],
+    "popupTitle": ""
+   }
+  ]
+ },
+ {
+  "url": "https://mostbet-bk.com/",
+  "landed": "https://mostbet-bk.com/",
+  "clicks": [
+   {
+    "text": "REGISZTRÁCIÓ",
+    "sameTab": [
+     "https://mostbet-bk.com/",
+     "chrome-error://chromewebdata/"
+    ],
+    "finalSame": "chrome-error://chromewebdata/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Gyors regisztráció",
+    "sameTab": [
+     "https://mostbet-bk.com/",
+     "https://mostbet-bk.com/regisztracio-a-mostbet-kaszinoban/"
+    ],
+    "finalSame": "https://mostbet-bk.com/regisztracio-a-mostbet-kaszinoban/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Bónuszok",
+    "sameTab": [
+     "https://mostbet-bk.com/",
+     "https://mostbet-bk.com/bonuszok/"
+    ],
+    "finalSame": "https://mostbet-bk.com/bonuszok/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Regisztráció",
+    "sameTab": [
+     "https://mostbet-bk.com/",
+     "chrome-error://chromewebdata/"
+    ],
+    "finalSame": "chrome-error://chromewebdata/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Biztonságos a Mostbet Kaszinóban játszani?",
+    "sameTab": [
+     "https://mostbet-bk.com/"
+    ],
+    "finalSame": "https://mostbet-bk.com/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Regisztráció a Mostbet kaszinóban",
+    "sameTab": [
+     "https://mostbet-bk.com/",
+     "https://mostbet-bk.com/regisztracio-a-mostbet-kaszinoban/"
+    ],
+    "finalSame": "https://mostbet-bk.com/regisztracio-a-mostbet-kaszinoban/",
+    "popup": [],
+    "popupTitle": ""
+   }
+  ]
+ },
+ {
+  "url": "https://mostbet-bk.cz/",
+  "landed": "https://mostbet-ru.com/",
+  "clicks": [
+   {
+    "text": "Бонусы",
+    "sameTab": [
+     "https://mostbet-ru.com/bonuses/"
+    ],
+    "finalSame": "https://mostbet-ru.com/bonuses/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "о регистрации",
+    "sameTab": [
+     "https://mostbet-ru.com/",
+     "noclick"
+    ],
+    "finalSame": "https://mostbet-ru.com/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Crazy Time live game show с колесом и бонусными раундами",
+    "sameTab": [
+     "https://mostbet-ru.com/",
+     "noclick"
+    ],
+    "finalSame": "https://mostbet-ru.com/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Регистрация и вход",
+    "sameTab": [],
+    "finalSame": "https://mostbet-ru.com/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "регистрация и безопасность аккаунта",
+    "sameTab": [
+     "https://mostbet-ru.com/account/"
+    ],
+    "finalSame": "https://mostbet-ru.com/account/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "условия бонусов",
+    "sameTab": [
+     "https://mostbet-ru.com/bonuses/"
+    ],
+    "finalSame": "https://mostbet-ru.com/bonuses/",
+    "popup": [],
+    "popupTitle": ""
+   }
+  ]
+ },
+ {
+  "url": "https://mostbet-bk.de/",
+  "landed": "chrome-error://chromewebdata/",
+  "clicks": []
+ },
+ {
+  "url": "https://mostbet-bk.in/",
+  "landed": "chrome-error://chromewebdata/",
+  "clicks": []
+ },
+ {
+  "url": "https://mostbet-bk.pl/",
+  "landed": "chrome-error://chromewebdata/",
+  "clicks": []
+ },
+ {
+  "url": "https://mostbet-cezko.com/",
+  "landed": "https://mostbet-cezko.com/",
+  "clicks": [
+   {
+    "text": "Registrace",
+    "sameTab": [
+     "https://mostbet-cezko.com/registrace/"
+    ],
+    "finalSame": "https://mostbet-cezko.com/registrace/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Bonusy",
+    "sameTab": [
+     "https://mostbet-cezko.com/bonusy/"
+    ],
+    "finalSame": "https://mostbet-cezko.com/bonusy/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Stáhnout",
+    "sameTab": [
+     "https://ymyzsymb.com/?registration=1&cid=8559646691&pid=37776&sip=0"
+    ],
+    "finalSame": "https://ymyzsymb.com/?registration=1&cid=8559646691&pid=37776&sip=0",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Zaregistrujte se nyní",
+    "sameTab": [
+     "https://ymyzsymb.com/?registration=1&cid=8559647827&pid=37776&sip=0"
+    ],
+    "finalSame": "https://ymyzsymb.com/?registration=1&cid=8559647827&pid=37776&sip=0",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Stáhněte si aplikaci",
+    "sameTab": [
+     "https://ymyzsymb.com/?registration=1&cid=8559649261&pid=37776&sip=0"
+    ],
+    "finalSame": "https://ymyzsymb.com/?registration=1&cid=8559649261&pid=37776&sip=0",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Přihlášení",
+    "sameTab": [
+     "https://ymyzsymb.com/?registration=1&cid=8559651711&pid=37776&sip=0"
+    ],
+    "finalSame": "https://ymyzsymb.com/?registration=1&cid=8559651711&pid=37776&sip=0",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Bonus",
+    "sameTab": [
+     "https://mostbet-cezko.com/bonusy/"
+    ],
+    "finalSame": "https://mostbet-cezko.com/bonusy/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Uvítací bonus",
+    "sameTab": [
+     "https://mostbet-cezko.com/uvitaci-bonusy/"
+    ],
+    "finalSame": "https://mostbet-cezko.com/uvitaci-bonusy/",
+    "popup": [],
+    "popupTitle": ""
+   }
+  ]
+ },
+ {
+  "url": "https://mostbet-fi.net/",
+  "landed": "https://mostbet-fi.net/",
+  "clicks": [
+   {
+    "text": "Rekisteröityminen",
+    "sameTab": [
+     "https://mostbet-fi.net/registration/"
+    ],
+    "finalSame": "https://mostbet-fi.net/registration/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Bonus",
+    "sameTab": [
+     "https://mostbet-fi.net/bonus/"
+    ],
+    "finalSame": "https://mostbet-fi.net/bonus/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "REKISTERÖIDY",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbet-fi.net/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "HANKI BONUS",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbet-fi.net/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Rekisteröinti",
+    "sameTab": [
+     "https://mostbet-fi.net/registration/"
+    ],
+    "finalSame": "https://mostbet-fi.net/registration/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Get android app",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbet-fi.net/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Get ios app",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbet-fi.net/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Rekisteröintiprosessi",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbet-fi.net/",
+    "popup": [],
+    "popupTitle": ""
+   }
+  ]
+ },
+ {
+  "url": "https://mostbet-portugal.info/",
+  "landed": "chrome-error://chromewebdata/",
+  "clicks": []
+ },
+ {
+  "url": "https://mostbet-pt.bet/",
+  "landed": "https://www.amigosdomindelo.pt/",
+  "clicks": [
+   {
+    "text": "COMECE A JOGAR",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://www.amigosdomindelo.pt/",
+    "popup": [],
+    "popupTitle": ""
+   }
+  ]
+ },
+ {
+  "url": "https://mostbet-pt.bet/app/",
+  "landed": "https://www.amigosdomindelo.pt/",
+  "clicks": [
+   {
+    "text": "COMECE A JOGAR",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://www.amigosdomindelo.pt/",
+    "popup": [],
+    "popupTitle": ""
+   }
+  ]
+ },
+ {
+  "url": "https://mostbet-slovak.com/",
+  "landed": "https://mostbet-polska-online.com/",
+  "clicks": [
+   {
+    "text": "Bonus",
+    "sameTab": [
+     "https://mostbet-polska-online.com/#bonus"
+    ],
+    "finalSame": "https://mostbet-polska-online.com/#bonus",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Rejestracja",
+    "sameTab": [
+     "https://mostbet-polska-online.com/#rejestracja"
+    ],
+    "finalSame": "https://mostbet-polska-online.com/#rejestracja",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Zaloguj się",
+    "sameTab": [
+     "https://1jugarbet.com/static/restricted.html"
+    ],
+    "finalSame": "https://1jugarbet.com/static/restricted.html",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Zarejestruj się",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbet-polska-online.com/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Odbierz bonus!",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbet-polska-online.com/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Zagraj teraz!",
+    "sameTab": [
+     "https://promo.mangodorado163.com/welcome-new/?x_pm_click=e8ae45656c4273a0b52e3b4f0cfce430&qtag=a87995_t61383845_c6586_s1gni1qf.910.knsdd&tsrc=organic_seo&redirect_creative_id=6586"
+    ],
+    "finalSame": "https://promo.mangodorado163.com/welcome-new/?x_pm_click=e8ae45656c4273a0b52e3b4f0cfce430&qtag=a87995_t61383845_c6586_s1gni1qf.910.knsdd&tsrc=organic_seo&redirect_creative_id=6586",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Aktywuj bonus",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbet-polska-online.com/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Wpisz kod i graj",
+    "sameTab": [
+     "https://promo.mangodorado163.com/welcome-new/?x_pm_click=94ba590b17a2feae7fd41ab423e4da6d&qtag=a87995_t61383845_c6586_s1gni1qf.910.knses&tsrc=organic_seo&redirect_creative_id=6586"
+    ],
+    "finalSame": "https://promo.mangodorado163.com/welcome-new/?x_pm_click=94ba590b17a2feae7fd41ab423e4da6d&qtag=a87995_t61383845_c6586_s1gni1qf.910.knses&tsrc=organic_seo&redirect_creative_id=6586",
+    "popup": [],
+    "popupTitle": ""
+   }
+  ]
+ },
+ {
+  "url": "https://mostbet-slovak.com/aplikacia",
+  "landed": "https://mostbet-polska-online.com/",
+  "clicks": [
+   {
+    "text": "Bonus",
+    "sameTab": [
+     "https://mostbet-polska-online.com/#bonus"
+    ],
+    "finalSame": "https://mostbet-polska-online.com/#bonus",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Rejestracja",
+    "sameTab": [
+     "https://mostbet-polska-online.com/#rejestracja"
+    ],
+    "finalSame": "https://mostbet-polska-online.com/#rejestracja",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Zaloguj się",
+    "sameTab": [
+     "https://1jugarbet.com/static/restricted.html"
+    ],
+    "finalSame": "https://1jugarbet.com/static/restricted.html",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Zarejestruj się",
+    "sameTab": [
+     "https://1jugarbet.com/static/restricted.html"
+    ],
+    "finalSame": "https://1jugarbet.com/static/restricted.html",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Odbierz bonus!",
+    "sameTab": [
+     "https://promo.mangodorado163.com/welcome-new/?x_pm_click=09a7d1a743396c757a2304f93b5fac1c&qtag=a87995_t61383845_c6586_s1gni1qf.910.knskn&tsrc=organic_seo&redirect_creative_id=6586"
+    ],
+    "finalSame": "https://promo.mangodorado163.com/welcome-new/?x_pm_click=09a7d1a743396c757a2304f93b5fac1c&qtag=a87995_t61383845_c6586_s1gni1qf.910.knskn&tsrc=organic_seo&redirect_creative_id=6586",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Zagraj teraz!",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbet-polska-online.com/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Aktywuj bonus",
+    "sameTab": [
+     "https://1jugarbet.com/static/restricted.html"
+    ],
+    "finalSame": "https://1jugarbet.com/static/restricted.html",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Wpisz kod i graj",
+    "sameTab": [
+     "https://luckyaacx.life/?p=w9ra&open=register&sub1=1gni1qf.910.knsn4&sub2={subid2}&sub3={subid3}&sub4={subid4}",
+     "https://luckyaacx.life/en?p=w9ra&open=register&sub1=1gni1qf.910.knsn4&sub2={subid2}&sub3={subid3}&sub4={subid4}",
+     "https://luckyaacx.life/en/?p=w9ra&sub1=1gni1qf.910.knsn4&sub2={subid2}&sub3={subid3}&sub4={subid4}",
+     "https://luckyaacx.life/en?p=w9ra&open=register&sub1=1gni1qf.910.knsn4&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D&cda_id=aa60ef4c618e479bd7ea8931d0509ad4&redirect_data=eyJ0eXBlIjoiYXV0aCIsInJlZGlyZWN0U3RhcnRUaW1lIjoxNzk4MDQ3MTYzMzYwLCJkb21haW5DaGVja0R1cmF0aW9uIjoxMjY4LCJvcmlnaW5hbFJlZmVycmVyIjoiaHR0cHM6Ly9tb3N0YmV0LXBvbHNrYS1vbmxpbmUuY29tLyJ9&auth_secret=24s_zujhNQMQ7w56KUPSFajmjNq2dZj3rU-KrP_3MnLS2FJyB2cc9MjVG0hBQFBaRYsBbKpx5uU_6kvZ5FhzPPHL7AMjigO37ghTNsea4NrTXevWdf0pwLSR-6mUiCnZJkFVkr8SFLP8UBXm8YWxGs50mIf3-mGypMCD2rU7gqds52T9EqnxD0O93wc2ivH8LJp3qPmXD3r1fI3f65RTYKnV_ImLF_IOfiYDX1GQtUZr3yqWWOab8WHoDSlXXB5eV8VzA5BkMLw&cda_params=yZMUgT9IvfiBEKq87RxfIZcM-7vL75IhbTVSviBcV-Rx05IPTF1HlT651r-5xBNM9NbmyLxrBfp2EULl53DyOlQFIZIXvKg6NVkvqQKF6mmt0rFjZthcp1OAdq-ypyBa5hsL8NqtybZvKVK0L1QzRp9lvA08-A7CCqTghHLNT-erE0V3hT6QhbHKGQBzN7_6SuflhR3ItZp8hDIM-RFUvfoUFPZpM4AH-Ylf-xMiTaV3zNhX6SW-BeAR8BdwfaXIgG2gtDYPmuzuu7zNN0_0kwA4U2m8V2j_odKAC1pFbmRj6kggV_3gfCel1zYRLsBL23-SNj1HGB3F2tzTh1IS9X478w4pCLJXTeVm69szhDnJa3715bmSjb1RfSiFECQiVOj3HIshgumospoUyobxraiNfTXcRa3zRRiLYICbhND_E2FS10hHmm-0-cM0zPJ2i9QSenCphPNBhyzpWBh2i3VqV10gPr8fj_xSDPTxCuBBLpJ4z8qT4mZ4geav7jBw7XEOWsns_XCNJTPxx9-n0A&token=8852a354-d2da-4e83-b405-52b858cfaf0a&cda_arg=mcZuNUHkRiOIFYtHJHo6745ZjxQhHwUeYfpZz0H0-siTcyO8Jq2Tlc-myxFpEZg8XLodjRftzoJXkhkblkuCEOmotqMCNV-xMZk5MAQ4S0R_OfvfM3BYMdHYeY8T8wB20H2mhgkZEAj4vq7FCMjbfpxI8Rjdae5e7gel6Uto5M22PcRDhe4R2XxEvRTz0OSm-kNHAGqzmYuZpNEYrUkqjBUBfMZVf67vox_B1pUhKBP2DC8fIORS2V_l48yr51TeSgEfH-ZWqjHhqvzK0b9X0LeDAmH8YwkK09zmQ0ARNaLNXCoa1cSbUQxWhivh3w",
+     "https://luckyaacx.life/en?p=w9ra&open=register&sub1=1gni1qf.910.knsn4&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D",
+     "https://luckyaacx.life/en?open=register&sub1=1gni1qf.910.knsn4&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D",
+     "https://luckyaacx.life/en/?sub1=1gni1qf.910.knsn4&sub2={subid2}&sub3={subid3}&sub4={subid4}",
+     "https://luckyaacx.life/en/?p=w9ra&sub1=1gni1qf.910.knsn4&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D",
+     "https://luckyaacx.life/en/?p=w9ra&sub1=1gni1qf.910.knsn4&sub2=%257Bsubid2%257D&sub3=%257Bsubid3%257D&sub4=%257Bsubid4%257D"
+    ],
+    "finalSame": "https://luckyaacx.life/en/?p=w9ra&sub1=1gni1qf.910.knsn4&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D",
+    "popup": [],
+    "popupTitle": ""
+   }
+  ]
+ },
+ {
+  "url": "https://mostbet.de.com/",
+  "landed": "https://mostbetdeutschland.de/",
+  "clicks": [
+   {
+    "text": "Bonusse",
+    "sameTab": [
+     "https://mostbetdeutschland.de/bonusse/"
+    ],
+    "finalSame": "https://mostbetdeutschland.de/bonusse/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Registrierung",
+    "sameTab": [
+     "https://mostbetdeutschland.de/registrierung/"
+    ],
+    "finalSame": "https://mostbetdeutschland.de/registrierung/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Bonus erhalten",
+    "sameTab": [
+     "https://baomenangxkasiho.com/?mid=323736_1913060&fluid=9c5b5814-510b-40fd-aa5e-3d72cfa5af24&serial=11326&creative_id=9&anid=VK8271_reg#popup-reg"
+    ],
+    "finalSame": "https://baomenangxkasiho.com/?mid=323736_1913060&fluid=9c5b5814-510b-40fd-aa5e-3d72cfa5af24&serial=11326&creative_id=9&anid=VK8271_reg#popup-reg",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Sportwetten",
+    "sameTab": [
+     "https://mostbetdeutschland.de/#sportwetten"
+    ],
+    "finalSame": "https://mostbetdeutschland.de/#sportwetten",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Arten von Wetten",
+    "sameTab": [
+     "https://mostbetdeutschland.de/#arten"
+    ],
+    "finalSame": "https://mostbetdeutschland.de/#arten",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Registrieren",
+    "sameTab": [
+     "https://baomenangxkasiho.com/?mid=323736_1913060&fluid=69f4dc48-840e-4e9a-8483-c5f8e8ce911e&serial=11326&creative_id=9&anid=VK8271_reg#popup-reg"
+    ],
+    "finalSame": "https://baomenangxkasiho.com/?mid=323736_1913060&fluid=69f4dc48-840e-4e9a-8483-c5f8e8ce911e&serial=11326&creative_id=9&anid=VK8271_reg#popup-reg",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Registrierung in Mostbet",
+    "sameTab": [
+     "https://mostbetdeutschland.de/registrierung/"
+    ],
+    "finalSame": "https://mostbetdeutschland.de/registrierung/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Mostbet Bonusprogramm",
+    "sameTab": [
+     "https://mostbetdeutschland.de/bonusse/"
+    ],
+    "finalSame": "https://mostbetdeutschland.de/bonusse/",
+    "popup": [],
+    "popupTitle": ""
+   }
+  ]
+ },
+ {
+  "url": "https://mostbet.fyi/",
+  "landed": "https://mostbett.co.in/",
+  "clicks": [
+   {
+    "text": "Download APP",
+    "sameTab": [
+     "https://mostbett.co.in/app/"
+    ],
+    "finalSame": "https://mostbett.co.in/app/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Registration",
+    "sameTab": [
+     "https://mostbett.co.in/registration/"
+    ],
+    "finalSame": "https://mostbett.co.in/registration/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "REGISTRATION",
+    "sameTab": [
+     "https://mostbett.co.in/registration/"
+    ],
+    "finalSame": "https://mostbett.co.in/registration/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "DOWNLOAD APP",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbett.co.in/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "GET MOSTBET ID",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbett.co.in/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "MOSTBET SIGNUP",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbett.co.in/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "PLAY AVIATOR",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbett.co.in/",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "MOSTBET APP DOWNLOAD !",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "https://mostbett.co.in/",
+    "popup": [],
+    "popupTitle": ""
+   }
+  ]
+ }
+]
