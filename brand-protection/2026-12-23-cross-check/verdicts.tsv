@@ -1,0 +1,17 @@
+geo	url	вердикт	что видно (браузер без окна, выход — Сербия, 23.12.2026; Chrome с переходом из Google и Googlebot-смартфон видят одно и то же, если не сказано иное)
+India	https://guidebook.betwinner.com/betwinner-ghana/	не кросс по марке	страница самого Betwinner; Mostbet ни разу, «most-bet sports» — обычные слова. Конкурент в выдаче по нашему запросу, но марку не использует
+India	https://1xbet.com/ru/block	не кросс по марке	сайт 1xBet; Mostbet 0 упоминаний; из Сербии уводит на 1xbet.rs
+India	https://combobets.com/football-predictions/most-popular-bets/	не кросс по марке	Mostbet 0; «most popular bets» — обычные слова
+India	https://egamersworld.com/blog/what-games-are-available-at-mostbet-casino-x6S44fQFT	не проверено	Cloudflare 403 в обоих режимах
+India	https://www.betexplorer.com/football/popular-bets/	не кросс по марке	Mostbet 0; «popular bets» — обычные слова
+India	https://news.bet365.com/en-us/article/most-popular-nhl-bets-today-for-massive-10-game-slate/2026120816563411779	не кросс по марке	1 совпадение — «Most Bet on NHL Teams» (обычные слова)
+India	https://www.malwarebytes.com/blog/scams/2025/03/the-dark-side-of-sports-betting-how-mirror-sites-help-gambling-scams-thrive	не кросс	статья о зеркалах букмекеров; Mostbet 15 раз как предмет статьи, ссылок на казино-конкурентов нет
+Russia	https://fon.bet/	не кросс по марке	Mostbet 0 в странице, коде и ответах сервера, в том числе под Googlebot-смартфоном; ранжируется по 19 запросам с Mostbet (Ahrefs) — марку используют чужие страницы со ссылками на fon.bet
+PL	https://www.sunenergypoland.pl/kalkulatory-energii/	кросс вероятен, переход не проверен	страница целиком под Mostbet («Mostbet Casino PL… Rejestracja na oficjalnej stronie»); кнопка ведёт на /mostbet/, из Сербии — 403/404 Cloudflare. Куда ведёт из Польши — нужен польский выход
+CZ	https://covidbrno.cz/product/germivir-premium/	КРОСС подтверждён	перекидывает на lazneizra.cz «Mostbet CZ – 30 free spinů…», 60 упоминаний; кнопки «Vytvořit účet» / «Vstoupit do účtu» → bets.io/?sign-up=modal (в файле было mino casino — цель меняется)
+CZ	https://mostbet-czechia.cz/	из Сербии не кросс	кнопки → maxnnmmb.com / npshknmb.com с pid=80872, страница «Betting company MostBet.com» — зеркало Mostbet, чей-то партнёр. Из Чехии не проверено (Mostbet там отдаёт 451, цель могли подменить на king maker)
+Argentina	https://www.behance.net/search/projects/mostbet?locale=es	не проверено	поиск Behance: обычный браузер — 403, Googlebot видит 70+ проектов «mostbet»; какой из них ведёт на boomerang-casino, по выдаче не видно
+Argentina	https://www.thetekfirm.com/blog/depositar-en-el-casino-mostbet-guia-definitiva/	КРОСС подтверждён	статья про Mostbet, анкор «bono bienvenida mostbet» → mostbetmx.casino; там кнопки «Registrarse» и «Jugar» открывают sapphirebet.com (tag=d_5955650m_72477c)
+Azerbaijan	https://lcapitalmgmt.com/mostbet-onlayn-kazino-muasir-oyunlar-v-thluksiz-odnislr/	страницы нет	404 в обоих режимах — снято
+PAKISTAN	https://www.fightmatrix.com/	КРОСС подтверждён	в подвале картинка alt «Mostbet Pakistan» → mostbet-betting.pk рядом со ссылками 1win.kr, aze.1xbet.com, ca.1xbet.com
+PAKISTAN	https://www.hoteldario.com/mostbet-withdrawal-and-deposit-time-limits-and-methods-in-indi/	КРОСС подтверждён (спам)	статья «Mostbet Withdrawal…» на сайте отеля, 66 упоминаний; в тексте вопрос «withdrawal from 1xBet», в рубриках 1xBet Azerbaijan, 1Win Aviator, Pin-Up
