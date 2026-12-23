@@ -16,7 +16,7 @@ actioned, and 604 are currently down». Остальные идут в Advanced 
 ## Как получается 1 838
 
 1 833 наших + 10 сайтов, которые Corsearch подал сам (видны в отчёте о снятых 16.12, см.
-`brand-protection/2026-12-16-corsearch/README.md`) − 5 отозванных (`strike/withdrawals.csv`: четыре `.help`
+`brand-protection/2026-12-16-corsearch/README.md`, ветка `evidence-panel`) − 5 отозванных (`strike/withdrawals.csv`: четыре `.help`
 и `mostbet-kg.kg`) = 1 838. Сходится до сайта, но поштучного списка от Corsearch нет — это сверка
 сумм, а не доменов.
 
@@ -28,5 +28,5 @@ actioned, and 604 are currently down». Остальные идут в Advanced 
 
 ## Снято
 
-- 16.12.2026 — 592 по отчёту (`brand-protection/2026-12-16-corsearch/domains.csv`), 581 из нашего списка;
+- 16.12.2026 — 592 по отчёту (`brand-protection/2026-12-16-corsearch/domains.csv`, ветка `evidence-panel`), 581 из нашего списка;
 - 23.12.2026 — 604 по письму.
