@@ -1,0 +1,26 @@
+[
+ {
+  "url": "https://fon.bet/",
+  "landed": "https://fon.bet/",
+  "clicks": [
+   {
+    "text": "Join Now",
+    "sameTab": [
+     "https://fon.bet/authProcess/registration"
+    ],
+    "finalSame": "https://fon.bet/authProcess/registration",
+    "popup": [],
+    "popupTitle": ""
+   },
+   {
+    "text": "Registration",
+    "sameTab": [
+     "noclick"
+    ],
+    "finalSame": "about:blank",
+    "popup": [],
+    "popupTitle": ""
+   }
+  ]
+ }
+]

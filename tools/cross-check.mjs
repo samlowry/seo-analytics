@@ -9,7 +9,8 @@ const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
 const queue = process.argv[2];
-const OUT = path.join(path.dirname(queue), 'run');
+const OUT = process.env.OUT || path.join(path.dirname(queue), 'run');
+const PROXY = process.env.PROXY ? { server: process.env.PROXY } : undefined;  // напр. http://127.0.0.1:7892 — Протон нужной страны
 fs.mkdirSync(OUT, { recursive: true });
 
 const BRAND = /m[o0]st[\s_-]?bet|мост[\s_-]?бет/ig;
@@ -21,13 +22,14 @@ const UA = {
 
 const rows = fs.readFileSync(queue, 'utf8').split('\n').map(l => l.split('\t'))
   .filter(c => /^https?:\/\//.test((c[2] || '').trim()));
-const urls = [...new Set(rows.map(c => c[2].trim()))];
+const ONLY = process.env.GEO ? new RegExp('^' + process.env.GEO + '$', 'i') : null;  // только строки этой страны
+const urls = [...new Set(rows.filter(c => !ONLY || ONLY.test(c[0].trim())).map(c => c[2].trim()))];
 console.log(`строк с адресом ${rows.length}, адресов ${urls.length}`);
 
 const slug = u => u.replace(/^https?:\/\//, '').replace(/[^a-z0-9]+/gi, '_').slice(0, 80);
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 
-const browser = await chromium.launch({ headless: true, channel: 'chrome' });
+const browser = await chromium.launch({ headless: true, channel: 'chrome', proxy: PROXY });
 
 async function follow(ctx, href) {
   // Конечный адрес ссылки: открыть в отдельной вкладке и дождаться, куда уведут (HTTP и JS-редиректы).

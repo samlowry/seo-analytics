@@ -1,0 +1,11 @@
+node:internal/modules/run_main:104
+    triggerUncaughtException(
+    ^
+
+page.$$: Unable to adopt element handle from a different document
+    at /Users/samlowry/Developer/seo-analytics@cross-check-2026-12-23/tools/cross-check-click.mjs:16:23 {
+  log: [],
+  name: 'Error'
+}
+
+Node.js v23.11.1

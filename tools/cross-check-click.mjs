@@ -5,7 +5,7 @@ import fs from 'fs'; import { createRequire } from 'module';
 const { chromium } = createRequire(import.meta.url)('playwright');
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36';
 const CTA = /registr|rejestr|vytvořit|vstoupit|přihlá|zaloguj|zagraj|hraj|bonus|odebrat|získat|odbierz|jugar|regístr|bono|play|sign ?up|claim|get|join|graj|apk|stáhn|pobierz|download/i;
-const b = await chromium.launch({ headless: true, channel: 'chrome' });
+const b = await chromium.launch({ headless: true, channel: 'chrome', proxy: process.env.PROXY ? { server: process.env.PROXY } : undefined });
 const out = [];
 for (const url of process.argv.slice(2)) {
   const ctx = await b.newContext({ userAgent: UA, locale: 'en-US', viewport: { width: 1440, height: 900 } });
@@ -41,4 +41,5 @@ for (const url of process.argv.slice(2)) {
   await ctx.close();
 }
 await b.close();
-fs.writeFileSync('brand-protection/2026-12-23-cross-check/run/clicks.json', JSON.stringify(out, null, 1));
+fs.mkdirSync(process.env.OUT || 'brand-protection/2026-12-23-cross-check/run', { recursive: true });
+fs.writeFileSync((process.env.OUT || 'brand-protection/2026-12-23-cross-check/run') + '/clicks.json', JSON.stringify(out, null, 1));
