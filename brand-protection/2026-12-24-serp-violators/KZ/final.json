@@ -170,14 +170,14 @@
  {
   "host": "betonmobile.ru",
   "url": "https://betonmobile.ru/promokod-bk-mostbet",
-  "verdict": "disputed",
+  "verdict": "violator",
   "rule": "4 (исключение «подмена»)",
   "site_type": "обзорник/рейтинг",
   "other_brands": "липкая кнопка «Сайт» внизу страницы (data-bm …,bottom,,mostbet; popup_bks_v2('136479')) открывает диалог «Betonmobile не сотрудничает с этим букмекером. Рекомендуем играть у легальных букмекеров» с Winline, PARI, Мелбет (ссылки на их обзоры и бонусы на betonmobile.ru); баннер в шапке с подарком Melbet (/link_to_gift, org=melbet) → melbet.ru pid=26232270 (скан прошёл до конца); под блоком Mostbet кнопки Pari, Leon, Winline, Fonbet (/link_to_*)",
   "reason": "Опровергнуть не получилось. На многобрендовом сайте страница названа Mostbet («Промокод Mostbet 2026»), занимает 1-е место по «mostbet промокод» в KZ, но в HTML нет ни одной ссылки на mostbet.* и ни одного pid=. Две CTA помечены как Mostbet: «Показать» промокод PROMOWIN никуда не уводит, а «Сайт», по смыслу «перейти на сайт Mostbet», открывает попап только с тремя чужими букмекерами. Попап прямо говорит, что с Mostbet сайт не сотрудничает, и бренды там под своими именами, но кнопка Mostbet всё равно ведёт к чужим брендам, а не к Mostbet. Это подмена по правилу 4. Баннер Melbet в шапке под своим именем подменой не считается, на вердикт он не влияет.",
   "live": "открылась из KZ, 200, title «Промокод Mostbet 2026…», 55 упоминаний Mostbet, ссылок на Mostbet ноль; кнопку «Сайт» probe не нажимал, состав попапа (Winline, PARI, Мелбет) взят из сохранённого HTML probe/14.html.gz",
   "second": "violator",
-  "disputed_why": "обзорник; кнопка «Сайт» у Mostbet открывает окно с Winline, PARI, Мелбет под их именами и пишет, что с Mostbet сайт не работает — подмены под видом Mostbet нет, но посетитель с запроса Mostbet уходит к конкурентам"
+  "owner_decision": "24.12.2026, решение владельца: обзорник, но кнопка Mostbet открывает окно с чужими букмекерами — нарушение"
  },
  {
   "host": "strategya.com",
@@ -268,14 +268,14 @@
  {
   "host": "revampco.com",
   "url": "https://www.revampco.com/blog/",
-  "verdict": "disputed",
+  "verdict": "not_violator",
   "rule": "1, 5",
   "site_type": "взломанный",
   "other_brands": "Lemon Casino (польский спам-пост в ленте), pl-kasyno.online (анкор «zagraniczne kasyna z bonusami bez depozytu dla polaków»), tantgredelinsgarderob.se/casino-freespins/ (анкор «Freespins bonus 2026»): ссылки из внедрённых казино-постов в ленте /blog/",
   "reason": "Блог digital-агентства Revamp Consulting. В ленту /blog/ встроены спам-посты про казино на польском и шведском: Lemon Casino, Scatter, freespins. Страница стоит 7-й в выдаче KZ по запросам «mostbet промокод» и «промокод mostbet», то есть пользуется маркой через ранжирование (правило 1). Слова Mostbet в сохранённом HTML нет (mb_mentions 0, grep пуст): пост про Mostbet, скорее всего, ушёл из ленты, но посетитель с запроса Mostbet всё равно попадает на чужие казино. Ссылок на Mostbet нет, на сканерскую версию главной (бизнес-сайт без казино) опереться нельзя. Опровергнуть нечем: взломанный сайт, который кросит.",
   "live": "первый заход кончился таймаутом, повтор открылся: 200, «Blog - Revamp Consulting»; пройдены 2 перехода: pl-kasyno.online («Najlepsze Polskie Kasyno Online 2026») и tantgredelinsgarderob.se/casino-freespins/ («Casino Freespins 2026»)",
   "second": "violator",
-  "disputed_why": "взломанный блог без Mostbet на странице: марка только в выдаче (страница стоит по запросу Mostbet), ссылки на польские и шведские казино. hygconcept.de и reactiva.com.ar — такие же взломанные, но без кросса на странице Mostbet — признаны не нарушителями"
+  "owner_decision": "проверено 24.12 (site:revampco.com +\"mostbet\", статьи открыты из KZ): взломанный сайт-ссыльник — десятки спам-статей про Mostbet на CZ/AZ/RU, в статьях анкор «Mostbet» ведёт на Mostbet-сайты informk.ru, biocech.cz, kegworthvillage.com, guacamole.cz (→ mostbet-casino-cz.app), roswellrods.com. Чужих брендов на страницах про Mostbet нет — по правилу 5 не нарушитель. biocech.cz и guacamole.cz были в списке на снос 28.09 (mono_other); biocech.cz/go сейчас ведёт на TDS thick-traff.online, mostbet-casino-cz.app в базе Corsearch нет — кандидаты на следующий круг"
  },
  {
   "host": "mostbet-w5fe0.buzz",
@@ -341,14 +341,14 @@
  {
   "host": "mostbet-site.diy",
   "url": "https://mostbet-site.diy/",
-  "verdict": "disputed",
+  "verdict": "not_violator",
   "rule": "2",
   "site_type": "парковка",
   "other_brands": "чужого бренда казино нет; страница грузит рекламный скрипт парковки yfdpco10.com/sk-park.php (в живой проверке yfdpco9.com), pid=9PO15V947 — это id парковки, не Mostbet; ссылки ведут только на dynadot.com и /privacy",
   "reason": "Опровергнуть нельзя. Mostbet в домене, в KZ сайт на 2-м месте по «mostbet» и «mostbet ресми сайт тіркеу». В выдаче у него старый title «Mostbet AZ | Rəsmi internet saytında… | Mostbet-az90», а отдаёт он парковку Dynadot: «This domain is registered at Dynadot.com. Website coming soon» и рекламный скрипт парковки sk-park.php. Ссылок или редиректа на Mostbet (pid Mostbet, *mb.com, mostbet*) нет ни в скане, ни в живой проверке. По правилу 2 парковка с рекламой на домене с Mostbet — нарушитель. Видимых рекламных блоков в сохранённом HTML нет, рекламу подгружает скрипт.",
   "live": "открылась: 200, title «mostbet-site.diy», парковка Dynadot, 3 ссылки (dynadot.com, /privacy), followed пуст, скрипт yfdpco9.com/sk-park.php",
   "second": "violator",
-  "disputed_why": "домен с Mostbet, парковка Dynadot с рекламной лентой; чужого казино нет. Нарушитель только если считать парковку с рекламой уводом; 2-е место по «mostbet» у парковки — признак клоакинга, который мы не видим"
+  "owner_decision": "проверено 24.12: домен перерегистрирован 22.12.2026 (Dynadot, whois Creation Date), сейчас парковка; в индексе Google (site:mostbet-site.diy) — прежний сайт «Mostbet AZ … Mostbet-az90». Позиция старая, не клоакинг: Chrome и Googlebot из KZ получают ту же парковку. Снимать нечего"
  },
  {
   "host": "lhenriques.com",
