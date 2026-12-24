@@ -15,9 +15,12 @@
 - **4 сайта на повтор:** подавались раньше и живы: mostbet.de.com, mostbetdeutschland.de, mostbet.fyi
   (strike 28.09.2026), mostbet-czechia.cz (отправлен 23.11.2026).
 
-Столбцы: `target` (домен или URL), `kind` (site / url), `geo`, `category`, `brand_at_end` (чем кончилась цепочка
-на видео), `final_url`, `via` (промежуточный сайт для страниц Behance), `video`, `in_corsearch_base`,
-`status` (new / resend), `sent_before`.
+Столбцы — те, что читает панель доказательств: `domain` (домен сайта, у страницы — её ключ в
+`evidence/results.jsonl`), `url` (адрес страницы), `kind` (site — снос домена, url — снос только страницы),
+`geo`, `category`, `checker_note`, `reason`, `brand_at_end` (чем кончилась цепочка на видео), `final_url`,
+`not_in_corsearch`, `sent_to_corsearch`. Сайты на повтор — отдельно, в `resend.csv`: их строки и ролики
+остаются в панели из прежних срезов. Сегодняшний скан подтвердил, что все четыре по-прежнему ведут на чужие
+казино; трекер log.mostbett.de, через который идут оба немецких сайта, сам стоит на домене с именем Mostbet.
 
 Пересобрать: `python3 brand-protection/2026-12-24/build-takedown.py`.
 

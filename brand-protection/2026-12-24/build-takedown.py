@@ -1,19 +1,21 @@
 #!/usr/bin/env python3
-"""takedown-send.csv for this slice: the accepted evidence videos (evidence/results.jsonl) joined with the gate
-(gate.tsv) and the notes below. kind=site — the domain goes to Corsearch; kind=url — only that page is taken down
-(a platform page: Behance, a hacked site). status: new — not sent before; resend — sent before and still live.
+"""Lists of this slice, from the accepted evidence videos (evidence/results.jsonl), the plans and the gate (gate.tsv).
+
+takedown-send.csv — new targets, the columns the evidence panel reads (tools/evidence-panel/build_index.py):
+  domain — the site, or for a page (kind=url) the page's key in results.jsonl; url — the page's address;
+  kind — site: take the domain down, url: take only that page down (Behance, a hacked site).
+resend.csv — sent before and still live; their rows and videos stay in the earlier slices of the panel.
   python3 brand-protection/2026-12-24/build-takedown.py"""
 import csv, json
 from pathlib import Path
+from urllib.parse import urlsplit
 
 D = Path(__file__).parent
 gate = {r["target"]: r for r in csv.DictReader(open(D / "gate.tsv"), delimiter="\t")}
 res = [json.loads(l) for l in open(D / "evidence/results.jsonl") if l.strip()]
 plans = {json.loads(l)["key"]: json.loads(l) for l in open(D / "evidence-plans.jsonl")}
-
-# sent before and still live (strike of 28.09.2026 / sending of 23.11.2026), checked today
-RESEND = {"mostbet.de.com": "strike 2026-09-28", "mostbetdeutschland.de": "strike 2026-09-28",
-          "mostbet.fyi": "strike 2026-09-28", "mostbet-czechia.cz": "sent 2026-11-23"}
+host = lambda u: (urlsplit(u).hostname or "").removeprefix("www.")
+PLACE = {"behance.net": "Страница Behance", "covidbrno.cz": "Страница товара на взломанном сайте covidbrno.cz"}
 
 rows = []
 for r in res:
@@ -22,22 +24,35 @@ for r in res:
     p = plans.get(r["key"], {})
     ug = gate.get(r.get("url") or "")
     kind = "url" if r.get("category") == "url_page" or (ug and ug["kind"] == "url") else "site"
-    target = r.get("url") if kind == "url" else r["domain"]
-    g = gate.get(target) or gate.get(r["domain"]) or {}
-    land = r.get("landing") or {}
-    rows.append({"target": target, "kind": kind, "geo": g.get("geo", ""), "category": r.get("category"),
-                 "brand_at_end": land.get("brand", "").replace("Casino Casino", "Casino"), "final_url": r.get("final_url", ""),
-                 "via": p.get("then") or "", "video": (r.get("files") or {}).get("mp4", ""),
-                 "in_corsearch_base": g.get("in_corsearch", ""), "status": "resend" if target in RESEND else "new",
-                 "sent_before": RESEND.get(target, "")})
-for t, why in RESEND.items():
-    if not any(x["target"] == t for x in rows):
-        g = gate.get(t, {})
-        rows.append({"target": t, "kind": "site", "geo": g.get("geo", ""), "category": g.get("scanned_class", ""),
-                     "brand_at_end": "", "final_url": "", "via": "", "video": "", "in_corsearch_base": g.get("in_corsearch", ""),
-                     "status": "resend", "sent_before": why})
-rows.sort(key=lambda x: (x["status"], x["kind"], x["target"]))
+    g = (ug if kind == "url" else gate.get(r["domain"])) or {}
+    brand = ((r.get("landing") or {}).get("brand") or "").replace("Casino Casino", "Casino")
+    end = host(r.get("final_url") or "")
+    if kind == "url":
+        first = host(p.get("target") or "") if p.get("then") else ""
+        mid = g.get("source", "").split("→")[-1].strip() or first
+        note = (f"{PLACE.get(r['domain'], 'Страница')} под именем Mostbet. Кнопка ведёт"
+                + (f" через {mid}" if mid and mid != r["domain"] else "") + f" на казино {brand} ({end}).")
+        reason = f"страница под именем Mostbet ведёт на {brand}"
+    else:
+        note = f"Сайт под именем Mostbet. Кнопки ведут на казино {brand} ({end})."
+        reason = f"Mostbet в домене или тексте; кнопки ведут на {brand}"
+    note += f" Записано из {g.get('geo', '')}."
+    rows.append({"domain": r["key"] if kind == "url" else r["domain"], "url": r.get("url") if kind == "url" else "",
+                 "kind": kind, "geo": g.get("geo", ""), "category": r.get("category"), "check": "True",
+                 "checker_confidence": "", "checker_note": note, "violation": "", "class_confidence": "",
+                 "reason": reason, "brand_at_end": brand, "final_url": r.get("final_url", ""),
+                 "not_in_corsearch": str(g.get("in_corsearch") != "True"), "sent_to_corsearch": ""})
+rows.sort(key=lambda x: (x["kind"], x["url"] or x["domain"]))
 with open(D / "takedown-send.csv", "w", newline="") as f:
-    w = csv.DictWriter(f, fieldnames=list(rows[0]))
-    w.writeheader(); w.writerows(rows)
-print(len(rows), "rows:", {k: sum(1 for x in rows if (x["status"], x["kind"]) == k) for k in {(x["status"], x["kind"]) for x in rows}})
+    w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+
+RESEND = [("mostbet.de.com", "strike 2026-09-28", "Behance 221424805 → mostbet.de.com → log.mostbett.de → Boomerang"),
+          ("mostbetdeutschland.de", "strike 2026-09-28", "кнопки через log.mostbett.de → Boomerang (скан из AR 24.12)"),
+          ("mostbet.fyi", "strike 2026-09-28", "Behance 214937219 → mostbet.fyi → Fairplay; кнопки сайта → Allpanel, Fairplay, Indibet"),
+          ("mostbet-czechia.cz", "sent 2026-11-23", "с чешского IP кнопки ведут на Kingmaker (скан из CZ 24.12)")]
+with open(D / "resend.csv", "w", newline="") as f:
+    w = csv.writer(f); w.writerow(["domain", "geo", "sent_before", "still_live_24_12"])
+    for d, s, why in RESEND:
+        w.writerow([d, gate.get(d, {}).get("geo", ""), s, why])
+print(len(rows), "new:", sum(x["kind"] == "site" for x in rows), "sites,", sum(x["kind"] == "url" for x in rows),
+      "pages;", len(RESEND), "resend")
