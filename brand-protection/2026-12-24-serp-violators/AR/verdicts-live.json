@@ -1,0 +1,204 @@
+{
+ "cc": "AR",
+ "verdicts": [
+  {
+   "host": "thetekfirm.com",
+   "url": "https://www.thetekfirm.com/blog/depositar-en-el-casino-mostbet-guia-definitiva/",
+   "verdict": "not_violator",
+   "rule": "5",
+   "site_type": "прочее",
+   "other_brands": "нет: на странице 0 ссылок",
+   "reason": "Живая проверка из AR дала 200 и редирект на /cgi-sys/suspendedpage.cgi с заголовком «Account Suspended». Mostbet не упомянут ни разу, ссылок 0. Скан показал то же самое. Статьи о депозитах в Mostbet в блоге техфирмы больше нет, и уводить посетителя сейчас некуда: по правилу 5 страница никуда не ведёт. Если хостинг разблокируют, страницу надо проверить заново.",
+   "live": "открылась: заглушка хостинга Account Suspended, ссылок 0",
+   "second": "not_violator"
+  },
+  {
+   "host": "bolavip.com",
+   "url": "https://bolavip.com/mx/apuestas/guias/mostbet-mexico",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "Melbet: на mostbet-mexico анкор «Mostbet casa de apuestas cuotas y mercados competitivos» ведёт на /goto/melbet/Bookmaker/. На codigo-de-promocion-mostbet код BOLAVIPMAX в столбце Mostbet сравнительной таблицы тоже ведёт на /goto/melbet. Конечный хост /goto/melbet не получен",
+   "reason": "Спортивное медиа, сайт партнёра Mostbet. В живой проверке кнопки «Ingresa a Mostbet» и «Obtén el bono aquí» на mostbet-app и mostbet-casino дошли до maxnnmmb.com и bdkgeemb.com с pid=405407 и промокодом BOLAVIPMAX, то есть до Mostbet. В скане на codigo-de-promocion около 20 ссылок /goto/mostbet. Но 2 ссылки с подписью Mostbet ведут на /goto/melbet. Похоже на сдвиг ссылок в шаблоне, однако формально это подмена из исключения правила 4. Живая проверка эти 2 страницы не открывала, поэтому /goto/melbet до получателя не пройден.",
+   "live": "открылась (mostbet-app, mostbet-casino): все пройденные кнопки Mostbet ведут на Mostbet pid=405407. Страницы mostbet-mexico и codigo-de-promocion в живой проверке не открывались",
+   "second": "unclear"
+  },
+  {
+   "host": "time2play.com",
+   "url": "https://time2play.com/cl/casinos/resenas/mostbet/",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "в боковом блоке под своими именами: Playzee (/visit/playzee привёл на playzee.com с btag), 22bet, Vida Vegas, Betsson. Подмены по анкорам не видно",
+   "reason": "Живая проверка открыла обзор Mostbet (200, 75 упоминаний). Time2play — обзорник многих казино. Все 7 кнопок Mostbet, включая логотип и «Juega ahora», ведут на собственный редирект /cl-es/casino/visit/mostbet, чужие бренды стоят под своими именами. Слаги честные: /visit/playzee действительно привёл на Playzee. Но переход /visit/mostbet упал по таймауту 20 с, так что конечный получатель кнопок Mostbet не получен. Скорее всего это не нарушитель, но подтвердить нечем.",
+   "live": "открылась; переход по кнопке Mostbet упал по таймауту",
+   "second": "unclear"
+  },
+  {
+   "host": "sportytrader.com",
+   "url": "https://www.sportytrader.com/es/casas-apuestas/mostbet/",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "не видно: содержимое не получено",
+   "reason": "Живая проверка /mostbet/codigo-promocional/ и /mostbet/bono/ из AR получила 403 «Un momento…» от Cloudflare: 2 ссылки, ничего не пройдено. Скан тоже везде получил 403. По структуре /casas-apuestas/<бренд>/ и заголовкам («Reseña de Mostbet», «Código promocional Mostbet: SPORTVIP») это обзорник букмекеров. Куда ведут кнопки Mostbet, не установлено.",
+   "live": "Cloudflare 403 на 2 страницах",
+   "second": "unclear"
+  },
+  {
+   "host": "tribuna.com",
+   "url": "https://tribuna.com/es/casino/resenas-de-casinos/mostbet/bonos/",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "не видно: содержимое не получено",
+   "reason": "Живая проверка /resenas-de-casinos/mostbet/ и /mostbet/bonos/ получила 403 «Un momento…» от Cloudflare, ссылки не пройдены. Скан на 5 адресах и на главной тоже получил 403. Это спортивное медиа с разделом обзоров казино, правило 4, но подмену кнопок Mostbet нельзя ни исключить, ни подтвердить.",
+   "live": "Cloudflare 403 на 2 страницах",
+   "second": "unclear"
+  },
+  {
+   "host": "liga.net",
+   "url": "https://www.liga.net/igaming/ar/pagos/mercado-pago",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "не установлено: страницы не открылись",
+   "reason": "Живая проверка /casino-online-que-mas-paga и /casino-bono-sin-deposito получила 403 «Attention Required! | Cloudflare», 0 упоминаний Mostbet. Страница /pagos/mercado-pago, единственная с запросом про Mostbet («mostbet mercadopago», позиция 10), в живой проверке не открывалась, а в скане дала 403. Марки Mostbet нет ни в домене, ни в title. Это общий раздел обзоров казино на новостном сайте, правило 4, но кнопки проверить нечем.",
+   "live": "Cloudflare 403 на 2 страницах; страница mercado-pago не проверялась",
+   "second": "unclear"
+  },
+  {
+   "host": "es.casino.guru",
+   "url": "https://es.casino.guru/mostbet-casino-resena",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "не установлено: страница не открылась, кнопки не пройдены",
+   "reason": "Скан и живая проверка дали одно и то же: 403 Cloudflare «Un momento…» на обеих страницах из выдачи (/mostbet-casino-resena, /bonos-sin-deposit-inicial). 3 упоминания Mostbet в probe — это адрес страницы внутри заглушки. По домену и заголовку «MostBet Casino | Reseña de expertos y jugadores» это обзорник (правило 4), но подмену кнопок «Mostbet» проверить не по чему.",
+   "live": "Cloudflare, 403 на обеих страницах, followed пусто",
+   "second": "unclear"
+  },
+  {
+   "host": "air-bohour.es.aptoide.com",
+   "url": "https://air-bohour.es.aptoide.com/app",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "каталог приложений",
+   "other_brands": "не установлено",
+   "reason": "Скан и живая проверка: 403 Cloudflare «Attention Required!», в HTML 0 упоминаний Mostbet, ссылок на APK нет. Известен только title из выдачи «Mostbet - Descargar APK para Android». Чей это APK — Mostbet (правила 4/7) или переупакованная приманка (правило 1), — по данным не определить.",
+   "live": "Cloudflare, 403, followed пусто",
+   "second": "unclear"
+  },
+  {
+   "host": "mostbet-app.es.aptoide.com",
+   "url": "https://mostbet-app.es.aptoide.com/app",
+   "verdict": "unclear",
+   "rule": "2",
+   "site_type": "каталог приложений",
+   "other_brands": "не установлено",
+   "reason": "Mostbet в поддомене, title «Mostbet App Download… - Descargar APK para Android». Скан и живая проверка: 403 Cloudflare, 0 упоминаний Mostbet в теле, получателей ссылок нет. Если APK не от Mostbet, сайт нарушает правило 2, если от Mostbet — подпадает под правило 7. Проверить нечем.",
+   "live": "Cloudflare, 403, followed пусто",
+   "second": "unclear"
+  },
+  {
+   "host": "mostbet.com.bo",
+   "url": "https://mostbet.com.bo/",
+   "verdict": "violator",
+   "rule": "2",
+   "site_type": "монобренд-аффилиат",
+   "other_brands": "888Starz: все кнопки CTA (/play, их 9 на странице: логин, «играть», бонус) → 302 mostbet.com.bo/play → 307 u8q3z7r2a.top/b64dbrRF (sm_origin4=«3686 - mostbet.com.bo - Mostbet - WW - brend») → 303 top100bonus.com/L?tag=d_3628915m_64133c_smartlink → megazspins.com → kaxevui9.com/es/registration, title «888starz Registro ᐉ Iniciar sesión 888starz»",
+   "reason": "Опровергнуть нельзя. Mostbet в домене, title и вся страница про Mostbet (96 упоминаний в живой проверке, 202 в скане), рефки Mostbet (pid=) и ссылок на зеркала *mb.com в HTML нет. Скан браузером прошёл /play до конца: 8 хопов, финал — регистрация 888Starz с партнёрским tag 1xPartners-сетки; в метке трекера сама кампания названа «mostbet.com.bo - Mostbet - brend», то есть бренд-трафик Mostbet целенаправленно льют на чужой бренд. /login и /download в скане мёртвые (ClientOSError), на Mostbet не ведут.",
+   "live": "открылась, 200, title тот же, в HTML те же кнопки href=/play; followed пусто, поэтому получатель взят из браузерного скана (brand-scan/browser-scan.jsonl.gz, destinations.csv)",
+   "second": "violator"
+  },
+  {
+   "host": "ciudadporteña.com.ar",
+   "url": "https://ciudadporteña.com.ar/mostbet-casino-bono-sin-depósito-retiro-instantáneo-Argentina/",
+   "verdict": "unclear",
+   "rule": "—",
+   "site_type": "прочее",
+   "other_brands": "не установлено",
+   "reason": "Страница не открылась ни разу. Скан: ServerDisconnectedError, таймаут, TimeoutError. Живая проверка: таймаут 60 с на xn--ciudadportea-khb.com.ar. HTML и ссылок нет. Судя по заголовку «La Realidad que Nadie Te Cuenta», это статья, но куда ведут кнопки, неизвестно.",
+   "live": "таймаут 60 с",
+   "second": "unclear"
+  },
+  {
+   "host": "oddspedia.com",
+   "url": "https://oddspedia.com/mx/casas-de-apuestas/mostbet/bonos",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "не установлено: кнопки не пройдены",
+   "reason": "Скан и живая проверка: 403 Cloudflare «Un momento…» на /mx/casas-de-apuestas/mostbet/bonos и /mx/casas-de-apuestas/mostbet. Страницу про Mercado Pago живая проверка не открывала. По структуре разделов (casas-de-apuestas, рейтинг по Mercado Pago) и классу multibrand это обзорник (правило 4). Подмену кнопок «Mostbet» исключить нечем.",
+   "live": "Cloudflare, 403 на 2 страницах, followed пусто",
+   "second": "unclear"
+  },
+  {
+   "host": "inka.bet",
+   "url": "https://inka.bet/mostbet-bono-bienvenida/",
+   "verdict": "violator",
+   "rule": "1, 3, 4 (подмена)",
+   "site_type": "монобренд-аффилиат",
+   "other_brands": "Inka Bet: на странице бонуса 34 ссылки в тексте («Regístrate», «bono», «plataforma», «casino», «apuestas») ведут на inka.bet/go/inka-bet/ с title=«Inka Bet», на странице слотов таких ссылок 25. Баннеры: 1xbet (/go/1xbet-ads/ → 1xlite-05462.com/es/registration?tag=d_2682021m_97c_, пройден живьём), Apuesto (/go/apuesto-ads/ → apuesto.com/es-es/not-allowed, пройден живьём), 22bet Peru (/go/22bet-ads/), LeBull (/go/lebull-ads/), «Juega con dinero» → /go/slotgames/",
+   "reason": "Опровергнуть не получилось. Обе страницы из выдачи посвящены Mostbet: «MostBet bono de bienvenida» (поз. 10) и «Los 10 mejores juegos de tragamonedas en MostBet» (поз. 4), в них 36 и 30 упоминаний Mostbet. В сохранённом HTML ссылок на Mostbet нет: ни mostbet-домена, ни pid=, ни зеркала *mb.com. Все 5 адресов со словом mostbet ведут на сам inka.bet (якорь, feed, oembed). Шаг «Regístrate en la plataforma» из инструкции, как получить бонус Mostbet, ведёт на /go/inka-bet/, а баннеры ведут на 1xbet, 22bet, LeBull и Apuesto. Это не обзорник со сравнением брендов, а статья под Mostbet: ссылки внутри неё уводят на чужие бренды, это подмена и кросс.",
+   "live": "Открылись обе страницы, код 200. Переходы /go/inka-bet/, /go/22bet-ads/ и /go/lebull-ads/ упали по таймауту, их получатель взят из title ссылки и пути редиректа. Баннер 1xbet пройден до регистрации на 1xlite-05462.com, баннер Apuesto пройден до apuesto.com",
+   "second": "violator"
+  },
+  {
+   "host": "betbrain.com",
+   "url": "https://www.betbrain.com/es/bonos/consigue-100-giros-gratis-para-jugar-en-mostbet",
+   "verdict": "unclear",
+   "rule": "4 (возможна подмена)",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "Под своими именами стоят Jackpot Capital, Drake Casino, SpinoVerse, Casino Extreme (через /es/claim-bonus/?bonusId=…), Grande Vegas, Slotland, Bet105, Slotastic (через /es/claim-casino-bonus/). Куда ведут кнопки Mostbet, не установлено",
+   "reason": "Страница открылась, на ней 28 упоминаний Mostbet. Это портал бонусов и сравнений, который сам называет себя аффилиатом и ведёт много брендов, так что под правило 4 он подходит. Все 4 кнопки Mostbet «Reclama la oferta ahora» (title «Crear una cuenta con Mostbet») сделаны серыми (grayscale-cta) и ссылки не имеют: они вызывают openRecommendedOffersModal(507924/507925/397793/397771/397770). Ссылки на Mostbet на странице нет. Кнопки других казино ведут на claim-bonus. Похоже, вместо Mostbet открывается окно с другими предложениями, и тогда это подмена. Но содержимое окна грузит внешний script.js, и живая проверка эти кнопки не нажимала (followed пуст).",
+   "live": "открылась, 200, 151 ссылка. Кнопки Mostbet не пройдены: это button без href, открывают модальное окно",
+   "second": "unclear"
+  },
+  {
+   "host": "hygconcept.de",
+   "url": "https://hygconcept.de/mostbet-el-casino-online-mas-confiable/",
+   "verdict": "not_violator",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "На самой странице нет. Единственная внешняя ссылка — «Mostbet» → mostbett-es.com. В сентябрьском скане этот сайт числился монобрендовым сайтом Mostbet без чужой рекламы (mono_no_ads, «Sitio oficial de BC MOSTBET»). Сейчас он отдаёт «Access denied». Скрытая ссылочная ферма на главной ведёт на Admiral X, Pinup, Glory Casino, Азино777",
+   "reason": "Сайт мюнхенской гигиенической фирмы взломан. Живая проверка открыла страницу из выдачи (38 упоминаний Mostbet, 23 ссылки). Все ссылки, кроме одной, внутренние или меню, а единственная внешняя — кнопка «Mostbet» на mostbett-es.com, сайт под маркой Mostbet. Страница из выдачи не кросит, и по правилу 5 это не нарушитель. Первый проход вынес «нарушитель» по скрытым ссылкам главной на другие казино, но на странице про Mostbet их нет. Нюанс: дошёл ли mostbett-es.com до pid Mostbet, сейчас проверить нельзя (Access denied).",
+   "live": "открылась, 200. Переход по «Mostbet» дошёл до mostbett-es.com, там «Access denied»",
+   "second": "not_violator"
+  },
+  {
+   "host": "biosuministros.com",
+   "url": "https://biosuministros.com/boshlovchilar-uchun-mostbet-aviator-maslahatlar-va-sirlari/",
+   "verdict": "not_violator",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "нет: внешние ссылки только на wpastra.com и join.chat",
+   "reason": "Сайт аргентинского поставщика медтехники взломан. Живая проверка открыла страницу из выдачи «Boshlovchilar uchun Mostbet Aviator» с кодом 200. Текста статьи на ней нет, есть только заголовок и ссылки «Anterior/Siguiente» на такие же внутренние посты про Mostbet. Внешних ссылок на игорные бренды 0 из 26. Взломанная страница никуда не ведёт, поэтому по правилу 5 это не нарушитель.",
+   "live": "открылась, 200, 26 ссылок, переходов наружу нет",
+   "second": "not_violator"
+  },
+  {
+   "host": "tuquejasuma.com",
+   "url": "https://tuquejasuma.com/mostbet",
+   "verdict": "unclear",
+   "rule": "—",
+   "site_type": "прочее",
+   "other_brands": "не установлено",
+   "reason": "Первый проход застал проверку Cloudflare, живая проверка тоже. Сохранены только заголовок «Un momento…» и 2 ссылки на cloudflare.com, содержимого страницы и кнопок нет. 3 упоминания Mostbet взяты из адреса. По заголовку в выдаче это сайт отзывов, но куда ведут кнопки, не видно.",
+   "live": "Cloudflare, 403",
+   "second": "unclear"
+  },
+  {
+   "host": "tips.gg",
+   "url": "https://tips.gg/es/article/mostbet-how-to-withdraw-your-winnings-without-delays/",
+   "verdict": "unclear",
+   "rule": "—",
+   "site_type": "новости/медиа",
+   "other_brands": "не установлено",
+   "reason": "Первый проход застал проверку Cloudflare, живая проверка тоже: «Un momento…», 2 ссылки на cloudflare.com. Сайт прогнозов скорее подходит под правило 4, но статью и её кнопки не увидеть, а подмену не исключить.",
+   "live": "Cloudflare, 403",
+   "second": "unclear"
+  }
+ ],
+ "missing": []
+}

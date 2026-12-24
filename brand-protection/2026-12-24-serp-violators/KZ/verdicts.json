@@ -1,0 +1,616 @@
+{
+ "cc": "KZ",
+ "verdicts": [
+  {
+   "host": "sports.ru",
+   "url": "https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/",
+   "verdict": "violator",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "Melbet: click.ppmelbet.ru/iP4cHvB5?landing=1&sub_id1=rb293 → melbet.ru/ru/sport/popup/registration?btag=…&pid=26232573",
+   "reason": "Опровергнуть не удалось. В сохранённом HTML страницы (mbpages, статус 200) h1 «БК Mostbet (МостБет) — отзывы», у баннера alt «Бонус за регистрацию и первый депозит от MOSTBET – до 121 000 рублей». Логотип баннера, кнопки «ЗАБРАТЬ БОНУС» / «ПЕРЕЙТИ НА САЙТ», логотип и CTA в панели Mostbet ведут на click.ppmelbet.ru (7 вхождений), а оттуда на melbet.ru. Это подмена: кнопки с маркой Mostbet уводят на Melbet, а это исключение из правила 4. Чужие бренды в меню сайта (Фонбет, Betcity и т.п.) обзорнику разрешены, вердикт держится только на подмене.",
+   "first": "violator"
+  },
+  {
+   "host": "ratingbet.com",
+   "url": "https://ratingbet.com/ru/bookmakers/mostbet/registration/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "Melbet (melbet-10426.pro), 1xBet (1xbet.kz), 1win, Parimatch — в боковом рейтинге и блоке бонусов под своими именами",
+   "reason": "Рейтинг букмекеров: обзоры и бонусы многих БК. На страницах Mostbet все кнопки Mostbet (логотип, «Получить бонус», dataLayer eventAction=mostbet) идут через go.ratingbet.com/mPc5k9 на yifwtsmb.com/?pid=9088, это рефка Mostbet. Кнопки Melbet, 1xBet, 1win и Parimatch стоят в виджете рейтинга под своими названиями (eventAction=melbet/1xbet), подмены нет.",
+   "first": "not_violator"
+  },
+  {
+   "host": "shymkent.royalfitness.kz",
+   "url": "https://shymkent.royalfitness.kz/royal/royal2/mostbet-kz/promo.html",
+   "verdict": "not_violator",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "нет; ссылки на vqsxe536mb.com/7znU (зеркало Mostbet) и mostbetkz.asia → mostbetkazinokazakhstan.com",
+   "reason": "Сайт фитнес-клуба Royal Club в Шымкенте, главная без ставок; в /royal/royal2/mostbet-kz/ подсажены казахоязычные страницы про Mostbet. Других брендов в тексте нет. Кнопки «Mostbet KZ-ге тіркелу» ведут на зеркало Mostbet *mb.com, ссылка «Mostbet login» — на mostbetkz.asia, сайт с темой Mostbet. Кросса нет.",
+   "first": "not_violator"
+  },
+  {
+   "host": "bookmaker-ratings.kz",
+   "url": "https://bookmaker-ratings.kz/ru/bonusy-bukmeker/mostbet/",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "не установлено",
+   "reason": "По сохранённой главной (browser.html, «Рейтинг Букмекеров Казахстан») это мультибрендовый рейтинг, то есть по правилу 4 нарушителем он по умолчанию не считается. Все 6 страниц Mostbet из выдачи отдали 403 «Just a moment…» от Cloudflare. На главной Mostbet не упоминается, поэтому куда ведут кнопки Mostbet, не видно, и подмену нельзя ни подтвердить, ни исключить.",
+   "first": "unclear"
+  },
+  {
+   "host": "bookmaker-ratings.ru",
+   "url": "https://bookmaker-ratings.ru/bonusy-bukmeker/mostbet/",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "не установлено",
+   "reason": "Сканер получил timeout (category dead, no_html). HTML не сохранён, ссылок 0. Судя по URL и title, это рейтинг букмекеров: обзор, отзывы, жалобы и бонусы Mostbet. Он по умолчанию не нарушитель, но кнопки проверить не по чему.",
+   "first": "unclear"
+  },
+  {
+   "host": "ua-football.com",
+   "url": "https://www.ua-football.com/betting/bookmakers/12-mostbet/registratsiya",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "не установлено",
+   "reason": "Главная (http и browser) и все 5 страниц Mostbet из выдачи сохранены только как заглушка Cloudflare «Just a moment…», страницы отдали 403. Содержимого и ссылок нет. Спортивное медиа с разделом обзоров букмекеров по правилу 4 разрешено, но подмену по сохранённому проверить нельзя.",
+   "first": "unclear"
+  },
+  {
+   "host": "by.tribuna.com",
+   "url": "https://by.tribuna.com/casino/casino-reviews/mostbet/",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "не установлено",
+   "reason": "Главная и все 5 страниц из выдачи сохранены только как заглушка Cloudflare «Just a moment…», страницы отдали 403. Ссылок нет. Медиа с обзорами казино по правилу 4 разрешено, но на родственном sports.ru кнопки «бонус MOSTBET» ведут на Melbet, так что подмену здесь исключить нельзя.",
+   "first": "unclear"
+  },
+  {
+   "host": "sport.ua",
+   "url": "https://sport.ua/betting/bookmakers/mostbet",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "не установлено",
+   "reason": "Главная сохранена только как «Attention Required! | Cloudflare» (http и browser). Страниц из выдачи в сохранённом нет (mbpages отсутствует), ссылок 0. Спортивное медиа с обзорами букмекеров, но кнопки не проверены.",
+   "first": "unclear"
+  },
+  {
+   "host": "sportclan.ru",
+   "url": "https://sportclan.ru/bonusy/1hstavka-promokod-dlya-registratsii/",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "на главной промокоды Winline, BetBoom, Melbet, Fonbet, Betwinner, Марафонбет, Бетсити и др.; куда ведут кнопки со страниц из выдачи, не прослежено",
+   "reason": "Сайт промокодов многих БК (rule 4). В меню главной пункт «Мостбет промокод» ведёт на /bonusy/1hstavka-promokod-dlya-registratsii/, то есть страницу про 1хСтавку переименовали под Mostbet. Это сильный признак подмены, но HTML обеих страниц из выдачи не сохранён (page_destinations пусто), а редиректы /go/ на главной зациклены (too_many_redirects, 307 ?_ycch). Куда ведёт кнопка «Mostbet», по данным не видно, поэтому ни подтвердить, ни опровергнуть вердикт нельзя.",
+   "first": "unclear"
+  },
+  {
+   "host": "yandex.kz",
+   "url": "https://yandex.kz/video/preview/8017301687694486445",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "прочее",
+   "other_brands": "нет; ссылка ведёт на ролик на rutube.ru",
+   "reason": "Это превью видеопоиска Яндекса: чужой ролик про бонус Мостбет, ссылка только на rutube. Вторая страница пустая («Видео не найдено»). Поисковая система, своих ставочных ссылок нет.",
+   "first": "not_violator"
+  },
+  {
+   "host": "stavkinasport.com",
+   "url": "https://stavkinasport.com/promokody-mostbet-com/",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "в скане 2026-09-28: Winline (winline.ru, utm_source=13389), Baltbet, Marathonbet, Melbet через свои /go/; сегодня не известно",
+   "reason": "Сегодня главная и обе страницы из выдачи отдали Cloudflare (403, «Just a moment...» / «Один момент…») и по HTTP, и в браузере, содержимого нет. В скане 2026-09-28 это многобрендовый обзорник, и там страница kak-vyvesti-dengi-mostbet вела через /go/winlinebetru/ на Winline. Но это другая страница и старый замер, а по rule 4 обзорнику можно упоминать разные бренды, нарушение только при подмене кнопки «Mostbet». Хост уже есть в списке на снятие (in_takedown=1, in_corsearch=1).",
+   "first": "unclear"
+  },
+  {
+   "host": "softportal.com",
+   "url": "https://www.softportal.com/software-49903-mostbet.html",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "каталог приложений",
+   "other_brands": "не обнаружено",
+   "reason": "Это общий каталог программ («Скачать бесплатные программы»), у Mostbet в нём карточка приложения. Каталоги прямо подпадают под правило 4. HTML карточки не сохранён, поэтому кнопку «Скачать» до файла не проследить; признаков подмены в сниппетах нет.",
+   "first": "not_violator"
+  },
+  {
+   "host": "casino.ru",
+   "url": "https://casino.ru/bonusy-casino-mostbet/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "на главной рефки Pinco (sosotools.com), Riobet (click.fwd-p0j.com), Pokerdom",
+   "reason": "Это крупный обзорник казино: на главной «757 обзоров, 5 380 бонусов», рефки на разные бренды, для обзорника это допустимо. Страницы о бонусах и отзывах Mostbet не сохранены, кнопку Mostbet до получателя не проследить; сниппет показывает промокод CASINORU с бонусом казино Mostbet, признаков подмены нет.",
+   "first": "not_violator"
+  },
+  {
+   "host": "vprognoze.kz",
+   "url": "https://vprognoze.kz/feedbacks/mostbet-com-kz/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "в боковой колонке /go/fonbet, /go/winline-kz, /go/ubet, /go/parimatch-kz, /go/olimpbet",
+   "reason": "Это рейтинг и отзывы о букмекерах. На обеих страницах из выдачи все кнопки Mostbet ведут на /go/mostbet-com-kz/… и /go/mostbet-com/…, а чужие бренды стоят отдельным блоком в боковой колонке, что для рейтинга допустимо. Подмены (кнопка «Mostbet» на чужой бренд) нет; конечный адрес редиректа /go/mostbet сканер не раскрыл.",
+   "first": "not_violator"
+  },
+  {
+   "host": "sikayetvar.com",
+   "url": "https://www.sikayetvar.com/ru/mostbet-ru",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "прочее",
+   "other_brands": "нет",
+   "reason": "Это площадка жалоб Xolvie, раздел жалоб на Mostbet: на странице 55–57 упоминаний Mostbet, ни одного другого бренда и ни одной ставочной ссылки, все ссылки внутренние.",
+   "first": "not_violator"
+  },
+  {
+   "host": "lada.kz",
+   "url": "https://www.lada.kz/company_news/113686-otzyvy-igrokov-o-bk-mostbet.html",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "чужих брендов нет; единственная ставочная ссылка ведёт на mostbet-kazakhstan.kz, который в скане 2026-09-28 отдавал 301 → 410 на fcsd.tv (мёртвый, в resolves помечен Phishing)",
+   "reason": "Новостной портал Актау, рекламная статья в разделе company_news. В сохранённом HTML статьи (mbpages, 200) текст только про Мостбет, других БК нет, внешние ссылки — соцсети редакции и одна ссылка на mostbet-kazakhstan.kz. Кросса и подмены на самой странице нет, так что по rule 4 это не нарушитель. Если mostbet-kazakhstan.kz сейчас ведёт на чужой бренд, нарушителем будет этот домен по rule 2, а не медиа.",
+   "first": "unclear"
+  },
+  {
+   "host": "betonmobile.ru",
+   "url": "https://betonmobile.ru/promokod-bk-mostbet",
+   "verdict": "violator",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "Melbet → melbet.ru (/link_to_gift на этой странице, пройдено); Pari → pari.ru (/link_to_pari_5000, пройдено с главной); Winline, Pari, Melbet в попапе за кнопкой «Сайт»; Leon, Fonbet, Zenit, BetBoom: кнопки /link_to_* на странице, до получателя не пройдены",
+   "reason": "Опровергнуть не получилось. В сохранённой странице «Промокод Mostbet 2026» (1-е место по «mostbet промокод») ссылок на Mostbet нет вообще. Липкая кнопка «Сайт» с меткой data-bm=…,mostbet вызывает popup_bks_v2, а он открывает диалог «Betonmobile не сотрудничает с этим букмекером. Рекомендуем играть у легальных», в диалоге кнопки Winline, Pari и Melbet. Сразу под блоком Mostbet стоят кнопки Pari, Leon, Winline и Fonbet. Кнопка Mostbet уводит к другим брендам, поэтому срабатывает исключение из правила 4. В прошлом скане (round6, b072) betonmobile.ru тоже признан нарушителем: на /partnerskaya-programma-bk-mostbet висел баннер PARI.",
+   "first": "violator"
+  },
+  {
+   "host": "strategya.com",
+   "url": "https://www.strategya.com/bonuses/bonusy-mostbet/",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "с главной пройдены: Bet2Fun → b-e-t2funfun.world, Marathonbet → mbbhcoil.xyz, 1xBet → 1xbet.kz; на самой странице ссылок на чужие бренды нет, только на внутренние обзоры (/melbet/, /1xbet/ и т.п.)",
+   "reason": "Это рейтинг букмекеров, и на сохранённой странице нет ни одного признака подмены. Из ссылок /go/ там только /go/mostbet/ (5 раз), к ним 4 ссылки на внутренний обзор /mostbet/. Остальные бренды ведут на внутренние обзоры, а не на рефки. Ссылки /go/<бренд>/, которые сканер прошёл с главной, ведут на тот же бренд, что в названии: bet2fun на Bet2Fun, 1xbet на 1xBet. Куда ведёт сам /go/mostbet/, не проверено (kind=internal без конечного адреса), поэтому вердикт пока unclear. Если /go/mostbet/ ведёт на Mostbet, сайт не нарушитель по правилу 4.",
+   "first": "unclear"
+  },
+  {
+   "host": "vprognoze.ru",
+   "url": "https://vprognoze.ru/wiki/registraciya-v-bk-mostbet/",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "нет данных",
+   "reason": "Страница из выдачи ответила 307 с пустым телом, сохранена только главная «Прогнозы на спорт…», и mostbet в ней не встречается ни разу. Сайт многобрендовый: прогнозы, рейтинги, отзывы. Поэтому нарушителем он будет, только если найдётся подмена кнопки, а проверить это не на чем. Для справки: родственный vprognoze.kz на страницах Mostbet ведёт через /go/mostbet-com-kz/, но к .ru это напрямую не относится.",
+   "first": "unclear"
+  },
+  {
+   "host": "footballwhispers.com",
+   "url": "https://footballwhispers.com/ru/blog/мостбет-промокод/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "нет — внешних ссылок на букмекеров на странице нет",
+   "reason": "Футбольное медиа, статья про промокод Mostbet WWMOST. На странице один купон, и он про Mostbet: operator_name=Mostbet, кнопка «Копировать», pretty_link='#', то есть наружу он не ведёт. Внешних ссылок на чужих букмекеров нет. Есть только внутренние ссылки на статьи про промокоды других БК (Melbet, Winline, Fonbet и др.), для медиа это допустимо.",
+   "first": "not_violator"
+  },
+  {
+   "host": "freesoft.ru",
+   "url": "https://freesoft.ru/android/mostbet",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "каталог приложений",
+   "other_brands": "нет данных",
+   "reason": "Оба сохранённых HTML — главная («Бесплатные программы на FreeSoft», canonical https://freesoft.ru). Слова mostbet в них 0, страница /android/mostbet не сохранилась, page_destinations пуст. Каталогу приложений правило 4 разрешает упоминать разные бренды, а что отдаёт кнопка загрузки, по данным не видно.",
+   "first": "unclear"
+  },
+  {
+   "host": "mostbet-official.beauty",
+   "url": "https://www.mostbet-official.beauty/",
+   "verdict": "unclear",
+   "rule": "2",
+   "site_type": "прочее",
+   "other_brands": "нет данных",
+   "reason": "Mostbet есть в домене, но во всех трёх сохранённых ответах одно и то же: 403 и заглушка ISPmanager «Account disabled by server administrator». Ссылок нет, ведёт сайт никуда. В прошлых сканах этого хоста нет. Чтобы признать нарушение по правилу 2, нужно, чтобы сайт вёл не на Mostbet, а по сохранённому этого не установить.",
+   "first": "unclear"
+  },
+  {
+   "host": "betonmobile.kz",
+   "url": "https://betonmobile.kz/promokod-bk-mostbet",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "нет данных",
+   "reason": "Сканер не дождался ответа (timeout), HTML не сохранён, получателей нет. В прошлых сканах хоста нет. Путь совпадает с betonmobile.ru, где нарушение подтверждено, но страницу .kz никто не видел.",
+   "first": "unclear"
+  },
+  {
+   "host": "favoritnr1.com",
+   "url": "https://favoritnr1.com/151769-mostbet-casino-promocod.html",
+   "verdict": "unclear",
+   "rule": "—",
+   "site_type": "прочее",
+   "other_brands": "нет данных",
+   "reason": "Сканер не дождался ответа (timeout), HTML не сохранён, в прошлых сканах хоста нет. Есть только заголовок из выдачи «Mostbet casino промокод на сегодня (2026)», а по нему не определить ни тип сайта, ни куда ведут кнопки.",
+   "first": "unclear"
+  },
+  {
+   "host": "apkpure.net",
+   "url": "https://apkpure.net/ru/mostbet/com.stavki.na.sport.casino.most.bet.mostbet.uz.az.app.mobile.mobile/download",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "каталог приложений",
+   "other_brands": "",
+   "reason": "Сегодня и главная, и страница из выдачи упёрлись в Cloudflare (http 403 «Just a moment...», браузер «Один момент…», mbpages ClientOSError). Но в сентябрьском скане из RS главная открылась: «Free APK & App Download on Android - APKPure Lite», 3 676 знаков текста, класс unrelated, без рефок и гейтов. Значит, это общий каталог APK, где Mostbet — одно приложение из множества. Кнопка загрузки в таком каталоге отдаёт APK-файл с самого каталога, а не перекидывает на чужого букмекера, поэтому по правилу 4 это не нарушитель. Что внутри стороннего APK com.stavki.na.sport..., отдельный вопрос к разработчику приложения, а не к каталогу.",
+   "first": "unclear"
+  },
+  {
+   "host": "revampco.com",
+   "url": "https://www.revampco.com/blog/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "",
+   "reason": "Сайт digital-агентства (Divi/WordPress, «Revamp - Digital Meets Growth»). Слова Mostbet на главной нет, гемблинга тоже (gambling_words 0), из ссылок только revampcrm.com и clutch.co. Листинг /blog/ ранжируется по «mostbet промокод», похоже на внедрённый пост. Сам /blog/ не скачан (mbpages ClientOSError), в сентябрьском скане этого хоста нет. Куда ведёт пост, ни подтвердить, ни опровергнуть нельзя.",
+   "first": "unclear"
+  },
+  {
+   "host": "mostbet-w5fe0.buzz",
+   "url": "https://mostbet-w5fe0.buzz/",
+   "verdict": "not_violator",
+   "rule": "7",
+   "site_type": "партнёр Mostbet",
+   "other_brands": "",
+   "reason": "Сегодня регистрация истекла: заглушка Dynadot «has expired» и скрипт abovedomains forsale, ссылок на казино нет. Сентябрьский скан (brand-protection/2026-09-28, destinations.csv и classified.csv) показал, куда домен вёл, пока был жив. Для мобильного посетителя из Google он редиректил gvmuaimb.com/vKrs → ienpbbmb.com/?registration=1&bonus=casino&pid=229671, бренд Mostbet, title «Mostbet official website», класс redirect_ref «home redirects to a Mostbet ref, pid 229671». То есть домен вёл на рефку Mostbet, это партнёр, а не кросс. Сейчас домен вообще мёртв.",
+   "first": "unclear"
+  },
+  {
+   "host": "aviator-mostbet.ru.malavida.com",
+   "url": "https://aviator-mostbet.ru.malavida.com/android/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "каталог приложений",
+   "other_brands": "в блоке «Связанные приложения» стоят каталожные карточки 888Starz, bet365, MelBet, Winamax, WinWin (*.ru.malavida.com/android/)",
+   "reason": "Это карточка приложения в каталоге Malavida (разработчик SPRIBE, пакет com.aviator.app). Поддомен — slug, который каталог генерирует из названия приложения. Кнопка «Скачать» ведёт на внутреннюю страницу /android/download, чужие бренды встречаются только в стандартном блоке похожих приложений, подмены кнопки «Mostbet» на чужой бренд нет. Сам файл APK не прослежен.",
+   "first": "not_violator"
+  },
+  {
+   "host": "tumba.kz",
+   "url": "https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "",
+   "reason": "Новостной портал Актау и Мангистау, на главной гемблинга нет, ссылки внутренние и liveinternet. Статья из выдачи не скачана (mbpages ClientOSError). Другая заказная статья этого же сайта про Mostbet (69678, сентябрьский разбор ai-answers/04-candidates.md) называет только Mostbet и подаёт его позитивно. Но там разбирали текст, а не ссылки, а статью 69348 вообще не проверяли. По правилу 4 медиа можно, но обман внутри статьи (кнопка «Mostbet» на чужой бренд) без её HTML исключить нельзя.",
+   "first": "unclear"
+  },
+  {
+   "host": "premiumclassdreams.com",
+   "url": "https://www.premiumclassdreams.com/category/news/",
+   "verdict": "not_violator",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "",
+   "reason": "Сайт сингапурского турагентства, по «aviator mostbet» ранжировалась его рубрика новостей. Сейчас домен отдаёт редирект на kaisanbutsu.sg с заглушкой «Domain is parked» на 141 символ: ссылок нет, никуда не ведёт. Саму страницу /category/news/ отдельно не скачали (ClientOSError).",
+   "first": "not_violator"
+  },
+  {
+   "host": "herobet.by",
+   "url": "https://herobet.by/mostbet-review/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "по своим кнопкам «На сайт» ведёт и на других букмекеров (Parimatch, Fonbet, Marathonbet, 1xBet) — для рейтинга это допустимо",
+   "reason": "Рейтинг и обзоры белорусских букмекеров. Кнопка Mostbet (/mostbetby/site) ведёт на vs66cd75semb.com/xB3s, а это трекер Mostbet: в прошлых сканах этот домен приводил на *mb.com/?registration=1&pid=351514 и на reg.mostbet-mar.com. Подмены нет. Страницу обзора отдельно не скачали, вердикт вынесен по кнопке Mostbet на главной.",
+   "first": "not_violator"
+  },
+  {
+   "host": "otzovik.com",
+   "url": "https://otzovik.com/reviews/bukmekerskaya_kontora_mostbet_russia_moscow/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "прочее",
+   "other_brands": "",
+   "reason": "Отзовик — площадка пользовательских отзывов, на странице 1430 отзывов о MOSTBET и профиль SupportMostbet. На сохранённой странице нет ни одной внешней ссылки на букмекеров или казино: только внутренние ссылки, вход через Сбер ID и away.php на рекламу Минздрава.",
+   "first": "not_violator"
+  },
+  {
+   "host": "mostbet-site.diy",
+   "url": "https://mostbet-site.diy/",
+   "verdict": "violator",
+   "rule": "2",
+   "site_type": "прочее",
+   "other_brands": "парковка Dynadot, рекламная лента yfdpco10.com/sk-park.php (pid=9PO15V947 — номер ленты, не Mostbet); к Mostbet не ведёт",
+   "reason": "Подтверждаю, опровергнуть нечем. Mostbet стоит в домене, сайт на 2-м месте в KZ по запросам «mostbet» и «mostbet ресми сайт тіркеу». Сохранённый browser.html — парковочная заглушка: title «mostbet-site.diy», description «Find the best information and most relevant links…», скрипт грузит ленту yfdpco10.com/sk-park.php. Про ставки там ничего нет, на Mostbet страница не ведёт, а по правилу 2 этого хватает.",
+   "first": "violator"
+  },
+  {
+   "host": "lhenriques.com",
+   "url": "https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompanij-petropavlovska/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "чужих брендов в ссылках нет; единственная игорная ссылка ведёт на mostbetsport.kz, куда ведёт он сам — неизвестно",
+   "reason": "Взломанный сайт. В сохранённой странице (mbpages-res.json.gz) внешних ссылок две: gmpg.org и mostbetsport.kz. Pin-Up, Parimatch и GGBet упомянуты по одному разу, только текстом, без ссылок, так что кросса на самой странице нет. Если mostbetsport.kz ведёт на Mostbet, это правило 5 и не нарушитель. Но mostbetsport.kz до получателя не пройден: сейчас needs_browser, в сентябрьском скане был Cloudflare 403 «Sorry, you have been blocked». Поэтому вердикт по данным не выносится. Решается одним проходом mostbetsport.kz браузером из KZ.",
+   "first": "unclear"
+  },
+  {
+   "host": "chicagoconstructionnews.com",
+   "url": "https://www.chicagoconstructionnews.com/obzor-onlajn-kazino-mostbet-v-kazahstane/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "чужих брендов в ссылках нет; единственная игорная ссылка ведёт на mostbetsport.kz, куда ведёт он сам — неизвестно",
+   "reason": "Строительное издание, на нём подсаженная статья про Mostbet. Внешние ссылки в mbpages-res.json.gz — сайты-собратья (dcnreport.com, floridaconstructionnews.com и др.), соцсети, Google Forms и одна игорная, на mostbetsport.kz. Названий чужих игорных брендов в тексте нет совсем, кросса нет. Как и у lhenriques.com, всё решает mostbetsport.kz, а его получатель не установлен (needs_browser, в сентябре Cloudflare 403). Если он ведёт на Mostbet, это правило 5 и не нарушитель.",
+   "first": "unclear"
+  },
+  {
+   "host": "igrat.kz",
+   "url": "https://igrat.kz/mostbet/registraciya/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "Cactus Casino, 1xBet (кнопки подписаны своими брендами), Pin-Up на главной",
+   "reason": "Главная (browser.html.gz) — рейтинг 18 казино; Mostbet — один из разделов наряду с Pin-Up и 1xBet. На странице из выдачи есть блок Cactus Casino и кнопки /dep6/cactus/ и /dep6/onexbet/, но они подписаны своими брендами, подмены нет. Кнопки «Mostbet-те ойнау» и «Тіркелу» ведут на /dep6/mostbet/; в сохранённом проходе они вернули на главную igrat.kz/, а не на чужой бренд. До Mostbet эти кнопки не дошли — оговорка к вердикту.",
+   "first": "not_violator"
+  },
+  {
+   "host": "metaratings.ru",
+   "url": "https://metaratings.ru/bookmakersrating/mostbet-com/reviews/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "баннеры Melbet (click.ppmelbet.ru) и BetBoom (click.sportbb.ru → betboom.ru)",
+   "reason": "Крупный рейтинг букмекеров: на главной Fonbet, Winline, Betcity, Marathon, Melbet, BetBoom и др. Страница из выдачи (отзывы о Mostbet) не сохранена, есть только главная. Сентябрьская проверка /bookmakersrating/mostbet/ нашла на ней ротируемые баннеры Melbet и BetBoom; по правилу 4 это разрешено. Подмены, когда кнопка «Mostbet» ведёт на чужой бренд, не зафиксировано, но и не проверено: страницы нет.",
+   "first": "not_violator"
+  },
+  {
+   "host": "prosports.kz",
+   "url": "https://prosports.kz/news/619178-mostbet-kazahstan-obzor-otzyvy/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "нет данных",
+   "reason": "Казахстанский спортивный новостной сайт; на главной ссылок на букмекеров нет, только приложение o-app.com. Статья из выдачи не сохранена, её кнопки не проверены. Тег search_referrer_js объясняется счётчиком Яндекс.Метрики (referrer: document.referrer), а не подменой.",
+   "first": "not_violator"
+  },
+  {
+   "host": "annk.kz",
+   "url": "https://annk.kz/forum/instrumenty/obzor-platformy-mostbet-v-kazaxstane-vozmozhnosti-dlya-stavok-bonusy-i-mobilnoe-prilozhenie",
+   "verdict": "not_violator",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "нет; ссылка на kz.mostbet21.com (Mostbet), dlrow.pro — не гэмблинг",
+   "reason": "Сайт Ассоциации налогоплательщиков Казахстана, на его форуме спам-пост «Обзор платформы Mostbet» на 1 507 слов (mbpages-res.json.gz). Других брендов на странице нет. Ссылка ведёт на kz.mostbet21.com; сканер отметил её как сайт Mostbet (kind=brand_site), pid не снят. Вторая ссылка, dlrow.pro, — инвестиционный сайт, не игорный.",
+   "first": "not_violator"
+  },
+  {
+   "host": "casino.org",
+   "url": "https://www.casino.org/az-az/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "1win, Vavada и другие казино в рейтинге",
+   "reason": "Международный рейтинг казино, страница для Азербайджана. Mostbet в нём на 1-м месте, все его кнопки «İndi Oynayın» ведут на /casinos/link/mostbet/ (mbpages-res.json.gz). Признаков подмены нет. Остальные бренды стоят в рейтинге под своими названиями.",
+   "first": "not_violator"
+  },
+  {
+   "host": "inkzystore.com",
+   "url": "https://www.inkzystore.com/privacy-policy/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "не установлено",
+   "reason": "Опровергнуть нечем: страница из выдачи отдала 403 («Checking your browser»), главная отдала заглушку Cloudflare и «WordPress › Error». В сохранённом HTML и ресурсах нет ни Mostbet, ни других брендов, ни pid. Остаётся unclear.",
+   "first": "unclear"
+  },
+  {
+   "host": "1490.com.tw",
+   "url": "https://1490.com.tw/site-news/chasto-zadavaemye-voprosy-o-mostbet-bonusakh-dlia-igrokov-v-kazakhstane/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "не установлено",
+   "reason": "Страница из выдачи отдала 404, страница удалена. На главной (寶經代管理顧問) и в её ресурсах нет ни Mostbet, ни других брендов, ни pid. Куда вела вставленная статья, по сохранённому не установить.",
+   "first": "unclear"
+  },
+  {
+   "host": "main.kushagrakid.com",
+   "url": "https://main.kushagrakid.com/kak-poluchit-bonusy-na-mostbet-sait-kazakhstan-igrat-reguliarno/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "не установлено",
+   "reason": "Страница из выдачи отдала 403 (проверка браузера). На главной Kushagra Kid нет ни Mostbet, ни других брендов, ни pid. Данных о получателе ссылок нет.",
+   "first": "unclear"
+  },
+  {
+   "host": "hedeftercume.com",
+   "url": "https://www.hedeftercume.com/mostbet-bonustary-k-alai-alug-a-zh-ne-paidalanug-a-bolady/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "не установлено",
+   "reason": "Сканер упёрся в тайм-аут (category dead, тег no_html), HTML не сохранён ни для главной, ни для страницы. Судить не по чему.",
+   "first": "unclear"
+  },
+  {
+   "host": "partnerkin.com",
+   "url": "https://partnerkin.com/tribuna/blog_mostbetpartners/samye_populyarnye_sloty_mostbe",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "нет; со статьи ссылка на mostbet.partners (партнёрская программа Mostbet)",
+   "reason": "Partnerkin — отраслевое медиа об арбитраже трафика. Статью в выдаче опубликовал корпоративный блог Mostbet Partners, внешняя ссылка из неё ведёт на mostbet.partners. Баннеры площадки в шапке (HStora и др.) — реклама медиа, а не кросс со страницы Mostbet.",
+   "first": "not_violator"
+  },
+  {
+   "host": "syedqaseem.com",
+   "url": "https://syedqaseem.com/mostbet-casino-yeni-baslayanlar-ucun-bldci-ilk-addimlarinizi-atin/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "прочее",
+   "other_brands": "не установлено",
+   "reason": "Страница из выдачи отдаёт 200 с заглушкой Hostinger «Your domain is expired». Внешних ссылок на ней нет, только Google Fonts. Прежнее содержимое и его получатели не видны.",
+   "first": "unclear"
+  },
+  {
+   "host": "yerkramas.org",
+   "url": "https://yerkramas.org/article/194011/kak-skachat-mobilnoe-prilozhenie-Mostbet-dlya-Android-i-iOS-podrobnoe-rukovodstvo/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "нет; кнопка «скачать» ведёт mostbet-aze.net/download → mostbet-azerbaijan4.com (сканер: kind=mostbet)",
+   "reason": "Новостной сайт армянской диаспоры, на нём платные статьи о разных букмекерах: в блоке похожих — Pin-Up и БалтБет, это отдельные материалы. Внешняя ссылка из статьи о Mostbet одна, на mostbet-azerbaijan4.com, и сканер определил её получателя как Mostbet. Чужого бренда на этой странице нет.",
+   "first": "not_violator"
+  },
+  {
+   "host": "mostbet.en.softonic.com",
+   "url": "https://mostbet.en.softonic.com/android",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "каталог приложений",
+   "other_brands": "чужих казино нет; карточка ведёт в Google Play на com.stavki.na.sport.casino.most.bet... (разработчик «Mostbet licensed», это викторина, не официальное приложение)",
+   "reason": "Softonic — каталог приложений. Поддомен mostbet. каталог создаёт сам, как и для любого приложения. Карточка описывает стороннее приложение-викторину «MostBet» из Google Play, кнопок на чужие казино нет, похожие приложения — спортивные трансляции и Dafabet в общем блоке каталога. Сама страница из выдачи при повторном запросе отдала 412: в сохранённой копии видна карточка, а не то, что отдаёт кнопка /android/download.",
+   "first": "not_violator"
+  },
+  {
+   "host": "hbsongmei.com",
+   "url": "https://hbsongmei.com/",
+   "verdict": "unclear",
+   "rule": "7",
+   "site_type": "монобренд-аффилиат",
+   "other_brands": "сейчас нет данных; 28–29.09.2026 вёл на Mostbet: hpnjesmb.com/EqFU → qrncfumb.com/casino?…pid=327472",
+   "reason": "Сегодня соединение сбрасывается (connection_reset), HTML не сохранён. В скане 28.09.2026 это монобренд «Промокод Мостбет», и все 3 прохода (latest, browser 07:34, browser 15:09) вели на зеркало Mostbet с pid=327472, то есть сайт был партнёром Mostbet. Нарушения не видно ни сейчас, ни тогда, но сегодняшнее содержимое не проверено.",
+   "first": "unclear"
+  },
+  {
+   "host": "vitalise.com.br",
+   "url": "https://vitalise.com.br/category/mostbet-kz-онлайн-казино-ресми-сайты-слоттар-250-fs/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "чужих брендов нет; единственная ссылка «mostbet что это» ведёт на mostbettopz.com, получатель за ним не установлен",
+   "reason": "Взломан сайт бразильской компании (аренда косметологического оборудования), в него вставлена рубрика про MOSTBET KZ. Внешних ссылок на ставки на странице одна, на mostbettopz.com; остальные ведут на WhatsApp и salescheck.com.br. Совпадения «888» нашлись только в SVG-путях. mostbettopz.com и сегодня, и 28.09 отдавал блок Cloudflare (403), поэтому неизвестно, ведёт он на Mostbet или на чужую рефку.",
+   "first": "unclear"
+  },
+  {
+   "host": "lauromuller.sc.gov.br",
+   "url": "https://lauromuller.sc.gov.br/обзор-букмекерской-компании-mostbet-в-казах/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "нет данных",
+   "reason": "Взломан сайт мэрии Лауру-Мюллера. Страница из выдачи отдала 403 с пустым телом и JS-перезагрузкой на саму себя, содержимого нет. На главной только ссылки на госпорталы (betha.cloud, nfse.gov.br), Mostbet и ставок нет. Куда ведут кнопки страницы, по сохранённому не определить.",
+   "first": "unclear"
+  },
+  {
+   "host": "ceforpat.com",
+   "url": "https://ceforpat.com/1746-2/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "чужие бренды без ссылок; единственная внешняя ссылка «мостбет зеркало» ведёт на mostbetsport.kz/zerkalo/, получатель не установлен",
+   "reason": "Взломан сайт центра арт-терапии CeFoRPAT, вставлен размноженный текст про Mostbet KZ. 1win, Betwinner, 888sport и Sbobet упомянуты только в тексте и оглавлении, ссылок на них нет. Внешних ссылок две: mostbetsport.kz/zerkalo/ и Facebook. mostbetsport.kz и сегодня, и 28.09 отдавал блок Cloudflare (403), поэтому неизвестно, Mostbet ли за ним.",
+   "first": "unclear"
+  },
+  {
+   "host": "krupatom.com",
+   "url": "https://www.krupatom.com/education_34727",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "нет данных",
+   "reason": "Тайский образовательный сайт ครูประถม.คอม с вставленной страницей «Mostbet KZ Онлайн Казино…». Страница из выдачи и главная отдают только проверку Cloudflare «Just a moment...» (403), ссылок и содержимого нет.",
+   "first": "unclear"
+  },
+  {
+   "host": "yandex.com.tr",
+   "url": "https://www.yandex.com.tr/video/touch/preview/8910478932554830443?parent-reqid=1777471195200334-1273585958360697134-balancer-l7leveler-kubr-yp-vla-123-BAL&text=tecavüz+filmleri",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "каталог приложений",
+   "other_brands": "нет",
+   "reason": "Это карточка видео в поиске Яндекса: ролик VK Video «Лучшие слоты… Казино Мостбет» (vk.com/video-231626551_456239136). Сайт — поисковая площадка, а не аффилиат. Внешние ссылки ведут только на VK и паспорт Яндекса, ссылок на чужие казино нет.",
+   "first": "not_violator"
+  },
+  {
+   "host": "colegiosanjoselibertad.edu.uy",
+   "url": "https://colegiosanjoselibertad.edu.uy/2022/08/30/mostbet-kz-ofitsialnyj-sajt-kazino-i-bukmekerskaja-kontor/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "нет данных",
+   "reason": "Сайт школы в Уругвае, в выдаче у него пост «Mostbet Kz Официальный сайт: казино и букмекерская контора». Страница и главная отдают только проверку Cloudflare (403), ссылок не видно.",
+   "first": "unclear"
+  },
+  {
+   "host": "tribunavm.com.ar",
+   "url": "https://tribunavm.com.ar/index.php/2021/11/08/bk-mostbet-vhod-v-lichnyj-kabinet-na-ofitsialnom-sajte-lichnyj-kabinet-mostbet/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "нет данных",
+   "reason": "Аргентинское новостное издание Tribuna, в выдаче у него пост «БК Мостбет вход в личный кабинет». Страница из выдачи отдала 403 «Checking your browser» с JS-проверкой, тела поста нет. На сохранённой главной только новости, Mostbet нет. Ссылки поста не проверены.",
+   "first": "unclear"
+  },
+  {
+   "host": "найдал03.рф",
+   "url": "https://найдал03.рф/",
+   "verdict": "unclear",
+   "rule": "3",
+   "site_type": "монобренд-аффилиат",
+   "other_brands": "получатель не установлен: все кнопки ведут на TDS hustle-every-day.top/click?key=4b638c17…; orbit=sitewide кончился на betoolsweb.com/views/404.html, orbit=reg остался на трекере",
+   "reason": "Монобренд-лендинг «Мостбет (Mostbet): вход, зеркало…», 1-е место по «mostbet казино онлайн». В /uploads/main.js каждая кнопка шлёт на window.location.href = hustle-every-day.top/click?key=…&orbit=<кнопка>. Pid Mostbet и чужой бренд не найдены ни в HTML, ни на конечных адресах. canonical указывает на чужой домен xn--80aapkkepn4cwa.xn--p1ai/bar-card/drinks, amphtml на mos-hydro-pipe41.top: это дорвей, но получатель трафика неизвестен, поэтому опровергнуть или подтвердить кросс нельзя.",
+   "first": "unclear"
+  },
+  {
+   "host": "houseoftrippers.com",
+   "url": "https://houseoftrippers.com/news/",
+   "verdict": "not_violator",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "на ленте есть внутренние ссылки на 2 поста про Pinco; внешних ссылок на казино нет",
+   "reason": "Взломанный WordPress-магазин House of Trippers (в ленте ещё посты про психоделики и «Test post title»). На странице из выдачи /news/ (сохранена, 200) все внешние ссылки ведут на соцсети: youtube, twitter, instagram. Ни одной рефки и ни одной кнопки на казино нет, Pinco есть только в заголовках отдельных постов. Взломанная страница никуда не ведёт, по правилу 5 это не наше дело. Сами Mostbet-посты не сохранены: если их нужно судить отдельно, нужен новый проход.",
+   "first": "unclear"
+  },
+  {
+   "host": "ivanboris4545.livejournal.com",
+   "url": "https://ivanboris4545.livejournal.com/802529.html",
+   "verdict": "unclear",
+   "rule": "—",
+   "site_type": "прочее",
+   "other_brands": "нет данных",
+   "reason": "Все три сохранённые копии (http, browser, mbpages) отдают 404 «Журнал заблокирован»: LiveJournal заморозил журнал, записи не читаются. Содержимого и ссылок поста нет, судить не по чему. Сейчас страница никуда не ведёт, и в выдаче она осталась из старого индекса.",
+   "first": "unclear"
+  },
+  {
+   "host": "computerstorethailand.com",
+   "url": "https://computerstorethailand.com/kak-ne-upustit-vygodnye-mostbet-bonusy-i-aktsii-kz/",
+   "verdict": "not_violator",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "чужих брендов нет; единственная ставочная ссылка ведёт на jpost.kz (title «Мостбет (Mostbet) Казахстан — лицензия, вход, ставки и приложение»)",
+   "reason": "Взломанный сайт тайского магазина компьютеров, в нём статья на 566 слов про бонусы Mostbet, других букмекеров в ней нет. Из тела статьи наружу идёт одна ставочная ссылка, анкор «мостбет вход», на Mostbet-тематический jpost.kz. Остальные внешние ссылки — Line, Nextplay, Dell, веб-студия магазина. Кросса нет. Сам jpost.kz (его кнопки не пройдены) — отдельный кандидат на проверку.",
+   "first": "not_violator"
+  },
+  {
+   "host": "zhzh.info",
+   "url": "https://zhzh.info/publ/3-1-0-21585",
+   "verdict": "unclear",
+   "rule": "—",
+   "site_type": "прочее",
+   "other_brands": "нет данных",
+   "reason": "Все сохранённые копии, включая страницу из выдачи (403), содержат только заглушку Cloudflare «Just a moment…». Ни текста, ни ссылок нет. Тип сайта по заголовку «Особенности бонусов Mostbet для игроков из разных регионов» не определить.",
+   "first": "unclear"
+  }
+ ],
+ "missing": []
+}

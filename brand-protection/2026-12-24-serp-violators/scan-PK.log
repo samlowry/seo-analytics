@@ -1,0 +1,7 @@
+=== PK: PK 217.113.171.12 
+done {'deep': 88}
+destination kinds: {'unknown': 28, 'dead': 206, 'non_gambling': 20, 'other_gambling': 28, 'gambling_site': 6, 'mostbet': 1, 'brand_site': 1, 'download': 3}
+done 87 brand-protection/2026-12-24-serp-violators/PK/brand-scan/site-features.jsonl.gz
+  mb_page_other   1
+  dead            1
+tags: [('ads_unverified', 45), ('brand_in_domain', 6), ('apk', 4), ('moved', 2), ('pwa', 2), ('rotating_ads', 1), ('search_referrer_js', 1), ('no_html', 1)]

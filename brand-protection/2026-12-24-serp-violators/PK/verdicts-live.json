@@ -1,0 +1,248 @@
+{
+ "cc": "PK",
+ "verdicts": [
+  {
+   "host": "tribuna.com",
+   "url": "https://tribuna.com/en/casino/casino-reviews/mostbet/reviews/",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "нет данных: страницы закрыты Cloudflare",
+   "reason": "Спортивное медиа с обзорами букмекеров, по правилу 4 упоминать разные бренды ему можно. В скане все 5 страниц отдали Cloudflare 403. В живой проверке /casino-reviews/mostbet/reviews/ и /betting-sites/pakistan-bookmakers/ тоже отдали 403 «Just a moment...», всего по 2 ссылки, ни одна не пройдена. Куда ведут кнопки Mostbet и есть ли подмена, не видно.",
+   "live": "Cloudflare 403 на 2 страницах",
+   "second": "unclear"
+  },
+  {
+   "host": "mostbetonline.pk",
+   "url": "https://mostbetonline.pk/",
+   "verdict": "unclear",
+   "rule": "2",
+   "site_type": "монобренд-аффилиат",
+   "other_brands": "чужих брендов на страницах нет; все кнопки ведут на собственный трекер win.mostbetonline.pk/tcNmnnG, конечный получатель не установлен",
+   "reason": "При живой проверке главная и /download-app/ открылись (200, «Mostbet Pakistan: Official Sports Betting Site», 262 и 213 упоминаний Mostbet). Чужих букмекеров нет: из внешних ссылок только соцсети mostbetpak и DMCA. Около 25 кнопок («Registration», «Join Mostbet», «Download APK») сделаны как <button data-sf-a>, все ведут на собственный трекер win.mostbetonline.pk/tcNmnnG. Проверка их не прошла, кликнула только DMCA. В скане 2026-09-28 трекер помечен needs_browser. Mostbet в домене, поэтому вердикт решает получатель трекера, а он неизвестен.",
+   "live": "открылась (200), кнопки на трекер не пройдены",
+   "second": "unclear"
+  },
+  {
+   "host": "stakegains.com",
+   "url": "https://www.stakegains.com/blogs/registration-and-authorization-on-mostbet-in-pakistan-a-complete-guide/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "в статье чужих брендов нет; Melbet и Fun88 встречаются только в заголовках соседних статей блога; реф Binance в ленте комментариев",
+   "reason": "Это сайт футбольных прогнозов, а статья — гостевая публикация в блоге с соседними постами про Melbet и Fun88. При живой проверке статья открылась (200, 37 упоминаний Mostbet). Единственная ссылка на оператора — текстовая «mostbet-pkr.bet» в абзаце про регистрацию на Mostbet; это домен с Mostbet в имени, переход по ней кончился таймаутом. Ни одна кнопка или ссылка Mostbet не ведёт на чужой бренд, поэтому подмены нет. Если mostbet-pkr.bet сам окажется приманкой, нарушителем будет он.",
+   "live": "открылась (200); mostbet-pkr.bet — таймаут",
+   "second": "not_violator"
+  },
+  {
+   "host": "revampco.com",
+   "url": "https://www.revampco.com/blog/",
+   "verdict": "violator",
+   "rule": "1, 5",
+   "site_type": "взломанный",
+   "other_brands": "pl-kasyno.online («Najlepsze Polskie Kasyno Online 2026», переход по ссылке «zagraniczne kasyna z bonusami bez depozytu dla polaków» дошёл); tantgredelinsgarderob.se/casino-freespins/ («Freespins bonus 2026», в живой проверке таймаут, сканер записал его как казино «Casino utan svenska»); ofensywa-helikon.pl/kasyno/lemon-casino/ (Lemon Casino, анкор «źródło»)",
+   "reason": "Опровергнуть не получилось. Это блог IT-консалтинга Revamp Consulting на Divi/WordPress. В ленту блога внедрены польские и шведские казино-посты (например, post-35991 «Lemon Casino licencja…» в рубрике shopify-fun-facts), в их тексте стоят ссылки на чужие казино. Слова Mostbet нет нигде: ни в HTML из живой проверки (probe/3.html.gz, 245 КБ), ни в HTML сканера, ни в mbpages-res. Скорее всего, страница ранжируется по прошлому состоянию ленты. Поэтому марку она использует только через выдачу: 8-е место в PK по «mostbet promo code» и «mostbet promo code pakistan». Правило 1 прямо относит такое ранжирование к использованию марки. Посетитель с этих запросов уходит на чужие казино, это кросс. Оговорки правила 5 тут не подходят: страница не ведёт на Mostbet и не стоит без ссылок, она кросит.",
+   "live": "открылась (200, «Blog - Revamp Consulting»), 0 упоминаний Mostbet; переход дошёл до pl-kasyno.online, на tantgredelinsgarderob.se — таймаут",
+   "second": "violator"
+  },
+  {
+   "host": "wincomparator.com",
+   "url": "https://www.wincomparator.com/bet/mostbet/promotion-code",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "нет данных: страница закрыта Cloudflare",
+   "reason": "Сравнитель букмекеров (URL /bet/<бренд>/), по правилу 4 разные бренды ему разрешены. И в скане, и в живой проверке страница отдала 403 «Just a moment...», 2 ссылки, ни одна не пройдена. Ведут ли кнопки Mostbet на Mostbet, проверить нельзя.",
+   "live": "Cloudflare 403",
+   "second": "unclear"
+  },
+  {
+   "host": "howstat.com",
+   "url": "https://www.howstat.com/cricket/Articles/Mostbet_Pakistan_Review.asp",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "на главной в общей рекламной колонке Betwinner, BC.Game, Betpack, Toshi.bet, шведские казино-каталоги; кнопки статьи не видны",
+   "reason": "Сайт крикетной статистики с платными статьями, баннеры букмекеров стоят под своими именами в общей колонке, это не подмена (правило 4). Сама статья «Mostbet Pakistan Review» и в скане, и в живой проверке получила 403 Cloudflare challenge (final с __cf_chl_tk). Куда ведут её кнопки Mostbet, не видно.",
+   "live": "Cloudflare 403",
+   "second": "unclear"
+  },
+  {
+   "host": "sportsindiashow.com",
+   "url": "https://www.sportsindiashow.com/comprehensive-guide-mostbet-bonuses-pakistan/",
+   "verdict": "unclear",
+   "rule": "—",
+   "site_type": "прочее",
+   "other_brands": "не установлено",
+   "reason": "Страница из выдачи (позиция 3 по «mostbet bonus pakistan») закрыта Cloudflare и в скане, и в живой проверке. Сохранилась только заглушка «Just a moment»: 2 ссылки, обе на cloudflare.com. Тип сайта и получатели кнопок неизвестны.",
+   "live": "Cloudflare: 403 «Just a moment...»",
+   "second": "unclear"
+  },
+  {
+   "host": "sportytrader.com",
+   "url": "https://www.sportytrader.com/en/betting-sites/mostbet/withdraw-money-from-mostbet/",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "не установлено",
+   "reason": "Судя по разделу /betting-sites/<бренд>/ и метке sept_class=other_gambling, это обзорник букмекеров, то есть по правилу 4 скорее не нарушитель. Но и скан, и живая проверка упёрлись в Cloudflare. Куда ведут кнопки «Mostbet» и нет ли подмены, проверить не удалось.",
+   "live": "Cloudflare: 403 «Just a moment...»",
+   "second": "unclear"
+  },
+  {
+   "host": "kijomodels.com",
+   "url": "https://www.kijomodels.com/mostbet-review-pros-and-cons-of-mostbet-betting-company/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "",
+   "reason": "Это сайт модельного агентства со статьёй «Mostbet Review», похоже на взлом. И скан, и живая проверка получили «509 Bandwidth Limit Exceeded»: ни ссылок, ни упоминаний Mostbet. Получатели неизвестны.",
+   "live": "открылась с ошибкой: 500, «509 Bandwidth Limit Exceeded», 0 ссылок",
+   "second": "unclear"
+  },
+  {
+   "host": "jrsurfaces.com",
+   "url": "https://jrsurfaces.com/review-of-the-official-website-of-mostbet-in-uzbekistan/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "mostbet389.com: получатель закрыт Cloudflare",
+   "reason": "Это сайт напольных покрытий J&R Surfaces со статьёй про Mostbet, подсаженной взломом. В живой проверке страница открылась: 169 упоминаний Mostbet, ни одного чужого бренда (1xbet, melbet, 1win и другие встречаются 0 раз). Единственная внешняя ссылка не на шрифты ведёт на https://mostbet389.com/en/, переход кончился блокировкой Cloudflare («Attention Required»), в скане 2026-09-28 там тоже была капча. Чужих брендов на самой странице нет. Если mostbet389.com окажется зеркалом Mostbet, это не нарушитель по правилам 5 и 7.",
+   "live": "открылась (200); переход на mostbet389.com: Cloudflare «Attention Required!»",
+   "second": "unclear"
+  },
+  {
+   "host": "abadassociates.pk",
+   "url": "https://abadassociates.pk/mostbet-real-or-fake-check-our-official-licenc-tohit-i-5/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "mostbetz2.in («Mostbet Login India - Review Official Website»), дальше получатель не установлен",
+   "reason": "Это сайт архитектурного бюро Abad Associates со страницей про Mostbet, подсаженной взломом. В живой проверке страница открылась: 114 упоминаний Mostbet, чужих брендов 0. Единственная ссылка на ставки ведёт на https://mostbetz2.in/, это сторонний сайт с Mostbet в домене, а не сам оператор. В скане 2026-09-28 кнопки mostbetz2.in остались не пройдены (7_unresolved, pid не найден). Сама страница не кросит, но довела ли цепочка до Mostbet, не установлено.",
+   "live": "открылась (200); переход привёл на mostbetz2.in, «Mostbet Login India - Review Official Website»",
+   "second": "unclear"
+  },
+  {
+   "host": "b2cprplus.com",
+   "url": "https://www.b2cprplus.com/mostbet-real-or-fake-check-our-official-licen/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "mostbetz2.in («Mostbet Login India - Review Official Website»), дальше получатель не установлен",
+   "reason": "Это сайт курсов CPR со страницей про Mostbet, подсаженной взломом, тем же шаблоном, что и на abadassociates.pk. В живой проверке страница открылась: 112 упоминаний Mostbet, чужих брендов 0. Единственная ссылка на ставки ведёт на https://mostbetz2.in/, чьи кнопки в скане 2026-09-28 не пройдены (7_unresolved, pid не найден). Сама страница не кросит, получатель цепочки не установлен.",
+   "live": "открылась (200); переход привёл на mostbetz2.in, «Mostbet Login India - Review Official Website»",
+   "second": "unclear"
+  },
+  {
+   "host": "khabarbaat360.com",
+   "url": "https://khabarbaat360.com/mostbet-review-india-2023-scam-or-real-find-out/",
+   "verdict": "not_violator",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "нет; единственная ставочная ссылка «mostbet» → mostbetz2.in (хост mostbet*)",
+   "reason": "Новостной сайт на маратхи, в него подсажена статья-обзор Mostbet со спин-текстом (71 упоминание Mostbet). Слово 4rabet стоит в тексте 3 раза, ссылок на чужие бренды нет. Из 82 ссылок на странице наружу ведут только соцсети, WordPress, тема и mostbetz2.in. По правилу 5 взломанная страница, ведущая на Mostbet, не нарушитель.",
+   "live": "открылась, 200; переход на mostbetz2.in упал по таймауту, хост mostbet*",
+   "second": "not_violator"
+  },
+  {
+   "host": "thepassionofmarieromanov.com",
+   "url": "https://www.thepassionofmarieromanov.com/india-mostbet/mostbet-real-fake-check-official-licenc",
+   "verdict": "not_violator",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "нет; ссылка «mostbet locks» → mostbetz2.in (хост mostbet*)",
+   "reason": "Сайт книги о Марии Романовой, в раздел /india-mostbet/ подсажена статья про Mostbet (93 упоминания). Melbet есть только в пункте оглавления текстом, без ссылки. Из 13 ссылок внешние — соцсети автора и mostbetz2.in. Чужие бренды страница не продвигает, значит по правилу 5 не нарушитель.",
+   "live": "открылась, 200; переход на mostbetz2.in упал по таймауту",
+   "second": "not_violator"
+  },
+  {
+   "host": "transfermarkt.com",
+   "url": "https://www.transfermarkt.com/betting/mostbet-app-apk-download/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "с кнопок Mostbet чужих брендов нет: /betting/go/mostbet/70, /2221, /2215 → qseqizmb.com pid=154931 «Region unavailable | Mostbet»; /72 и /2220 остановились на промежуточной странице «Loading zvvdrw.com/6OeU»",
+   "reason": "Футбольное медиа с разделом ставок. На странице Mostbet App все 5 ссылок /betting/go/ ведут на mostbet; 3 пройдены до зеркала Mostbet с pid=154931. Подмены нет. Вторая страница из выдачи, /betting/apps/, — рейтинг из 43 букмекеров под их собственными именами, по правилу 4 это не нарушение. Хост zvvdrw.com не раскрыт до получателя, но ведут на него те же кнопки /go/mostbet/.",
+   "live": "открылась, 202 с содержимым; кнопки пройдены, 3 из 5 дошли до Mostbet pid=154931",
+   "second": "not_violator"
+  },
+  {
+   "host": "softportal.com",
+   "url": "https://www.softportal.com/software-49903-mostbet.html",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "каталог приложений",
+   "other_brands": "нет; кнопка «СКАЧАТЬ» ведёт на собственный /getsoft-49903-mostbet-100.html, внешние ссылки только на соцсети",
+   "reason": "Каталог программ, карточка «MostBet 7.20 для Android»: разработчик указан MostBet, 50,51 МБ, промокод SPLBET. Из 45 ссылок ни одна не ведёт на чужого букмекера. Сам APK не скачивался, но кросса и подмены на странице нет.",
+   "live": "открылась, 200; ссылок с Mostbet/призывом в followed нет, разобран сохранённый HTML",
+   "second": "not_violator"
+  },
+  {
+   "host": "an1.com",
+   "url": "https://an1.com/7544-mostbet-2026-apk.html",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "каталог приложений",
+   "other_brands": "нет чужих букмекеров; «Run MostBet on PC» → ldplayer.net (эмулятор Android, партнёрка), «Download» → /file_7544-dw.html и собственный an1store.apk",
+   "reason": "Каталог Android-игр и программ, карточка «MostBet 7.20 APK», 50,5 МБ, описание Mostbet. Из 83 ссылок внешние — соцсети, кнопка шаринга и эмулятор LDPlayer, ни одного казино или букмекера. Подмены бренда нет.",
+   "live": "открылась, 200; кнопки пройдены: LDPlayer открылся, an1store.apk начал скачиваться",
+   "second": "not_violator"
+  },
+  {
+   "host": "apkpure.net",
+   "url": "https://apkpure.net/most-bet/com.mostgamesbet.mostbet.stavki.bet",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "каталог приложений",
+   "other_brands": "не установлено",
+   "reason": "И в скане (http и browser), и в живой проверке — 403, заглушка Cloudflare «Just a moment...», содержимого страницы нет. Приложение com.mostgamesbet.mostbet.stavki.bet («Most bet») выложено сторонним издателем, и без страницы не понять, Mostbet это или приманка.",
+   "live": "Cloudflare, 403",
+   "second": "unclear"
+  },
+  {
+   "host": "solutiontipster.com",
+   "url": "https://www.solutiontipster.com/2024/12/top-tips-for-using-mirror-mostbet/",
+   "verdict": "not_violator",
+   "rule": "4",
+   "site_type": "новости/медиа",
+   "other_brands": "Через баннерную сеть по всему сайту (не из текста статьи): ftd.agency → Afropari (afropari.com, tag ..._Pakistan) и плашка 8xbet внизу экрана. В футере по всему сайту: Ole777 (ole777.me), 1xBet (1xbet.tz) и около 300 ссылок на вьетнамские казино (sunwin, hitclub, 789club, go88, fun88 и др.). Единственная ссылка в тексте статьи: «зеркало» → herobet.com.ua/mirror-mostbet/ (сторонняя страница «Рабочее зеркало «Мостбет»», дальше не пройдена)",
+   "reason": "SolutionTipster («Football Pools and Online Betting Blog») — нигерийский блог с прогнозами и гостевыми постами про разные бренды: на главной есть статьи про hitclub, 789club, sumvip, покер-румы, Seven Vikings и пулы. Mostbet здесь — один бренд из многих, монобрендового аффилиата нет. Ни одна кнопка с маркой Mostbet не ведёт на чужой бренд: в тексте статьи единственная ссылка — «зеркало» на чужую страницу про зеркало Mostbet. Afropari, 8xbet, Ole777 и 1xBet висят на всём сайте под своими именами (баннерная сеть и спам в футере), это не подмена. Вывод первого прохода опирался на эти общие для сайта блоки, поэтому он опровергнут.",
+   "live": "открылась из PK, 200, title «Mostbet Casino Review: How To Effectively Find Mirror Links That Work», марка упоминается 34 раза. Пройдено 3 перехода: herobet.com.ua/mirror-mostbet (страница про Mostbet), ole777.me (ссылка из футера), Afropari через ftd.agency (баннер в шапке)",
+   "second": "violator"
+  },
+  {
+   "host": "techmag.com.pk",
+   "url": "https://techmag.com.pk/mostbet-pakistan-a-comprehensive-review/",
+   "verdict": "not_violator",
+   "rule": "7",
+   "site_type": "новости/медиа",
+   "other_brands": "нет; единственная ссылка про ставки — «official website of Mostbet Pakistan» → mostbet.pk",
+   "reason": "Camoufox получил статус 403, но статья отрисовалась целиком: около 1 740 слов, 57 упоминаний Mostbet, оглавление про регистрацию, бонусы и приложение Mostbet PK. Внешних ссылок на гемблинг, кроме mostbet.pk, в HTML нет: ни рекламы, ни iframe с чужими брендами. Остальные ссылки — соцсети, Wikipedia и Google News. Статья ведёт на хост mostbet*, то есть на Mostbet.",
+   "live": "открылась (статус 403, контент есть); пройдены только кнопки соцсетей, ссылка mostbet.pk найдена в HTML",
+   "second": "not_violator"
+  },
+  {
+   "host": "casinocanada.com",
+   "url": "https://casinocanada.com/casinos/mostbet-casino/",
+   "verdict": "unclear",
+   "rule": "4",
+   "site_type": "обзорник/рейтинг",
+   "other_brands": "Aerobet и Oxibet в боковом блоке «Get Bonus» под своими именами (/go/aerobet-casino/, /go/oxibet/), это не подмена; конечный получатель кнопок Mostbet не установлен",
+   "reason": "Портал обзоров многих казино (около 3 750 слов), так что действует правило 4. Все 16 кнопок Mostbet на странице (логотип, «Visit Mostbet Casino», «Claim», строка «www.mostbet.com» в таблице) ведут на внутренний редирект /go/mostbet-casino/. Подмены по разметке не видно, но переход по /go/ в живой проверке упал по таймауту 20 с, и до какого хоста он доходит, неизвестно. Только он и решает, есть ли подмена по исключению из правила 4.",
+   "live": "страница открылась, 200; переходы по /go/mostbet-casino/, /go/aerobet-casino/ и /go/oxibet/ кончились таймаутом",
+   "second": "unclear"
+  },
+  {
+   "host": "commune-ksouressef.com",
+   "url": "http://www.commune-ksouressef.com/mostbet-betting-company-and-casino-in-egypt-play-and-make-bets-228/",
+   "verdict": "unclear",
+   "rule": "5",
+   "site_type": "взломанный",
+   "other_brands": "не установлено",
+   "reason": "Сайт муниципалитета, на нём страница «Mostbet Betting Company And Casino In Egypt», 6-я позиция по «mostbet casino». Похоже на взлом. Содержимого страницы нет нигде: в скане OVHcloud отдал 403 «Request blocked», в живой проверке обе попытки кончились ошибкой. По правилу 5 вердикт зависит от того, ссылается ли страница на чужие бренды, а этого не видно.",
+   "live": "не открылась: SSL_ERROR_BAD_CERT_DOMAIN, на повторе NS_ERROR_NET_TIMEOUT",
+   "second": "unclear"
+  }
+ ],
+ "missing": []
+}

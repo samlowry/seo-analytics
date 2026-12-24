@@ -1,0 +1,12 @@
+=== KZ: KZ 217.138.11.12 
+done {'2_no_ads': 14, '3_other_only': 1, '5_dead': 13, '5_not_shown': 7, 'needs_browser': 26}
+done {'2_no_ads': 34, '3_other_only': 8, '5_dead': 7, '5_not_shown': 4, '6_cf_check': 8}
+done {'deep': 61}
+destination kinds: {'dead': 112, 'other_gambling': 18, 'unknown': 11, 'non_gambling': 18, 'brand_site': 2, 'gambling_site': 3}
+done 56 brand-protection/2026-12-24-serp-violators/KZ/brand-scan/site-features.jsonl.gz
+    fileobj = self.myfileobj = builtins.open(filename, mode or 'rb')
+                               ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'brand-protection/2026-12-24-serp-violators/KZ/brand-scan/home-dump.jsonl.gz'
+=== PK: PK 217.113.171.12 
+done {'2_no_ads': 17, '3_other_only': 3, '5_dead': 7, '5_not_shown': 14, 'needs_browser': 47}
+done {'1_mostbet_only': 1, '2_no_ads': 51, '3_other_only': 11, '5_dead': 2, '5_not_shown': 9, '6_cf_check': 14}

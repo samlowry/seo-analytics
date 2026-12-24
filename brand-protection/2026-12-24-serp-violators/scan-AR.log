@@ -1,0 +1,9 @@
+=== AR: AR 84.252.114.1 
+done {'2_no_ads': 19, '3_other_only': 1, '5_dead': 5, '5_not_shown': 2, 'needs_browser': 42}
+done {'2_no_ads': 40, '3_other_only': 9, '5_dead': 2, '5_not_shown': 9, '6_cf_check': 9}
+done {'deep': 69}
+destination kinds: {'non_gambling': 29, 'dead': 124, 'unknown': 14, 'gambling_site': 32, 'other_gambling': 14, 'brand_site': 3}
+done 67 brand-protection/2026-12-24-serp-violators/AR/brand-scan/site-features.jsonl.gz
+  hacked          1
+  stub            1
+tags: [('ads_unverified', 36), ('brand_in_domain', 3), ('search_referrer_js', 2), ('no_html', 2), ('rotating_ads', 2), ('moved', 1)]
