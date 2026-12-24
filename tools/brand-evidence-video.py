@@ -95,7 +95,9 @@ FIND = r"""
   const t = norm(target), tp = pathOnly(target);
   const vis = el => { const r = el.getBoundingClientRect(); const cs = getComputedStyle(el);
     return r.width > 4 && r.height > 4 && cs.visibility !== 'hidden' && cs.display !== 'none' && +cs.opacity > 0.05 };
-  const vals = el => [el.href, ...[...el.attributes].map(a => a.value)].filter(v => v && typeof v === 'string' && v.length < 2000);
+  const b64 = v => { if (!/^[A-Za-z0-9+/=]{4,}$/.test(v)) return ''; try { const d = atob(v); return /^(https?:\/\/|\/)/.test(d) ? d : '' } catch (e) { return '' } };
+  const vals = el => { const a = [el.href, ...[...el.attributes].map(a => a.value)].filter(v => v && typeof v === 'string' && v.length < 2000);
+    return a.concat(a.map(b64).filter(Boolean)) };
   const all = [...document.querySelectorAll('a, area, button, form, [onclick], [role=button], div, span, img')]
     .filter(el => el.attributes.length);
   let hits = all.filter(el => vals(el).some(v => norm(v) === t));
@@ -113,7 +115,7 @@ FIND = r"""
 # The decisive link is not on the page as an address (a script builds it on click): take the main call to action.
 CTA = r"""
 (rank) => {
-  const rx = /regist|regisztr|rejestr|registr|sign ?up|join|qeydiyyat|kayıt|daftar|регистр|зарегистр|play|grać|graj|oyna|jugar|jouer|spielen|játsz|играть|bonus|bónusz|бонус|claim|get|start|download|letölt|скачать|pobierz|install|login|войти|вход|belépés|giriş|zaloguj|bet now|ставк|казино|casino|kaszinó|kasyn|app/i;
+  const rx = /jogar|jogue|comece|registar|aposta|zagraj|odbierz|aktywuj|regist|regisztr|rejestr|registr|sign ?up|join|qeydiyyat|kayıt|daftar|регистр|зарегистр|play|grać|graj|oyna|jugar|jouer|spielen|játsz|играть|bonus|bónusz|бонус|claim|get|start|download|letölt|скачать|pobierz|install|login|войти|вход|belépés|giriş|zaloguj|bet now|ставк|казино|casino|kaszinó|kasyn|app/i;
   const vis = el => { const r = el.getBoundingClientRect(); const cs = getComputedStyle(el);
     return r.width > 30 && r.height > 14 && cs.visibility !== 'hidden' && cs.display !== 'none' && +cs.opacity > 0.05 };
   const me = location.hostname.replace(/^www\./, '');
@@ -125,7 +127,7 @@ CTA = r"""
     .filter(el => !internalNav(el));
   if (!els.length) return null;
   const score = el => { const r = el.getBoundingClientRect(), t = (el.innerText || '').trim();
-    return (/regist|regisztr|rejestr|sign|qeydiyyat|kayıt|регистр|daftar/i.test(t) ? 3 : 0) + (r.top < 900 ? 2 : 0) +
+    return (/regist|regisztr|rejestr|sign|qeydiyyat|kayıt|регистр|daftar|jogar|comece|zagraj|graj teraz|odbierz|play now|bonus erhalten/i.test(t) ? 3 : 0) + (r.top < 900 ? 2 : 0) +
       Math.min(r.width * r.height / 20000, 2) + (el.tagName === 'BUTTON' || /btn|button/i.test(el.className) ? 1 : 0) };
   els.sort((a, b) => score(b) - score(a));
   const seen = new Set(), uniq = [];  // one candidate per distinct target, so rank 2 is not the same button again
@@ -275,6 +277,71 @@ def own(h: str, sites) -> bool:
     return any(h == x or h.endswith("." + x) for x in sites)
 
 
+LEAVE = r"""
+() => {  // a platform's "you are leaving" dialog (Behance: «Estás saliendo de Behance» → «Continuar»)
+  const re = /^(continuar|continue|continuer|weiter|proceed|ir al sitio|go to site|visit site|pokračovat|kontynuuj|dalej)$/i;
+  const top = el => { const r = el.getBoundingClientRect(); if (r.width < 5 || r.height < 5) return false;
+    const h = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return h && (h === el || el.contains(h)) };
+  const b = [...document.querySelectorAll('button, a, [role=button]')].find(el => re.test((el.innerText || el.value || '').trim()) && top(el));
+  if (!b) return null;
+  document.querySelectorAll('[data-ev-leave]').forEach(e => e.removeAttribute('data-ev-leave'));
+  b.setAttribute('data-ev-leave', '1');
+  return (b.innerText || b.value || '').trim().slice(0, 40);
+}
+"""
+
+
+OWN_HREF = r"""
+() => {  // the address a script button keeps for itself: data-href / data-url / data-link, plain or base64
+  const el = document.querySelector('[data-ev-pick]'); if (!el) return '';
+  const b = el.closest('[data-href],[data-url],[data-link],[data-go],[data-target-url]') || el;
+  for (const k of ['data-href', 'data-url', 'data-link', 'data-go', 'data-target-url']) {
+    let v = b.getAttribute(k); if (!v) continue;
+    if (/^[A-Za-z0-9+/=]{4,}$/.test(v)) { try { const d = atob(v); if (/^(https?:\/\/|\/)/.test(d)) v = d } catch (e) {} }
+    try { return new URL(v, location.href).href } catch (e) {}
+  }
+  return '';
+}
+"""
+
+
+async def confirm_leave(page, st, sites, log, ms=20_000) -> bool:
+    """After a click: if the page stayed and shows a leave-the-platform dialog, press its confirm button.
+    If the click did nothing and the button keeps its own address in data-href (base64 included), open that address,
+    as the site's script would; the log says so."""
+    if await left_site(page, sites, 5000):
+        return True
+    try:
+        txt = await page.evaluate(LEAVE)
+    except Exception:  # noqa: BLE001
+        txt = None
+    if not txt:
+        if await left_site(page, sites, min(ms, 8000)):
+            return True
+        try:
+            own_href = await page.evaluate(OWN_HREF)
+        except Exception:  # noqa: BLE001
+            own_href = ""
+        if own_href:
+            log(f"the click did not move the page; the button's own address (data-href) {own_href[:100]} opened as its script does")
+            try:
+                await page.evaluate("u => { location.href = u }", own_href)
+            except Exception:  # noqa: BLE001
+                pass
+        return await left_site(page, sites, ms)
+    el = page.locator("[data-ev-leave]").first
+    box = await el.bounding_box()
+    log(f"leave dialog, confirm button {txt!r}")
+    if box and box["width"] > 0:
+        await page.wait_for_timeout(1500)
+        await glide(page, st, box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+        await page.wait_for_timeout(700)
+        await page.mouse.click(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+    else:
+        await el.evaluate("e => e.click()")
+    return await left_site(page, sites, ms)
+
+
 async def left_site(page, sites, ms=20_000):
     waited = 0
     while waited < ms:
@@ -373,9 +440,11 @@ CLASS_RU = {
     "redirect_other": "главная уводит на рефссылку чужого бренда",
     "discredit": "дискредитация: имя Mostbet, содержимое не про ставки",
     "mono_hidden": "монобренд Mostbet со скрытыми ссылками на чужой бренд",
+    "url_page": "страница площадки под именем Mostbet ведёт к чужому бренду",
 }
 PLAN_RU = {
     "click": "Откроем сайт, подведём курсор к рекламной ссылке и кликнем.",
+    "chain": "Откроем страницу, кликнем ссылку на сайт под именем Mostbet, там кликнем кнопку и дойдём до чужого бренда.",
     "hidden": "Откроем сайт, раскроем скрытый от посетителя блок и кликнем ссылку из него.",
     "redirect": "Откроем главную: сайт сам уведёт посетителя на чужой бренд.",
     "bait": "Откроем сайт под именем Mostbet: покажем чужой бренд и кликнем регистрацию.",
@@ -397,6 +466,8 @@ OUTRO = r"""
 
 
 def scenario(p) -> str:
+    if p.get("then"):
+        return "chain"
     return "bait" if p["category"] == "bait" and p["kind"] == "page" else \
         "discredit" if p["kind"] == "page" else p["kind"]
 
@@ -456,6 +527,16 @@ async def landing(page, sites) -> dict:
     except Exception:  # noqa: BLE001
         return {"kind": "", "brand": ""}
     d = lb.identify(page.url, title, html, text)
+    if d["kind"] == "other_gambling" and re.fullmatch(r"\d{3}|forbidden|access denied|", (d.get("brand") or "").lower()):
+        # a geo-blocked casino page: its name is an error code; take the brand from its own e-mail and link hosts
+        for h in re.findall(r"[\w.-]+@([\w-]+(?:\.[\w-]+)+)|https?://([\w.-]+)", html):
+            b = lb.brand_of_host(h[0] or h[1])
+            if not b and h[0]:  # support@boomerang-casino.com → Boomerang
+                lab = re.sub(r"[-_]?(casino|kasino|bet|com|online)$", "", h[0].lower().split(".")[-2] if h[0].count(".") else h[0])
+                b = lab.replace("-", " ").title() if len(lab) >= 3 and not re.search(r"mostbet|gmail|yahoo|example", lab) else ""
+            if b and b != "Mostbet":
+                d = {**d, "brand": b, "evidence": (d.get("evidence") or "") + " brand_from_contacts"}
+                break
     if d["kind"] != "mostbet" and lb.brand_of_host(host(page.url)) == "Mostbet":
         d = {**d, "kind": "mostbet", "brand": "Mostbet"}
     return {"kind": d["kind"], "brand": d.get("brand", ""), "evidence": d.get("evidence", ""), "pid": d.get("pid", "")}
@@ -554,7 +635,7 @@ async def record(browser, p, att, tmp: Path, start: str):
     site = p["domain"].lower().removeprefix("www.")
     sites = [site]
     try:
-        await page.set_content(CARD.format(ts=time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime()), domain=p["domain"],
+        await page.set_content(CARD.format(ts=time.strftime("%Y-%m-%d %H:%M:%S", time.gmtime()), domain=p.get("label") or p["domain"],
                                            cls=CLASS_RU.get(p["category"], p["category"]), plan=PLAN_RU[scenario(p)]))
         await page.wait_for_timeout(2500)
         try:
@@ -656,6 +737,12 @@ async def record(browser, p, att, tmp: Path, start: str):
                 tg = p["targets"][idx]
                 res["target"] = tg["url"]
                 info = await page.evaluate(FIND, [tg["url"], site])
+                for _ in range(4):  # lazy content (Behance project modules): scroll and look again
+                    if info:
+                        break
+                    await page.mouse.wheel(0, vp["height"] * 0.8)
+                    await page.wait_for_timeout(2000)
+                    info = await page.evaluate(FIND, [tg["url"], site])
                 if not info:
                     res.update(status="link_not_found", note=f"no element with {tg['url'][:120]}")
                     log(f"link {tg['url'][:100]} (scan: {tg['brand']}) not on the page now; {await page_now(page)}")
@@ -684,13 +771,64 @@ async def record(browser, p, att, tmp: Path, start: str):
             else:
                 await el.evaluate("e => e.click()")
                 log("click by script (element has no box)")
-            moved = await left_site(page, sites, 20_000)
+            moved = await confirm_leave(page, st, sites, log)
             if moved:
                 await bot_check(page)
             await settle(page, 6000)
             res["error_page"] = await error_page(page)
             res["status"] = "landed" if moved else "clicked_stayed"
             log(("left the site → " if moved else "stayed on the site: ") + page.url[:120])
+            if moved and p.get("then") and not res["error_page"]:
+                # a chain: the first click lands on a site under the Mostbet name; its own button leads to the other
+                # brand (Behance project → mostbet.de.com → mostbetdeutschland.de → Boomerang). Click it too.
+                mid = host(page.url)
+                res["via"] = page.url
+                sites2 = sites + [mid]
+                cands = [("link", t2) for t2 in p["then"]] + [("cta", k) for k in range(CTA_TRIES)]
+                moved2, tried = False, 0
+                for how2, arg in cands:
+                    if how2 == "link":
+                        info2 = await page.evaluate(FIND, [arg, mid])
+                        what = f"link {arg[:90]}"
+                    else:
+                        info2 = await page.evaluate(CTA, arg)
+                        what = f"call to action #{arg + 1}"
+                    if not info2:
+                        continue
+                    tried += 1
+                    log(f"second step: {what} {info2['text']!r}")
+                    el = page.locator("[data-ev-pick]").first
+                    await el.evaluate("e => { e.removeAttribute('target'); e.style.outline = '3px solid #e11d48';"
+                                      " e.style.outlineOffset = '2px' }")
+                    await wheel_to(page, el, vp)
+                    await page.wait_for_timeout(1200)
+                    box = await el.bounding_box()
+                    if box and box["width"] > 0:
+                        x, y = box["x"] + box["width"] / 2, box["y"] + box["height"] / 2
+                        await glide(page, st, x, y)
+                        await page.wait_for_timeout(900)
+                        await page.mouse.click(x, y)
+                        log(f"second step: click at {x:.0f},{y:.0f}")
+                    else:
+                        await el.evaluate("e => e.click()")
+                        log("second step: click by script")
+                    moved2 = await confirm_leave(page, st, sites2, log, 15_000)
+                    if moved2:
+                        break
+                    log(f"second step: stayed on {mid}: {page.url[:100]}")
+                    if tried >= 4:
+                        break
+                if not tried:
+                    res.update(status="link_not_found", note=f"second step: nothing to click on {mid}")
+                    log(f"second step: nothing to click on {mid}; {await page_now(page)}")
+                else:
+                    if moved2:
+                        await bot_check(page)
+                        sites = sites2
+                    await settle(page, 6000)
+                    res["error_page"] = await error_page(page)
+                    res["status"] = "landed" if moved2 else "clicked_stayed"
+                    log(("second step: left " + mid + " → " if moved2 else "second step: stayed on " + mid + ": ") + page.url[:120])
         res["final_url"] = page.url
         try:
             res["final_title"] = (await page.title())[:120]
@@ -770,7 +908,8 @@ async def wait_proxy():
 async def run_site(browser, p, out: Path) -> dict:
     """Attempts in order until one passes verdict(); the passing video goes to <class>/, the last failing one
     to rejected/<class>/."""
-    tmp = out / "_tmp" / p["domain"]
+    key = p.get("key") or p["domain"]
+    tmp = out / "_tmp" / key
     tries, start, http_tried = [], p["start"], False
     queue = attempts(p)
     i = 0
@@ -811,14 +950,14 @@ async def run_site(browser, p, out: Path) -> dict:
     files = {}
     for src, ext in ((tmp / "video.mp4", "mp4"), (tmp / "last.png", "png"), (tmp / "last.jpg", "jpg")):
         if src.exists():
-            shutil.move(str(src), dst / f"{p['domain']}.{ext}")
-            files[ext] = str((dst / f"{p['domain']}.{ext}").relative_to(out))
+            shutil.move(str(src), dst / f"{key}.{ext}")
+            files[ext] = str((dst / f"{key}.{ext}").relative_to(out))
     shutil.rmtree(tmp, ignore_errors=True)
-    return {"domain": p["domain"], "category": p["category"], "kind": p["kind"], "accepted": ok,
+    return {"domain": p["domain"], "key": key, "url": p.get("label") or "", "category": p["category"], "kind": p["kind"], "accepted": ok,
             "reason": res["verdict"], "status": res["status"], "final_url": res.get("final_url", ""),
             "landing": res.get("landing") or res.get("page_brand") or {}, "files": files,
             "attempts": [{k: t.get(k) for k in ("attempt", "start", "status", "verdict", "target", "final_url",
-                                                 "seconds", "our_refs_aborted", "log")} for t in tries]}
+                                                 "seconds", "our_refs_aborted", "via", "log")} for t in tries]}
 
 
 async def main():
@@ -829,6 +968,7 @@ async def main():
     ap.add_argument("--proxy")
     ap.add_argument("--concurrency", type=int, default=4)
     ap.add_argument("--shard", default="0/1", help="k/n: this process takes the domains whose index %% n == k")
+    ap.add_argument("--plans", help="JSONL of explicit plans (page URLs, chains); `domains` then lists their keys")
     a = ap.parse_args()
     shard_k, shard_n = (int(x) for x in a.shard.split("/"))
     d, out = Path(a.scan_dir), Path(a.out)
@@ -836,8 +976,16 @@ async def main():
     rows = {r["domain"]: r for r in csv.DictReader(open(d / "classified.csv", newline="", encoding="utf-8"))}
     done = set()
     if (out / "results.jsonl").exists():
-        done = {json.loads(x)["domain"] for x in open(out / "results.jsonl")}
-    todo = [plan(rows[x]) for i, x in enumerate(want) if i % shard_n == shard_k and x in rows and x not in done]
+        done = {(lambda j: j.get("key") or j["domain"])(json.loads(x)) for x in open(out / "results.jsonl")}
+    if a.plans:
+        P = {}
+        for x in open(a.plans):
+            if x.strip():
+                q0 = json.loads(x)
+                P[q0["key"]] = {"cta_ok": False, "referer": None, "phone": False, "kind": "click", **q0}
+        todo = [P[x] for i, x in enumerate(want) if i % shard_n == shard_k and x in P and x not in done]
+    else:
+        todo = [plan(rows[x]) for i, x in enumerate(want) if i % shard_n == shard_k and x in rows and x not in done]
     (out / "_tmp").mkdir(parents=True, exist_ok=True)
     proxy = bs.parse_proxy(a.proxy)
     global PROXY
@@ -925,7 +1073,12 @@ async def main():
         """One browser, relaunched every 20 sites and after a crash; a site whose browser died is recorded again."""
         while not q.empty():
             cm = AsyncCamoufox(headless=True, geoip=geo, humanize=False, i_know_what_im_doing=True,
-                               exclude_addons=[DefaultAddons.UBO], **({"proxy": proxy} if proxy else {}))
+                               exclude_addons=[DefaultAddons.UBO],
+                               # buttons that open the casino with window.open after an async step are popups to
+                               # Firefox and get blocked (mostbet-polska-online.com, 24.12.2026); a visitor's Chrome lets them through
+                               firefox_user_prefs={"dom.disable_open_during_load": False, "dom.popup_maximum": -1,
+                                                   "privacy.popups.showBrowserMessage": False},
+                               **({"proxy": proxy} if proxy else {}))
             try:
                 browser = await bs.bounded(cm.__aenter__(), bs.LAUNCH_TIMEOUT)
                 proc = getattr(getattr(getattr(cm, "_connection", None), "_transport", None), "_proc", None)

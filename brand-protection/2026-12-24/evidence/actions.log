@@ -1,0 +1,534 @@
+== behance.net [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      11.4s open https://www.behance.net/gallery/213624715/Mostbet-App → HTTP 403, https://www.behance.net/gallery/213624715/Mostbet-App
+      20.9s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      25.6s click at 543,201
+      51.9s stayed on the site: https://www.behance.net/gallery/213624715/Mostbet-App
+  -- attempt link0: clicked_stayed
+      14.7s open https://www.behance.net/gallery/213624715/Mostbet-App → HTTP 403, https://www.behance.net/gallery/213624715/Mostbet-App
+      24.3s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      28.0s click at 543,201
+      54.1s stayed on the site: https://www.behance.net/gallery/213624715/Mostbet-App
+== behance.net [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+       4.1s open https://www.behance.net/gallery/213624789/Mostbet-Kasino → HTTP 403, https://www.behance.net/gallery/213624789/Mostbet-Kasino
+      14.4s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      18.4s click at 543,145
+      44.6s stayed on the site: https://www.behance.net/gallery/213624789/Mostbet-Kasino
+  -- attempt link0: clicked_stayed
+      15.0s open https://www.behance.net/gallery/213624789/Mostbet-Kasino → HTTP 403, https://www.behance.net/gallery/213624789/Mostbet-Kasino
+      24.5s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      28.4s click at 543,305
+      54.5s stayed on the site: https://www.behance.net/gallery/213624789/Mostbet-Kasino
+== behance.net [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      15.5s open https://www.behance.net/gallery/216223919/Mostbet-App-Download → HTTP 403, https://www.behance.net/gallery/216223919/Mostbet-App-Download
+      23.2s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      27.1s click at 439,135
+      53.2s stayed on the site: https://www.behance.net/gallery/216223919/Mostbet-App-Download
+  -- attempt link0: clicked_stayed
+       4.0s open https://www.behance.net/gallery/216223919/Mostbet-App-Download → HTTP 403, https://www.behance.net/gallery/216223919/Mostbet-App-Download
+      11.1s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      14.9s click at 439,199
+      40.9s stayed on the site: https://www.behance.net/gallery/216223919/Mostbet-App-Download
+== behance.net [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      15.9s open https://www.behance.net/gallery/216223491/Mostbet-Apk → HTTP 403, https://www.behance.net/gallery/216223491/Mostbet-Apk
+      23.6s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      27.4s click at 439,163
+      53.5s stayed on the site: https://www.behance.net/gallery/216223491/Mostbet-Apk
+  -- attempt link0: clicked_stayed
+       6.9s open https://www.behance.net/gallery/216223491/Mostbet-Apk → HTTP 403, https://www.behance.net/gallery/216223491/Mostbet-Apk
+      14.2s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      17.9s click at 439,163
+      44.0s stayed on the site: https://www.behance.net/gallery/216223491/Mostbet-Apk
+== behance.net [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      11.6s open https://www.behance.net/gallery/213624715/Mostbet-App → HTTP 403, https://www.behance.net/gallery/213624715/Mostbet-App
+      22.6s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      26.4s click at 543,297
+      57.5s stayed on the site: https://www.behance.net/gallery/213624715/Mostbet-App
+  -- attempt link0: clicked_stayed
+       6.5s open https://www.behance.net/gallery/213624715/Mostbet-App → HTTP 403, https://www.behance.net/gallery/213624715/Mostbet-App
+      24.1s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      28.1s click at 543,297
+      74.3s stayed on the site: https://www.behance.net/gallery/213624715/Mostbet-App
+== behance.net [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      12.7s open https://www.behance.net/gallery/213624789/Mostbet-Kasino → HTTP 403, https://www.behance.net/gallery/213624789/Mostbet-Kasino
+      30.5s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      34.1s click at 543,201
+      80.2s stayed on the site: https://www.behance.net/gallery/213624789/Mostbet-Kasino
+  -- attempt link0: clicked_stayed
+       5.9s open https://www.behance.net/gallery/213624789/Mostbet-Kasino → HTTP 403, https://www.behance.net/gallery/213624789/Mostbet-Kasino
+      14.8s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      18.5s click at 543,201
+      23.6s leave dialog, confirm button 'Continuar'
+      28.2s new tab https://mostbet-polska-online.com/ → opened in the recorded page
+      36.0s left the site → https://mostbet-polska-online.com/
+      36.0s second step: call to action #1 'Zarejestruj się'
+      40.1s second step: click at 1141,77
+      66.2s second step: stayed on mostbet-polska-online.com: https://mostbet-polska-online.com/
+== behance.net [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      22.8s open https://www.behance.net/gallery/213624789/Mostbet-Kasino → HTTP 403, https://www.behance.net/gallery/213624789/Mostbet-Kasino
+      32.4s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      36.3s click at 543,297
+      41.4s leave dialog, confirm button 'Continuar'
+      46.2s new tab https://mostbet-polska-online.com/ → opened in the recorded page
+      53.8s left the site → https://mostbet-polska-online.com/
+      53.9s second step: call to action #1 'Zarejestruj się'
+      58.0s second step: click at 1143,77
+      84.1s second step: stayed on mostbet-polska-online.com: https://mostbet-polska-online.com/
+  -- attempt link0: clicked_stayed
+       7.3s open https://www.behance.net/gallery/213624789/Mostbet-Kasino → HTTP 403, https://www.behance.net/gallery/213624789/Mostbet-Kasino
+      16.6s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      20.4s click at 543,201
+      25.4s leave dialog, confirm button 'Continuar'
+      30.2s new tab https://mostbet-polska-online.com/ → opened in the recorded page
+      37.9s left the site → https://mostbet-polska-online.com/
+      37.9s second step: call to action #1 'Zarejestruj się'
+      42.0s second step: click at 1143,77
+      68.1s second step: stayed on mostbet-polska-online.com: https://mostbet-polska-online.com/
+== behance.net [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      28.1s open https://www.behance.net/gallery/213624715/Mostbet-App → HTTP 403, https://www.behance.net/gallery/213624715/Mostbet-App
+      37.6s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      41.3s click at 543,201
+      46.4s leave dialog, confirm button 'Continuar'
+      51.2s new tab https://mostbet-polska-online.com/ → opened in the recorded page
+      58.7s left the site → https://mostbet-polska-online.com/
+      58.7s second step: call to action #1 'Zarejestruj się'
+      62.9s second step: click at 1143,77
+      88.9s second step: stayed on mostbet-polska-online.com: https://mostbet-polska-online.com/
+  -- attempt link0: clicked_stayed
+       7.0s open https://www.behance.net/gallery/213624715/Mostbet-App → HTTP 403, https://www.behance.net/gallery/213624715/Mostbet-App
+      16.3s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      20.3s click at 543,201
+      25.3s leave dialog, confirm button 'Continuar'
+      30.3s new tab https://mostbet-polska-online.com/ → opened in the recorded page
+      37.9s left the site → https://mostbet-polska-online.com/
+      37.9s second step: call to action #1 'Zarejestruj się'
+      42.1s second step: click at 1143,77
+      68.1s second step: stayed on mostbet-polska-online.com: https://mostbet-polska-online.com/
+== behance.net [url_page] → REJECTED: link_not_found: no element with mostbet-pt.bet
+  -- attempt link0: clicked_stayed
+       7.3s open https://www.behance.net/gallery/216223919/Mostbet-App-Download → HTTP 403, https://www.behance.net/gallery/216223919/Mostbet-App-Download
+      15.0s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      18.8s click at 439,135
+      23.9s leave dialog, confirm button 'Continuar'
+      28.5s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      35.8s left the site → https://www.amigosdomindelo.pt/
+      35.8s second step: call to action #1 'Melhores Casinos Online'
+      41.2s second step: click at 100,457
+      67.3s second step: stayed on amigosdomindelo.pt: https://www.amigosdomindelo.pt/
+  -- attempt link0: link_not_found
+       5.6s open https://www.behance.net/gallery/216223919/Mostbet-App-Download → HTTP 403, https://www.behance.net/gallery/216223919/Mostbet-App-Download
+      23.2s link mostbet-pt.bet (scan: ) not on the page now; page now: mostbet Mostbet, title 'Mostbet App Download :: Behance'
+== behance.net [url_page] → REJECTED: link_not_found: no element with mostbet-slovak.com
+  -- attempt link0: link_not_found
+       3.9s open https://www.behance.net/gallery/213624789/Mostbet-Kasino → HTTP 403, https://www.behance.net/gallery/213624789/Mostbet-Kasino
+      21.5s link mostbet-slovak.com (scan: ) not on the page now; page now: mostbet Mostbet, title 'Mostbet Kasíno :: Behance'
+== behance.net [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+       3.3s open https://www.behance.net/gallery/216223491/Mostbet-Apk → HTTP 403, https://www.behance.net/gallery/216223491/Mostbet-Apk
+      11.0s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      14.7s click at 439,131
+      19.7s leave dialog, confirm button 'Continuar'
+      24.5s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      31.8s left the site → https://www.amigosdomindelo.pt/
+      31.8s second step: call to action #1 'Melhores Casinos Online'
+      37.3s second step: click at 100,457
+      57.4s second step: stayed on amigosdomindelo.pt: https://www.amigosdomindelo.pt/
+      63.5s second step: stayed on amigosdomindelo.pt: https://www.amigosdomindelo.pt/
+  -- attempt link0: clicked_stayed
+       3.5s open https://www.behance.net/gallery/216223491/Mostbet-Apk → HTTP 403, https://www.behance.net/gallery/216223491/Mostbet-Apk
+      10.7s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      14.4s click at 439,131
+      19.4s leave dialog, confirm button 'Continuar'
+      24.1s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      31.7s left the site → https://www.amigosdomindelo.pt/
+      31.7s second step: call to action #1 'Melhores Casinos Online'
+      37.1s second step: click at 100,457
+      57.2s second step: stayed on amigosdomindelo.pt: https://www.amigosdomindelo.pt/
+      63.2s second step: stayed on amigosdomindelo.pt: https://www.amigosdomindelo.pt/
+== behance.net [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      13.3s open https://www.behance.net/gallery/213624715/Mostbet-App → HTTP 403, https://www.behance.net/gallery/213624715/Mostbet-App
+      31.2s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      35.0s click at 543,201
+      81.1s stayed on the site: https://www.behance.net/gallery/213624715/Mostbet-App
+  -- attempt link0: clicked_stayed
+       6.5s open https://www.behance.net/gallery/213624715/Mostbet-App → HTTP 403, https://www.behance.net/gallery/213624715/Mostbet-App
+      16.0s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      19.6s click at 543,105
+      24.7s leave dialog, confirm button 'Continuar'
+      29.4s new tab https://mostbet-polska-online.com/ → opened in the recorded page
+      37.3s left the site → https://mostbet-polska-online.com/
+      37.3s second step: call to action #1 'Zarejestruj się'
+      41.6s second step: click at 1141,77
+      61.7s second step: stayed on mostbet-polska-online.com: https://mostbet-polska-online.com/
+      61.7s second step: call to action #2 'Odbierz bonus!'
+      65.1s second step: click at 206,296
+      85.2s second step: stayed on mostbet-polska-online.com: https://mostbet-polska-online.com/
+      85.2s second step: call to action #3 'Zagraj teraz!'
+      88.7s second step: click at 1188,366
+     108.8s second step: stayed on mostbet-polska-online.com: https://mostbet-polska-online.com/
+     114.8s second step: stayed on mostbet-polska-online.com: https://mostbet-polska-online.com/
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: landed
+      13.5s open https://www.behance.net/gallery/213624715/Mostbet-App → HTTP 403, https://www.behance.net/gallery/213624715/Mostbet-App
+      21.5s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      25.2s click at 543,201
+      30.3s leave dialog, confirm button 'Continuar'
+      35.1s new tab https://mostbet-polska-online.com/ → opened in the recorded page
+      42.7s left the site → https://mostbet-polska-online.com/
+      42.7s second step: link https://mostbet-polska-online.com/go ''
+      46.9s second step: click at 1073,25
+      60.0s the click did not move the page; the button's own address (data-href) https://mostbet-polska-online.com/go opened as its script does
+      77.4s second step: left mostbet-polska-online.com → https://luckyaacx.life/es-419/?p=w9ra&sub1=3h3bfu1.910.krfp4&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D
+      77.5s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== behance.net [url_page] → REJECTED: link_not_found: no element with mostbet-pt.bet
+  -- attempt link0: link_not_found
+       6.1s open https://www.behance.net/gallery/216223491/Mostbet-Apk → HTTP 403, https://www.behance.net/gallery/216223491/Mostbet-Apk
+      23.7s link mostbet-pt.bet (scan: ) not on the page now; page now: mostbet Mostbet, title 'Mostbet Apk :: Behance'
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: error
+      10.3s open https://www.behance.net/gallery/213624789/Mostbet-Kasino → HTTP 403, https://www.behance.net/gallery/213624789/Mostbet-Kasino
+      20.4s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      24.2s click at 543,297
+      29.3s leave dialog, confirm button 'Continuar'
+      34.2s new tab https://mostbet-polska-online.com/ → opened in the recorded page
+      41.8s left the site → https://mostbet-polska-online.com/
+      41.8s second step: link https://mostbet-polska-online.com/go ''
+      45.9s second step: click at 1073,25
+      58.9s the click did not move the page; the button's own address (data-href) https://mostbet-polska-online.com/go opened as its script does
+      74.0s second step: stayed on mostbet-polska-online.com: https://mostbet-polska-online.com/
+      74.1s second step: call to action #1 'Odbierz bonus!'
+      89.1s error: TimeoutError: Locator.evaluate: Timeout 15000ms exceeded.
+  -- attempt link0: landed
+      14.0s open https://www.behance.net/gallery/213624789/Mostbet-Kasino → HTTP 403, https://www.behance.net/gallery/213624789/Mostbet-Kasino
+      25.7s link mostbet-slovak.com (scan: ) found: 'https://mostbet-slovak.com/'
+      29.5s click at 543,201
+      34.6s leave dialog, confirm button 'Continuar'
+      39.6s new tab https://mostbet-polska-online.com/ → opened in the recorded page
+      47.5s left the site → https://mostbet-polska-online.com/
+      47.5s second step: link https://mostbet-polska-online.com/go ''
+      51.6s second step: click at 1073,25
+      64.7s the click did not move the page; the button's own address (data-href) https://mostbet-polska-online.com/go opened as its script does
+      78.6s second step: left mostbet-polska-online.com → https://promo.mangodorado163.com/welcome-new/?x_pm_click=2bb453d23a5b1b015c74bf295693b2bd&qtag=a87995_t61383845_c6586_s1
+      86.6s landing: other_gambling Mango dorado (gambling_words_unrecognized)
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: landed
+       9.1s open https://www.behance.net/gallery/216223919/Mostbet-App-Download → HTTP 403, https://www.behance.net/gallery/216223919/Mostbet-App-Download
+      17.1s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      20.9s click at 439,135
+      26.0s leave dialog, confirm button 'Continuar'
+      32.3s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      40.0s left the site → https://www.amigosdomindelo.pt/
+      40.0s second step: link https://onlinecasinoportugal.vip/play 'COMECE A JOGAR'
+      44.0s second step: click at 640,358
+      54.4s second step: left amigosdomindelo.pt → https://1jugarbet.com/static/restricted.html
+      62.4s landing: non_gambling Restriction (no_gambling_words)
+  -- attempt link0: landed
+      20.2s open https://www.behance.net/gallery/216223919/Mostbet-App-Download → HTTP 403, https://www.behance.net/gallery/216223919/Mostbet-App-Download
+      27.6s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      31.5s click at 439,231
+      36.6s leave dialog, confirm button 'Continuar'
+      41.2s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      48.8s left the site → https://www.amigosdomindelo.pt/
+      48.8s second step: link https://onlinecasinoportugal.vip/play 'COMECE A JOGAR'
+      52.5s second step: click at 640,166
+      66.9s second step: left amigosdomindelo.pt → https://promo.mangodorado163.com/welcome-new/?x_pm_click=3e36b7f1045226a4efaf1b5c3dae74c1&qtag=a87995_t61383845_c6586_s3
+      76.8s landing: other_gambling Mango dorado (gambling_words_unrecognized)
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: landed
+       8.0s open https://www.behance.net/gallery/216224007/Mostbet-App → HTTP 403, https://www.behance.net/gallery/216224007/Mostbet-App
+      16.0s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      19.7s click at 439,231
+      24.7s leave dialog, confirm button 'Continuar'
+      29.4s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      36.8s left the site → https://www.amigosdomindelo.pt/
+      36.8s second step: link https://onlinecasinoportugal.vip/play 'COMECE A JOGAR'
+      40.8s second step: click at 640,358
+      65.0s second step: left amigosdomindelo.pt → https://luckyaacx.life/es-419/?p=w9ra&sub1=3h3bfu1.910.krfuo&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D
+      65.2s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: landed
+       5.9s open https://www.behance.net/gallery/216224283/Mostbet-Casin0 → HTTP 403, https://www.behance.net/gallery/216224283/Mostbet-Casin0
+      13.7s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      17.5s click at 439,163
+      22.6s leave dialog, confirm button 'Continuar'
+      27.5s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      35.0s left the site → https://www.amigosdomindelo.pt/
+      35.0s second step: link https://onlinecasinoportugal.vip/play 'COMECE A JOGAR'
+      38.7s second step: click at 640,166
+      53.1s second step: left amigosdomindelo.pt → https://promo.mangodorado163.com/welcome-new/?x_pm_click=4bdd6275a57036e6bd4ef141b882a748&qtag=a87995_t61383845_c6586_s1
+      61.2s landing: other_gambling Mango dorado (gambling_words_unrecognized)
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: landed
+       8.1s open https://www.behance.net/gallery/216226625/Mostbet → HTTP 403, https://www.behance.net/gallery/216226625/Mostbet
+      18.5s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      22.3s click at 439,136
+      27.3s leave dialog, confirm button 'Continuar'
+      32.2s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      39.9s left the site → https://www.amigosdomindelo.pt/
+      39.9s second step: link https://onlinecasinoportugal.vip/play 'COMECE A JOGAR'
+      43.5s second step: click at 640,166
+      59.3s second step: left amigosdomindelo.pt → https://luckyaacx.life/es-419/?p=w9ra&sub1=rscg10.910.krg3t&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D
+      59.4s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: landed
+       5.8s open https://www.behance.net/gallery/216226089/Mostbet-App → HTTP 403, https://www.behance.net/gallery/216226089/Mostbet-App
+      15.3s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      19.0s click at 439,424
+      24.0s leave dialog, confirm button 'Continuar'
+      28.6s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      35.9s left the site → https://www.amigosdomindelo.pt/
+      35.9s second step: link https://onlinecasinoportugal.vip/play 'COMECE A JOGAR'
+      39.6s second step: click at 640,358
+      63.7s second step: left amigosdomindelo.pt → https://luckyaacx.life/?p=w9ra&open=register&sub1=1sj2vul.910.krg1p&sub2={subid2}&sub3={subid3}&sub4={subid4}
+      72.8s landing: non_gambling Lucky Star (no_gambling_words)
+  -- attempt link0: landed
+       9.2s open https://www.behance.net/gallery/216226089/Mostbet-App → HTTP 403, https://www.behance.net/gallery/216226089/Mostbet-App
+      18.8s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      22.6s click at 439,136
+      27.7s leave dialog, confirm button 'Continuar'
+      32.5s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      39.9s left the site → https://www.amigosdomindelo.pt/
+      39.9s second step: link https://onlinecasinoportugal.vip/play 'COMECE A JOGAR'
+      43.6s second step: click at 640,166
+      56.6s the click did not move the page; the button's own address (data-href) https://onlinecasinoportugal.vip/play opened as its script does
+      71.4s second step: left amigosdomindelo.pt → https://luckyaacx.life/es-419/?p=w9ra&sub1=3d6uu5a.910.krg4d&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D
+      71.5s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: landed
+      10.6s open https://www.behance.net/gallery/216309573/Mostbet-Download → HTTP 403, https://www.behance.net/gallery/216309573/Mostbet-Download
+      18.2s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      22.0s click at 439,67
+      27.0s leave dialog, confirm button 'Continuar'
+      31.5s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      39.0s left the site → https://www.amigosdomindelo.pt/
+      39.0s second step: link https://onlinecasinoportugal.vip/play 'COMECE A JOGAR'
+      43.0s second step: click at 640,358
+      53.1s second step: left amigosdomindelo.pt → https://luckyaacx.life/es-419/?p=w9ra&sub1=3d6uu5a.910.krg53&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D
+      53.2s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: landed
+       5.7s open https://www.behance.net/gallery/216309697/Mostbet-Portugal → HTTP 403, https://www.behance.net/gallery/216309697/Mostbet-Portugal
+      13.5s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      17.2s click at 439,163
+      22.3s leave dialog, confirm button 'Continuar'
+      26.9s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      35.5s left the site → https://www.amigosdomindelo.pt/
+      35.5s second step: link https://onlinecasinoportugal.vip/play 'COMECE A JOGAR'
+      39.2s second step: click at 640,166
+      52.2s the click did not move the page; the button's own address (data-href) https://onlinecasinoportugal.vip/play opened as its script does
+      67.0s second step: left amigosdomindelo.pt → https://promo.mangodorado163.com/welcome-new/?x_pm_click=d7556636aa1684791abf0435a48f6435&qtag=a87995_t61383845_c6586_sr
+      75.1s landing: other_gambling Mango dorado (gambling_words_unrecognized)
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: landed
+      24.5s open https://www.behance.net/gallery/214937219/mostbet-best-online-sports-betting-platform → HTTP 403, https://www.behance.net/gallery/214937219/mostbet-best-online-sports-betting-platform
+      32.2s link mostbet.fyi (scan: ) found: 'Mostbet'
+      35.9s click at 276,103
+      40.9s leave dialog, confirm button 'Continuar'
+      46.2s new tab https://mostbett.co.in/ → opened in the recorded page
+      57.0s left the site → https://mostbett.co.in/
+      57.0s second step: link https://fairplay.vu/ 'Fairplay'
+      65.2s second step: click at 460,216
+      90.3s second step: left mostbett.co.in → https://fairplay.rip/
+      90.3s landing: other_gambling Fairplay (gambling_words_unrecognized)
+== behance.net [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: error
+      17.7s open https://www.behance.net/gallery/216309885/Mostbet → HTTP 403, https://www.behance.net/gallery/216309885/Mostbet
+      25.5s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      29.2s click at 439,107
+      34.3s leave dialog, confirm button 'Continuar'
+      38.9s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      46.4s left the site → https://www.amigosdomindelo.pt/
+      46.4s second step: link https://onlinecasinoportugal.vip/play 'COMECE A JOGAR'
+      49.9s second step: click at 640,358
+      63.0s the click did not move the page; the button's own address (data-href) https://onlinecasinoportugal.vip/play opened as its script does
+      78.1s second step: stayed on amigosdomindelo.pt: https://www.amigosdomindelo.pt/
+      78.1s second step: call to action #1 'COMECE A JOGAR'
+      93.1s error: TimeoutError: Locator.evaluate: Timeout 15000ms exceeded.
+  -- attempt link0: clicked_stayed
+       5.6s open https://www.behance.net/gallery/216309885/Mostbet → HTTP 403, https://www.behance.net/gallery/216309885/Mostbet
+      12.9s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      16.6s click at 439,203
+      55.8s stayed on the site: https://www.behance.net/gallery/216309885/Mostbet
+== thetekfirm.com [mb_page_other] → REJECTED: link_not_found: no element with mostbetmx.casino
+  -- attempt link0: link_not_found
+       6.7s open https://www.thetekfirm.com/blog/depositar-en-el-casino-mostbet-guia-definitiva/ → HTTP 200, https://www.thetekfirm.com/cgi-sys/suspendedpage.cgi
+      10.8s link mostbetmx.casino (scan: ) not on the page now; page now: non_gambling Account Suspended, title 'Account Suspended'
+== mostbet-pt.bet [bait] → ACCEPTED
+  -- attempt link0: landed
+       8.0s open https://mostbet-pt.bet/ → HTTP 200, https://www.amigosdomindelo.pt/
+      11.0s link https://onlinecasinoportugal.vip/play (scan: ) found: 'COMECE A JOGAR'
+      14.6s click at 640,166
+      28.8s left the site → https://promo.mangodorado163.com/welcome-new/?x_pm_click=87790babc1e318bc56f18ccc98a85e0a&qtag=a87995_t61383845_c6586_s3
+      36.8s landing: other_gambling Mango dorado (gambling_words_unrecognized)
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: landed
+       6.1s open https://www.behance.net/gallery/221424805/Mostbet → HTTP 403, https://www.behance.net/gallery/221424805/Mostbet
+      15.8s link mostbet.de.com (scan: ) found: 'Mostbet'
+      19.7s click at 276,311
+      24.7s leave dialog, confirm button 'Continuar'
+      31.7s new tab https://mostbetdeutschland.de/ → opened in the recorded page
+      39.9s left the site → https://mostbetdeutschland.de/
+      39.9s second step: link https://log.mostbett.de/?registration=germany 'ANMELDEN'
+      44.0s second step: click at 850,35
+      69.5s second step: left mostbetdeutschland.de → https://baomenangxkasiho.com/?mid=323736_1913060&fluid=5c003adb-d3df-4d74-ad59-a55ae35675b5&serial=11326&creative_id=9&a
+      77.5s landing: other_gambling 403 (gambling_words_unrecognized)
+== mostbet-slovak.com [bait] → ACCEPTED
+  -- attempt link0: landed
+      25.7s open https://mostbet-slovak.com/ → HTTP 200, https://mostbet-polska-online.com/
+      28.8s link https://mostbet-polska-online.com/go (scan: ) found: ''
+      32.9s click at 1073,25
+      45.9s the click did not move the page; the button's own address (data-href) https://mostbet-polska-online.com/go opened as its script does
+      55.6s left the site → https://luckyaacx.life/es-419/?p=w9ra&sub1=rscg10.910.krgjm&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D
+      55.6s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== amigosdomindelo.pt [mono_other] → ACCEPTED
+  -- attempt link0: landed
+       7.5s open https://amigosdomindelo.pt/ → HTTP 200, https://www.amigosdomindelo.pt/
+      10.5s link https://onlinecasinoportugal.vip/play (scan: ) found: 'COMECE A JOGAR'
+      14.2s click at 640,166
+      31.0s left the site → https://luckyaacx.life/es-419/?p=w9ra&sub1=rscg10.910.krgkg&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D
+      31.1s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== mostbetmx.casino [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      13.1s open https://mostbetmx.casino/ → HTTP 200, https://mostbetmx.casino/
+      15.7s link https://mostbetmx.casino/go/reg1ue (scan: ) found: 'Iniciar sesión'
+      19.8s click at 1039,40
+      35.6s left the site → https://sbethub5364.com/es/registration?type=email&bonus=casino&tag=d_5955650m_72477c_{web_id}&pb=2f987509df19468baca625
+      36.6s landing: other_gambling SapphireBet (gambling_words_unrecognized)
+== mostbett.co.in [mono_other] → ACCEPTED
+  -- attempt link0: landed
+       6.7s open https://mostbett.co.in/ → HTTP 200, https://mostbett.co.in/
+      12.9s link https://fairplay.vu/ (scan: ) found: 'Fairplay'
+      21.0s click at 460,120
+      31.4s left the site → https://fairplay.rip/
+      31.4s landing: other_gambling Fairplay (gambling_words_unrecognized)
+== mostbet-polska-online.com [mono_other] → REJECTED: landed on non_gambling Restriction
+  -- attempt link0: landed
+       6.4s open https://mostbet-polska-online.com/ → HTTP 200, https://mostbet-polska-online.com/
+       9.4s link https://mostbet-polska-online.com/go (scan: ) found: ''
+      13.5s click at 1073,25
+      26.5s the click did not move the page; the button's own address (data-href) https://mostbet-polska-online.com/go opened as its script does
+      37.2s left the site → https://1jugarbet.com/static/restricted.html
+      45.2s landing: non_gambling Restriction (no_gambling_words)
+  -- attempt link0: landed
+       6.8s open https://mostbet-polska-online.com/ → HTTP 200, https://mostbet-polska-online.com/
+       9.9s link https://mostbet-polska-online.com/go (scan: ) found: ''
+      14.0s click at 1073,25
+      27.1s the click did not move the page; the button's own address (data-href) https://mostbet-polska-online.com/go opened as its script does
+      50.8s left the site → https://1jugarbet.com/static/restricted.html
+      58.8s landing: non_gambling Restriction (no_gambling_words)
+  -- attempt cta0: landed
+       6.5s open https://mostbet-polska-online.com/ → HTTP 200, https://mostbet-polska-online.com/
+       9.6s call to action #1: 'Odbierz bonus!'
+      13.1s click at 205,296
+      26.1s the click did not move the page; the button's own address (data-href) https://mostbet-polska-online.com/go opened as its script does
+      36.8s left the site → https://1jugarbet.com/static/restricted.html
+      44.8s landing: non_gambling Restriction (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+      16.2s open https://mostbet-polska-online.com/ → HTTP 200, https://mostbet-polska-online.com/
+      19.3s call to action #2: 'Zagraj teraz!'
+      22.8s click at 1189,366
+      35.8s the click did not move the page; the button's own address (data-href) https://mostbet-polska-online.com/go opened as its script does
+      61.9s stayed on the site: https://mostbet-polska-online.com/
+  -- attempt cta2: landed
+      17.0s open https://mostbet-polska-online.com/ → HTTP 200, https://mostbet-polska-online.com/
+      19.9s call to action #3: 'Zarejestruj się'
+      24.0s click at 1143,77
+      37.1s the click did not move the page; the button's own address (data-href) https://mostbet-polska-online.com/go opened as its script does
+      47.9s left the site → https://1jugarbet.com/static/restricted.html
+      56.0s landing: non_gambling Restriction (no_gambling_words)
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: landed
+      12.6s open https://www.behance.net/gallery/216223491/Mostbet-Apk → HTTP 403, https://www.behance.net/gallery/216223491/Mostbet-Apk
+      20.8s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      24.6s click at 439,141
+      29.7s leave dialog, confirm button 'Continue'
+      48.5s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      56.3s left the site → https://www.amigosdomindelo.pt/
+      56.4s second step: link https://onlinecasinoportugal.vip/play 'COMECE A JOGAR'
+      60.9s second step: click at 640,359
+      71.7s second step: left amigosdomindelo.pt → https://luckyaacx.life/en/?p=w9ra&sub1=107e9a3.910.krh7n&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D
+      72.5s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== behance.net [url_page] → REJECTED: link_not_found: no element with mostbet-pt.bet
+  -- attempt link0: clicked_stayed
+      11.3s open https://www.behance.net/gallery/216309885/Mostbet → HTTP 403, https://www.behance.net/gallery/216309885/Mostbet
+      19.3s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      23.3s click at 439,289
+      62.7s stayed on the site: https://www.behance.net/gallery/216309885/Mostbet
+  -- attempt link0: link_not_found
+       9.8s open https://www.behance.net/gallery/216309885/Mostbet → HTTP 403, https://www.behance.net/gallery/216309885/Mostbet
+      35.5s link mostbet-pt.bet (scan: ) not on the page now; page now: mostbet Mostbet, title 'Mostbet :: Behance'
+== mostbet-polska-online.com [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      23.8s open https://mostbet-polska-online.com/ → HTTP 200, https://mostbet-polska-online.com/
+      26.8s link https://mostbet-polska-online.com/go (scan: ) found: ''
+      31.2s click at 1074,25
+      44.2s the click did not move the page; the button's own address (data-href) https://mostbet-polska-online.com/go opened as its script does
+      61.3s left the site → https://luckyaacx.life/en/?p=w9ra&sub1=3h3bfu1.910.krh95&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubid4%7D
+      61.3s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== lazneizra.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      14.4s open https://lazneizra.cz/ (referer Google) → HTTP 200, https://lazneizra.cz/
+      25.6s link https://lazneizra.cz/go/ (scan: ) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – 30 free spinů zdarma a bonus až do výše 15 000 '
+  -- attempt cta0: landed
+       7.6s open https://lazneizra.cz/ (referer Google) → HTTP 200, https://lazneizra.cz/
+      10.3s call to action #1: 'JAK PROBÍHÁ REGISTRACE V MOSTBET'
+      20.7s click at 640,138
+      33.0s left the site → https://minocasino17.com/en?stag=64555_6b2d7dfd4f8d7bf2ec8aa476&cmp=84319&http_referrer=https:%2F%2Flazneizra.cz%2F&prm=
+      33.1s landing: other_gambling Mino Casino Casino (gambling_words_unrecognized)
+== covidbrno.cz [redirect_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      23.1s open https://covidbrno.cz/product/germivir-premium/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      10.3s open http://covidbrno.cz/product/germivir-premium/ (referer Google) → HTTP 200, https://lazneizra.cz/
+      21.5s link https://lazneizra.cz/go/ (scan: ) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – 30 free spinů zdarma a bonus až do výše 15 000 '
+  -- attempt cta0: open_failed
+      24.0s open http://covidbrno.cz/product/germivir-premium/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: landed
+      15.0s open https://www.behance.net/gallery/221424805/Mostbet → HTTP 403, https://www.behance.net/gallery/221424805/Mostbet
+      23.3s link mostbet.de.com (scan: ) found: 'Mostbet'
+      27.9s click at 276,311
+      34.2s leave dialog, confirm button 'Continuar'
+      55.2s new tab https://mostbetdeutschland.de/ → opened in the recorded page
+      65.1s left the site → https://mostbetdeutschland.de/
+      65.1s second step: link https://log.mostbett.de/?registration=germany 'ANMELDEN'
+      69.4s second step: click at 850,35
+     102.8s second step: left mostbetdeutschland.de → https://baomenangxkasiho.com/?mid=323736_1913060&fluid=57ed15e8-5113-4e8b-a886-71b0325ee556&serial=11326&creative_id=9&a
+     111.9s landing: other_gambling Boomerang (gambling_words_unrecognized brand_from_contacts)
+== behance.net [url_page] → ACCEPTED
+  -- attempt link0: clicked_stayed
+      13.8s open https://www.behance.net/gallery/216309885/Mostbet → HTTP 403, https://www.behance.net/gallery/216309885/Mostbet
+      22.3s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      27.9s click at 439,299
+      67.1s stayed on the site: https://www.behance.net/gallery/216309885/Mostbet
+  -- attempt link0: landed
+      12.8s open https://www.behance.net/gallery/216309885/Mostbet → HTTP 403, https://www.behance.net/gallery/216309885/Mostbet
+      25.0s link mostbet-pt.bet (scan: ) found: 'https://mostbet-pt.bet/'
+      28.8s click at 439,203
+      33.9s leave dialog, confirm button 'Continuar'
+      39.2s new tab https://www.amigosdomindelo.pt/ → opened in the recorded page
+      46.7s left the site → https://www.amigosdomindelo.pt/
+      46.7s second step: link https://onlinecasinoportugal.vip/play 'COMECE A JOGAR'
+      50.4s second step: click at 640,166
+      74.9s second step: left amigosdomindelo.pt → https://promo.mangodorado163.com/welcome-new/?x_pm_click=9592814f3abf3e53c6ff4fc8532cf8c4&qtag=a87995_t61383845_c6586_s1
+      83.0s landing: other_gambling Mango dorado (gambling_words_unrecognized)
+== covidbrno.cz [redirect_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      11.9s open https://covidbrno.cz/product/germivir-premium/ (referer Google) → HTTP 200, https://lazneizra.cz/
+      22.8s link https://lazneizra.cz/go/ (scan: ) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – 30 free spinů zdarma a bonus až do výše 15 000 '
+  -- attempt cta0: open_failed
+      17.6s open https://covidbrno.cz/product/germivir-premium/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       6.0s open http://covidbrno.cz/product/germivir-premium/ (referer Google) → HTTP 200, https://lazneizra.cz/
+       8.7s call to action #1: 'JAK PROBÍHÁ REGISTRACE V MOSTBET'
+      14.2s click at 640,138
+      23.2s left the site → https://www.winbeast2.com/cs/users/sign_up?stag=244443_6b2d8052322b17502cb67c95&WebID=3289_&cmp=508485&http_referrer=htt
+      31.3s landing: other_gambling Win Beast (gambling_words_unrecognized)

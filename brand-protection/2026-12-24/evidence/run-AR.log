@@ -1,0 +1,24 @@
+20 to record, 0 done before
+/Users/samlowry/.cache/uv/archive-v0/DxKbDAnrkWW_cYJ5wWIEb/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 84.252.114.1
+[1] OK  1x url_page        behance.net                    
+[1] REJ 1x url_page        behance.net                    link_not_found: no element with mostbet-pt.bet
+[0] OK  2x url_page        behance.net                    
+[1] OK  2x url_page        behance.net                    
+[0] OK  1x url_page        behance.net                    
+[1] OK  1x url_page        behance.net                    
+[1] OK  1x url_page        behance.net                    
+[0] OK  2x url_page        behance.net                    
+[1] OK  1x url_page        behance.net                    
+[0] OK  1x url_page        behance.net                    
+[0] OK  1x url_page        behance.net                    
+[1] REJ 2x url_page        behance.net                    clicked_stayed
+[1] REJ 1x mb_page_other   thetekfirm.com                 link_not_found: no element with mostbetmx.casino
+[1] OK  1x bait            mostbet-pt.bet                 
+[0] OK  1x url_page        behance.net                    
+[1] OK  1x bait            mostbet-slovak.com             
+[1] OK  1x mono_other      amigosdomindelo.pt             
+[1] OK  1x mono_other      mostbetmx.casino               
+[1] OK  1x mono_other      mostbett.co.in                 
+[0] REJ 5x mono_other      mostbet-polska-online.com      landed on non_gambling Restriction

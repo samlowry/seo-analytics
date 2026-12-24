@@ -1,0 +1,49 @@
+geo	kind	target	source
+AR	url	https://www.behance.net/gallery/213624715/Mostbet-App	behance → mostbet-slovak.com
+AR	url	https://www.behance.net/gallery/213624789/Mostbet-Kasino	behance → mostbet-slovak.com
+AR	url	https://www.behance.net/gallery/216223491/Mostbet-Apk	behance → mostbet-pt.bet
+AR	url	https://www.behance.net/gallery/216223919/Mostbet-App-Download	behance → mostbet-pt.bet
+AR	url	https://www.behance.net/gallery/216224007/Mostbet-App	behance → mostbet-pt.bet
+AR	url	https://www.behance.net/gallery/216224283/Mostbet-Casin0	behance → mostbet-pt.bet
+AR	url	https://www.behance.net/gallery/216226089/Mostbet-App	behance → mostbet-pt.bet
+AR	url	https://www.behance.net/gallery/216226625/Mostbet	behance → mostbet-pt.bet
+AR	url	https://www.behance.net/gallery/216309573/Mostbet-Download	behance → mostbet-pt.bet
+AR	url	https://www.behance.net/gallery/216309697/Mostbet-Portugal	behance → mostbet-pt.bet
+AR	url	https://www.behance.net/gallery/216309885/Mostbet	behance → mostbet-pt.bet
+AR	url	https://www.behance.net/gallery/214937219/mostbet-best-online-sports-betting-platform	behance → mostbet.fyi
+AR	url	https://www.behance.net/gallery/221424805/Mostbet	behance → mostbet.de.com
+AR	url	https://www.behance.net/gallery/194154921/Mostbet-CZ	behance → mostbet-bk.com/.pl/.in/.cz/.de
+AR	url	https://www.thetekfirm.com/blog/depositar-en-el-casino-mostbet-guia-definitiva/	queue row
+AR	site	mostbet.de.com	behance link
+AR	site	mostbetdeutschland.de	mostbet.de.com redirect
+AR	site	mostbet-slovak.com	behance link
+AR	site	mostbet-polska-online.com	mostbet-slovak.com redirect
+AR	site	mostbet-pt.bet	behance link
+AR	site	amigosdomindelo.pt	mostbet-pt.bet redirect
+AR	site	mostbet.fyi	behance link
+AR	site	mostbett.co.in	mostbet.fyi redirect
+AR	site	mostbetmx.casino	thetekfirm link
+AR	site	mostbet-bk.com	behance link
+AR	site	mostbet-bk.pl	behance link
+AR	site	mostbet-bk.in	behance link
+AR	site	mostbet-stan.com	mostbet-bk.in redirect
+AR	site	mostbet-bk.cz	behance link
+AR	site	mostbet-ru.com	mostbet-bk.cz redirect
+AR	site	mostbet-portugal.info	behance link
+AR	site	mostbet-cezko.com	behance link
+AR	site	mostbet-fi.net	behance link
+AR	site	mostbet-app.cz	behance link
+AR	site	mostbetcze.cz	mostbet-app.cz redirect
+AR	site	mostbets-cz.it.com	mostbetcze.cz link
+AR	site	mostbetceska.com	mostbet-cezko.com link
+AR	site	mostbets-uzb.com	mostbetdeutschland.de footer
+AR	site	mostbetprt.com	mostbetdeutschland.de footer
+AR	site	mostbethu.bet	mostbetdeutschland.de footer
+AR	site	mostbet-nepal.org	mostbetdeutschland.de footer
+AR	site	mostbet-mar.com	mostbetdeutschland.de footer
+CZ	url	https://covidbrno.cz/product/germivir-premium/	queue row
+CZ	site	lazneizra.cz	covidbrno redirect
+CZ	site	mostbet-czechia.cz	queue row
+PK	site	fightmatrix.com	queue row
+PK	site	mostbet-betting.pk	fightmatrix footer
+PK	url	https://www.hoteldario.com/mostbet-withdrawal-and-deposit-time-limits-and-methods-in-indi/	queue row

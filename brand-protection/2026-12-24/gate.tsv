@@ -1,0 +1,49 @@
+geo	kind	target	source	host	ours	in_corsearch	label	scanned_class	in_takedown	in_strike	taken_down_1612
+AR	url	https://www.behance.net/gallery/213624715/Mostbet-App	behance → mostbet-slovak.com	behance.net	False	False			False	False	False
+AR	url	https://www.behance.net/gallery/213624789/Mostbet-Kasino	behance → mostbet-slovak.com	behance.net	False	False			False	False	False
+AR	url	https://www.behance.net/gallery/216223491/Mostbet-Apk	behance → mostbet-pt.bet	behance.net	False	False			False	False	False
+AR	url	https://www.behance.net/gallery/216223919/Mostbet-App-Download	behance → mostbet-pt.bet	behance.net	False	False			False	False	False
+AR	url	https://www.behance.net/gallery/216224007/Mostbet-App	behance → mostbet-pt.bet	behance.net	False	False			False	False	False
+AR	url	https://www.behance.net/gallery/216224283/Mostbet-Casin0	behance → mostbet-pt.bet	behance.net	False	False			False	False	False
+AR	url	https://www.behance.net/gallery/216226089/Mostbet-App	behance → mostbet-pt.bet	behance.net	False	False			False	False	False
+AR	url	https://www.behance.net/gallery/216226625/Mostbet	behance → mostbet-pt.bet	behance.net	False	False			False	False	False
+AR	url	https://www.behance.net/gallery/216309573/Mostbet-Download	behance → mostbet-pt.bet	behance.net	False	False			False	False	False
+AR	url	https://www.behance.net/gallery/216309697/Mostbet-Portugal	behance → mostbet-pt.bet	behance.net	False	False			False	False	False
+AR	url	https://www.behance.net/gallery/216309885/Mostbet	behance → mostbet-pt.bet	behance.net	False	False			False	False	False
+AR	url	https://www.behance.net/gallery/214937219/mostbet-best-online-sports-betting-platform	behance → mostbet.fyi	behance.net	False	False			False	False	False
+AR	url	https://www.behance.net/gallery/221424805/Mostbet	behance → mostbet.de.com	behance.net	False	False			False	False	False
+AR	url	https://www.behance.net/gallery/194154921/Mostbet-CZ	behance → mostbet-bk.com/.pl/.in/.cz/.de	behance.net	False	False			False	False	False
+AR	url	https://www.thetekfirm.com/blog/depositar-en-el-casino-mostbet-guia-definitiva/	queue row	thetekfirm.com	False	False			False	False	False
+AR	site	mostbet.de.com	behance link	mostbet.de.com	False	True	Phishing	mono_other	True	True	False
+AR	site	mostbetdeutschland.de	mostbet.de.com redirect	mostbetdeutschland.de	False	True		mono_other	True	True	False
+AR	site	mostbet-slovak.com	behance link	mostbet-slovak.com	False	True		not_shown	False	False	False
+AR	site	mostbet-polska-online.com	mostbet-slovak.com redirect	mostbet-polska-online.com	False	False			False	False	False
+AR	site	mostbet-pt.bet	behance link	mostbet-pt.bet	False	True	Phishing	mono_mostbet	False	False	False
+AR	site	amigosdomindelo.pt	mostbet-pt.bet redirect	amigosdomindelo.pt	False	False			False	False	False
+AR	site	mostbet.fyi	behance link	mostbet.fyi	False	True		mono_other	True	True	False
+AR	site	mostbett.co.in	mostbet.fyi redirect	mostbett.co.in	False	True	Phishing	mono_xlink	False	False	False
+AR	site	mostbetmx.casino	thetekfirm link	mostbetmx.casino	False	True		mono_no_ads	False	False	False
+AR	site	mostbet-bk.com	behance link	mostbet-bk.com	False	True	Phishing	mono_mostbet	False	False	False
+AR	site	mostbet-bk.pl	behance link	mostbet-bk.pl	False	True	Phishing	mono_mostbet	False	False	False
+AR	site	mostbet-bk.in	behance link	mostbet-bk.in	False	True	Phishing	mono_mostbet	False	False	False
+AR	site	mostbet-stan.com	mostbet-bk.in redirect	mostbet-stan.com	False	True	Phishing	mono_mostbet	False	False	False
+AR	site	mostbet-bk.cz	behance link	mostbet-bk.cz	False	True	Phishing	mono_mostbet	False	False	False
+AR	site	mostbet-ru.com	mostbet-bk.cz redirect	mostbet-ru.com	False	True		mono_no_ads	False	False	False
+AR	site	mostbet-portugal.info	behance link	mostbet-portugal.info	False	True		redirect_other	True	False	False
+AR	site	mostbet-cezko.com	behance link	mostbet-cezko.com	False	True	Phishing	mono_mostbet	False	False	False
+AR	site	mostbet-fi.net	behance link	mostbet-fi.net	False	True	Phishing	mono_mostbet	False	False	False
+AR	site	mostbet-app.cz	behance link	mostbet-app.cz	False	True		mono_mostbet	False	False	False
+AR	site	mostbetcze.cz	mostbet-app.cz redirect	mostbetcze.cz	False	True		mono_mostbet	False	False	False
+AR	site	mostbets-cz.it.com	mostbetcze.cz link	mostbets-cz.it.com	False	True		mono_mostbet	False	False	False
+AR	site	mostbetceska.com	mostbet-cezko.com link	mostbetceska.com	False	True	Phishing	mono_mostbet	False	False	False
+AR	site	mostbets-uzb.com	mostbetdeutschland.de footer	mostbets-uzb.com	False	True		stub	False	False	False
+AR	site	mostbetprt.com	mostbetdeutschland.de footer	mostbetprt.com	False	True		mono_mostbet	False	False	False
+AR	site	mostbethu.bet	mostbetdeutschland.de footer	mostbethu.bet	False	True	Phishing	mono_mostbet	False	False	False
+AR	site	mostbet-nepal.org	mostbetdeutschland.de footer	mostbet-nepal.org	False	True	Phishing	mono_mostbet	False	False	False
+AR	site	mostbet-mar.com	mostbetdeutschland.de footer	mostbet-mar.com	False	True		mono_mostbet	False	False	False
+CZ	url	https://covidbrno.cz/product/germivir-premium/	queue row	covidbrno.cz	False	False			False	False	False
+CZ	site	lazneizra.cz	covidbrno redirect	lazneizra.cz	False	False			False	False	False
+CZ	site	mostbet-czechia.cz	queue row	mostbet-czechia.cz	False	True		mono_no_ads	True	False	False
+PK	site	fightmatrix.com	queue row	fightmatrix.com	False	True		article	False	False	False
+PK	site	mostbet-betting.pk	fightmatrix footer	mostbet-betting.pk	False	True	Phishing	mono_mostbet	False	False	False
+PK	url	https://www.hoteldario.com/mostbet-withdrawal-and-deposit-time-limits-and-methods-in-indi/	queue row	hoteldario.com	False	False			False	False	False
