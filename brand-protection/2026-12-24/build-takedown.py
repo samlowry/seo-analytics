@@ -36,6 +36,10 @@ for r in res:
     else:
         note = f"Сайт под именем Mostbet. Кнопки ведут на казино {brand} ({end})."
         reason = f"Mostbet в домене или тексте; кнопки ведут на {brand}"
+    if r["domain"] == "amigosdomindelo.pt":
+        note = ("Обзор Mostbet, Solverde.pt, 888 и Estoril, но все кнопки, в том числе в разделе про Mostbet («Jogue agora»), "
+                f"ведут через onlinecasinoportugal.vip/play на казино {brand} ({end}), которого в обзоре нет.")
+        reason = f"подмена: кнопка в разделе Mostbet ведёт на {brand}"
     note += f" Записано из {g.get('geo', '')}."
     rows.append({"domain": r["key"] if kind == "url" else r["domain"], "url": r.get("url") if kind == "url" else "",
                  "kind": kind, "geo": g.get("geo", ""), "category": r.get("category"), "check": "True",
