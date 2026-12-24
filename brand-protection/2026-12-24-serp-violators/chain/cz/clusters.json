@@ -1,0 +1,86 @@
+{
+ "exit": "146.70.129.28",
+ "clusters": [
+  {
+   "start": "https://covidbrno.cz/product/germivir-premium/",
+   "verdict": "cross",
+   "crosses": [
+    "Mino Casino Casino",
+    "Win Beast"
+   ],
+   "takedown": [
+    {
+     "target": "lazneizra.cz",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    },
+    {
+     "target": "covidbrno.cz",
+     "level": "domain",
+     "why": "redirect",
+     "node": 0
+    }
+   ],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://lazneizra.cz/",
+   "verdict": "cross",
+   "crosses": [
+    "Mino Casino Casino",
+    "Win Beast"
+   ],
+   "takedown": [
+    {
+     "target": "lazneizra.cz",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [],
+   "visited": 4
+  }
+ ],
+ "takedown": [
+  {
+   "target": "lazneizra.cz",
+   "level": "domain",
+   "why": "site",
+   "node": 0,
+   "starts": [
+    "https://covidbrno.cz/product/germivir-premium/",
+    "https://lazneizra.cz/"
+   ]
+  },
+  {
+   "target": "covidbrno.cz",
+   "level": "domain",
+   "why": "redirect",
+   "node": 0,
+   "starts": [
+    "https://covidbrno.cz/product/germivir-premium/"
+   ]
+  }
+ ],
+ "homes": {
+  "lazneizra.cz": {
+   "mb": 61,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Mostbet CZ – 30 free spinů zdarma a bonus až do výše 15 000 Kč",
+   "final": "https://lazneizra.cz/",
+   "error": null
+  },
+  "covidbrno.cz": {
+   "mb": 61,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Mostbet CZ – 30 free spinů zdarma a bonus až do výše 15 000 Kč",
+   "final": "https://lazneizra.cz/",
+   "error": null
+  }
+ }
+}

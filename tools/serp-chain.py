@@ -101,7 +101,8 @@ def pick(links, page_host, mono, fanout):
         if not why:
             continue
         seen.add(l["href"])
-        ranked.append((({"mb_link": 0, "mb_section": 1, "cta": 2}[why], own and not gate), l | {"edge": why}))  # off-site first
+        rank = 3 if own and not gate else {"mb_link": 0, "mb_section": 1, "cta": 2}[why]  # in-site pages after every way out
+        ranked.append((rank, l | {"edge": why}))
     ranked.sort(key=lambda x: x[0])
     return [l for _, l in ranked[:fanout]]
 
@@ -142,6 +143,63 @@ async def visit(ctx, url, referer, scroll=True):
         await p.close()
 
 
+SEL = "a,button,[role=button],[onclick],[class*=btn],[class*=button]"
+CANDS_JS = """() => [...document.querySelectorAll('%s')].map((e, i) => { const r = e.getBoundingClientRect();
+  return [i, (e.innerText || e.value || '').trim().replace(/\\s+/g, ' ').slice(0, 80), r.width > 0 && r.height > 0] })""" % SEL
+
+
+async def click_through(ctx, url, ref, fanout):
+    """Buttons with no address of their own (a script opens the casino on click): open the page afresh for each button,
+    click it, and take whatever leaves the site, in the same tab or a new one. Mostbet-named calls to action first."""
+    out, p0 = [], await ctx.new_page()
+    try:
+        await p0.goto(url, referer=ref, wait_until="domcontentloaded", timeout=40000)
+        await asyncio.sleep(3); await settle(p0)
+        cands = await p0.evaluate(CANDS_JS)
+    except Exception:
+        return out
+    finally:
+        await p0.close()
+    seen, picks = set(), []
+    for i, t, vis in cands:
+        if vis and 2 <= len(t) <= 80 and CTA.search(t) and t.lower() not in seen:
+            seen.add(t.lower()); picks.append((0 if MB.search(t) else 1, i, t))
+    picks.sort()
+    start = host(url)
+    for _, i, t in picks[:fanout]:
+        p = await ctx.new_page()
+        before = set(ctx.pages)
+        try:
+            await p.goto(url, referer=ref, wait_until="domcontentloaded", timeout=40000)
+            await asyncio.sleep(3); await settle(p)
+            h = (await p.evaluate_handle("i => [...document.querySelectorAll('%s')][i]" % SEL, i)).as_element()
+            if not h:
+                continue
+            await h.scroll_into_view_if_needed(timeout=5000)
+            await h.click(timeout=6000)
+            target = None
+            for _ in range(14):
+                await asyncio.sleep(1)
+                new = [x for x in ctx.pages if x not in before and x is not p and x.url not in ("about:blank", "")]
+                cand = new[0] if new else p
+                if not same_site(host(cand.url), start):
+                    target = cand; break
+            if target is None:
+                continue
+            await asyncio.sleep(4)
+            title = (await settle(target)) or ""
+            out.append((t, {"status": None, "final": target.url, "title": title[:150], "html": await target.content(),
+                            "text": await target.evaluate("() => document.body ? document.body.innerText : ''"),
+                            "links": await target.evaluate(LINKS_JS), "hops": []}))
+        except Exception:
+            continue
+        finally:
+            for x in ctx.pages:
+                if x not in before:
+                    await x.close()
+    return out
+
+
 def serp_urls(query, cc):
     env = {k.strip(): v.split("#")[0].strip() for k, v in (l.split("=", 1) for l in open(os.environ.get(
         "ENVF", os.path.expanduser("~/Developer/seo-analytics/.env"))) if "=" in l and not l.startswith("#"))}
@@ -177,7 +235,10 @@ async def main():
     homes, nodes_f, clusters = {}, open(out / "nodes.jsonl", "a"), []
 
     async with AsyncCamoufox(headless=True, geoip=ip or True, humanize=False, i_know_what_im_doing=True,
-                             exclude_addons=[DefaultAddons.UBO], proxy={"server": f"socks5://{u.hostname}:{u.port}"}) as browser:
+                             exclude_addons=[DefaultAddons.UBO], proxy={"server": f"socks5://{u.hostname}:{u.port}"},
+                             # a button that opens the casino with window.open after an async step is a popup to Firefox
+                             firefox_user_prefs={"dom.disable_open_during_load": False, "dom.popup_maximum": -1,
+                                                 "privacy.popups.showBrowserMessage": False}) as browser:
 
         async def home_of(ctx, h):
             """Home page of a host that uses the mark: is the site built on Mostbet, or does it only carry this page?"""
@@ -194,14 +255,14 @@ async def main():
         async def chain(start, idx):
             ctx = await browser.new_context()
             nodes, seen, by_id = [], set(), {}
-            frontier = [(start, "https://www.google.com/", None, {"edge": "serp", "text": "", "head": ""}, 0)]
+            frontier = [(start, "https://www.google.com/", None, {"edge": "serp", "text": "", "head": ""}, 0, None)]
             try:
                 while frontier and len(nodes) < a.max_nodes:
-                    url, ref, parent, link, d = frontier.pop(0)
+                    url, ref, parent, link, d, pre = frontier.pop(0)
                     if url in seen:
                         continue
                     seen.add(url)
-                    r = await visit(ctx, url, ref)
+                    r = pre or await visit(ctx, url, ref)
                     fin = r.get("final") or url
                     fh = host(fin)
                     n = {"start": start, "id": len(nodes), "parent": parent, "depth": d, "url": url, "final": fin,
@@ -223,6 +284,10 @@ async def main():
                         n["role"] = "blocked"
                     elif ident["kind"] == "other_gambling" and n["mb"] == 0 and d > 0 and not same_site(fh, by_id[parent]["host"]):
                         n["role"] = "cross"
+                    elif d > 0 and n["mb"] == 0 and lb.GAMBLING.search(fh) and not MB.search(fh) and \
+                            not same_site(fh, by_id[parent]["host"]):
+                        # an operator's country block or bare lobby: no brand in the page, but the host is a casino's
+                        n["role"] = "cross"; n["landing"]["brand"] = n["landing"]["brand"] or fh
                     elif n["mb"] > 0:
                         n["role"] = "mark"
                     else:
@@ -231,8 +296,12 @@ async def main():
                         mono = len(n["others"]) <= 1
                         n["mono"] = mono
                         if d < a.depth:
-                            for l in pick(r.get("links") or [], fh, mono, a.fanout):
-                                frontier.append((l["href"], fin, n["id"], l, d + 1))
+                            picked = pick(r.get("links") or [], fh, mono, a.fanout)
+                            for l in picked:
+                                frontier.append((l["href"], fin, n["id"], l, d + 1, None))
+                            if not picked and mono:  # nothing to follow by address: click the calls to action
+                                for t, r2 in await click_through(ctx, fin, ref, a.fanout):
+                                    frontier.append((r2["final"], fin, n["id"], {"edge": "click", "text": t, "head": ""}, d + 1, r2))
                     nodes.append(n); by_id[n["id"]] = n
                     print(f"  [{idx}] d{d} {n['role']:7} {fh[:40]:40} {n['landing']['brand'] or ''} {n['edge']}", flush=True)
                 # a cross anywhere below a mark node makes every mark node on its path a takedown node
@@ -259,13 +328,24 @@ async def main():
                         else:
                             lvl, why = "url", "media" if hm["gambling"] else "hacked"
                     take.append({"target": h if lvl == "domain" else n["url"], "level": lvl, "why": why, "node": i})
-                    for rh in dict.fromkeys([host(n["url"])] + n["hops"]):  # a domain named Mostbet that only redirects into this page is part of the chain
-                        if rh != h and MB.search(rh) and rh not in ours and not same_site(rh, h):
+                    for rh in dict.fromkeys([host(n["url"])] + [host(x) for x in n["hops"]]):
+                        if not rh or rh in ours or same_site(rh, h):
+                            continue
+                        if MB.search(rh):  # a domain named Mostbet that only redirects into this page
                             take.append({"target": rh, "level": "domain", "why": "redirect", "node": i})
+                        elif rh == host(n["url"]):  # a page of another site that redirects here: hacked, unless it is about betting
+                            hm = await home_of(ctx, rh)
+                            if same_site(host(hm["final"]), h):  # the whole domain redirects into the chain
+                                take.append({"target": rh, "level": "domain", "why": "redirect", "node": i})
+                            elif hm["mb"] < 3 and not hm["gambling_title"]:
+                                take.append({"target": n["url"], "level": "url", "why": "hacked_redirect", "node": i})
                 # the TDS and redirect hosts between a hot node and the cross: listed, not taken down (no mark)
                 tds = sorted({h for n in nodes if n["role"] == "cross" for h in n["hops"]} - {n["host"] for n in nodes})
-                verdict = "cross" if hot else "mostbet" if any(n["role"] == "mostbet" for n in nodes) else \
-                          "error" if all(n["role"] == "error" for n in nodes[:1]) else "none"
+                landed = [n for n in nodes if n["role"] in ("mostbet", "cross")]
+                marks = [n for n in nodes if n["role"] == "mark"]
+                # dead_end: pages with the mark, but no followed link reached any landing — not "clean", just unresolved
+                verdict = "cross" if hot else "mostbet" if landed else "error" if nodes and nodes[0]["role"] == "error" else \
+                          "blocked" if nodes and nodes[0]["role"] == "blocked" else "dead_end" if marks else "none"
                 c = {"start": start, "verdict": verdict, "crosses": crosses, "takedown": take, "tds": tds,
                      "visited": len(nodes)}
                 clusters.append(c)

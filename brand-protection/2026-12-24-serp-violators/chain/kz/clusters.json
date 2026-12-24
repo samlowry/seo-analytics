@@ -17,21 +17,22 @@
     }
    ],
    "tds": [
+    "click.ppmelbet.ru",
     "clicks.af-ru2e2e.com"
    ],
-   "visited": 3
+   "visited": 4
   },
   {
    "start": "https://betonmobile.ru/promokod-bk-mostbet",
-   "verdict": "none",
+   "verdict": "dead_end",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 1
+   "visited": 5
   },
   {
    "start": "https://by.tribuna.com/casino/casino-reviews/mostbet/",
-   "verdict": "none",
+   "verdict": "blocked",
    "crosses": [],
    "takedown": [],
    "tds": [],

@@ -1,11 +1,11 @@
 {
- "exit": "84.252.114.7",
+ "exit": "84.252.114.8",
  "clusters": [
   {
    "start": "https://www.behance.net/gallery/213624715/Mostbet-App",
    "verdict": "cross",
    "crosses": [
-    "Lucky Star"
+    "Mango dorado"
    ],
    "takedown": [
     {
@@ -28,7 +28,8 @@
     }
    ],
    "tds": [
-    "clickfrbt-4.com"
+    "clickfrbt-4.com",
+    "md-world.org"
    ],
    "visited": 7
   },
@@ -74,7 +75,7 @@
    "start": "https://www.amigosdomindelo.pt/",
    "verdict": "cross",
    "crosses": [
-    "Mango dorado"
+    "Lucky Star"
    ],
    "takedown": [
     {
@@ -86,7 +87,6 @@
    ],
    "tds": [
     "clickfrbt-2.com",
-    "md-world.org",
     "onlinecasinoportugal.vip"
    ],
    "visited": 2
@@ -136,6 +136,102 @@
     "ugky.in"
    ],
    "visited": 4
+  },
+  {
+   "start": "https://apps.apple.com/ar/app/mostbet-apuestas-deportivas/id1471983807",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://guidebook.mostbet.com/es/login-es/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.reactiva.com.ar/tag/mostbet-casino/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
+  },
+  {
+   "start": "https://www.mundodeportivo.com/us/apuestas-latam/arg/mejores-codigos-arg/codigo-promocional-mostbet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://guidebook.mostbet.com/es/argentina/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://yomel.com.ar/category/mostbet-russia/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbet.uptodown.com/android",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://apps.apple.com/ar/app/1471983807?l=en-GB&see-all=reviews&platform=watch",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://copaer.org.ar/categoria/mostbet-casino/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://guidebook.mostbet.com/es/download-app-es/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.reactiva.com.ar/mostbet-casino-desarrolla-un-bankroll-de-apuestas-exitoso/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
+  },
+  {
+   "start": "https://www.reactiva.com.ar/descubre-la-emocion-de-mostbet-casino-tu-destino-de-juego-definitivo/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
   }
  ],
  "takedown": [
