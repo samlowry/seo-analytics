@@ -497,7 +497,8 @@
   "other_brands": "888Starz: все кнопки CTA (/play, их 9 на странице: логин, «играть», бонус) → 302 mostbet.com.bo/play → 307 u8q3z7r2a.top/b64dbrRF (sm_origin4=«3686 - mostbet.com.bo - Mostbet - WW - brend») → 303 top100bonus.com/L?tag=d_3628915m_64133c_smartlink → megazspins.com → kaxevui9.com/es/registration, title «888starz Registro ᐉ Iniciar sesión 888starz»",
   "reason": "Опровергнуть нельзя. Mostbet в домене, title и вся страница про Mostbet (96 упоминаний в живой проверке, 202 в скане), рефки Mostbet (pid=) и ссылок на зеркала *mb.com в HTML нет. Скан браузером прошёл /play до конца: 8 хопов, финал — регистрация 888Starz с партнёрским tag 1xPartners-сетки; в метке трекера сама кампания названа «mostbet.com.bo - Mostbet - brend», то есть бренд-трафик Mostbet целенаправленно льют на чужой бренд. /login и /download в скане мёртвые (ClientOSError), на Mostbet не ведут.",
   "live": "открылась, 200, title тот же, в HTML те же кнопки href=/play; followed пусто, поэтому получатель взят из браузерного скана (brand-scan/browser-scan.jsonl.gz, destinations.csv)",
-  "second": "violator"
+  "second": "violator",
+  "level": "domain"
  },
  {
   "host": "malavida.com",
@@ -664,7 +665,8 @@
   "other_brands": "Inka Bet: на странице бонуса 34 ссылки в тексте («Regístrate», «bono», «plataforma», «casino», «apuestas») ведут на inka.bet/go/inka-bet/ с title=«Inka Bet», на странице слотов таких ссылок 25. Баннеры: 1xbet (/go/1xbet-ads/ → 1xlite-05462.com/es/registration?tag=d_2682021m_97c_, пройден живьём), Apuesto (/go/apuesto-ads/ → apuesto.com/es-es/not-allowed, пройден живьём), 22bet Peru (/go/22bet-ads/), LeBull (/go/lebull-ads/), «Juega con dinero» → /go/slotgames/",
   "reason": "Опровергнуть не получилось. Обе страницы из выдачи посвящены Mostbet: «MostBet bono de bienvenida» (поз. 10) и «Los 10 mejores juegos de tragamonedas en MostBet» (поз. 4), в них 36 и 30 упоминаний Mostbet. В сохранённом HTML ссылок на Mostbet нет: ни mostbet-домена, ни pid=, ни зеркала *mb.com. Все 5 адресов со словом mostbet ведут на сам inka.bet (якорь, feed, oembed). Шаг «Regístrate en la plataforma» из инструкции, как получить бонус Mostbet, ведёт на /go/inka-bet/, а баннеры ведут на 1xbet, 22bet, LeBull и Apuesto. Это не обзорник со сравнением брендов, а статья под Mostbet: ссылки внутри неё уводят на чужие бренды, это подмена и кросс.",
   "live": "Открылись обе страницы, код 200. Переходы /go/inka-bet/, /go/22bet-ads/ и /go/lebull-ads/ упали по таймауту, их получатель взят из title ссылки и пути редиректа. Баннер 1xbet пройден до регистрации на 1xlite-05462.com, баннер Apuesto пройден до apuesto.com",
-  "second": "violator"
+  "second": "violator",
+  "level": "domain"
  },
  {
   "host": "betbrain.com",

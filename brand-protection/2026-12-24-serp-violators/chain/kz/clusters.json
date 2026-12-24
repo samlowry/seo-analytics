@@ -1,0 +1,70 @@
+{
+ "exit": "217.138.11.12",
+ "clusters": [
+  {
+   "start": "https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/",
+   "verdict": "cross",
+   "crosses": [
+    "?",
+    "Melbet"
+   ],
+   "takedown": [
+    {
+     "target": "https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/",
+     "level": "url",
+     "why": "media",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "clicks.af-ru2e2e.com"
+   ],
+   "visited": 3
+  },
+  {
+   "start": "https://betonmobile.ru/promokod-bk-mostbet",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://by.tribuna.com/casino/casino-reviews/mostbet/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://betonmobile.kz/promokod-bk-mostbet",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  }
+ ],
+ "takedown": [
+  {
+   "target": "https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/",
+   "level": "url",
+   "why": "media",
+   "node": 0,
+   "starts": [
+    "https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/"
+   ]
+  }
+ ],
+ "homes": {
+  "sports.ru": {
+   "mb": 0,
+   "gambling": true,
+   "gambling_title": false,
+   "title": "Спорт: футбол, хоккей, баскетбол, теннис, бокс, биатлон, Формула-1 — все новости спорта на Sports.ru",
+   "final": "https://www.sports.ru/",
+   "error": null
+  }
+ }
+}

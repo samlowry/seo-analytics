@@ -1,0 +1,87 @@
+{
+ "exit": "84.252.114.7",
+ "clusters": [
+  {
+   "start": "https://apps.apple.com/ar/app/mostbet-apuestas-deportivas/id1471983807",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://guidebook.mostbet.com/es/login-es/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://www.reactiva.com.ar/tag/mostbet-casino/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.mundodeportivo.com/us/apuestas-latam/arg/mejores-codigos-arg/codigo-promocional-mostbet/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://guidebook.mostbet.com/es/argentina/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://yomel.com.ar/category/mostbet-russia/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbet.uptodown.com/android",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://apps.apple.com/ar/app/1471983807?l=en-GB&see-all=reviews&platform=watch",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://copaer.org.ar/categoria/mostbet-casino/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://guidebook.mostbet.com/es/download-app-es/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  }
+ ],
+ "takedown": [],
+ "homes": {}
+}

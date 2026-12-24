@@ -1,0 +1,250 @@
+{
+ "exit": "84.252.114.7",
+ "clusters": [
+  {
+   "start": "https://www.behance.net/gallery/213624715/Mostbet-App",
+   "verdict": "cross",
+   "crosses": [
+    "Lucky Star"
+   ],
+   "takedown": [
+    {
+     "target": "https://www.behance.net/gallery/213624715/Mostbet-App",
+     "level": "url",
+     "why": "platform",
+     "node": 0
+    },
+    {
+     "target": "mostbet-polska-online.com",
+     "level": "domain",
+     "why": "site",
+     "node": 1
+    },
+    {
+     "target": "mostbet-slovak.com",
+     "level": "domain",
+     "why": "redirect",
+     "node": 1
+    }
+   ],
+   "tds": [
+    "clickfrbt-4.com"
+   ],
+   "visited": 7
+  },
+  {
+   "start": "https://www.behance.net/gallery/214937219/mostbet-best-online-sports-betting-platform",
+   "verdict": "cross",
+   "crosses": [
+    "Fairplay"
+   ],
+   "takedown": [
+    {
+     "target": "https://www.behance.net/gallery/214937219/mostbet-best-online-sports-betting-platform",
+     "level": "url",
+     "why": "platform",
+     "node": 0
+    },
+    {
+     "target": "mostbett.co.in",
+     "level": "domain",
+     "why": "site",
+     "node": 1
+    },
+    {
+     "target": "mostbet.fyi",
+     "level": "domain",
+     "why": "redirect",
+     "node": 1
+    }
+   ],
+   "tds": [
+    "bordoisila.in",
+    "fairplay.mba",
+    "fairplayss.com",
+    "hotelgrandhill.in",
+    "masteri.in",
+    "myplaceapp.in",
+    "rita.net.in",
+    "ugky.in"
+   ],
+   "visited": 16
+  },
+  {
+   "start": "https://www.amigosdomindelo.pt/",
+   "verdict": "cross",
+   "crosses": [
+    "Mango dorado"
+   ],
+   "takedown": [
+    {
+     "target": "amigosdomindelo.pt",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "clickfrbt-2.com",
+    "md-world.org",
+    "onlinecasinoportugal.vip"
+   ],
+   "visited": 2
+  },
+  {
+   "start": "https://mostbetmx.casino/",
+   "verdict": "cross",
+   "crosses": [
+    "SapphireBet"
+   ],
+   "takedown": [
+    {
+     "target": "mostbetmx.casino",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "track-sb.com",
+    "zljenterprises.xyz"
+   ],
+   "visited": 3
+  },
+  {
+   "start": "https://mostbett.co.in/",
+   "verdict": "cross",
+   "crosses": [
+    "Fairplay"
+   ],
+   "takedown": [
+    {
+     "target": "mostbett.co.in",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "bordoisila.in",
+    "fairplay.mba",
+    "fairplayss.com",
+    "hotelgrandhill.in",
+    "masteri.in",
+    "myplaceapp.in",
+    "rita.net.in",
+    "ugky.in"
+   ],
+   "visited": 4
+  }
+ ],
+ "takedown": [
+  {
+   "target": "https://www.behance.net/gallery/213624715/Mostbet-App",
+   "level": "url",
+   "why": "platform",
+   "node": 0,
+   "starts": [
+    "https://www.behance.net/gallery/213624715/Mostbet-App"
+   ]
+  },
+  {
+   "target": "mostbet-polska-online.com",
+   "level": "domain",
+   "why": "site",
+   "node": 1,
+   "starts": [
+    "https://www.behance.net/gallery/213624715/Mostbet-App"
+   ]
+  },
+  {
+   "target": "mostbet-slovak.com",
+   "level": "domain",
+   "why": "redirect",
+   "node": 1,
+   "starts": [
+    "https://www.behance.net/gallery/213624715/Mostbet-App"
+   ]
+  },
+  {
+   "target": "https://www.behance.net/gallery/214937219/mostbet-best-online-sports-betting-platform",
+   "level": "url",
+   "why": "platform",
+   "node": 0,
+   "starts": [
+    "https://www.behance.net/gallery/214937219/mostbet-best-online-sports-betting-platform"
+   ]
+  },
+  {
+   "target": "mostbett.co.in",
+   "level": "domain",
+   "why": "site",
+   "node": 1,
+   "starts": [
+    "https://www.behance.net/gallery/214937219/mostbet-best-online-sports-betting-platform",
+    "https://mostbett.co.in/"
+   ]
+  },
+  {
+   "target": "mostbet.fyi",
+   "level": "domain",
+   "why": "redirect",
+   "node": 1,
+   "starts": [
+    "https://www.behance.net/gallery/214937219/mostbet-best-online-sports-betting-platform"
+   ]
+  },
+  {
+   "target": "amigosdomindelo.pt",
+   "level": "domain",
+   "why": "site",
+   "node": 0,
+   "starts": [
+    "https://www.amigosdomindelo.pt/"
+   ]
+  },
+  {
+   "target": "mostbetmx.casino",
+   "level": "domain",
+   "why": "site",
+   "node": 0,
+   "starts": [
+    "https://mostbetmx.casino/"
+   ]
+  }
+ ],
+ "homes": {
+  "amigosdomindelo.pt": {
+   "mb": 26,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Melhores Casinos Online em Portugal – Jogos e Bónus",
+   "final": "https://www.amigosdomindelo.pt/",
+   "error": null
+  },
+  "mostbetmx.casino": {
+   "mb": 46,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Mostbet México | Casino en Línea y Apuestas Deportivas",
+   "final": "https://mostbetmx.casino/",
+   "error": null
+  },
+  "mostbet-polska-online.com": {
+   "mb": 82,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Mostbet Casino PL: kod promocyjny, bonus do 5000 PLN i login",
+   "final": "https://mostbet-polska-online.com/",
+   "error": null
+  },
+  "mostbett.co.in": {
+   "mb": 184,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "MostBet Official site in India | Mostbet Login | Mostbet App",
+   "final": "https://mostbett.co.in/",
+   "error": null
+  }
+ }
+}
