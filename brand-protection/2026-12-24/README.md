@@ -6,20 +6,20 @@
 
 ## Итог: `takedown-send.csv`
 
-25 целей, на 21 записано видео, все видео приняты:
+26 целей: 21 новая в `takedown-send.csv` (на каждую записано и принято видео) и 5 на повтор в `resend.csv`:
 
 - **7 новых сайтов:** amigosdomindelo.pt, lazneizra.cz, mostbet-polska-online.com, mostbet-pt.bet,
   mostbet-slovak.com, mostbetmx.casino, mostbett.co.in;
 - **14 новых страниц (`kind=url`, снос по адресу):** 13 проектов Behance и страница взломанного магазина
   covidbrno.cz;
-- **4 сайта на повтор:** подавались раньше и живы: mostbet.de.com, mostbetdeutschland.de, mostbet.fyi
+- **5 сайтов на повтор:** подавались раньше и живы: mostbet.de.com, mostbetdeutschland.de, mostbet.fyi, mostbett.de
   (strike 28.09.2026), mostbet-czechia.cz (отправлен 23.11.2026).
 
 Столбцы — те, что читает панель доказательств: `domain` (домен сайта, у страницы — её ключ в
 `evidence/results.jsonl`), `url` (адрес страницы), `kind` (site — снос домена, url — снос только страницы),
 `geo`, `category`, `checker_note`, `reason`, `brand_at_end` (чем кончилась цепочка на видео), `final_url`,
 `not_in_corsearch`, `sent_to_corsearch`. Сайты на повтор — отдельно, в `resend.csv`: их строки и ролики
-остаются в панели из прежних срезов. Сегодняшний скан подтвердил, что все четыре по-прежнему ведут на чужие
+остаются в панели из прежних срезов. Сегодняшний скан подтвердил, что все пять по-прежнему ведут на чужие
 казино; трекер log.mostbett.de, через который идут оба немецких сайта, сам стоит на домене с именем Mostbet.
 
 Пересобрать: `python3 brand-protection/2026-12-24/build-takedown.py`.
@@ -49,6 +49,13 @@
 - mostbet-bk.com, mostbet-bk.pl — трекер vs66cd75semb.com мёртв, куда вели, не доказать. mostbet-bk.in и
   mostbet-bk.cz ведут на Mostbet. mostbet-bk.de — парковка. mostbet-portugal.info — мёртв.
 - Старые страницы Trustpilot — уже сняты, своих доказательств на них нет.
+
+## Как записаны видео
+
+Все 21 приняты, последние кадры просмотрены. 15 записаны настоящим нажатием кнопки. В 6 нажатие не сдвинуло
+страницу, и запись открыла адрес той же кнопки из её `data-href` — так, как это делает её скрипт: Behance
+213624715, 213624789, 216226089, 216309697, mostbet-slovak.com, mostbet-polska-online.com. В видео это видно
+строкой в журнале действий.
 
 ## Как сделано
 

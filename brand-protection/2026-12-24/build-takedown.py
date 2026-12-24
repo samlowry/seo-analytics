@@ -53,7 +53,9 @@ with open(D / "takedown-send.csv", "w", newline="") as f:
 RESEND = [("mostbet.de.com", "strike 2026-09-28", "Behance 221424805 → mostbet.de.com → log.mostbett.de → Boomerang"),
           ("mostbetdeutschland.de", "strike 2026-09-28", "кнопки через log.mostbett.de → Boomerang (скан из AR 24.12)"),
           ("mostbet.fyi", "strike 2026-09-28", "Behance 214937219 → mostbet.fyi → Fairplay; кнопки сайта → Allpanel, Fairplay, Indibet"),
-          ("mostbet-czechia.cz", "sent 2026-11-23", "с чешского IP кнопки ведут на Kingmaker (скан из CZ 24.12)")]
+          ("mostbet-czechia.cz", "sent 2026-11-23", "с чешского IP кнопки ведут на Kingmaker (скан из CZ 24.12)"),
+          ("mostbett.de", "strike 2026-09-28", "трекер log.mostbett.de: через него кнопки mostbet.de.com и mostbetdeutschland.de "
+           "и Behance 221424805 ведут на Boomerang (видео 24.12)")]
 with open(D / "resend.csv", "w", newline="") as f:
     w = csv.writer(f); w.writerow(["domain", "geo", "sent_before", "still_live_24_12"])
     for d, s, why in RESEND:
