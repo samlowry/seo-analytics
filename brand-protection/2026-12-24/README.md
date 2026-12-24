@@ -8,10 +8,13 @@
 
 26 целей: 21 новая в `takedown-send.csv` (на каждую записано и принято видео) и 5 на повтор в `resend.csv`:
 
-- **7 новых сайтов:** amigosdomindelo.pt, lazneizra.cz, mostbet-polska-online.com, mostbet-pt.bet,
+- **8 новых сайтов:** amigosdomindelo.pt, covidbrno.cz, lazneizra.cz, mostbet-polska-online.com, mostbet-pt.bet,
   mostbet-slovak.com, mostbetmx.casino, mostbett.co.in;
-- **14 новых страниц (`kind=url`, снос по адресу):** 13 проектов Behance и страница взломанного магазина
-  covidbrno.cz;
+- **13 новых страниц (`kind=url`, снос по адресу):** 13 проектов Behance.
+
+covidbrno.cz в `takedown-send.csv` и на панели записан страницей (`kind=url`), но 25.12.2026 из CZ весь домен,
+любой путь, отдаёт `301` на lazneizra.cz. Это не одна взломанная страница, а редирект всего домена, поэтому в
+письме он стоит в разделе доменов.
 - **5 сайтов на повтор:** подавались раньше и живы: mostbet.de.com, mostbetdeutschland.de, mostbet.fyi, mostbett.de
   (strike 28.09.2026), mostbet-czechia.cz (отправлен 23.11.2026).
 
@@ -39,7 +42,7 @@
 - **Немецкая сеть:** в подвале mostbetdeutschland.de и mostbet.de.com есть ссылки на mostbets-uzb.com,
   mostbetprt.com, mostbethu.bet, mostbet-nepal.org, mostbet-mar.com. Все они сегодня ведут на Mostbet и
   в список не входят.
-- **Чешская цепочка:** covidbrno.cz (страница товара, переход из Google) → lazneizra.cz → Win Beast или Mino Casino.
+- **Чешская цепочка:** covidbrno.cz (весь домен, `301`) → lazneizra.cz → Win Beast или Mino Casino.
 
 ## Исключено, с причиной
 
