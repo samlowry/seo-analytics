@@ -50,7 +50,7 @@ ul.links{margin:0;padding-left:18px;font-size:13px;columns:2}
 <header>
   <h1>Доказательства нарушений Mostbet</h1>
   <div class="bar">
-    <input id="q" type="search" placeholder="Домен: найдёт и сайт, и ролики, где цепочка проходит через него" autofocus>
+    <input id="q" type="search" placeholder="Домен или адрес страницы: найдёт и сайт, и ролики, где цепочка проходит через него" autofocus>
     <select id="cls"><option value="">Все классы</option></select>
     <select id="vid">
       <option value="">Все</option>
@@ -112,13 +112,16 @@ function chips(r, q){
   return out.join("");
 }
 
+const host = u => { try { return new URL(u).hostname.replace(/^www\./, "") } catch (e) { return u } };
+const bare = u => (u || "").toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "");
 function filter(){
-  const q = document.getElementById("q").value.trim().toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "").replace(/\/.*$/, "");
+  const raw = bare(document.getElementById("q").value.trim());   // адрес страницы ищется целиком, с путём
+  const q = raw.replace(/\/.*$/, "");
   const cls = document.getElementById("cls").value, vid = document.getElementById("vid").value, st = document.getElementById("st").value;
   shown = rows.filter(r => {
     if (cls && r.cls !== cls) return false;
     if (q) {
-      const own = r.domain.includes(q), chain = r.via.some(h => h.includes(q));
+      const own = raw !== q ? bare(r.url).startsWith(raw.replace(/\/+$/, "")) : (r.domain.includes(q) || bare(r.url).includes(q)), chain = raw === q && r.via.some(h => h.includes(q));   // с путём ищется только сама страница
       if (!own && !chain) return false;
       if (own) return true;              // сам домен показываем всегда, даже без ролика
     }
@@ -136,7 +139,7 @@ function filter(){
 function render(q){
   q = q ?? document.getElementById("q").value.trim().toLowerCase();
   document.getElementById("list").innerHTML = shown.slice(0, limit).map(r =>
-    `<div class="row${r.domain === cur ? " sel" : ""}" data-d="${esc(r.domain)}"><div class="dom">${esc(r.domain)}</div><div class="note">${esc(r.note)}</div><div class="chips">${chips(r, q)}</div></div>`).join("");
+    `<div class="row${r.domain === cur ? " sel" : ""}" data-d="${esc(r.domain)}"><div class="dom">${esc(r.url || r.domain)}</div><div class="note">${esc(r.note)}</div><div class="chips">${chips(r, q)}</div></div>`).join("");
   document.getElementById("more").hidden = shown.length <= limit;
 }
 
@@ -145,10 +148,10 @@ function open(dom){
   cur = dom; location.hash = dom;
   document.querySelectorAll(".row").forEach(e => e.classList.toggle("sel", e.dataset.d === dom));
   const v = vstate(r), parts = [];
-  parts.push(`<h2>${esc(r.domain)}</h2><div class="chips">${chips(r)}</div>`);
+  parts.push(`<h2>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.url)}</a>` : esc(r.domain)}</h2><div class="chips">${r.kind === "url" ? `<span class="c warn">страница, снос по адресу</span>` : ""}${chips(r)}</div>`);
   parts.push(`<div class="sec"><h3>Нарушение</h3><div>${esc(r.note)}</div><div class="muted" style="margin-top:4px">${esc(r.reason)}</div></div>`);
   if (v === "acc") {
-    parts.push(`<div class="sec"><h3>Видео: ${esc(r.domain)} → ${esc(r.video.landing || "чужой бренд")}</h3>
+    parts.push(`<div class="sec"><h3>Видео: ${esc(r.url ? host(r.url) : r.domain)} → ${esc(r.video.landing || "чужой бренд")}</h3>
       <video controls preload="none" poster="${r.video.png ? ev(r, r.video.png) : ""}" src="${ev(r, r.video.mp4)}"></video>
       <div class="btns"><a class="b" href="${ev(r, r.video.mp4)}?dl=1">Скачать видео</a>${r.video.png ? `<a class="b" href="${ev(r, r.video.png)}?dl=1">Скачать последний кадр</a>` : ""}</div></div>`);
   } else if (v === "rej") {

@@ -34,6 +34,7 @@ CLASSES = {
     "mono_mixed": "Монобренд → Mostbet и чужие",
     "discredit": "Дискредитация бренда",
     "mb_page_other": "Статья про Mostbet → реклама чужих",
+    "url_page": "Страница площадки → нарушитель",
 }
 
 # Сохранённые главные: какой вариант брать, если нарушение не находится ни в одном.
@@ -106,7 +107,7 @@ def load_root(root: Path, cors: dict, added: bool) -> list[dict]:
     if (ev / "results.jsonl").exists():
         for line in open(ev / "results.jsonl", encoding="utf-8"):
             d = json.loads(line)
-            results[d["domain"]] = d
+            results[d.get("key") or d["domain"]] = d
     strike = {r["domain"]: r for r in load_csv(root / "strike" / "strike-list.csv")}
     send = root / "brand-scan" / "report" / "takedown-send.csv"
     if not send.exists():
@@ -114,7 +115,7 @@ def load_root(root: Path, cors: dict, added: bool) -> list[dict]:
 
     rows = []
     for r in load_csv(send):
-        dom = r["domain"]
+        dom = r["domain"]  # ключ строки: домен сайта, у страницы (kind=url) — её ключ из results.jsonl
         rec = results.get(dom)
         via, clues = chain_hosts(rec) if rec else ([], [])
         final_host = host(r["final_url"])
@@ -141,10 +142,12 @@ def load_root(root: Path, cors: dict, added: bool) -> list[dict]:
                 via.append(host(rec["final_url"]))
         if final_host:
             via.append(final_host)
-        via = [h for h in dict.fromkeys(via) if h and h != dom]
+        via = [h for h in dict.fromkeys(via) if h and h != dom and h != host(r.get("url") or "")]  # у страницы её площадка — не звено цепочки
         s = strike.get(dom)
         rows.append({
             "domain": dom,
+            "url": r.get("url") or "",  # страница на площадке (Behance, статья): снос по адресу, а не по домену
+            "kind": r.get("kind") or "site",
             "cls": r["category"],
             "cls_name": CLASSES.get(r["category"], r["category"]),
             "note": r["checker_note"],
