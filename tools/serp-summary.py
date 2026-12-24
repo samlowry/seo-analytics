@@ -23,9 +23,10 @@ for cc in sys.argv[2:]:
                      "best_pos": best.get("best_pos", ""), "queries": best.get("queries", ""),
                      "top10": any((s.get("best_pos") or 99) <= 10 for s in serp),
                      "site_type": v.get("site_type", ""), "other_brands": v.get("other_brands", ""),
-                     "reason": v.get("reason", ""), "live": v.get("live", ""),
+                     "reason": v.get("reason", ""), "disputed_why": v.get("disputed_why", ""), "live": v.get("live", ""),
                      "in_corsearch": x.get("in_corsearch", ""), "in_takedown": x.get("in_takedown", "")})
-rows.sort(key=lambda r: (r["geo"], r["verdict"] != "violator", r["best_pos"] or 99))
+ORDER = {"violator": 0, "disputed": 1, "unclear": 2}
+rows.sort(key=lambda r: (r["geo"], ORDER[r["verdict"]], r["best_pos"] or 99))
 with open(S / "violators.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
 for cc, c in stats.items():

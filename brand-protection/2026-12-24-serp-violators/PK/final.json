@@ -365,13 +365,14 @@
  {
   "host": "revampco.com",
   "url": "https://www.revampco.com/blog/",
-  "verdict": "violator",
+  "verdict": "disputed",
   "rule": "1, 5",
   "site_type": "взломанный",
   "other_brands": "pl-kasyno.online («Najlepsze Polskie Kasyno Online 2026», переход по ссылке «zagraniczne kasyna z bonusami bez depozytu dla polaków» дошёл); tantgredelinsgarderob.se/casino-freespins/ («Freespins bonus 2026», в живой проверке таймаут, сканер записал его как казино «Casino utan svenska»); ofensywa-helikon.pl/kasyno/lemon-casino/ (Lemon Casino, анкор «źródło»)",
   "reason": "Опровергнуть не получилось. Это блог IT-консалтинга Revamp Consulting на Divi/WordPress. В ленту блога внедрены польские и шведские казино-посты (например, post-35991 «Lemon Casino licencja…» в рубрике shopify-fun-facts), в их тексте стоят ссылки на чужие казино. Слова Mostbet нет нигде: ни в HTML из живой проверки (probe/3.html.gz, 245 КБ), ни в HTML сканера, ни в mbpages-res. Скорее всего, страница ранжируется по прошлому состоянию ленты. Поэтому марку она использует только через выдачу: 8-е место в PK по «mostbet promo code» и «mostbet promo code pakistan». Правило 1 прямо относит такое ранжирование к использованию марки. Посетитель с этих запросов уходит на чужие казино, это кросс. Оговорки правила 5 тут не подходят: страница не ведёт на Mostbet и не стоит без ссылок, она кросит.",
   "live": "открылась (200, «Blog - Revamp Consulting»), 0 упоминаний Mostbet; переход дошёл до pl-kasyno.online, на tantgredelinsgarderob.se — таймаут",
-  "second": "violator"
+  "second": "violator",
+  "disputed_why": "взломанный блог без Mostbet на странице: марка только в выдаче (страница стоит по запросу Mostbet), ссылки на польские и шведские казино. hygconcept.de и reactiva.com.ar — такие же взломанные, но без кросса на странице Mostbet — признаны не нарушителями"
  },
  {
   "host": "dust2.in",
