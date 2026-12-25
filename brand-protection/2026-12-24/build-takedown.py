@@ -31,10 +31,11 @@ SITE_FROM_PAGE = {
 SERP_NOTE = {
     "sports_ru_betting_ratings_mostbet_com": (
         "Карточка Mostbet в рейтинге букмекеров sports.ru. Ссылки с подписью Mostbet (логотип, «Перейти на сайт», бонус) "
-        "ведут через click.ppmelbet.ru на Melbet ({end}). Портал целиком не нарушитель — снос по адресу страницы.",
+        "ведут через click.ppmelbet.ru на Melbet ({end}). Портал целиком не нарушитель — снос по адресу страницы. "
+        "Домен sports.ru в базе Corsearch с меткой Irrelevant.",
         "кнопки Mostbet на странице ведут на Melbet"),
     "sports_ru_betting_ratings_mostbet_com_feedbacks": (
-        "Отзывы о Mostbet на sports.ru, 1-е место из KZ по «зеркало mostbet регистрация». Логотип с подписью «Бонус… от "
+        "Отзывы о Mostbet на sports.ru, 5-е место из KZ по «отзывы mostbet» и «мостбет отзывы». Логотип с подписью «Бонус… от "
         "MOSTBET», «Забрать бонус» и «Перейти на сайт» ведут через click.ppmelbet.ru на Melbet ({end}). Портал целиком "
         "не нарушитель — снос по адресу страницы.",
         "кнопки Mostbet на странице ведут на Melbet"),
@@ -47,13 +48,14 @@ SERP_NOTE = {
 }
 # Нарушители без принятого ролика: сайт закрыт защитой от ботов, капчи не решаем.
 NO_VIDEO = [
-    {"domain": "inka.bet", "geo": "AR", "category": "mb_page_other",
-     "checker_note": "Статьи «MostBet bono de bienvenida» и «Los 10 mejores juegos de tragamonedas en MostBet» (4-е и 10-е "
-                     "место из AR). Ссылок на Mostbet нет: «Regístrate» ведёт на сам Inka Bet, баннеры — на 1xBet, 22bet, "
-                     "LeBull (проверено 24.12.2026 из AR). Ролика нет: 25.12 сайт отдаёт «Access denied» из AR и Перу.",
-     "reason": "статьи Mostbet уводят на Inka Bet, 1xBet, 22bet, LeBull", "brand_at_end": "1xBet",
-     "final_url": "https://1xlite-05462.com/es/registration?tag=d_2682021m_97c_"},
+    {"key": "inka_bet_mostbet_bono_bienvenida", "url": "https://inka.bet/mostbet-bono-bienvenida/",
+     "title": "«MostBet bono de bienvenida», 10-е место из AR по «mostbet bono de bienvenida»"},
+    {"key": "inka_bet_mostbet_10_mejores_juegos_tragamonedas", "url": "https://inka.bet/mostbet-10-mejores-juegos-tragamonedas/",
+     "title": "«Los 10 mejores juegos de tragamonedas en MostBet», 4-е место из AR по «mostbet tragamonedas»"},
 ]
+INKA_NOTE = ("Статья на сайте Inka Bet: {title}. Ссылок на Mostbet нет: «Regístrate» ведёт на сам Inka Bet, баннеры — "
+             "на 1xBet, 22bet, LeBull (проверено 24.12.2026 из AR). Снос по адресу: сайт — сам Inka Bet (оператор или его "
+             "аффилиат), домен целиком — решение владельца. Ролика нет: 25.12 сайт отдаёт «Access denied» из AR и Перу.")
 
 rows = []
 for r in res:
@@ -91,11 +93,11 @@ for r in res:
                  "reason": reason, "brand_at_end": brand, "final_url": r.get("final_url", ""),
                  "not_in_corsearch": str(g.get("in_corsearch") != "True"), "sent_to_corsearch": ""})
 for x in NO_VIDEO:
-    g = gate.get(x["domain"], {})
-    rows.append({"domain": x["domain"], "url": "", "key": "", "kind": "site", "geo": x["geo"], "category": x["category"],
-                 "check": "True", "checker_confidence": "", "checker_note": x["checker_note"] + f" Записано из {x['geo']}.",
-                 "violation": "", "class_confidence": "", "reason": x["reason"], "brand_at_end": x["brand_at_end"],
-                 "final_url": x["final_url"], "not_in_corsearch": str(g.get("in_corsearch") != "True"), "sent_to_corsearch": ""})
+    rows.append({"domain": x["key"], "url": x["url"], "key": "", "kind": "url", "geo": "AR", "category": "mb_page_other",
+                 "check": "True", "checker_confidence": "", "checker_note": INKA_NOTE.format(title=x["title"]),
+                 "violation": "", "class_confidence": "", "reason": "статья Mostbet уводит на Inka Bet, 1xBet, 22bet, LeBull",
+                 "brand_at_end": "1xBet", "final_url": "https://1xlite-05462.com/es/registration?tag=d_2682021m_97c_",
+                 "not_in_corsearch": "True", "sent_to_corsearch": ""})
 rows.sort(key=lambda x: (x["kind"], x["url"] or x["domain"]))
 with open(D / "takedown-send.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)

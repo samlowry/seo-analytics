@@ -6,8 +6,8 @@
 
 ## Итог: `takedown-send.csv`
 
-31 цель: 25 новых в `takedown-send.csv` и 6 на повтор в `resend.csv`. Ролик записан и принят на 24 новые цели из 25,
-у inka.bet ролика нет.
+32 цели: 26 новых в `takedown-send.csv` и 6 на повтор в `resend.csv`. Ролик записан и принят на 24 новые цели из 26,
+у двух страниц inka.bet ролика нет.
 
 - **8 новых сайтов:** amigosdomindelo.pt, covidbrno.cz, lazneizra.cz, mostbet-polska-online.com, mostbet-pt.bet,
   mostbet-slovak.com, mostbetmx.casino, mostbett.co.in. covidbrno.cz — сайт, а не страница: 25.12.2026 из CZ
@@ -18,14 +18,14 @@
 
 Добавлено 25.12.2026 из прототипа по выдаче (`2026-12-24-serp-violators`, ветка `serp-violators-2026-12-24`):
 
-- **2 сайта:**
-  - betonmobile.ru — обзор «Промокод Mostbet» уводит на Melbet, Winline, PARI. Ролик из KZ: ссылка подарка Melbet в
-    шапке, на компьютере скрыта и нажата скриптом. Сам кросс — окно кнопки «Сайт» у Mostbet, его ролик не ловит;
-  - inka.bet — статьи Mostbet уводят на Inka Bet, 1xBet, 22bet, LeBull. Ролика нет: 25.12 сайт отдаёт
-    «Access denied» из AR и Перу, проверка 24.12 — по живому заходу из AR;
+- **1 сайт:** betonmobile.ru — обзор «Промокод Mostbet» уводит на Melbet, Winline, PARI. Ролик из KZ: ссылка подарка
+  Melbet в шапке, на компьютере скрыта и нажата скриптом. Сам кросс — окно кнопки «Сайт» у Mostbet, его ролик не ловит;
 - **2 страницы sports.ru:** карточка Mostbet в рейтинге и отзывы о Mostbet. Кнопки Mostbet ведут на Melbet, ролики из
   KZ. Портал целиком не нарушитель — снос по адресу. Остальные 11 страниц sports.ru с Mostbet в индексе ведут на сам
-  Mostbet или никуда (`serp-chain.py`, 25.12 из KZ);
+  Mostbet или никуда (`serp-chain.py`, 25.12 из KZ). Домен sports.ru в базе Corsearch с меткой Irrelevant;
+- **2 страницы inka.bet:** статьи Mostbet уводят на Inka Bet, 1xBet, 22bet, LeBull. Сайт — сам Inka Bet (оператор или
+  его аффилиат), поэтому снос по адресу; домен целиком — решение владельца. Ролика нет: 25.12 сайт отдаёт
+  «Access denied» из AR и Перу, проверка 24.12 — по живому заходу из AR;
 - **1 на повтор:** mostbet.com.bo (strike 28.09.2026), все 9 кнопок ведут на 888Starz.
 
 Дополнение к письму — `corsearch-2026-12-25.txt`.
