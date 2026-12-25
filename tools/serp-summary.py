@@ -18,9 +18,16 @@ for cc in sys.argv[2:]:
             continue
         x = b.get(v["host"], {})
         serp = x.get("serp", [])
+        pages = v.get("pages")  # снос по адресам: позиции и запросы — только этих страниц, а не всего хоста
+        if pages:
+            norm = lambda u: u.rstrip("/")
+            serp = [s for s in serp if norm(s.get("url", "")) in {norm(u) for u in pages}]
         best = min((s for s in serp), key=lambda s: s.get("best_pos") or 99, default={})
-        rows.append({"geo": cc, "verdict": v["verdict"], "host": v["host"], "url": v.get("url") or best.get("url", ""),
-                     "best_pos": best.get("best_pos", ""), "queries": best.get("queries", ""),
+        queries = " | ".join(dict.fromkeys(q.strip() for s in serp for q in (s.get("queries") or "").split("|") if q.strip())) \
+            if pages else best.get("queries", "")
+        rows.append({"geo": cc, "verdict": v["verdict"], "host": v["host"],
+                     "url": " ".join(pages) if pages else v.get("url") or best.get("url", ""),
+                     "best_pos": best.get("best_pos", ""), "queries": queries,
                      "top10": any((s.get("best_pos") or 99) <= 10 for s in serp),
                      "site_type": v.get("site_type", ""), "other_brands": v.get("other_brands", ""),
                      "reason": v.get("reason", ""), "disputed_why": v.get("disputed_why", ""), "live": v.get("live", ""),

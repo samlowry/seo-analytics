@@ -666,7 +666,12 @@
   "reason": "Опровергнуть не получилось. Обе страницы из выдачи посвящены Mostbet: «MostBet bono de bienvenida» (поз. 10) и «Los 10 mejores juegos de tragamonedas en MostBet» (поз. 4), в них 36 и 30 упоминаний Mostbet. В сохранённом HTML ссылок на Mostbet нет: ни mostbet-домена, ни pid=, ни зеркала *mb.com. Все 5 адресов со словом mostbet ведут на сам inka.bet (якорь, feed, oembed). Шаг «Regístrate en la plataforma» из инструкции, как получить бонус Mostbet, ведёт на /go/inka-bet/, а баннеры ведут на 1xbet, 22bet, LeBull и Apuesto. Это не обзорник со сравнением брендов, а статья под Mostbet: ссылки внутри неё уводят на чужие бренды, это подмена и кросс.",
   "live": "Открылись обе страницы, код 200. Переходы /go/inka-bet/, /go/22bet-ads/ и /go/lebull-ads/ упали по таймауту, их получатель взят из title ссылки и пути редиректа. Баннер 1xbet пройден до регистрации на 1xlite-05462.com, баннер Apuesto пройден до apuesto.com",
   "second": "violator",
-  "level": "domain"
+  "level": "url",
+  "pages": [
+   "https://inka.bet/mostbet-bono-bienvenida/",
+   "https://inka.bet/mostbet-10-mejores-juegos-tragamonedas/"
+  ],
+  "owner_decision": "25.12.2026: по умолчанию снос двух страниц; сайт — сам Inka Bet (оператор или его аффилиат), домен целиком — решение владельца."
  },
  {
   "host": "betbrain.com",
