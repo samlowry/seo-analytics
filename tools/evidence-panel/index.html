@@ -63,6 +63,8 @@ ul.links{margin:0;padding-left:18px;font-size:13px;columns:2}
       <option value="removed">Снят</option>
       <option value="strike">В страйке, не снят</option>
       <option value="withdrawn">Отзыв жалобы</option>
+      <option value="queue">Очередь отдела</option>
+      <option value="checked">Проверен, не берём</option>
     </select>
   </div>
   <div class="stat" id="stat">Загрузка…</div>
@@ -94,8 +96,20 @@ let rows = [], byDom = {}, shown = [], limit = 100, cur = null;
 
 function vstate(r){ return !r.video || !r.video.mp4 ? "none" : r.video.accepted ? "acc" : "rej"; }
 
+// Статус адреса из очереди отдела (checked.csv) → цвет метки.
+const QCLS = {"taken":"ok","resend":"warn","not_checked":"warn","not_violation":"","dead":""};
+const qchip = (e, pre) => `<span class="c ${QCLS[e.status] ?? ""}">${esc(pre + e.status_text)}</span>`;
+const queue = r => r.queue || [];
+
 function chips(r, q){
+  if (r.kind === "checked") {   // проверен по очереди, в списке на снос его нет
+    const out = queue(r).map(e => qchip(e, ""));
+    if (r.removed) out.push(`<span class="c ok">снят ${esc(ruDate(r.removed.date))}, жалоба отработана</span>`);
+    if (r.live_check) out.push(lchip(r.live_check));
+    return out.join("");
+  }
   const out = [`<span class="c">${esc(r.cls_name)}</span>`];
+  [...new Set(queue(r).map(e => e.status_text))].forEach(t => out.push(qchip(queue(r).find(e => e.status_text === t), "из очереди отдела: ")));
   const v = vstate(r);
   if (v === "acc") out.push(`<span class="c ok">ролик → ${esc(r.video.landing || "чужой бренд")}</span>`);
   else if (v === "rej") out.push(`<span class="c warn">ролик в отказе</span>`);
@@ -108,27 +122,40 @@ function chips(r, q){
   else if (r.added) out.push(`<span class="c warn">добавлен ${esc(ruDate(r.added))}, не в страйке</span>`);
   if (r.corsearch) out.push(`<span class="c ${r.corsearch.taken_down ? "bad" : ""}">Corsearch: ${esc(r.corsearch.label || "без метки")}${r.corsearch.taken_down ? ", снят" : ""}</span>`);
   else if (!r.sent) out.push(`<span class="c">нет в Corsearch</span>`);
+  if (r.live_check) out.push(lchip(r.live_check));
   if (q && r.domain.indexOf(q) < 0) { const h = r.via.find(h => h.indexOf(q) >= 0); if (h) out.push(`<span class="c warn">через ${esc(h)}</span>`); }
   return out.join("");
 }
 
+// Наша проверка, жива ли страница (live-check.csv), — не отчёт Corsearch.
+const lchip = l => l.live ? `<span class="c warn">наша проверка ${esc(ruDate(l.date))}: страница жива</span>`
+                          : `<span class="c ok">наша проверка ${esc(ruDate(l.date))}: страницы нет</span>`;
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, "") } catch (e) { return u } };
 const bare = u => (u || "").toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "");
+// Адрес для сверки: без схемы, www., якоря и косой черты в конце (как norm_url в build_index.py).
+const nurl = u => bare(u).replace(/#.*$/, "").replace(/\/+$/, "");
 function filter(){
-  const raw = bare(document.getElementById("q").value.trim());   // адрес страницы ищется целиком, с путём
+  // Адрес из очереди вставляют как есть: https://www., параметры, косая черта в конце.
+  const full = nurl(document.getElementById("q").value.trim());
+  const raw = full.replace(/[?#].*$/, "").replace(/\/+$/, "");   // адрес страницы ищется целиком, с путём
   const q = raw.replace(/\/.*$/, "");
   const cls = document.getElementById("cls").value, vid = document.getElementById("vid").value, st = document.getElementById("st").value;
   shown = rows.filter(r => {
     if (cls && r.cls !== cls) return false;
     if (q) {
-      const own = raw !== q ? bare(r.url).startsWith(raw.replace(/\/+$/, "")) : (r.domain.includes(q) || bare(r.url).includes(q)), chain = raw === q && r.via.some(h => h.includes(q));   // с путём ищется только сама страница
+      const own = raw !== q
+        ? nurl(r.url).startsWith(raw) || queue(r).some(e => nurl(e.url).startsWith(raw))   // с путём ищется только сама страница и адреса очереди
+        : r.domain.includes(q) || bare(r.url).includes(q) || queue(r).some(e => nurl(e.url) === full),
+        chain = raw === q && r.via.some(h => h.includes(q));
       if (!own && !chain) return false;
       if (own) return true;              // сам домен показываем всегда, даже без ролика
     }
+    if (st === "queue") return queue(r).length > 0 || r.kind === "checked";   // фильтр по ролику к очереди не применяется:
+    if (st === "checked") return r.kind === "checked";                         // у проверенных без сноса роликов нет
     if (st === "removed" && !r.removed) return false;
     if (st === "strike" && (!r.strike || r.removed || r.withdrawn)) return false;
     if (st === "withdrawn" && !r.withdrawn) return false;
-    return !vid || vstate(r) === vid;
+    return !vid || cls === "checked" || vstate(r) === vid;   // выбран класс «Проверен по очереди отдела»: роликов у них нет
   });
   if (q) shown.sort((a, b) => (b.domain === q) - (a.domain === q) || (b.domain.includes(q)) - (a.domain.includes(q)));
   limit = 100; render(q);
@@ -149,8 +176,15 @@ function open(dom){
   document.querySelectorAll(".row").forEach(e => e.classList.toggle("sel", e.dataset.d === dom));
   const v = vstate(r), parts = [];
   parts.push(`<h2>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.url)}</a>` : esc(r.domain)}</h2><div class="chips">${r.kind === "url" ? `<span class="c warn">страница, снос по адресу</span>` : ""}${chips(r)}</div>`);
-  parts.push(`<div class="sec"><h3>Нарушение</h3><div>${esc(r.note)}</div><div class="muted" style="margin-top:4px">${esc(r.reason)}</div></div>`);
-  if (v === "acc") {
+  parts.push(`<div class="sec"><h3>${r.kind === "checked" ? "Итог проверки" : "Нарушение"}</h3><div>${esc(r.note)}</div><div class="muted" style="margin-top:4px">${esc(r.reason)}</div></div>`);
+  if (queue(r).length) {
+    parts.push(`<div class="sec"><h3>Очередь отдела${r.kind === "checked" ? "" : `: ${queue(r).length}`}</h3>${queue(r).map(e => `<dl class="kv" style="margin-bottom:8px">
+      <dt>Адрес</dt><dd><a href="${esc(e.url)}" target="_blank" rel="noopener noreferrer">${esc(e.url)}</a></dd>
+      <dt>Гео</dt><dd>${esc(e.geo)}</dd><dt>Откуда</dt><dd>${esc(e.source)}</dd>
+      <dt>Статус</dt><dd>${qchip(e, "")}</dd>${r.kind === "checked" ? "" : `<dt>Заметка</dt><dd>${esc(e.note)}</dd>`}</dl>`).join("")}</div>`);
+  }
+  if (r.kind === "checked") { /* проверен без сноса: ролика нет и не будет */ }
+  else if (v === "acc") {
     parts.push(`<div class="sec"><h3>Видео: ${esc(r.url ? host(r.url) : r.domain)} → ${esc(r.video.landing || "чужой бренд")}</h3>
       <video controls preload="none" poster="${r.video.png ? ev(r, r.video.png) : ""}" src="${ev(r, r.video.mp4)}"></video>
       <div class="btns"><a class="b" href="${ev(r, r.video.mp4)}?dl=1">Скачать видео</a>${r.video.png ? `<a class="b" href="${ev(r, r.video.png)}?dl=1">Скачать последний кадр</a>` : ""}</div></div>`);
@@ -169,11 +203,15 @@ function open(dom){
       <ul class="links" style="margin-top:8px">${r.through.map(d => `<li><a href="#${esc(d)}" data-open="${esc(d)}">${esc(d)}</a></li>`).join("")}</ul></div>`);
   }
   if (r.page) {
-    const base = `page/${encodeURIComponent(r.src)}/${encodeURIComponent(r.domain)}/`, u = base + r.page.kind;
+    // key — имя файла страницы, если не равно ключу строки. Тогда хост для <base> сервер берёт из h=:
+    // из имени файла (covidbrno_cz_product_…) хост не восстановить.
+    const pk = r.page.key || r.domain, host = r.url ? r.url.toLowerCase().replace(/^https?:\/\//, "").replace(/[\/?#].*$/, "") : r.domain;
+    const hq = pk !== host ? `?h=${encodeURIComponent(host)}` : "", amp = hq ? "&" : "?";
+    const base = `page/${encodeURIComponent(r.src)}/${encodeURIComponent(pk)}/`, u = base + r.page.kind + hq;
     const tabs = r.page.all.map(k => `<button class="tab${k === r.page.kind ? " on" : ""}" data-kind="${k}" title="${esc(PAGE_HINT[k])}">${esc(PAGE_NAME[k] || k)}${r.page.has && k === r.page.kind ? ` <span class="c ok">улика: ${esc(r.page.has)}</span>` : ""}</button>`).join("");
-    parts.push(`<div class="sec" id="pagebox" data-base="${base}"><h3>Сохранённая главная</h3>
+    parts.push(`<div class="sec" id="pagebox" data-base="${base}" data-hq="${esc(hq)}"><h3>Сохранённая главная</h3>
       <div class="tabs">${tabs}</div>
-      <div class="btns" style="margin:0 0 8px"><a class="b" id="page-open" href="${u}" target="_blank" rel="noopener noreferrer">Открыть в новой вкладке</a><a class="b" id="page-dl" href="${u}?dl=1">Скачать HTML</a></div>
+      <div class="btns" style="margin:0 0 8px"><a class="b" id="page-open" href="${u}" target="_blank" rel="noopener noreferrer">Открыть в новой вкладке</a><a class="b" id="page-dl" href="${u}${amp}dl=1">Скачать HTML</a></div>
       <iframe sandbox loading="lazy" referrerpolicy="no-referrer" src="${u}"></iframe>
       <div class="muted" style="font-size:12px;margin-top:4px">Показ без скриптов; скачивается исходник как есть.</div></div>`);
   }
@@ -183,6 +221,7 @@ function open(dom){
   if (r.removed) dl.push(["Снят", ruDate(r.removed.date) + ", по отчёту Corsearch"]);
   if (r.withdrawn) dl.push(["Отзыв жалобы", "запущен" + (r.withdrawn.date ? " " + ruDate(r.withdrawn.date) : ", дата не записана")]);
   if (r.sent) dl.push(["Отправлен в Corsearch", ruDate(r.sent) + ", на снос"]);
+  if (r.live_check) dl.push(["Наша проверка, не Corsearch", `${ruDate(r.live_check.date)}: ${r.live_check.live ? "страница жива" : "страницы нет"}${r.live_check.url ? " · " + r.live_check.url : ""}${r.live_check.note ? " · " + r.live_check.note : ""}`]);
   if (r.corsearch) dl.push(["Corsearch", `${r.corsearch.label || "без метки"}${r.corsearch.moderated ? ", модерация " + r.corsearch.moderated : ""}${r.corsearch.taken_down ? ", снят" : ""}`]);
   parts.push(`<div class="sec"><h3>Данные</h3><dl class="kv">${dl.filter(x => x[1]).map(([k, x]) => `<dt>${esc(k)}</dt><dd>${esc(x)}</dd>`).join("")}</dl></div>`);
   const d = document.getElementById("detail"); d.innerHTML = parts.join(""); d.scrollTop = 0;
@@ -192,11 +231,11 @@ document.getElementById("list").addEventListener("click", e => { const r = e.tar
 document.getElementById("detail").addEventListener("click", e => {
   const a = e.target.closest("[data-open]"); if (a) { e.preventDefault(); open(a.dataset.open); return; }
   const t = e.target.closest(".tab"); if (!t) return;
-  const box = document.getElementById("pagebox"), u = box.dataset.base + t.dataset.kind;
+  const box = document.getElementById("pagebox"), hq = box.dataset.hq, u = box.dataset.base + t.dataset.kind + hq;
   box.querySelectorAll(".tab").forEach(x => x.classList.toggle("on", x === t));
   box.querySelector("iframe").src = u;
   document.getElementById("page-open").href = u;
-  document.getElementById("page-dl").href = u + "?dl=1";
+  document.getElementById("page-dl").href = u + (hq ? "&" : "?") + "dl=1";
 });
 document.getElementById("more").onclick = () => { limit += 100; render(); };
 let t; document.getElementById("q").addEventListener("input", () => { clearTimeout(t); t = setTimeout(filter, 120); });
@@ -207,8 +246,9 @@ fetch("data.json").then(r => r.json()).then(d => {
   const s = document.getElementById("cls");
   Object.entries(d.classes).forEach(([k, v]) => s.insertAdjacentHTML("beforeend", `<option value="${k}">${esc(v)}</option>`));
   const h = decodeURIComponent(location.hash.slice(1));
-  if (h && byDom[h]) { document.getElementById("q").value = h; }
+  if (h && byDom[h]) { document.getElementById("q").value = h.replace(/^q:/, ""); }   // q:<адрес> — строка очереди
   filter();
+  if (h && byDom[h]) open(h);
 });
 </script>
 </body>

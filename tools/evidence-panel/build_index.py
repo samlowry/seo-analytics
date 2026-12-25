@@ -13,7 +13,15 @@ strike/strike-list.csv, метка Corsearch из all.csv, сохранённа�
 brand-scan/report/takedown-send.csv, либо takedown-send.csv в корне; strike/ и all.csv необязательны,
 метка Corsearch ищется во всех срезах.
 Срез может быть и отчётом Corsearch о снятых (domains.csv с колонкой taken_down, например
-2026-12-16-corsearch): его домены получают метку «снят <дата среза>», кроме тех, где запущен отзыв. Строка помнит свой срез (`src`), по нему сервер ищет файлы.
+2026-12-16-corsearch): его домены получают метку «снят <дата среза>», кроме тех, где запущен отзыв. В domain_name
+отчёта бывает и адрес страницы: он сверяется и с ключом строки, и с её адресом. Строка помнит свой срез (`src`),
+по нему сервер ищет файлы.
+
+Колонка key в takedown-send.csv (необязательная): ключ ролика и сохранённой страницы, если он не совпадает с
+доменом строки (сайт, записанный со своей страницы, — covidbrno.cz).
+checked.csv в срезе (необязательный): статус каждого адреса из очереди отдела. Запись прикрепляется в queue
+к строкам из targets (из любого среза); если targets пуст или ни одна строка не нашлась — своя строка kind=checked.
+live-check.csv в срезе (необязательный): наша проверка, жива ли страница; последняя запись по ключу — в live_check.
 
 Запуск: python3 build_index.py <срез> [<срез> …] <выходной data.json>
 """
@@ -35,6 +43,7 @@ CLASSES = {
     "discredit": "Дискредитация бренда",
     "mb_page_other": "Статья про Mostbet → реклама чужих",
     "url_page": "Страница площадки → нарушитель",
+    "checked": "Проверен по очереди отдела",
 }
 
 # Сохранённые главные: какой вариант брать, если нарушение не находится ни в одном.
@@ -59,6 +68,13 @@ def host(url: str) -> str:
     except ValueError:
         return ""
     return h.lower().removeprefix("www.")
+
+
+def norm_url(u: str) -> str:
+    """Адрес для сверки: без схемы, www. и косой черты в конце, в нижнем регистре."""
+    u = (u or "").strip().lower()
+    u = re.sub(r"^[a-z]+://", "", u).removeprefix("www.")
+    return u.rstrip("/")
 
 
 def chain_hosts(rec: dict) -> tuple[list[str], list[str]]:
@@ -116,7 +132,8 @@ def load_root(root: Path, cors: dict, added: bool) -> list[dict]:
     rows = []
     for r in load_csv(send):
         dom = r["domain"]  # ключ строки: домен сайта, у страницы (kind=url) — её ключ из results.jsonl
-        rec = results.get(dom)
+        vkey = r.get("key") or dom  # ключ ролика и сохранённой страницы, если сайт записан со своей страницы
+        rec = results.get(vkey)
         via, clues = chain_hosts(rec) if rec else ([], [])
         final_host = host(r["final_url"])
         video = None
@@ -161,9 +178,30 @@ def load_root(root: Path, cors: dict, added: bool) -> list[dict]:
             "src": root.name,
             "added": root.name if added else "",
             "sent": r.get("sent_to_corsearch") or "",  # дата отправки в Corsearch на снос, если отмечена
-            "page": pick_page(html_dir, dom, clues + NOTE_HOST_RE.findall(r["checker_note"].lower()) + via),
+            "page": page_for(html_dir, [vkey, dom], clues + NOTE_HOST_RE.findall(r["checker_note"].lower()) + via),
+            "queue": [],
+            "live_check": None,
         })
     return rows
+
+
+def page_for(html_dir: Path, names: list[str], needles: list[str]) -> dict | None:
+    """Сохранённая страница по первому имени, под которым она есть; имя — в key, по нему сервер её отдаёт."""
+    for name in dict.fromkeys(names):
+        page = pick_page(html_dir, name, needles)
+        if page:
+            return page | {"key": name}
+    return None
+
+
+def checked_row(root: Path, q: dict) -> dict:
+    """Своя строка для адреса из очереди отдела, которого нет в списке на снос."""
+    return {
+        "domain": "q:" + q["url"], "url": q["url"], "kind": "checked", "cls": "checked",
+        "cls_name": CLASSES["checked"], "note": q["note"], "reason": "", "conf": "",
+        "final_url": "", "via": [], "video": None, "strike": None, "corsearch": None,
+        "src": root.name, "added": "", "sent": "", "page": None, "queue": [q], "live_check": None,
+    }
 
 
 def load_csv(p: Path) -> list[dict]:
@@ -184,7 +222,47 @@ def main() -> None:
     for n, root in enumerate(roots):
         for row in load_root(root, cors, added=n > 0):
             by_dom[row["domain"]] = row  # более поздний срез заменяет строку раннего
-    rows = list(by_dom.values())
+
+    # Очередь отдела: checked.csv в срезе. Запись прикрепляется к строкам из targets, строки не заменяет;
+    # без найденных строк становится своей строкой kind=checked с ключом «q:<адрес>».
+    queued = 0
+    checked = {}
+    for root in roots:
+        for r in load_csv(root / "checked.csv"):
+            q = {k: r.get(k) or "" for k in ("url", "geo", "source", "status", "status_text", "note")}
+            queued += 1
+            targets = (r.get("targets") or "").split()
+            hit = [t for t in targets if t in by_dom]
+            for t in hit:
+                by_dom[t]["queue"].append(q)
+            if set(targets) - set(hit):
+                print(f"очередь: нет строк {', '.join(sorted(set(targets) - set(hit)))} для {q['url']}")
+            if not hit:
+                checked["q:" + q["url"]] = checked_row(root, q)
+    rows = list(by_dom.values()) + [x for k, x in checked.items() if k not in by_dom]
+    by_url = {}
+    for row in rows:
+        by_url.setdefault(row["domain"], row)
+        if row["url"]:
+            by_url.setdefault(norm_url(row["url"]), row)
+
+    # Наша проверка, жива ли страница: live-check.csv в срезе (key,url,date,live,note), live=True/False.
+    # Ключ — ключ строки; пустой ключ — сверка по адресу. По ключу берётся запись с самой поздней датой.
+    for root in roots:
+        for r in load_csv(root / "live-check.csv"):
+            row = by_url.get(r.get("key") or "") or by_url.get(norm_url(r.get("url") or ""))
+            if not row:
+                print(f"live-check: нет строки для {r.get('key') or r.get('url')}")
+                continue
+            # Дата — ISO (2026-12-25): сравнивается строкой; 25.12.2026 переводим, иначе «последняя» выбралась бы неверно.
+            d = (r.get("date") or "").strip()
+            m = re.match(r"^(\d{1,2})\.(\d{1,2})\.(\d{4})$", d)
+            if m:
+                d = f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
+            lc = {"date": d, "live": r.get("live") == "True", "url": r.get("url") or "",
+                  "note": r.get("note") or ""}
+            if not row["live_check"] or lc["date"] >= row["live_check"]["date"]:
+                row["live_check"] = lc
 
     # Отзыв жалобы: strike/withdrawals.csv (или withdrawals.csv в корне среза), дата в колонке withdrawn —
     # пустая, если отзыв запущен, но день не записан.
@@ -202,9 +280,10 @@ def main() -> None:
     for root in roots:
         for r in load_csv(root / "domains.csv"):
             if r.get("taken_down") == "True":
-                removed[r["domain_name"].lower().removeprefix("www.")] = {"date": root.name[:10]}
+                removed[norm_url(r["domain_name"])] = {"date": root.name[:10]}  # домен или адрес страницы
     for row in rows:
-        row["removed"] = None if row["withdrawn"] else removed.get(row["domain"])
+        hit = removed.get(row["domain"]) or (removed.get(norm_url(row["url"])) if row["url"] else None)
+        row["removed"] = None if row["withdrawn"] else hit
 
     # Обратная связь: «через этот домен снято N роликов в пакете».
     through = {}
@@ -222,8 +301,12 @@ def main() -> None:
     pages = sum(1 for x in rows if x["page"])
     wd = sum(1 for x in rows if x["withdrawn"])
     rm = sum(1 for x in rows if x["removed"])
-    print(f"{len(rows)} доменов, роликов в пакете {acc}, сохранённых страниц {pages}, отзывов {wd}, снято {rm} → {out}")
-    miss = sorted(set(removed) - {x["domain"] for x in rows})
+    qrows = sum(1 for x in rows if x["queue"] and x["kind"] != "checked")
+    ch = sum(1 for x in rows if x["kind"] == "checked")
+    lv = sum(1 for x in rows if x["live_check"])
+    print(f"{len(rows)} строк, роликов в пакете {acc}, сохранённых страниц {pages}, отзывов {wd}, снято {rm}, "
+          f"очередь отдела {queued} адресов → {qrows} строк + {ch} проверенных без сноса, наших проверок {lv} → {out}")
+    miss = sorted(set(removed) - {x["domain"] for x in rows} - {norm_url(x["url"]) for x in rows if x["url"]})
     if miss:
         print(f"снятых нет в списке на снос: {len(miss)} — {', '.join(miss)}")
 

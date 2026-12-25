@@ -18,7 +18,8 @@ from urllib.parse import parse_qs, quote, unquote, urlsplit
 
 HERE = Path(__file__).resolve().parent
 PAGE_KINDS = {"browser", "http", "http-mobile", "http-google-mobile", "http-googlebot"}
-DOMAIN_RE = re.compile(r"^[a-z0-9.\-]+$")
+DOMAIN_RE = re.compile(r"^[a-z0-9._\-]+$")  # домен или ключ ролика (с подчёркиванием), без косой черты
+HOST_RE = re.compile(r"^[a-z0-9.\-]+(:\d+)?$")  # хост для <base>: без подчёркивания и косой черты
 
 # Сохранённая страница — HTML чужого сайта. Скрипты и обновление по meta уводили бы
 # просмотр на трекеры с IP смотрящего, поэтому вырезаем их и ставим песочницу.
@@ -58,7 +59,7 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send_error(HTTPStatus.NOT_FOUND)
             return self.send_file(f, mimetypes.guess_type(f.name)[0] or "application/octet-stream", dl)
         if path.startswith("/page/"):
-            return self.send_page(path[6:], dl)
+            return self.send_page(path[6:], dl, (qs.get("h") or [""])[0].lower())
         self.send_error(HTTPStatus.NOT_FOUND)
 
     def safe(self, base: Path, rel: str) -> Path | None:
@@ -67,7 +68,7 @@ class Handler(BaseHTTPRequestHandler):
             return None
         return f
 
-    def send_page(self, rest: str, dl: bool):
+    def send_page(self, rest: str, dl: bool, host: str = ""):
         src, _, rest = rest.partition("/")
         dom, _, kind = rest.partition("/")
         root = self.roots.get(src)
@@ -85,7 +86,10 @@ class Handler(BaseHTTPRequestHandler):
         else:
             text = raw.decode("utf-8", errors="replace")
             text = REFRESH_RE.sub("", SCRIPT_RE.sub("", text))
-            base = f'<base href="https://{dom}/"><meta name="referrer" content="no-referrer">'
+            # Хост для относительных адресов: из h= (имя файла — ключ ролика, а не домен), иначе сам домен.
+            # Ключ с подчёркиванием доменом не бывает — тогда <base> не ставим.
+            host = host if HOST_RE.match(host) else dom if HOST_RE.match(dom) else ""
+            base = (f'<base href="https://{host}/">' if host else "") + '<meta name="referrer" content="no-referrer">'
             text = re.sub(r"(<head[^>]*>)", r"\1" + base.replace("\\", "\\\\"), text, count=1, flags=re.I) \
                 if re.search(r"<head[^>]*>", text, re.I) else base + text
             body = text.encode("utf-8")
