@@ -26,7 +26,7 @@ for cc in sys.argv[2:]:
                      "reason": v.get("reason", ""), "disputed_why": v.get("disputed_why", ""), "live": v.get("live", ""),
                      "in_corsearch": x.get("in_corsearch", ""), "in_takedown": x.get("in_takedown", ""),
                      "level": v.get("level", ""), "owner_decision": v.get("owner_decision", "")})
-ORDER = {"violator": 0, "media": 1, "disputed": 2, "unclear": 3}  # media: a cross on a white portal's page, not sent
+ORDER = {"violator": 0, "media": 1, "disputed": 2, "unclear": 3}  # media: not used since 25.12.2026 — a cross on a portal page is a violator with level=url
 rows.sort(key=lambda r: (r["geo"], ORDER[r["verdict"]], r["best_pos"] or 99))
 with open(S / "violators.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)

@@ -1,0 +1,167 @@
+{
+ "exit": "217.138.11.12",
+ "clusters": [
+  {
+   "start": "https://www.sports.ru/betting/ratings/mostbet-com/",
+   "verdict": "cross",
+   "crosses": [
+    "Betboom",
+    "Loading https://fon.bet/?deepLink=%7B%22name%22%3A%22start_a",
+    "Melbet"
+   ],
+   "takedown": [
+    {
+     "target": "https://www.sports.ru/betting/ratings/mostbet-com/",
+     "level": "url",
+     "why": "media",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "app.betboom.ru",
+    "click.ppmelbet.ru",
+    "clicks.af-ru2e2e.com"
+   ],
+   "visited": 4
+  },
+  {
+   "start": "https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/",
+   "verdict": "cross",
+   "crosses": [
+    "Loading https://fon.bet/?deepLink=%7B%22name%22%3A%22start_a",
+    "Melbet"
+   ],
+   "takedown": [
+    {
+     "target": "https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/",
+     "level": "url",
+     "why": "media",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "click.ppmelbet.ru",
+    "clicks.af-ru2e2e.com"
+   ],
+   "visited": 4
+  },
+  {
+   "start": "https://www.sports.ru/betting/1117480866-mostbet-poluchil-bukmekerskuyu-liczenziyu-v-kazaxstane.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.sports.ru/football/1091852511-mostbet-vxod-na-sajt.html",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.sports.ru/betting/blogs/1753526.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.sports.ru/betting/blogs/1754362.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.sports.ru/betting/blogs/2288027.html",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.sports.ru/betting/blogs/2343613.html",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.sports.ru/betting/blogs/2350094.html",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.sports.ru/betting/blogs/2612252.html",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.sports.ru/betting/blogs/2615462.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.sports.ru/betting/blogs/2921362.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.sports.ru/betting/blogs/3119886.html",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  }
+ ],
+ "takedown": [
+  {
+   "target": "https://www.sports.ru/betting/ratings/mostbet-com/",
+   "level": "url",
+   "why": "media",
+   "node": 0,
+   "starts": [
+    "https://www.sports.ru/betting/ratings/mostbet-com/"
+   ]
+  },
+  {
+   "target": "https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/",
+   "level": "url",
+   "why": "media",
+   "node": 0,
+   "starts": [
+    "https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/"
+   ]
+  }
+ ],
+ "homes": {
+  "sports.ru": {
+   "mb": 0,
+   "gambling": true,
+   "gambling_title": false,
+   "title": "Спорт: футбол, хоккей, баскетбол, теннис, бокс, биатлон, Формула-1 — все новости спорта на Sports.ru",
+   "final": "https://www.sports.ru/",
+   "error": null
+  }
+ }
+}

@@ -1,0 +1,8 @@
+3 to record, 0 done before
+/Users/samlowry/.cache/uv/archive-v0/pI5v36X052lNWihLI8aIO/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.138.11.12
+Downloading fpgen model model-2/2026: https://github.com/scrapfly/fingerprint-generator/releases/download/model-2/2026/model-release.zip
+[1] OK  1x mb_page_other   betonmobile.ru                 
+[0] OK  1x url_page        sports.ru                      
+[2] OK  2x url_page        sports.ru                      

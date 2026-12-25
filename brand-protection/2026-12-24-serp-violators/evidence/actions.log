@@ -1,0 +1,34 @@
+== betonmobile.ru [mb_page_other] → ACCEPTED
+  -- attempt link0: landed
+       4.7s open https://betonmobile.ru/promokod-bk-mostbet → HTTP 200, https://betonmobile.ru/promokod-bk-mostbet
+       9.5s link link_to_gift (scan: Melbet) found: '', not visible
+      11.7s click by script (element has no box)
+      17.1s new tab https://melbet.ru/ru/sport/popup/registration?btag=01a2ad14-4cc0-7482-931f-0db5358ce042&from=alanbase&pid=26232270&ofid= → opened in the recorded page
+      26.6s left the site → https://melbet.ru/ru/sport/popup/registration?btag=01a2ad14-4cc0-7482-931f-0db5358ce042&from=alanbase&pid=26232270&ofid=
+      26.7s landing: other_gambling Melbet (fields:melbet)
+== sports.ru [url_page] → ACCEPTED
+  -- attempt link0: landed
+      19.4s open https://www.sports.ru/betting/ratings/mostbet-com/ → HTTP 200, https://www.sports.ru/betting/ratings/mostbet-com/
+      29.2s link click.ppmelbet.ru (scan: Melbet) found: ''
+      33.0s click at 145,234
+      46.9s left the site → https://melbet.ru/ru/sport/popup/registration?btag=01a2ad14-8507-749e-a3ec-8ec5ff87c3fd&from=alanbase&pid=26232573&ofid=
+      47.9s landing: other_gambling Melbet (fields:melbet)
+== sports.ru [url_page] → ACCEPTED
+  -- attempt link0: clicked_stayed
+      17.7s open https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/ → HTTP 200, https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/
+      27.6s link click.ppmelbet.ru (scan: Melbet) found: ''
+      31.4s click at 145,234
+      70.6s stayed on the site: https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/
+  -- attempt link0: landed
+      13.1s open https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/ → HTTP 200, https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/
+      21.3s link click.ppmelbet.ru (scan: Melbet) found: ''
+      24.7s click at 145,234
+      38.9s left the site → https://melbet.ru/ru/sport/popup/registration?btag=01a2ad15-88ae-7a86-8caa-934514574869&from=alanbase&pid=26232573&ofid=
+      38.9s landing: other_gambling Melbet (fields:melbet)
+== inka.bet [mb_page_other] → REJECTED: link_not_found: no element with /go/22bet-ads/
+  -- attempt link0: link_not_found
+      14.1s open https://inka.bet/mostbet-bono-bienvenida/ → HTTP 200, https://inka.bet/__superjs/challenge?u=%2Fmostbet-bono-bienvenida%2F
+      24.9s link /go/1xbet-ads/ (scan: 1xBet) not on the page now; page now: non_gambling Access denied, title 'Access denied'
+  -- attempt link1: link_not_found
+       9.9s open https://inka.bet/mostbet-bono-bienvenida/ → HTTP 200, https://inka.bet/__superjs/challenge?u=%2Fmostbet-bono-bienvenida%2F
+      20.5s link /go/22bet-ads/ (scan: 22bet) not on the page now; page now: non_gambling Access denied, title 'Access denied'

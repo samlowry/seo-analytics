@@ -1,0 +1,40 @@
+exit 217.113.171.12 starts 8
+/Users/samlowry/.cache/uv/archive-v0/qZR3Yoho7wbRFQ1uh4aSt/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+  [0] d0 mark    guidebook.mostbet.com                    Mostbet serp
+  [2] d0 mark    guidebook.mostbet.com                    Mostbet serp
+  [2] d1 mark    chatgpt.com                              ChatGPT mb_link
+  [0] d1 mark    chatgpt.com                              ChatGPT mb_link
+  [2] d1 blocked perplexity.ai                            Just a moment... mb_link
+  [0] d1 blocked perplexity.ai                            Just a moment... mb_link
+  [1] d0 mark    mostbetonline.pk                         Mostbet serp
+  [1] d1 mark    ixzoazmb.com                             Mostbet click
+[1] dead_end https://mostbetonline.pk/ → 
+  [2] d1 blocked grok.com                                 Just a moment... mb_link
+  [0] d1 blocked grok.com                                 Just a moment... mb_link
+[0] dead_end https://guidebook.mostbet.com/log-in/ → 
+  [3] d0 mark    guidebook.mostbet.com                    Mostbet serp
+  [2] d2 mark    guidebook.mostbet.com                    Mostbet mb_link
+  [4] d0 mark    mostbet.en.uptodown.com                  Mostbet serp
+  [2] d3 mark    chatgpt.com                              ChatGPT mb_link
+  [3] d1 mark    chatgpt.com                              ChatGPT mb_link
+  [2] d3 mark    perplexity.ai                            Perplexity AI mb_link
+  [4] d1 mark    mostbet.com                              Mostbet mb_link
+[4] dead_end https://mostbet.en.uptodown.com/android → 
+  [5] d0 mark    guidebook.mostbet.com                    Mostbet serp
+  [3] d1 blocked perplexity.ai                            Just a moment... mb_link
+  [2] d3 blocked grok.com                                 Just a moment... mb_link
+[2] dead_end https://guidebook.mostbet.com/ → 
+  [5] d1 mark    chatgpt.com                              ChatGPT mb_link
+  [6] d0 mark    guidebook.mostbet.com                    Mostbet serp
+  [6] d1 neutral trustpilot.com                           Trustpilot mb_link
+  [3] d1 blocked grok.com                                 Just a moment... mb_link
+[3] dead_end https://guidebook.mostbet.com/download-app/ → 
+  [6] d1 mark    guidebook.mostbet.com                    Mostbet mb_link
+[6] dead_end https://guidebook.mostbet.com/mostbet-pakistan/ → 
+  [5] d1 blocked perplexity.ai                            Just a moment... mb_link
+  [5] d1 blocked grok.com                                 Just a moment... mb_link
+[5] dead_end https://guidebook.mostbet.com/registration/ → 
+  [7] d0 mark    mostbetonline.pk                         Mostbet serp
+[7] dead_end https://mostbetonline.pk/download-app/ → 
+takedown:

@@ -10,7 +10,7 @@ judged by landing_brand.identify(): Mostbet's own frontend ends the branch; anot
 Every page on a path that ends in a cross and uses the Mostbet name is a takedown node. Its level:
   url    — the host is a platform (Behance, Medium, Blogspot, ...): "platform"; or the site is about something else, its
            home page neither names Mostbet nor is about gambling by its title: "hacked" when the home has no gambling words
-           at all, "media" when it has some (a big portal with a betting section; flagged for a person, a URL at most);
+           at all, "media" when it has some (a big portal with a betting section: the cross is a violation, taken down by page URL, not the domain);
   domain — the home page names Mostbet, or its title or description is about betting: an affiliate or review site.
 A page of the start's own site is never a cross; a link named after another brand is a cross-link and is not followed.
 

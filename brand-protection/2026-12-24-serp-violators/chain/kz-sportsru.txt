@@ -1,0 +1,51 @@
+exit 217.138.11.12 starts 13
+/Users/samlowry/.cache/uv/archive-v0/qZR3Yoho7wbRFQ1uh4aSt/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+  [0] d0 mark    sports.ru                                Mostbet serp
+  [1] d0 mark    sports.ru                                Mostbet serp
+  [2] d0 mark    sports.ru                                Mostbet serp
+  [2] d1 mark    sports.ru                                Mostbet mb_link
+  [0] d1 cross   melbet.ru                                Melbet mb_link
+  [2] d1 mark    sports.ru                                Mostbet mb_link
+  [0] d1 cross   fon.bet                                  Loading https://fon.bet/?deepLink=%7B%22name%22%3A%22start_a mb_link
+  [2] d1 mark    sports.ru                                Mostbet mb_link
+[2] dead_end https://www.sports.ru/betting/1117480866-mostbet-poluchil-bukmekerskuy → 
+  [1] d1 cross   melbet.ru                                Melbet mb_link
+  [0] d1 cross   betboom.ru                               Betboom cta
+  [1] d1 cross   fon.bet                                  Loading https://fon.bet/?deepLink=%7B%22name%22%3A%22start_a cta
+  [3] d0 mark    sports.ru                                Mostbet serp
+  [1] d1 neutral sports.ru                                Рейтинг букмекеров России 2026: топ лучших букмекерских конт mb_link
+[0] cross   https://www.sports.ru/betting/ratings/mostbet-com/ → url:https://www.sports.ru/betting/ratings/mostbet-com/(media)
+  [3] d1 mostbet hfueqpmb.com                             Mostbet mb_link
+  [3] d1 neutral sports.ru                                Страница не найдена mb_link
+[1] cross   https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/ → url:https://www.sports.ru/betting/ratings/mostbet-com/(media)
+  [4] d0 mark    sports.ru                                Mostbet serp
+[4] dead_end https://www.sports.ru/betting/blogs/1753526.html → 
+  [3] d1 neutral sports.ru                                Страница не найдена mb_link
+[3] mostbet https://www.sports.ru/football/1091852511-mostbet-vxod-na-sajt.html → 
+  [6] d0 mark    sports.ru                                Mostbet serp
+  [7] d0 mark    sports.ru                                Mostbet serp
+  [6] d1 mostbet hfueqpmb.com                             Mostbet mb_link
+[6] mostbet https://www.sports.ru/betting/blogs/2288027.html → 
+  [7] d1 mostbet hfueqpmb.com                             Mostbet mb_link
+[7] mostbet https://www.sports.ru/betting/blogs/2343613.html → 
+  [8] d0 mark    sports.ru                                Mostbet serp
+  [9] d0 mark    sports.ru                                Mostbet serp
+  [8] d1 mostbet hfueqpmb.com                             Mostbet mb_link
+[8] mostbet https://www.sports.ru/betting/blogs/2350094.html → 
+  [9] d1 mostbet hfueqpmb.com                             Mostbet mb_link
+[9] mostbet https://www.sports.ru/betting/blogs/2612252.html → 
+  [10] d0 mark    sports.ru                                Mostbet serp
+  [11] d0 mark    sports.ru                                Mostbet serp
+  [11] d1 error   ff8fug.site                               mb_link
+[11] dead_end https://www.sports.ru/betting/blogs/2921362.html → 
+  [10] d1 error   ff8fug.site                               mb_link
+[10] dead_end https://www.sports.ru/betting/blogs/2615462.html → 
+  [5] d0 mark    sports.ru                                Mostbet serp
+[5] dead_end https://www.sports.ru/betting/blogs/1754362.html → 
+  [12] d0 mark    sports.ru                                Mostbet serp
+  [12] d1 mostbet hfueqpmb.com                             Mostbet mb_link
+[12] mostbet https://www.sports.ru/betting/blogs/3119886.html → 
+takedown:
+  url    media    https://www.sports.ru/betting/ratings/mostbet-com/
+  url    media    https://www.sports.ru/betting/ratings/mostbet-com/feedbacks/
