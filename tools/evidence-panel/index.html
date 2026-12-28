@@ -83,6 +83,7 @@ const REJECT = [
   ["bot_check","проверка на бота"],
   ["landed on non_gambling","клик ведёт не на казино"],
   ["no other brand","на странице нет чужого бренда"],
+  ["review:","ролик отбракован при просмотре: казино на последнем кадре не видно"],
 ];
 const PAGE_NAME = {"browser":"Человек, браузер","http":"Исходник, компьютер","http-mobile":"Исходник, телефон","http-google-mobile":"Google, телефон","http-googlebot":"Google, компьютер"};
 const H_BROWSER = "страница после выполнения скриптов, как её видит посетитель",
@@ -91,7 +92,8 @@ const H_BROWSER = "страница после выполнения скрипт
 const PAGE_HINT = {"browser":H_BROWSER,"http":H_SOURCE,"http-mobile":H_SOURCE,"http-google-mobile":H_GOOGLE,"http-googlebot":H_GOOGLE};
 const rejText =r => { const m = REJECT.find(([k]) => r.startsWith(k)); return m ? m[1] : "прочее"; };
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const ev = (r, p) => "ev/" + encodeURIComponent(r.src) + "/" + p.split("/").map(encodeURIComponent).join("/");
+// ролик пересъёмки лежит в своём срезе (video.src), остальное — в срезе строки
+const ev = (r, p) => "ev/" + encodeURIComponent((r.video && r.video.src) || r.src) + "/" + p.split("/").map(encodeURIComponent).join("/");
 const ruDate = s => s.replace(/^(\d{4})-(\d{2})-(\d{2}).*/, "$3.$2.$1");
 let rows = [], byDom = {}, shown = [], limit = 100, cur = null;
 
@@ -192,7 +194,8 @@ function open(dom){
   const r = byDom[dom]; if (!r) return;
   cur = dom; location.hash = dom;
   document.querySelectorAll(".row").forEach(e => e.classList.toggle("sel", e.dataset.d === dom));
-  const v = vstate(r), parts = [];
+  const v = vstate(r), parts = [], rf = r.video && r.video.refilm;
+  const rfText = rf ? `Пересъёмка ${rf.date.split("-").reverse().join(".")} из ${rf.geo}: ${rf.accepted ? "ролик принят" : "нарушение не записано (" + rejText(rf.reason) + ")"}` : "";
   parts.push(`<h2>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.url)}</a>` : esc(r.domain)}</h2><div class="chips">${r.kind === "url" ? `<span class="c warn">страница, снос по адресу</span>` : ""}${chips(r)}</div>`);
   parts.push(`<div class="sec"><h3>${r.kind === "checked" ? "Итог проверки" : "Нарушение"}</h3><div>${esc(r.note)}</div><div class="muted" style="margin-top:4px">${esc(r.reason)}</div></div>`);
   if (queue(r).length) {
@@ -205,9 +208,9 @@ function open(dom){
   else if (v === "acc") {
     parts.push(`<div class="sec"><h3>Видео: ${esc(r.url ? host(r.url) : r.domain)} → ${esc(r.video.landing || "чужой бренд")}</h3>
       <video controls preload="none" poster="${r.video.png ? ev(r, r.video.png) : ""}" src="${ev(r, r.video.mp4)}"></video>
-      <div class="btns"><a class="b" href="${ev(r, r.video.mp4)}?dl=1">Скачать видео</a>${r.video.png ? `<a class="b" href="${ev(r, r.video.png)}?dl=1">Скачать последний кадр</a>` : ""}</div></div>`);
+      <div class="btns"><a class="b" href="${ev(r, r.video.mp4)}?dl=1">Скачать видео</a>${r.video.png ? `<a class="b" href="${ev(r, r.video.png)}?dl=1">Скачать последний кадр</a>` : ""}</div>${rfText ? `<div class="muted" style="margin-top:4px">${esc(rfText)}</div>` : ""}</div>`);
   } else if (v === "rej") {
-    parts.push(`<div class="sec"><h3>Видео в отказе</h3><div class="warnbox">Не доказательство: ${esc(rejText(r.video.reason))}. Нарушение не воспроизвелось при записи 22–23.10.2026 с IP Сербии.</div>
+    parts.push(`<div class="sec"><h3>Видео в отказе</h3><div class="warnbox">Не доказательство: ${esc(rejText(r.video.reason))}. Нарушение не воспроизвелось при записи 22–23.10.2026 с IP Сербии.${rfText ? " " + esc(rfText) + "." : ""}</div>
       <details style="margin-top:8px"><summary class="muted">Посмотреть запись попытки</summary><video controls preload="none" src="${ev(r, r.video.mp4)}" style="margin-top:6px"></video>
       <div class="btns"><a class="b" href="${ev(r, r.video.mp4)}?dl=1">Скачать</a></div><div class="muted" style="font-size:12px;margin-top:4px">${esc(r.video.reason)}</div></details></div>`);
   } else {

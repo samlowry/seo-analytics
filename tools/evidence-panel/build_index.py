@@ -25,6 +25,11 @@ live-check.csv в срезе (необязательный): наша прове
 serp-hits.csv в срезе (необязательный): где сайт стоял в выдаче — поисковик, гео, запрос, позиция, страница, дата,
 чья съёмка (our — наша, dept — отдел). Прикрепляется в serp.
 
+Срез пересъёмки (ролики по странам: evidence/<СТРАНА>/results.jsonl, без списка на снос): строк не добавляет.
+Принятый ролик заменяет в строке прежний (video.src — срез, где лежит файл), отказ дописывается к прежнему;
+review.csv (domain,verdict=hold,reason) — ролики, отбракованные при просмотре: считаются отказом;
+и то и другое — в video.refilm (страна, дата, принят, причина).
+
 Запуск: python3 build_index.py <срез> [<срез> …] <выходной data.json>
 """
 
@@ -207,6 +212,38 @@ def checked_row(root: Path, q: dict) -> dict:
     }
 
 
+def apply_refilm(root: Path, by_dom: dict) -> tuple[int, int]:
+    """Ролики пересъёмки: принятый заменяет прежний ролик строки, у отказа остаётся прежний с отметкой о попытке."""
+    ok = no = 0
+    hold = {r["domain"]: r["reason"] for r in load_csv(root / "review.csv") if r["verdict"] == "hold"}
+    for f in sorted((root / "evidence").glob("[A-Z][A-Z]/results.jsonl")):
+        cc = f.parent.name
+        for line in open(f, encoding="utf-8"):
+            rec = json.loads(line)
+            if rec["accepted"] and rec["domain"] in hold:  # отбраковано при просмотре последнего кадра
+                rec |= {"accepted": False, "reason": "review: " + hold[rec["domain"]]}
+            row = by_dom.get(rec["domain"])
+            if not row or (row["video"] or {}).get("refilm", {}).get("accepted"):
+                continue
+            mark = {"geo": cc, "date": root.name[:10], "accepted": bool(rec["accepted"]), "reason": rec.get("reason", "")}
+            if not rec["accepted"]:
+                no += 1
+                row["video"] = (row["video"] or {"accepted": False, "reason": rec.get("reason", ""), "mp4": None, "png": None,
+                                                 "landing": "", "final_url": ""}) | {"refilm": mark}
+                continue
+            ok += 1
+            files = rec.get("files") or {}
+            pick = lambda k: f"{cc}/{files[k]}" if files.get(k) and (f.parent / files[k]).exists() else None
+            row["video"] = {"accepted": True, "reason": "", "mp4": pick("mp4"), "png": pick("png") or pick("jpg"),
+                            "landing": (rec.get("landing") or {}).get("brand") or "", "final_url": rec.get("final_url") or "",
+                            "src": root.name, "refilm": mark}
+            via, _ = chain_hosts(rec)
+            for h in via + [host(rec.get("final_url") or "")]:
+                if h and h != row["domain"] and h not in row["via"]:
+                    row["via"].append(h)
+    return ok, no
+
+
 def attach_hit(row: dict, r: dict, n: int, rows_n: int) -> tuple[int, int]:
     """Попадание в выдаче — в row["serp"], без повторов (поисковик, гео, запрос, позиция, адрес)."""
     h = {k: (r.get(k) or "").strip() for k in ("url", "engine", "geo", "query", "position", "date", "source")}
@@ -236,6 +273,10 @@ def main() -> None:
     for n, root in enumerate(roots):
         for row in load_root(root, cors, added=n > 0):
             by_dom[row["domain"]] = row  # более поздний срез заменяет строку раннего
+    for root in roots:
+        if ok_no := apply_refilm(root, by_dom):
+            if any(ok_no):
+                print(f"пересъёмка {root.name}: принято {ok_no[0]}, отказов {ok_no[1]}")
 
     # Очередь отдела: checked.csv в срезе. Запись прикрепляется к строкам из targets, строки не заменяет;
     # без найденных строк становится своей строкой kind=checked с ключом «q:<адрес>».
