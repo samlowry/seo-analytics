@@ -32,6 +32,7 @@ _s = importlib.util.spec_from_file_location("geo_pool", HERE / "geo-pool.py")
 gp = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(gp)
 
+PROTON = {"GB": "UK"}  # у Протона Великобритания зовётся UK, ip-api отвечает GB
 GROUPS = ["landed_mostbet", "failed", "never_filmed"]
 UV = ["uv", "run", "-q", "--with", "camoufox[geoip]", "--with", "aiohttp", "--with", "aiohttp-socks",
       "--with", "selectolax<1", "python"]
@@ -78,7 +79,7 @@ def main():
             if r["group"] == g:
                 by[r["geo"]].append(r["domain"])
         for cc, doms in sorted(by.items(), key=lambda kv: -len(kv[1])):
-            if cc not in ports:
+            if PROTON.get(cc, cc) not in ports:
                 log(f"нет сервера Протона для {cc}, пропуск {len(doms)} сайтов", jlog)
                 continue
             tasks.put((g, cc, doms))
@@ -100,7 +101,8 @@ def main():
                 busy.add(cc)
             try:
                 port = None
-                for name in (cc, f"{cc}-2"):
+                pn = PROTON.get(cc, cc)
+                for name in (pn, f"{pn}-2"):
                     if name not in ports:
                         continue
                     got = exit_country(ports[name])
