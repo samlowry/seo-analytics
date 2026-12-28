@@ -4,22 +4,15 @@
 и results/ai/xmlriver/answers.jsonl (разобранное). Повторный запуск не перекачивает то, что уже лежит.
 Запуск: python3 tools/xmlriver-ai.py queries.jsonl [--threads 3] [--device desktop]
 """
-import sys, os, re, json, time, hashlib, base64, html, argparse, urllib.request, urllib.parse
+import os, re, json, time, hashlib, base64, html, argparse
 import xml.etree.ElementTree as ET
 from html.parser import HTMLParser
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from xmlriver_cli import google_xml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = f'{ROOT}/results/ai/xmlriver'
 COUNTRY = {'KZ': 2398, 'AZ': 2031, 'UZ': 2860, 'RU': 2643}
-
-def load_env():
-    env = {}
-    for line in open(f'{ROOT}/.env'):
-        line = line.split('#')[0].strip()
-        if '=' in line:
-            k, v = line.split('=', 1); env[k.strip()] = v.strip()
-    return env
 
 class Visible(HTMLParser):
     """Текст без script/style/svg. Скрытые (display:none) поддеревья НЕ выбрасываются:
@@ -73,22 +66,12 @@ def parse(raw, cc, query, tag):
                          snippet=i.findtext('snippet')) for i in ai.findall('item')]
     return r
 
-def fetch(env, cc, query, device, tries=4):
-    params = dict(user=env['XMLRIVER_USER'], key=env['XMLRIVER_KEY'], query=query, country=COUNTRY[cc], lr='ru', device=device, ai=1)
-    url = env.get('XMLRIVER_ENDPOINT', 'https://xmlriver.com/search/xml') + '?' + urllib.parse.urlencode(params)
-    for i in range(tries):
-        try:
-            with urllib.request.urlopen(url, timeout=90) as f: raw = f.read().decode('utf-8', 'replace')
-        except Exception as e:
-            time.sleep(15 * (i + 1)); last = f'http: {e}'; continue
-        m = re.search(r'<error code="(\d+)"', raw)
-        if m and m.group(1) in ('110', '115', '201', '500'): time.sleep(20 if m.group(1) == '500' else 60); last = raw[:200]; continue
-        return raw
-    return f'<yandexsearch><response><error code="999">retries exhausted: {last}</error></response></yandexsearch>'
+def fetch(cc, query, device):
+    return google_xml(query, COUNTRY[cc], 'ru', device=device, ai=True)
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('queries'); ap.add_argument('--threads', type=int, default=3); ap.add_argument('--device', default='desktop')
-    a = ap.parse_args(); env = load_env()
+    a = ap.parse_args()
     items = [json.loads(l) for l in open(a.queries) if l.strip()]
     seen = set(); todo = []
     for it in items:
@@ -101,7 +84,7 @@ def main():
     pending = [it for it in todo if not os.path.exists(path(it))]
     print(f'queries: {len(todo)} unique, {len(pending)} to fetch, {len(todo) - len(pending)} cached', flush=True)
     def work(it):
-        raw = fetch(env, it['cc'], it['query'], a.device); open(path(it), 'w').write(raw); return it
+        raw = fetch(it['cc'], it['query'], a.device); open(path(it), 'w').write(raw); return it
     done = 0; t0 = time.time()
     with ThreadPoolExecutor(a.threads) as ex:
         for fut in as_completed([ex.submit(work, it) for it in pending]):
