@@ -4,33 +4,21 @@
 Сырьё: results/niche-serp/<CC>/<sha>-p<N>.xml (повторный запуск не перекачивает; ошибка 15 «нет результатов» —
 это данные, но такие файлы перекачиваются один раз повторно, см. --retry-empty).
 Выход: niche-scan/data/serp.jsonl. Запуск: python3 tools/niche-serp.py [--threads 6] [--retry-empty]"""
-import os, re, json, time, hashlib, argparse, urllib.request, urllib.parse, glob
+import os, re, json, time, hashlib, argparse
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
+from xmlriver_cli import google_xml
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Повторный снимок (проверка устойчивости выдачи): NICHE_SERP_RUN=-2 NICHE_SERP_CC=PK,MD — только первая страница,
 # сырьё в results/niche-serp-2, выход data/serp-2.jsonl; niche-score берёт из двух снимков более осторожную оценку.
 RUN = os.environ.get('NICHE_SERP_RUN', ''); ONLY = set(filter(None, os.environ.get('NICHE_SERP_CC', '').split(',')))
 RAW = f'{ROOT}/results/niche-serp{RUN}'
 GEO = {'UZ': 2860, 'KZ': 2398, 'AZ': 2031, 'TR': 2792, 'KG': 2417, 'MD': 2498, 'PK': 2586}
-E = {}
-for l in open(f'{ROOT}/.env'):
-    l = l.split('#')[0].strip()
-    if '=' in l: k, v = l.split('=', 1); E[k.strip()] = v.strip()
 def path(cc, q, pg):
     os.makedirs(f'{RAW}/{cc}', exist_ok=True)
     return f"{RAW}/{cc}/{hashlib.sha1(f'{cc}|{q.lower()}'.encode()).hexdigest()[:12]}-p{pg}.xml"
-def fetch(cc, q, lang, pg, tries=4):
-    p = dict(user=E['XMLRIVER_USER'], key=E['XMLRIVER_KEY'], query=q, country=GEO[cc], lr=lang, device='desktop', page=pg)
-    url = E.get('XMLRIVER_ENDPOINT', 'https://xmlriver.com/search/xml') + '?' + urllib.parse.urlencode(p); last = ''
-    for i in range(tries):
-        try:
-            with urllib.request.urlopen(url, timeout=90) as f: raw = f.read().decode('utf-8', 'replace')
-        except Exception as ex: last = str(ex); time.sleep(10 * (i + 1)); continue
-        m = re.search(r'<error code="(\d+)"', raw)
-        if m and m.group(1) in ('110', '111', '115', '201', '500'): last = raw[:200]; time.sleep(30); continue
-        return raw
-    return f'<r><response><error code="999">{last}</error></response></r>'
+def fetch(cc, q, lang, pg):
+    return google_xml(q, GEO[cc], lang, page=pg)
 def parse(raw):
     try: root = ET.fromstring(raw.strip())  # XMLRiver иногда отдаёт пробел перед <?xml
     except ET.ParseError as ex: return dict(error=f'xml {ex}')

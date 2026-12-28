@@ -1,26 +1,17 @@
 #!/usr/bin/env python3
 """Задача 2: обычная выдача Google через XMLRiver (без AI) с оператором site:<tld>, страницы 1–10.
 Выход: results/ai/site/<CC>/<sha>-p<N>.xml и results/ai/site/results.jsonl (url, title, snippet, query, page, pos)."""
-import sys, os, re, json, time, hashlib, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+import sys, os, re, json, hashlib, urllib.parse, xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from xmlriver_cli import google_xml
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = f'{ROOT}/results/ai/site'
 COUNTRY = {'KZ': 2398, 'AZ': 2031, 'UZ': 2860}
 TLD = {'KZ': 'kz', 'AZ': 'az', 'UZ': 'uz'}
-env = {k.strip(): v.split('#')[0].strip() for k, v in (l.split('=', 1) for l in open(f'{ROOT}/.env') if '=' in l and not l.startswith('#'))}
 QUERIES = ['mostbet', 'мостбет', 'mostbet отзывы', 'мостбет отзывы', 'букмекерские конторы', 'лучшие букмекерские конторы']
 PAGES = int(sys.argv[1]) if len(sys.argv) > 1 else 10
 def fetch(cc, q, page):
-    p = dict(user=env['XMLRIVER_USER'], key=env['XMLRIVER_KEY'], query=f'{q} site:{TLD[cc]}', country=COUNTRY[cc], lr='ru', device='desktop', page=page)
-    url = env.get('XMLRIVER_ENDPOINT', 'https://xmlriver.com/search/xml') + '?' + urllib.parse.urlencode(p)
-    for i in range(4):
-        try:
-            with urllib.request.urlopen(url, timeout=90) as f: raw = f.read().decode('utf-8', 'replace')
-        except Exception as e: time.sleep(15 * (i + 1)); continue
-        m = re.search(r'<error code="(\d+)"', raw)
-        if m and m.group(1) in ('110', '115', '201', '500'): time.sleep(20 if m.group(1) == '500' else 60); continue
-        return raw
-    return '<yandexsearch><response><error code="999">retries</error></response></yandexsearch>'
+    return google_xml(f'{q} site:{TLD[cc]}', COUNTRY[cc], 'ru', page=page)
 jobs = [(cc, q, pg) for cc in COUNTRY for q in QUERIES for pg in range(1, PAGES + 1)]
 def path(cc, q, pg):
     os.makedirs(f'{OUT}/{cc}', exist_ok=True); return f"{OUT}/{cc}/{hashlib.sha1(q.encode()).hexdigest()[:10]}-p{pg}.xml"

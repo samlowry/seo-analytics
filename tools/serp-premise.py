@@ -3,9 +3,10 @@
 Снимает Google через XMLRiver, страницы 1 и 2 (топ-20), по брендам беттинга и по контрольным брендам других ниш.
 Выход: results/niche-premise/<CC>/<sha>-p<N>.xml (сырое), niche-scan/premise-serp.jsonl (разобранное).
 Запуск: python3 tools/serp-premise.py [--threads 4]"""
-import os, re, json, time, hashlib, argparse, urllib.request, urllib.parse
+import os, re, json, hashlib, argparse
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
+from xmlriver_cli import google_xml
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = f'{ROOT}/results/niche-premise'
 # страна: (geo id Google, язык интерфейса = доминирующий язык поиска)
@@ -22,27 +23,9 @@ GEN = {'ru': (['ставки на спорт', 'онлайн казино', 'б�
               ['film izle', 'müzik indir', 'dolar kuru', 'canlı maç izle', 'günlük burç', 'pilav tarifi'])}
 LOCAL_CONTROL = {'KZ': ['kaspi', 'kolesa kz'], 'UZ': ['click uz', 'uzum market'], 'AZ': ['kapital bank', 'tap az'], 'TR': ['trendyol', 'hepsiburada'], 'KG': ['mbank', 'lalafo']}
 
-def env():
-    e = {}
-    for l in open(f'{ROOT}/.env'):
-        l = l.split('#')[0].strip()
-        if '=' in l: k, v = l.split('=', 1); e[k.strip()] = v.strip()
-    return e
-E = env()
-
-def fetch(cc, q, page, tries=4):
+def fetch(cc, q, page):
     gid, lr = COUNTRY[cc]
-    p = dict(user=E['XMLRIVER_USER'], key=E['XMLRIVER_KEY'], query=q, country=gid, lr=lr, device='desktop', page=page)
-    url = E.get('XMLRIVER_ENDPOINT', 'https://xmlriver.com/search/xml') + '?' + urllib.parse.urlencode(p)
-    last = ''
-    for i in range(tries):
-        try:
-            with urllib.request.urlopen(url, timeout=90) as f: raw = f.read().decode('utf-8', 'replace')
-        except Exception as ex: last = str(ex); time.sleep(10 * (i + 1)); continue
-        m = re.search(r'<error code="(\d+)"', raw)
-        if m and m.group(1) in ('110', '115', '201', '500'): last = raw[:200]; time.sleep(30); continue
-        return raw
-    return f'<r><response><error code="999">{last}</error></response></r>'
+    return google_xml(q, gid, lr, page=page)
 
 def jobs():
     for cc in COUNTRY:
