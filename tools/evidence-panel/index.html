@@ -65,6 +65,7 @@ ul.links{margin:0;padding-left:18px;font-size:13px;columns:2}
       <option value="withdrawn">Отзыв жалобы</option>
       <option value="queue">Очередь отдела</option>
       <option value="checked">Проверен, не берём</option>
+      <option value="serp">Найден в выдаче</option>
     </select>
   </div>
   <div class="stat" id="stat">Загрузка…</div>
@@ -106,6 +107,7 @@ function chips(r, q){
     const out = queue(r).map(e => qchip(e, ""));
     if (r.removed) out.push(`<span class="c ok">снят ${esc(ruDate(r.removed.date))}, жалоба отработана</span>`);
     if (r.live_check) out.push(lchip(r.live_check));
+    if (r.serp && r.serp.length) out.push(schip(r));
     return out.join("");
   }
   const out = [`<span class="c">${esc(r.cls_name)}</span>`];
@@ -123,6 +125,7 @@ function chips(r, q){
   if (r.corsearch) out.push(`<span class="c ${r.corsearch.taken_down ? "bad" : ""}">Corsearch: ${esc(r.corsearch.label || "без метки")}${r.corsearch.taken_down ? ", снят" : ""}</span>`);
   else if (!r.sent) out.push(`<span class="c">нет в Corsearch</span>`);
   if (r.live_check) out.push(lchip(r.live_check));
+  if (r.serp && r.serp.length) out.push(schip(r));
   if (q && r.domain.indexOf(q) < 0) { const h = r.via.find(h => h.indexOf(q) >= 0); if (h) out.push(`<span class="c warn">через ${esc(h)}</span>`); }
   return out.join("");
 }
@@ -130,6 +133,11 @@ function chips(r, q){
 // Наша проверка, жива ли страница (live-check.csv), — не отчёт Corsearch.
 const lchip = l => l.live ? `<span class="c warn">наша проверка ${esc(ruDate(l.date))}: страница жива</span>`
                           : `<span class="c ok">наша проверка ${esc(ruDate(l.date))}: страницы нет</span>`;
+// Где сайт стоял в выдаче (serp-hits.csv): лучшая позиция — в чип, все попадания — в раздел «Найден в выдаче».
+const SRC_NAME = { our: "наша съёмка", dept: "разбор отдела" };
+const schip = r => { const b = r.serp && r.serp[0]; if (!b) return "";
+  const more = r.serp.length > 1 ? ` и ещё ${r.serp.length - 1}` : "";
+  return `<span class="c warn">в выдаче: ${esc(b.engine || "Google")} ${esc(b.geo)}, ${b.position ? esc(b.position) + "-е место" : "место не указано"} по «${esc(b.query)}»${more}</span>`; };
 const host = u => { try { return new URL(u).hostname.replace(/^www\./, "") } catch (e) { return u } };
 const bare = u => (u || "").toLowerCase().replace(/^https?:\/\//, "").replace(/^www\./, "");
 // Адрес для сверки: без схемы, www., якоря и косой черты в конце (как norm_url в build_index.py).
@@ -140,6 +148,15 @@ function filter(){
   const raw = full.replace(/[?#].*$/, "").replace(/\/+$/, "");   // адрес страницы ищется целиком, с путём
   const q = raw.replace(/\/.*$/, "");
   const cls = document.getElementById("cls").value, vid = document.getElementById("vid").value, st = document.getElementById("st").value;
+  // Запрос с пробелом — это поисковый запрос («mostbet промокод»): ищем его в выдаче строк, а не в адресах.
+  const phrase = document.getElementById("q").value.trim().toLowerCase();
+  if (phrase.includes(" ")) {
+    shown = rows.filter(r => (r.serp || []).some(h => h.query.toLowerCase().includes(phrase)) && (!cls || r.cls === cls));
+    limit = 100; render("");
+    document.getElementById("stat").textContent = `В выдаче по «${phrase}»: ${shown.length}`;
+    if (shown.length) open(shown[0].domain);
+    return;
+  }
   shown = rows.filter(r => {
     if (cls && r.cls !== cls) return false;
     if (q) {
@@ -151,7 +168,8 @@ function filter(){
       if (own) return true;              // сам домен показываем всегда, даже без ролика
     }
     if (st === "queue") return queue(r).length > 0 || r.kind === "checked";   // фильтр по ролику к очереди не применяется:
-    if (st === "checked") return r.kind === "checked";                         // у проверенных без сноса роликов нет
+    if (st === "checked") return r.kind === "checked";
+    if (st === "serp") return (r.serp || []).length > 0;                       // и к найденным в выдаче тоже                         // у проверенных без сноса роликов нет
     if (st === "removed" && !r.removed) return false;
     if (st === "strike" && (!r.strike || r.removed || r.withdrawn)) return false;
     if (st === "withdrawn" && !r.withdrawn) return false;
@@ -214,6 +232,10 @@ function open(dom){
       <div class="btns" style="margin:0 0 8px"><a class="b" id="page-open" href="${u}" target="_blank" rel="noopener noreferrer">Открыть в новой вкладке</a><a class="b" id="page-dl" href="${u}${amp}dl=1">Скачать HTML</a></div>
       <iframe sandbox loading="lazy" referrerpolicy="no-referrer" src="${u}"></iframe>
       <div class="muted" style="font-size:12px;margin-top:4px">Показ без скриптов; скачивается исходник как есть.</div></div>`);
+  }
+  if (r.serp && r.serp.length) {
+    const li = r.serp.map(h => `<li>${esc(h.engine || "Google")} ${esc(h.geo)} · «${esc(h.query)}» · ${h.position ? esc(h.position) + "-е место" : "место не указано"} · <a href="${esc(h.url)}" target="_blank" rel="noopener noreferrer">${esc(h.url)}</a>${h.date ? " · " + esc(ruDate(h.date)) : ""}${h.source ? " · " + esc(SRC_NAME[h.source] || h.source) : ""}</li>`).join("");
+    parts.push(`<div class="sec"><h3>Найден в выдаче</h3><ul style="margin:0;padding-left:18px">${li}</ul></div>`);
   }
   const dl = [["Конечный адрес", r.final_url], ["Цепочка", r.via.join(" → ")], ["Уверенность проверки", r.conf]];
   if (r.strike) dl.push(["Страйк", `${r.strike.tag} · ${r.strike.label}`]);

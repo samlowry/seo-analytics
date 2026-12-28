@@ -22,6 +22,8 @@ brand-scan/report/takedown-send.csv, либо takedown-send.csv в корне; s
 checked.csv в срезе (необязательный): статус каждого адреса из очереди отдела. Запись прикрепляется в queue
 к строкам из targets (из любого среза); если targets пуст или ни одна строка не нашлась — своя строка kind=checked.
 live-check.csv в срезе (необязательный): наша проверка, жива ли страница; последняя запись по ключу — в live_check.
+serp-hits.csv в срезе (необязательный): где сайт стоял в выдаче — поисковик, гео, запрос, позиция, страница, дата,
+чья съёмка (our — наша, dept — отдел). Прикрепляется в serp.
 
 Запуск: python3 build_index.py <срез> [<срез> …] <выходной data.json>
 """
@@ -181,6 +183,7 @@ def load_root(root: Path, cors: dict, added: bool) -> list[dict]:
             "page": page_for(html_dir, [vkey, dom], clues + NOTE_HOST_RE.findall(r["checker_note"].lower()) + via),
             "queue": [],
             "live_check": None,
+            "serp": [],
         })
     return rows
 
@@ -200,8 +203,19 @@ def checked_row(root: Path, q: dict) -> dict:
         "domain": "q:" + q["url"], "url": q["url"], "kind": "checked", "cls": "checked",
         "cls_name": CLASSES["checked"], "note": q["note"], "reason": "", "conf": "",
         "final_url": "", "via": [], "video": None, "strike": None, "corsearch": None,
-        "src": root.name, "added": "", "sent": "", "page": None, "queue": [q], "live_check": None,
+        "src": root.name, "added": "", "sent": "", "page": None, "queue": [q], "live_check": None, "serp": [],
     }
+
+
+def attach_hit(row: dict, r: dict, n: int, rows_n: int) -> tuple[int, int]:
+    """Попадание в выдаче — в row["serp"], без повторов (поисковик, гео, запрос, позиция, адрес)."""
+    h = {k: (r.get(k) or "").strip() for k in ("url", "engine", "geo", "query", "position", "date", "source")}
+    sig = (h["engine"], h["geo"], h["query"].lower(), h["position"], norm_url(h["url"]))
+    if any((x["engine"], x["geo"], x["query"].lower(), x["position"], norm_url(x["url"])) == sig for x in row["serp"]):
+        return n, rows_n
+    rows_n += not row["serp"]
+    row["serp"].append(h)
+    return n + 1, rows_n
 
 
 def load_csv(p: Path) -> list[dict]:
@@ -264,6 +278,24 @@ def main() -> None:
             if not row["live_check"] or lc["date"] >= row["live_check"]["date"]:
                 row["live_check"] = lc
 
+    # Где сайт нашёлся в выдаче: serp-hits.csv в срезе (key,url,engine,geo,query,position,date,source).
+    # Строка ищется по ключу, затем по адресу страницы, затем по хосту адреса. Наши съёмки выдачи (source=our) и
+    # квартальный разбор отдела (source=dept) идут одним списком, по позиции.
+    # Адрес из очереди отдела (поиск Behance) ведёт к нескольким строкам-целям — попадание получают все они.
+    by_queue = {}
+    for row in rows:
+        for e in row["queue"]:
+            by_queue.setdefault(norm_url(e["url"]), []).append(row)
+    hits_n = hits_rows = 0
+    for root in roots:
+        for r in load_csv(root / "serp-hits.csv"):
+            one = (by_url.get(r.get("key") or "") or by_url.get(norm_url(r.get("url") or ""))
+                   or by_url.get(host(r.get("url") or "")))
+            for row in ([one] if one else []) + [x for x in by_queue.get(norm_url(r.get("url") or ""), []) if x is not one]:
+                hits_n, hits_rows = attach_hit(row, r, hits_n, hits_rows)
+    for row in rows:
+        row["serp"].sort(key=lambda x: (int(x["position"]) if x["position"].isdigit() else 999, x["geo"], x["query"]))
+
     # Отзыв жалобы: strike/withdrawals.csv (или withdrawals.csv в корне среза), дата в колонке withdrawn —
     # пустая, если отзыв запущен, но день не записан.
     withdrawn = {}
@@ -305,7 +337,8 @@ def main() -> None:
     ch = sum(1 for x in rows if x["kind"] == "checked")
     lv = sum(1 for x in rows if x["live_check"])
     print(f"{len(rows)} строк, роликов в пакете {acc}, сохранённых страниц {pages}, отзывов {wd}, снято {rm}, "
-          f"очередь отдела {queued} адресов → {qrows} строк + {ch} проверенных без сноса, наших проверок {lv} → {out}")
+          f"очередь отдела {queued} адресов → {qrows} строк + {ch} проверенных без сноса, наших проверок {lv}, "
+          f"в выдаче {hits_n} попаданий у {hits_rows} строк → {out}")
     miss = sorted(set(removed) - {x["domain"] for x in rows} - {norm_url(x["url"]) for x in rows if x["url"]})
     if miss:
         print(f"снятых нет в списке на снос: {len(miss)} — {', '.join(miss)}")
