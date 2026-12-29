@@ -1,0 +1,1440 @@
+{
+ "exit": "146.70.142.131",
+ "clusters": [
+  {
+   "start": "https://mostbet.net.in/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbet.net.in/app/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.goal.com/en-in/betting/mostbet-promo-code/blta86fe9abb336cbca",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://bookmaker-mostbet.in/register/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.dust2.in/betting/sites/mostbet",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://mostbet.net.in/aviator/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://possible11.com/betting-apps/mostbet-betting-app/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.goal.com/en-in/betting/mostbet-app/blt06aaac19c6252727",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://www.sportytrader.com/en-in/betting-sites/mostbet/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.sportsboom.com/betting/reviews/mostbet/deposits/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://solnce.co.in/mostbet-online-casino-step-by-step-registration-process/",
+   "verdict": "cross",
+   "crosses": [
+    "Loading https://mdacaimb.com/casino?registration=1&cid=85832"
+   ],
+   "takedown": [
+    {
+     "target": "solnce.co.in",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    },
+    {
+     "target": "mostbet.guide",
+     "level": "domain",
+     "why": "site",
+     "node": 1
+    }
+   ],
+   "tds": [
+    "k1m9x4n7r.top"
+   ],
+   "visited": 6
+  },
+  {
+   "start": "https://unifiedportal-mem.epfindia.gov.in/store-how-to-login-to-mostbet-affiliate-app-on-android",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbet1.in/",
+   "verdict": "cross",
+   "crosses": [
+    "बस कुछ पल प्रतीक्षा करें..."
+   ],
+   "takedown": [
+    {
+     "target": "mostbet1-indian.com",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    },
+    {
+     "target": "mostbet1.in",
+     "level": "domain",
+     "why": "redirect",
+     "node": 0
+    }
+   ],
+   "tds": [],
+   "visited": 9
+  },
+  {
+   "start": "https://mrspolka-dot.com/a-deep-dive-into-the-history-and-development-of-mostbet/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://petknots.org.hk/mostbet-login-india-2022-registration/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://www.shopandbox.com/blog/mostbet-deposit-and-withdrawal-time-limits-and-methods-in-india-399/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.betexplorer.com/football/popular-bets/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://precyclingsa.ch/mostbet-registration-verification-how-to-sign-up-a-fresh-accoun/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 10
+  },
+  {
+   "start": "https://mostbet-slots.pro/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.merriam-webster.com/dictionary/demo",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://codebindtechnologies.com/guide-to-mostbet-registration-and-login-process/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://mostbet-blog.in/deposits/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
+  },
+  {
+   "start": "https://online.casinocity.com/sportsbooks/mostbet/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://efirbet.com/en/mostbet/",
+   "verdict": "cross",
+   "crosses": [
+    "1win",
+    "1xBet"
+   ],
+   "takedown": [
+    {
+     "target": "efirbet.com",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "1wvgnb.life",
+    "r1wmlge.com",
+    "reffpa.com"
+   ],
+   "visited": 4
+  },
+  {
+   "start": "https://www.arvaldevelopers.com/mostbet-online-casino-step-by-step-registration-21/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.kijomodels.com/mostbet-review-pros-and-cons-of-mostbet-betting-company/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.cricketworld.com/betting-reviews/mostbet.htm",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://spribe.co/games/aviator",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.1960tips.com/blog/top-games-to-play-on-mostbet-casino",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.techtarget.com/news/code/872231/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://menlohomes.amebaownd.com/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://registration.telangana.gov.in/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://swifthawksports.com/fast-access-to-the-mostbet-casino-what-to-know-about-login-and-mirrors/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://nodejs.org/en/download",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.cio.com/videos/demo/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://up.gov.in/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbet-bonus.in/registration/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://mostbet1.in/money/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.cricketweb.net/mostbet-app-how-to-download-and-what-it-gives-you/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://www.thehansindia.com/games/how-to-bet-on-cricket-via-mostbet-app-in-india-972792",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://cricnerds.com/cricket-betting/mostbet-india-review/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://egamersworld.com/blog/what-games-are-available-at-mostbet-casino-x6S44fQFT",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.theregister.com/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://betdiary.io/popular-matches/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.gambling.com/in/betting-sites/reviews/mostbet-sportsbook",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://pgnow.in/mostbet-register-147/",
+   "verdict": "cross",
+   "crosses": [
+    "Loading https://diuyajmb.com/casino?registration=1&cid=85833"
+   ],
+   "takedown": [
+    {
+     "target": "https://pgnow.in/mostbet-register-147/",
+     "level": "url",
+     "why": "hacked",
+     "node": 0
+    },
+    {
+     "target": "mostbet-sportslk.com",
+     "level": "domain",
+     "why": "site",
+     "node": 1
+    }
+   ],
+   "tds": [
+    "redir.mostbet-sportslk.com"
+   ],
+   "visited": 8
+  },
+  {
+   "start": "https://oddspedia.com/bookmakers/mostbet/bonus/india",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.cricketbettingadvice.com/mostbet-review/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://slotslaunch.com/spribe/aviator",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://isport.in/mostbet-deposit/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 9
+  },
+  {
+   "start": "https://isport.in/risk-free-bet-in-mostbet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 10
+  },
+  {
+   "start": "https://orcid.org/register",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbet.partners/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.clapbox.in/mostbet-registration-step-by-step-coaching-for-new-customer/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.oracle.com/java/technologies/downloads/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://betclone.com/mirrors/mostbet.shtml",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbet1.in/bonuses/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://registermostbet.com/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbet-apks.com/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://mcmsecuritysrl.com/1737-2/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 14
+  },
+  {
+   "start": "https://lifestylebyps.com/blogs/make-money-online/top-payment-methods-for-bangladeshi-players-on-mostbet-a-complete-guide",
+   "verdict": "cross",
+   "crosses": [
+    "UFABET"
+   ],
+   "takedown": [
+    {
+     "target": "https://lifestylebyps.com/blogs/make-money-online/top-payment-methods-for-bangladeshi-players-on-mostbet-a-complete-guide",
+     "level": "url",
+     "why": "hacked",
+     "node": 0
+    },
+    {
+     "target": "https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/",
+     "level": "url",
+     "why": "media",
+     "node": 2
+    }
+   ],
+   "tds": [],
+   "visited": 7
+  },
+  {
+   "start": "https://authn.edx.org/register",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.mostbookie.com/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.windrawwin.com/best-bets-today/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbetapks.com/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://academiadiscipulos.com/mostbet-free-bet-other-bonuses-welcome-no-deposit-bonu/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://tealinternational.in/mostbet-online-casino-registration-and-login-guide-for-new-players/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
+  },
+  {
+   "start": "https://talaatmultiactivities.com/mostbet-online-casino-step-by-step-registration-process/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://nostrabet.com/en/mostbet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://instalacionesbioclima.com/mostbet-platform-overview-mostbet-registration-and-login-getting-started-with-minimal-fuss/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://maven.apache.org/download.cgi",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://most-bet.online/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://demo.admanagerplus.com/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://sign.com/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbet-bonus.in/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://sites.google.com/view/023-mostbet-mir-f485f8e80a6e4f",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://boombetting.in/mostbet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://influencesbeauty.fr/how-to-deposit-in-mostbet/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.wada-ama.org/en/what-we-do/world-anti-doping-code",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://igrsup.gov.in/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.top100bookmakers.com/bookies_mostbet.php",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://ksfesonline.in/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://code.visualstudio.com/download",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://openelis-global.org/getting-started/demo/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.zoho.com/sign/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbetdeposit.com/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
+  },
+  {
+   "start": "https://www.mirrors.bet/mostbet.html",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 10
+  },
+  {
+   "start": "https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registration-verification-logi/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://onlinecricketbetting.tv/bonuses/mostbet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 7
+  },
+  {
+   "start": "https://possible11.com/blog/mostbet-cricket-betting-review-2022/",
+   "verdict": "cross",
+   "crosses": [
+    "1xBet"
+   ],
+   "takedown": [
+    {
+     "target": "https://possible11.com/blog/mostbet-cricket-betting-review-2022/",
+     "level": "url",
+     "why": "media",
+     "node": 0
+    },
+    {
+     "target": "bettingsitebangladesh.com",
+     "level": "domain",
+     "why": "site",
+     "node": 1
+    }
+   ],
+   "tds": [
+    "redir.bettingsitebangladesh.com"
+   ],
+   "visited": 5
+  },
+  {
+   "start": "https://mostbet-bonus.in/money/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://deepmind.google/blog/introducing-alphaproof-code/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.clinicaltrialsregister.eu/ctr-search/search",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbets.net.in/registration/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://www.mykhel.com/igaming/mostbet-promo-code-mybpl-400-329897.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://electroncart.in/mostbet-deposit-methods-limits-bonus-how-to-make-step-by-step-guide/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://femalecricket.com/women-cricket-news/25088-register-at-mostbet-right-now.html",
+   "verdict": "cross",
+   "crosses": [
+    "404"
+   ],
+   "takedown": [
+    {
+     "target": "https://femalecricket.com/women-cricket-news/25088-register-at-mostbet-right-now.html",
+     "level": "url",
+     "why": "hacked",
+     "node": 0
+    },
+    {
+     "target": "indianhomestays.org",
+     "level": "domain",
+     "why": "site",
+     "node": 1
+    },
+    {
+     "target": "opiomgallery.com",
+     "level": "domain",
+     "why": "redirect",
+     "node": 1
+    }
+   ],
+   "tds": [
+    "wcflcr2017.com"
+   ],
+   "visited": 15
+  },
+  {
+   "start": "https://arxiv.org/abs/2411.19870",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://docs.docker.com/reference/cli/docker/compose/up/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.un.org/en/observances/sign-languages-day",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://cricnerds.com/bonus-code/mostbet-promo-code/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.gambling.com/in/online-casinos/reviews/mostbet-casino",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://mostbet-game.cfd/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.iczn.org/the-code/the-code-online/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://ers.cr.usgs.gov/register",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbetmirror.org/",
+   "verdict": "error",
+   "error": "",
+   "takedown": []
+  },
+  {
+   "start": "https://www.dailymotion.com/video/xc64hle",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://drc.uog.edu.et/mostbet-registration-create-a-new-account-543/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbetapp.bet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.sign.ac.uk/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://bazergi.net/mostbet-review-in-indi/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
+  },
+  {
+   "start": "https://www.consilium.europa.eu/en/documents/public-register/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbet-ru.org/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.topbettingsport.com/en/most-played",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://casino.guru/free-casino-games/crash-games/aviator-play-free",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://valshleathers.com/mostbet-online-casino-step-by-step-registration-process/",
+   "verdict": "cross",
+   "crosses": [
+    "Loading https://zjamrtmb.com/casino?registration=1&cid=85833"
+   ],
+   "takedown": [
+    {
+     "target": "https://valshleathers.com/mostbet-online-casino-step-by-step-registration-process/",
+     "level": "url",
+     "why": "hacked",
+     "node": 0
+    },
+    {
+     "target": "mostbet.expert",
+     "level": "domain",
+     "why": "site",
+     "node": 1
+    }
+   ],
+   "tds": [
+    "x4r7p1q9d.top"
+   ],
+   "visited": 5
+  },
+  {
+   "start": "https://www.postgresql.org/download/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbethub.com/",
+   "verdict": "cross",
+   "crosses": [
+    "lilbet"
+   ],
+   "takedown": [
+    {
+     "target": "mostbethub.com",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "refpa27053.com"
+   ],
+   "visited": 2
+  },
+  {
+   "start": "https://sportsmrt.in/mostbet-online-casino-step-by-step-registration-process/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.organdonor.gov/sign-up",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://bookmaker-mostbet.in/bonus/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://mostbet-blog.in/reviews/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
+  },
+  {
+   "start": "https://nikkianaw.livejournal.com/178491.html",
+   "verdict": "error",
+   "error": "",
+   "takedown": []
+  },
+  {
+   "start": "https://mostbet-login.click/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
+  },
+  {
+   "start": "https://mostbet-online.in/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://mostbet.app/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  }
+ ],
+ "takedown": [
+  {
+   "target": "solnce.co.in",
+   "level": "domain",
+   "why": "site",
+   "node": 0,
+   "starts": [
+    "https://solnce.co.in/mostbet-online-casino-step-by-step-registration-process/"
+   ]
+  },
+  {
+   "target": "mostbet.guide",
+   "level": "domain",
+   "why": "site",
+   "node": 1,
+   "starts": [
+    "https://solnce.co.in/mostbet-online-casino-step-by-step-registration-process/"
+   ]
+  },
+  {
+   "target": "mostbet1-indian.com",
+   "level": "domain",
+   "why": "site",
+   "node": 0,
+   "starts": [
+    "https://mostbet1.in/"
+   ]
+  },
+  {
+   "target": "mostbet1.in",
+   "level": "domain",
+   "why": "redirect",
+   "node": 0,
+   "starts": [
+    "https://mostbet1.in/"
+   ]
+  },
+  {
+   "target": "efirbet.com",
+   "level": "domain",
+   "why": "site",
+   "node": 0,
+   "starts": [
+    "https://efirbet.com/en/mostbet/"
+   ]
+  },
+  {
+   "target": "https://pgnow.in/mostbet-register-147/",
+   "level": "url",
+   "why": "hacked",
+   "node": 0,
+   "starts": [
+    "https://pgnow.in/mostbet-register-147/"
+   ]
+  },
+  {
+   "target": "mostbet-sportslk.com",
+   "level": "domain",
+   "why": "site",
+   "node": 1,
+   "starts": [
+    "https://pgnow.in/mostbet-register-147/"
+   ]
+  },
+  {
+   "target": "https://lifestylebyps.com/blogs/make-money-online/top-payment-methods-for-bangladeshi-players-on-mostbet-a-complete-guide",
+   "level": "url",
+   "why": "hacked",
+   "node": 0,
+   "starts": [
+    "https://lifestylebyps.com/blogs/make-money-online/top-payment-methods-for-bangladeshi-players-on-mostbet-a-complete-guide"
+   ]
+  },
+  {
+   "target": "https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/",
+   "level": "url",
+   "why": "media",
+   "node": 2,
+   "starts": [
+    "https://lifestylebyps.com/blogs/make-money-online/top-payment-methods-for-bangladeshi-players-on-mostbet-a-complete-guide"
+   ]
+  },
+  {
+   "target": "https://possible11.com/blog/mostbet-cricket-betting-review-2022/",
+   "level": "url",
+   "why": "media",
+   "node": 0,
+   "starts": [
+    "https://possible11.com/blog/mostbet-cricket-betting-review-2022/"
+   ]
+  },
+  {
+   "target": "bettingsitebangladesh.com",
+   "level": "domain",
+   "why": "site",
+   "node": 1,
+   "starts": [
+    "https://possible11.com/blog/mostbet-cricket-betting-review-2022/"
+   ]
+  },
+  {
+   "target": "https://femalecricket.com/women-cricket-news/25088-register-at-mostbet-right-now.html",
+   "level": "url",
+   "why": "hacked",
+   "node": 0,
+   "starts": [
+    "https://femalecricket.com/women-cricket-news/25088-register-at-mostbet-right-now.html"
+   ]
+  },
+  {
+   "target": "indianhomestays.org",
+   "level": "domain",
+   "why": "site",
+   "node": 1,
+   "starts": [
+    "https://femalecricket.com/women-cricket-news/25088-register-at-mostbet-right-now.html"
+   ]
+  },
+  {
+   "target": "opiomgallery.com",
+   "level": "domain",
+   "why": "redirect",
+   "node": 1,
+   "starts": [
+    "https://femalecricket.com/women-cricket-news/25088-register-at-mostbet-right-now.html"
+   ]
+  },
+  {
+   "target": "https://valshleathers.com/mostbet-online-casino-step-by-step-registration-process/",
+   "level": "url",
+   "why": "hacked",
+   "node": 0,
+   "starts": [
+    "https://valshleathers.com/mostbet-online-casino-step-by-step-registration-process/"
+   ]
+  },
+  {
+   "target": "mostbet.expert",
+   "level": "domain",
+   "why": "site",
+   "node": 1,
+   "starts": [
+    "https://valshleathers.com/mostbet-online-casino-step-by-step-registration-process/"
+   ]
+  },
+  {
+   "target": "mostbethub.com",
+   "level": "domain",
+   "why": "site",
+   "node": 0,
+   "starts": [
+    "https://mostbethub.com/"
+   ]
+  }
+ ],
+ "homes": {
+  "solnce.co.in": {
+   "mb": 8,
+   "gambling": true,
+   "gambling_title": false,
+   "title": "Solnce – The Realestate",
+   "final": "https://solnce.co.in/",
+   "error": null
+  },
+  "mostbet.guide": {
+   "mb": 43,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Mostbet ᐉ Mostbet Casino, Sports Betting and Fast Access",
+   "final": "https://mostbet.guide/",
+   "error": null
+  },
+  "mostbet1-indian.com": {
+   "mb": 97,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "MostBet Official site in India | ₹25000 for Free bets | Login & Registration",
+   "final": "https://www.mostbet1-indian.com/",
+   "error": null
+  },
+  "efirbet.com": {
+   "mb": 0,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Efirbet.com ᐉ Класация на Най-Добрите Онлайн Букмейкъри 🎖️",
+   "final": "https://efirbet.com/",
+   "error": null
+  },
+  "pgnow.in": {
+   "mb": 0,
+   "gambling": false,
+   "gambling_title": false,
+   "title": "PG Now",
+   "final": "https://pgnow.in/",
+   "error": null
+  },
+  "mostbet-sportslk.com": {
+   "mb": 47,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Mostbet ශ්‍රී ලංකා - පර්යාලක දැන්වීම් සහ මාර්ගගත කැසිනෝ කටයුතු සඳහා ලියාපදිංචිය, පිවිසුම, සහ උපහාර ද",
+   "final": "https://mostbet-sportslk.com/",
+   "error": null
+  },
+  "lifestylebyps.com": {
+   "mb": 0,
+   "gambling": false,
+   "gambling_title": false,
+   "title": "Men's Grooming & Fashion Blog: Haircuts, Outfits and Style tips – LIFESTYLE BY PS",
+   "final": "https://lifestylebyps.com/",
+   "error": null
+  },
+  "arcarrierpoint.net": {
+   "mb": 0,
+   "gambling": true,
+   "gambling_title": false,
+   "title": "AR Carrier Point | Official Website पे आपका स्वागत है । | ArCarrierPoint",
+   "final": "https://arcarrierpoint.net/",
+   "error": null
+  },
+  "possible11.com": {
+   "mb": 0,
+   "gambling": true,
+   "gambling_title": false,
+   "title": "Today Match Prediction, Live Cricket Score & Match Preview",
+   "final": "https://possible11.com/",
+   "error": null
+  },
+  "bettingsitebangladesh.com": {
+   "mb": 7,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Best Online Betting Site in Bangladesh 2026 & Top 10",
+   "final": "https://bettingsitebangladesh.com/",
+   "error": null
+  },
+  "femalecricket.com": {
+   "mb": 0,
+   "gambling": false,
+   "gambling_title": false,
+   "title": "Female Cricket - Women's Cricket Live Scores, Match updates, Women's Fixtures, Results, News, Articl",
+   "final": "https://femalecricket.com/",
+   "error": null
+  },
+  "indianhomestays.org": {
+   "mb": 135,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Mostbet India Official Online Website — Mostbet Login and Register",
+   "final": "https://indianhomestays.org/",
+   "error": null
+  },
+  "opiomgallery.com": {
+   "mb": 135,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Mostbet India Official Online Website — Mostbet Login and Register",
+   "final": "https://indianhomestays.org/",
+   "error": null
+  },
+  "mostbethub.com": {
+   "mb": 66,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "MostBet | Official Login & Registration | 2026",
+   "final": "https://mostbethub.com/",
+   "error": null
+  },
+  "valshleathers.com": {
+   "mb": 0,
+   "gambling": false,
+   "gambling_title": false,
+   "title": "Valsh Leathers – Crafting Suede. Defining Luxury.",
+   "final": "https://valshleathers.com/",
+   "error": null
+  },
+  "mostbet.expert": {
+   "mb": 42,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Mostbet ᐉ Mostbet Casino, Live Games and Secure Payments",
+   "final": "https://mostbet.expert/",
+   "error": null
+  }
+ }
+}

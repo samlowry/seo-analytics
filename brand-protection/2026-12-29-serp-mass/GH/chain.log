@@ -1,0 +1,96 @@
+exit 74.118.126.75 starts 24
+/Users/samlowry/.cache/uv/archive-v0/rsxkclBe204iW6739aWet/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+  [0] d0 neutral msport.com                               msport serp
+[0] none    https://www.msport.com/gh → 
+  [5] d0 neutral gh.usembassy.gov                         U.S. Embassy Ghana serp
+[5] none    https://gh.usembassy.gov/ → 
+  [7] d0 error   emotioncrew.org                           serp
+[7] error   http://emotioncrew.org/mostbet-online-casino-step-by-step-registration → 
+  [3] d0 blocked sportytrader.com                         Just a moment... serp
+[3] blocked https://www.sportytrader.com/en/betting-sites/mostbet/ → 
+  [8] d0 mark    booldo.com                               Mostbet serp
+  [6] d0 neutral atu.edu.gh                               ACCRA TECHNICAL UNIVERSITY serp
+[6] none    https://atu.edu.gh/ → 
+  [9] d0 neutral cocobod.gh                               Cocobod serp
+[9] none    https://cocobod.gh/ → 
+  [8] d1 mostbet debgmpmb.com                             Mostbet mb_link
+  [10] d0 neutral erasmus-plus.ec.europa.eu                Home serp
+[10] none    https://erasmus-plus.ec.europa.eu/ → 
+  [12] d0 mark    ghanaiantimes.com.gh                     Mostbet serp
+  [11] d0 mark    bookmakers.global                        Mostbet serp
+  [4] d0 mark    modernghana.com                          Mostbet serp
+[4] dead_end https://www.modernghana.com/sports/825903/international-bookmaker-most → 
+  [12] d1 mark    mostbet-eg.org                           Mostbet mb_link
+  [11] d1 error   n37ztcmb.com                              mb_link
+  [13] d0 mark    ghanaiantimes.com.gh                     Mostbet serp
+  [12] d1 mark    mostbet-eg.org                           Mostbet mb_link
+  [11] d1 mostbet 0djawb3.com                              Mostbet mb_link
+  [12] d1 cross   gamblingcommission.gov.uk                Gambling Commission cta
+  [2] d0 mark    chipy.com                                Mostbet serp
+[2] dead_end https://chipy.com/casinos/mostbet-casino-review → 
+  [1] d0 error   nissolinocorsi.com                        serp
+[1] error   https://nissolinocorsi.com/mostbet-register-a-comprehensive-guide-to-g → 
+  [13] d1 blocked hugedomains.com                          Just a moment... mb_link
+[13] dead_end https://ghanaiantimes.com.gh/how-to-play-best-on-mostbet-mobile-app-or → 
+  [15] d0 mark    betensured.com                           Mostbet serp
+  [14] d0 mark    hitxgh.com                               Mostbet serp
+  [12] d2 mark    mostbet-eg.org                           Mostbet mb_link
+  [11] d1 mark    guidebook.mostbet.com                    Mostbet mb_link
+  [15] d1 mark    mostbet-czechia.cz                       Mostbet mb_link
+  [14] d1 blocked mostbetuzs.casino                        Mostbet mb_link
+  [11] d2 neutral trustpilot.com                           Trustpilot mb_link
+  [12] d2 mostbet cgntofmb.com                             Mostbet mb_link
+  [16] d0 neutral bog.gov.gh                               Bank of Ghana serp
+[16] none    https://www.bog.gov.gh/ → 
+  [14] d1 mark    snapchat.com                             Snapchat mb_link
+[14] dead_end https://www.hitxgh.com/features-of-registration-at-mostbet/ → 
+  [15] d1 mark    betensured.com                           Mostbet mb_link
+  [11] d2 mark    guidebook.mostbet.com                    Mostbet mb_link
+  [12] d2 mark    mostbets-polska.com                      Mostbet mb_link
+  [17] d0 mark    xadtechnologies.com                      Mostbet serp
+  [15] d2 mark    mostbet-czechia.cz                       Mostbet mb_link
+  [11] d2 mark    guidebook.mostbet.com                    Mostbet mb_link
+[11] mostbet https://bookmakers.global/gh/mostbet/ → 
+  [12] d3 mark    mostbets-polska.com                      Mostbet mb_link
+  [17] d1 error   mostbetuzc.com                           Mostbet mb_link
+  [8] d1 mark    booldo.com                               Mostbet mb_link
+  [19] d0 neutral msport.com                               msport serp
+[19] none    https://www.msport.com/gh/sign_in → 
+  [12] d3 mark    mostbetnow.com                           Mostbet mb_link
+  [17] d1 mark    xadtechnologies.com                      Mostbet mb_link
+  [20] d0 neutral ug.edu.gh                                Home serp
+[20] none    https://www.ug.edu.gh/ → 
+  [12] d3 mark    mostbetnow.com                           Mostbet mb_link
+  [17] d1 mark    xadtechnologies.com                      Mostbet mb_link
+  [12] d4 mark    mostbetnow.com                           Mostbet mb_link
+  [17] d2 mark    xadtechnologies.com                      Mostbet mb_link
+  [21] d0 neutral htu.edu.gh                               Ho Technical University serp
+[21] none    https://htu.edu.gh/ → 
+  [12] d4 mostbet ppkrtvmb.com                             Mostbet mb_link
+  [17] d2 mark    xadtechnologies.com                      Mostbet mb_link
+  [22] d0 mark    ghanaiantimes.com.gh                     Mostbet serp
+  [8] d1 mark    booldo.com                               Mostbet mb_link
+[12] cross   https://ghanaiantimes.com.gh/mostbet-casino-best-bonuses-africa/ → url:https://ghanaiantimes.com.gh/mostbet-casino-best-b(media)
+  [17] d3 mark    xadtechnologies.com                      Mostbet mb_link
+  [18] d0 error   pentvars.edu.gh                           serp
+[18] error   https://pentvars.edu.gh/ → 
+  [23] d0 neutral mostbet99.com                            Mostbet serp
+[23] none    https://mostbet99.com/ → 
+  [17] d3 mark    xadtechnologies.com                      Mostbet mb_link
+  [17] d3 mark    xadtechnologies.com                      Mostbet mb_link
+  [17] d4 mark    xadtechnologies.com                      Mostbet mb_link
+  [17] d4 mark    xadtechnologies.com                      Mostbet mb_link
+[17] dead_end https://www.xadtechnologies.com/mostbet-review/ → 
+  [15] d2 error   rhrshrmb.com                              mb_link
+  [8] d2 mostbet debgmpmb.com                             Mostbet mb_link
+[8] mostbet https://booldo.com/gh/mostbet/ → 
+  [22] d1 error   mostbet-egp.com                          Mostbet mb_link
+[22] dead_end https://ghanaiantimes.com.gh/mostbet-bonuses-for-sports-betting-in-egy → 
+  [15] d2 error   mostbet-czechia.cz                       Mostbet mb_link
+  [15] d2 mark    mostbet-bdt.com                          Mostbet mb_link
+  [15] d3 mark    mostbet-bdt.com                          Mostbet mb_link
+  [15] d4 mark    mostbet-bdt.com                          Mostbet mb_link
+[15] dead_end https://www.betensured.com/blog/mostbet-bonuses-conditions-tips-and-tr → 
+takedown:
+  url    media    https://ghanaiantimes.com.gh/mostbet-casino-best-bonuses-africa/
