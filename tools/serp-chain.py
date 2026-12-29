@@ -132,6 +132,26 @@ async def goto_retry(page, url, tries=3, **kw):
             await asyncio.sleep(3 + 4 * k)
 
 
+CACHE = {}  # link → visit result: dozens of starts share the same links; the start pages themselves are not cached
+
+
+async def visit_cached(ctx, url, referer):
+    if url not in CACHE:
+        r = await visit(ctx, url, referer)
+        if r.get("error"):
+            return r
+        if len(CACHE) > 400:
+            CACHE.pop(next(iter(CACHE)))
+        CACHE[url] = r
+    return CACHE[url]
+
+
+async def light(ctx):
+    """No pictures, video or fonts: only addresses and text matter here."""
+    await ctx.route("**/*", lambda rt: rt.abort() if rt.request.resource_type in ("image", "media", "font") else rt.continue_())
+    return ctx
+
+
 async def visit(ctx, url, referer, scroll=True):
     p = await ctx.new_page()
     hops = []
@@ -139,14 +159,21 @@ async def visit(ctx, url, referer, scroll=True):
     try:
         r = await goto_retry(p, url, referer=referer, wait_until="domcontentloaded", timeout=40000)
         await asyncio.sleep(3)
-        title = (await settle(p)) or ""
-        if scroll:
-            for _ in range(3):
-                await p.mouse.wheel(0, 2500); await asyncio.sleep(0.5)
-        await asyncio.sleep(1.5)
-        html = await p.content()
-        text = await p.evaluate("() => document.body ? document.body.innerText : ''")
-        links = await p.evaluate(LINKS_JS)
+        for k in range(4):  # a script or meta redirect can move the page while it is being read: read the page it lands on
+            try:
+                title = (await settle(p)) or ""
+                if scroll:
+                    for _ in range(3):
+                        await p.mouse.wheel(0, 2500); await asyncio.sleep(0.5)
+                await asyncio.sleep(1.5)
+                html = await p.content()
+                text = await p.evaluate("() => document.body ? document.body.innerText : ''")
+                links = await p.evaluate(LINKS_JS)
+                break
+            except Exception as e:  # noqa: BLE001
+                if k == 3 or not re.search(r"navigat|context was destroyed", str(e), re.I):
+                    raise
+                await asyncio.sleep(3)
         rq, chain = (r.request if r else None), []
         while rq is not None:  # HTTP redirects before the page: framenavigated does not see them
             chain.insert(0, rq.url); rq = rq.redirected_from
@@ -272,7 +299,7 @@ async def main():
             return homes[h]
 
         async def chain(start, idx):
-            ctx = await browser.new_context()
+            ctx = await light(await browser.new_context())
             nodes, seen, by_id = [], set(), {}
             frontier = [(start, "https://www.google.com/", None, {"edge": "serp", "text": "", "head": ""}, 0, None)]
             try:
@@ -281,7 +308,7 @@ async def main():
                     if url in seen:
                         continue
                     seen.add(url)
-                    r = pre or await visit(ctx, url, ref)
+                    r = pre or await (visit_cached if d else visit)(ctx, url, ref)
                     fin = r.get("final") or url
                     fh = host(fin)
                     n = {"start": start, "id": len(nodes), "parent": parent, "depth": d, "url": url, "final": fin,
