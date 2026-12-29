@@ -1090,7 +1090,7 @@ async def main():
                                exclude_addons=[DefaultAddons.UBO],
                                # buttons that open the casino with window.open after an async step are popups to
                                # Firefox and get blocked (mostbet-polska-online.com, 24.12.2026); a visitor's Chrome lets them through
-                               firefox_user_prefs={"dom.disable_open_during_load": False, "dom.popup_maximum": -1,
+                               firefox_user_prefs={"media.volume_scale": "0.0", "dom.disable_open_during_load": False, "dom.popup_maximum": -1,
                                                    "privacy.popups.showBrowserMessage": False},
                                **({"proxy": proxy} if proxy else {}))
             try:
