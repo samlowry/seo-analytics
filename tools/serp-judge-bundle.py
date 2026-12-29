@@ -32,6 +32,7 @@ for f in sorted(D.glob("[A-Z][A-Z]/chain/clusters.jsonl")):
         B[h(c["start"])].append(dict(cc=cc, url=c["start"], script_verdict=c["verdict"], best_pos=p.get("best_pos"), queries=p.get("queries", "")[:200], serp_title=p.get("title"),
             nodes=[{k: n.get(k) for k in ("id", "parent", "edge", "link_text", "head", "url", "final", "hops", "title", "role", "mb", "others", "error")} |
                    {"landing": n["landing"]["brand"], "page_file": f"{cc}/chain/{n['page']}" if n.get("page") else None} for n in N[c["start"]]]))
+(Path(a.out).parent / "known.tsv").write_text("".join(f"{k}\t{v}\n" for k, v in sorted(known.items())))
 rows = [dict(host=k, known=known.get(k, ""), starts=v) for k, v in sorted(B.items())]
 Path(a.out).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
 print(len(rows), "хостов;", collections.Counter(r["known"] or "new" for r in rows), "известных доменов", len(known))
