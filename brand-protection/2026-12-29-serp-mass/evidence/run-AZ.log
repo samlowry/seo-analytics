@@ -1,0 +1,20 @@
+10 to record, 112 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 45.83.124.17
+[1] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[0] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[3] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[5] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[0] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[3] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[2] REJ 3x mono_other      guidebook-mostbet-amp-az.com   error page: about:neterror netReset
+[1] REJ 3x mono_other      mosbet-freespins.com           landed on mostbet Mostbet
+[5] REJ 3x mono_other      mosbet-onlayn.com              clicked_stayed
+[4] REJ 7x mono_other      eyvahdolandirildim.com         landed on mostbet Mostbet
+[0] REJ 3x mono_other      mostbet-azn-casino.com         clicked_stayed
+[3] REJ 3x mono_other      mostbet-bets.com               clicked_stayed
+[2] REJ 3x mono_other      mostbet-official.beauty        clicked_stayed
+[1] REJ 3x mono_other      mostbet-oyuny.com              clicked_stayed
+[5] REJ 3x mono_other      mostbet.football               clicked_stayed
+[4] OK  3x mb_page_other   topuaecasinos.com              

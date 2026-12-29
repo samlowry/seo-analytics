@@ -1,0 +1,16 @@
+11 to record, 101 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 79.135.105.187
+[3] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[1] OK  2x mb_page_other   hr.johnnybet.com               
+[0] REJ 3x mb_page_other   fairplayeur.com                link_not_found: no call to action #3
+[0] OK  1x mb_page_other   metaratings.tj                 
+[5] REJ 4x mb_page_other   bukmetr.com                    clicked_stayed
+[3] REJ 2x redirect_other  it-khas.ru                     no_redirect
+[2] REJ 4x url_page        gta5-mods.com                  error page: about:neterror netReset
+[0] REJ 3x mono_other      missinginillinois.org          link_not_found: no call to action #3
+[5] REJ 3x mono_other      mostbet84551.shop              link_not_found: no call to action #3
+[4] REJ 4x mb_page_other   gipsyteam.ru                   clicked_stayed
+[3] REJ 5x mono_other      mostbetmostbet.com             clicked_stayed
+[1] REJ 7x mono_other      metaratings.by                 clicked_stayed

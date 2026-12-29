@@ -1,0 +1,18 @@
+14 to record, 75 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 84.252.114.6
+[3] REJ 3x mb_page_other   estafa.info                    clicked_stayed
+[1] REJ 4x url_page        ecosdelcombeima.com            error page: about:neterror netReset
+[2] REJ 4x mb_page_other   casinoalpha.com                clicked_stayed
+[1] OK  1x mb_page_other   latertulia.co                  
+[3] REJ 3x mono_other      india-mostbets.com             clicked_stayed
+[3] OK  1x url_page        nteclabs.com                   
+[4] REJ 4x url_page        bolavip.com                    error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+[3] OK  1x mb_page_other   slotscalendar.com              
+[3] OK  1x redirect_other  webmostbet.com                 
+[5] OK  6x url_page        bolavip.com                    
+[2] REJ 4x url_page        luveck.com                     clicked_stayed
+[1] REJ 4x url_page        mundodeportivo.com             clicked_stayed
+[4] REJ 4x mb_page_other   trucos.mx                      clicked_stayed
+[0] REJ 8x url_page        bolavip.com                    clicked_stayed

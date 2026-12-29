@@ -1,0 +1,23 @@
+19 to record, 56 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 79.135.105.204
+[4] OK  1x mb_page_other   bookmaker-ratings.by           
+[3] OK  1x mb_page_other   casedepariurilegale.ro         
+[3] REJ 3x mono_other      guidebook-mostbet-amp-uz.com   error page: about:neterror netReset
+[2] REJ 4x url_page        crescent-restaurant-bath.co.uk landed on mostbet Mostbet
+[5] REJ 4x url_page        biosuministros.com             landed on non_gambling Attention Required!
+[0] REJ 4x url_page        esisaojoserocasales.com.br     landed on non_gambling Attention Required!
+[1] REJ 4x mb_page_other   betnbetuz.com                  clicked_stayed
+[3] REJ 3x mono_other      kirish-mostbetuz.com           error page: about:neterror httpErrorPage
+[4] REJ 4x url_page        faretty.co                     clicked_stayed
+[2] OK  3x mono_other      lkpt.ru                        
+[4] REJ 3x mono_other      mostbetuz-kirish-uzbekistan.com open_failed: Error: Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
+[1] REJ 4x mono_other      mostbet-az-monsbet.com         open_failed: Error: Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
+[2] REJ 2x redirect_other  mostbetuztop.com               landed on mostbet Mostbet
+[3] REJ 4x mono_other      mostbet-cl-mosbet.com          open_failed: Error: Page.goto: NS_ERROR_NET_EMPTY_RESPONSE
+[2] OK  1x mb_page_other   strategya.com                  
+[4] REJ 4x url_page        on2architects.com              landed on non_gambling Attention Required!
+[1] REJ 4x url_page        spectaris-trendforum.de        clicked_stayed
+[5] REJ 8x mb_page_other   meta-ratings.kz                clicked_stayed
+[0] REJ 9x mb_page_other   metaratings.ru                 clicked_stayed

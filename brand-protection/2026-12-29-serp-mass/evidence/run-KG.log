@@ -1,0 +1,13 @@
+8 to record, 131 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 66.234.157.12
+[1] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[0] OK  1x mb_page_other   ratingbet.com                  
+[3] REJ 4x url_page        houseofcandy.co.za             landed on mostbet Mostbet
+[2] REJ 3x mono_other      mostbet-install.com            clicked_stayed
+[1] REJ 4x url_page        training-center.bg             landed on non_gambling Everything Inc.
+[5] REJ 3x mb_page_other   footballwhispers.com           clicked_stayed
+[4] REJ 4x url_page        marabella.net                  landed on non_gambling Attention Required!
+[3] OK  2x mb_page_other   vprognoze.by                   
+[0] REJ 7x mono_other      superbets.guru                 clicked_stayed

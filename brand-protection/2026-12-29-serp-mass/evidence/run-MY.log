@@ -1,0 +1,13 @@
+9 to record, 122 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 45.83.126.10
+[3] REJ 3x mono_other      dynamicefi.com                 landed on mostbet Mostbet
+[2] OK  3x url_page        mercugroup.com.my              
+[4] REJ 4x url_page        croatian.wine                  clicked_stayed
+[3] REJ 3x mono_other      mostbet-malaysia-casino.com    link_not_found: no call to action #3
+[0] REJ 4x url_page        bellyupsports.com              error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+[1] REJ 4x mb_page_other   isport.in                      error page: about:neterror netReset
+[5] REJ 7x mono_other      faboosh.in                     landed on mostbet Mostbet
+[4] REJ 7x mono_other      mostbetpartners.pro            clicked_stayed
+[2] REJ 7x mono_other      mostbet-malaysia1.com          clicked_stayed

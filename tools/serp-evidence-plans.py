@@ -30,12 +30,31 @@ def add(key, x, start, hrefs):
             if t and t not in [y["url"] for y in tg]: tg.append({"url": t, "expect": "", "brand": x["brand"][:60]})
     plans[key] = dict(key=key, geo=x["cc"], domain=h(start), label=start, start=start, verdict=x["verdict"], level=x["level"],
         category="redirect_other" if direct else "mono_other" if mono else "url_page" if x["level"] == "url" else "mb_page_other",
-        kind="redirect" if direct else "click", targets=tg[:4], cta_ok=mono or not tg)
+        kind="redirect" if direct else "click", targets=tg[:4], cta_ok=mono or not tg,
+        referer="https://www.google.com/")  # visitors come from the SERP; some pages redirect or show ads only to them
+def crossed(host, url=None):
+    """Links of the page the chain followed to another brand (first step from the start)."""
+    out = []
+    for s in bundle.get(host, {}).get("starts", []):
+        if url and s["url"].rstrip("/") != url.rstrip("/"): continue
+        by = {k["id"]: k for k in s["nodes"]}
+        for k in s["nodes"]:
+            if k["role"] != "cross": continue
+            while k["parent"] not in (None, 0): k = by[k["parent"]]
+            if k["parent"] == 0 and k["edge"] != "click" and k["url"] not in out: out.append(k["url"])
+    return out
+REDIRECT = set()  # hosts whose own page throws the visitor away with no button; none now
+BY_BUTTON = {"yeewu.net", "promow.in", "it-khas.ru", "mostbetuztop.com", "mostbetmostbet.com"}  # script buttons with no address: press by the words
+THEN = {"spectaris-trendforum.de": ["one-vv", "/registr"]}  # its link opens another Mostbet-named site, whose button leads to 1win
 skip = []
+def finish(p, x):
+    if p["domain"] in BY_BUTTON: p.update(kind="click", targets=[], cta_ok=True, category="mono_other")
+    if x.get("link_text") and p["kind"] == "click": p["cta_text"] = x["link_text"].split(" (")[0].strip()[:60]
+    if p["domain"] in THEN: p["then"] = THEN[p["domain"]]
 for host, x in sorted(final.items()):
     if x["verdict"] == "not_violator": continue
     if known.get(host): skip.append(f"{host}({known[host]})"); continue
-    add(host, x, x["url"], [x["link_href"]])
+    add(host, x, x["url"], [] if host in REDIRECT else [x["link_href"]] + (crossed(host, x["url"]) if x["link_href"] else []))
     if x["verdict"] == "violator" and x["level"] == "url":
         n = 1
         for s in bundle.get(host, {}).get("starts", []):
@@ -46,6 +65,7 @@ for host, x in sorted(final.items()):
                 while k["parent"] not in (None, 0): k = by[k["parent"]]
                 if k["parent"] == 0 and k["edge"] != "click" and k["url"] not in hrefs: hrefs.append(k["url"])
             n += 1; add(f"{host}__{n}", x | {"cc": s["cc"]}, s["url"], hrefs)
+for p in plans.values(): finish(p, final[p["key"].split("__")[0]])
 (D / "judge/final.jsonl").write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in final.values()))
 (D / "evidence-plans.jsonl").write_text("".join(json.dumps(p, ensure_ascii=False) + "\n" for p in plans.values()))
 print("хостов", len(final), collections.Counter(x["verdict"] for x in final.values()), "планов", len(plans), collections.Counter(p["verdict"] for p in plans.values()),

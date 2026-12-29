@@ -1,0 +1,28 @@
+24 to record, 32 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 72.251.222.11
+[4] OK  1x mb_page_other   dailysports.net                
+[0] OK  1x mb_page_other   askgamblers.com                
+[2] OK  2x mb_page_other   efirbet.com                    
+[2] OK  1x redirect_other  les1001creas.fr                
+[4] REJ 4x url_page        esportsdrift.com               landed on mostbet Mostbet
+[5] REJ 4x url_page        amcoa.org                      error page: about:neterror netReset
+[0] REJ 3x mono_other      guidebook-mostbet-amp.net      clicked_stayed
+[2] REJ 3x mono_other      mostbet-bdt.com                landed on mostbet Mostbet
+[3] REJ 4x url_page        africanplate.co.uk             error page: about:neterror netReset
+[1] REJ 4x url_page        cje-ndg.com                    clicked_stayed
+[5] REJ 3x mono_other      mostbet-chili.com              link_not_found: no call to action #3
+[3] REJ 3x mono_other      mostbet1-indian.com            landed on mostbet Mostbet
+[4] REJ 7x mono_other      mostbet-bonus-hu.org           landed on mostbet Mostbet
+[2] REJ 7x mono_other      mostbet.ws                     clicked_stayed
+[0] REJ 7x mono_other      mostbet.org                    landed on mostbet Mostbet
+[0] OK  1x url_page        opesvenit.com                  
+[1] REJ 7x mono_other      mostbete.net                   clicked_stayed
+[4] REJ 7x mono_other      mostbetm.com                   link_not_found: no call to action #3
+[0] OK  1x url_page        perfumeworld.com.bd            
+[3] REJ 7x mono_other      mostbetitalian.it              clicked_stayed
+[5] REJ 7x mono_other      mostbeter.com                  clicked_stayed
+[2] REJ 7x mono_other      mostbets-hungr.com             clicked_stayed
+[1] REJ 4x mb_page_other   sagdcorp.com                   clicked_stayed
+[4] REJ 4x mb_page_other   topbettingbd.com               clicked_stayed

@@ -1,0 +1,16 @@
+12 to record, 89 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.113.171.12
+[5] REJ 4x url_page        emagrecimentoeqlibri.com.br    landed on mostbet Mostbet
+[0] REJ 4x url_page        beam.pk                        clicked_stayed
+[3] REJ 4x url_page        bigdaddysmokehouse.com         landed on non_gambling Attention Required!
+[5] REJ 3x mono_other      mostbetcze.cz                  clicked_stayed
+[0] REJ 3x mono_other      mostbetonline.pk               landed on mostbet Mostbet
+[2] REJ 7x mono_other      mostbetapks.com                landed on mostbet Mostbet
+[4] REJ 7x mono_other      chinesehospital.pk             landed on mostbet Mostbet
+[1] REJ 9x mono_other      mostbet-pak.com                clicked_stayed
+[5] REJ 4x url_page        mxg.com.pk                     clicked_stayed
+[3] REJ 7x mono_other      mostbets-cz.it.com             landed on mostbet Mostbet
+[2] REJ 7x mono_other      wwwmostbet.com                 link_not_found: no call to action #3
+[0] OK  6x mono_other      pkmostbetapp.com               
