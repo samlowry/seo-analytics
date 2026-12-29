@@ -569,3 +569,482 @@ takedown:
   domain site     mostbethub.com
   url    hacked   https://valshleathers.com/mostbet-online-casino-step-by-step-registration-process/
   domain site     mostbet.expert
+exit 146.70.142.131 starts 79
+/Users/samlowry/.cache/uv/archive-v0/rsxkclBe204iW6739aWet/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+  [0] d0 mark    goal.com                                 Mostbet serp
+  [1] d0 mark    bookmaker-mostbet.in                     Mostbet serp
+  [2] d0 mark    dust2.in                                 Mostbet serp
+  [4] d0 mark    goal.com                                 Mostbet serp
+  [0] d1 mostbet rhrshrmb.com                             Mostbet mb_link
+  [1] d1 mark    bookmaker-mostbet.in                     Mostbet mb_link
+  [4] d1 neutral stubhub.com                              stubhub.com/in cta
+  [5] d0 blocked sportytrader.com                         Just a moment... serp
+[5] blocked https://www.sportytrader.com/en-in/betting-sites/mostbet/ → 
+  [0] d1 mostbet netzqimb.com                             Mostbet mb_link
+  [4] d1 mark    goal.com                                 Mostbet mb_link
+  [4] d2 mostbet rhrshrmb.com                             Mostbet mb_link
+  [4] d2 mostbet netzqimb.com                             Mostbet mb_link
+  [1] d1 mark    bookmaker-mostbet.in                     Mostbet mb_link
+  [0] d1 mostbet netzqimb.com                             Mostbet mb_link
+  [0] d1 neutral stubhub.com                              stubhub.com/in cta
+  [6] d0 mark    sportsboom.com                           Mostbet serp
+  [4] d2 mostbet netzqimb.com                             Mostbet mb_link
+[4] mostbet https://www.goal.com/en-in/betting/mostbet-app/blt06aaac19c6252727 → 
+  [2] d1 neutral goto.dust2.in                             mb_link
+  [1] d1 mark    bookmaker-mostbet.in                     Mostbet mb_link
+  [6] d1 mark    sportsboom.com                           Mostbet mb_link
+  [0] d1 mark    goal.com                                 Mostbet mb_link
+[0] mostbet https://www.goal.com/en-in/betting/mostbet-promo-code/blta86fe9abb336c → 
+  [1] d1 mark    bookmaker-mostbet.in                     Mostbet mb_link
+  [6] d1 mark    sportsboom.cl                            Mostbet mb_link
+  [7] d0 mark    solnce.co.in                             Mostbet serp
+  [6] d1 mark    sportsboom.com                           Mostbet mb_link
+  [8] d0 neutral unifiedportal-mem.epfindia.gov.in         serp
+[8] none    https://unifiedportal-mem.epfindia.gov.in/store-how-to-login-to-mostbe → 
+  [1] d2 mark    bookmaker-mostbet.in                     Mostbet mb_link
+  [6] d1 mark    sportsboom.com                           Mostbet mb_link
+  [2] d1 neutral goto.dust2.in                             mb_link
+  [9] d0 mark    mostbet1-indian.com                      Mostbet serp
+  [1] d2 mark    bookmaker-mostbet.in                     Mostbet mb_link
+[1] dead_end https://bookmaker-mostbet.in/register/ → 
+  [2] d1 blocked stake.ac                                 Just a moment... mb_section
+  [10] d0 mark    petknots.org.hk                          Mostbet serp
+  [7] d1 mark    mostbet.guide                            Mostbet mb_link
+  [9] d1 blocked livecasinocomparer.com                   Just a moment... mb_link
+  [10] d1 error   mostbet24.in                             Mostbet mb_link
+[10] dead_end https://petknots.org.hk/mostbet-login-india-2022-registration/ → 
+  [2] d1 neutral paripesa-ind.com                         404 mb_section
+  [6] d1 mark    sportsboom.com                           Mostbet mb_link
+  [7] d1 mark    solnce.co.in                             Mostbet mb_link
+  [9] d1 mark    mostbet-bd.us.com                        Mostbet mb_link
+  [6] d2 mark    sportsboom.com                           Mostbet mb_link
+  [3] d0 mark    possible11.com                           Mostbet serp
+[3] dead_end https://possible11.com/betting-apps/mostbet-betting-app/ → 
+  [6] d2 mark    sportsboom.com                           Mostbet mb_link
+  [7] d2 mostbet bjtuqfmb.com                             Mostbet mb_link
+  [9] d1 mark    mostbet1-indian.com                      Mostbet mb_link
+  [11] d0 blocked shopandbox.com                           shopandbox.com serp
+[11] blocked https://www.shopandbox.com/blog/mostbet-deposit-and-withdrawal-time-li → 
+  [6] d2 mark    sportsboom.com                           Mostbet mb_link
+  [12] d0 mark    precyclingsa.ch                          Mostbet serp
+  [7] d2 mark    mostbet.guide                            Mostbet mb_link
+[7] mostbet https://solnce.co.in/mostbet-online-casino-step-by-step-registration-p → 
+  [9] d1 mark    mostbet1-indian.com                      Mostbet mb_link
+  [6] d2 mark    sportsboom.com                           Mostbet mb_link
+  [6] d2 mark    sportsboom.com                           Mostbet mb_link
+  [12] d1 neutral precyclingsa.ch                          Precycling - Votre centre de recyclage régional mb_link
+  [14] d0 mark    codebindtechnologies.com                 Mostbet serp
+  [9] d1 mark    mostbet1-indian.com                      Mostbet mb_link
+  [13] d0 mark    mostbet-slots.pro                        Mostbet serp
+[13] dead_end https://mostbet-slots.pro/ → 
+  [6] d2 mark    sportsboom.cl                            Mostbet mb_link
+  [12] d1 mark    precyclingsa.ch                          Mostbet mb_link
+  [6] d2 mark    sportsboom.cl                            Mostbet mb_link
+  [9] d2 mark    mostbet-bd.us.com                        Mostbet mb_link
+  [15] d0 mark    mostbet-blog.in                          Mostbet serp
+  [12] d1 mark    precyclingsa.ch                          Mostbet mb_link
+  [6] d2 mark    sportsboom.cl                            Mostbet mb_link
+  [6] d2 mark    sportsboom.cl                            Mostbet mb_link
+[6] dead_end https://www.sportsboom.com/betting/reviews/mostbet/deposits/ → 
+  [15] d1 mark    mostbet-blog.in                          Mostbet mb_link
+  [9] d2 mark    mostbet-bd.us.com                        Mostbet mb_link
+  [12] d1 mark    precyclingsa.ch                          Mostbet mb_link
+  [9] d2 mark    mostbet1-indian.com                      Mostbet mb_link
+  [15] d2 mark    mostbet-blog.in                          Mostbet mb_link
+[15] dead_end https://mostbet-blog.in/deposits/ → 
+  [12] d1 mark    precyclingsa.ch                          Mostbet mb_link
+  [9] d2 mark    mostbet1-indian.com                      Mostbet mb_link
+  [12] d2 neutral precyclingsa.ch                          Precycling - Votre centre de recyclage régional mb_link
+  [17] d0 mark    efirbet.com                              Mostbet serp
+  [16] d0 blocked online.casinocity.com                    Just a moment... serp
+[16] blocked https://online.casinocity.com/sportsbooks/mostbet/ → 
+  [9] d2 mark    mostbet1-indian.com                      Mostbet mb_link
+  [12] d2 mark    precyclingsa.ch                          Mostbet mb_link
+  [17] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [9] d2 mark    mostbet1-indian.com                      Mostbet mb_link
+  [12] d2 mark    precyclingsa.ch                          Mostbet mb_link
+  [9] d3 mark    mostbet1-indian.com                      Mostbet mb_link
+[9] dead_end https://mostbet1.in/ → 
+  [17] d1 cross   1xlite-88560.pro                         1xBet mb_section
+  [18] d0 blocked arvaldevelopers.com                      Just a moment... serp
+[18] blocked https://www.arvaldevelopers.com/mostbet-online-casino-step-by-step-reg → 
+  [19] d0 neutral kijomodels.com                           509 Bandwidth Limit Exceeded serp
+[19] none    https://www.kijomodels.com/mostbet-review-pros-and-cons-of-mostbet-bet → 
+  [17] d1 neutral 1wfbel.life                              1win mb_section
+  [12] d2 error   mostbet-azerbaijan.xyz                   Mostbet mb_link
+  [20] d0 mark    cricketworld.com                         Mostbet serp
+  [17] d1 cross   melbet-77465.pro                         Melbet mb_section
+  [21] d0 mark    1960tips.com                             Mostbet serp
+  [12] d2 neutral precyclingsa.ch                          Precycling - Votre centre de recyclage régional mb_link
+  [2] d1 blocked moon.com                                 Just a moment... mb_section
+  [2] d1 blocked stake.ac                                 Just a moment... click
+[2] dead_end https://www.dust2.in/betting/sites/mostbet → 
+  [21] d1 mark    mostbets-azerbaycan.com                  Mostbet mb_link
+  [12] d2 mark    precyclingsa.ch                          Mostbet mb_link
+  [17] d1 cross   cmkt.dafapromo.com                       SPORTS WELCOME BONUS 200% UP TO INR 20,000 mb_section
+  [20] d1 mark    mostbet.com                              Mostbet mb_link
+[20] dead_end https://www.cricketworld.com/betting-reviews/mostbet.htm → 
+  [14] d1 blocked mostbet-bangladesh.bet                   Mostbet mb_link
+[14] dead_end https://codebindtechnologies.com/guide-to-mostbet-registration-and-log → 
+  [12] d2 mark    mostbet-brasil-win.com                   Mostbet mb_link
+[17] cross   https://efirbet.com/en/mostbet/ → domain:efirbet.com(site)
+  [23] d0 mark    swifthawksports.com                      Mostbet serp
+  [21] d1 cross   tawnyshrike.fun                          BC.Game cta
+  [12] d2 neutral precyclingsa.ch                          Precycling - Votre centre de recyclage régional mb_link
+  [24] d0 mark    mostbet-bonus.in                         Mostbet serp
+  [25] d0 mark    mostbet1-indian.com                      Mostbet serp
+  [23] d1 blocked mostbet-today.com                        Mostbet mb_link
+  [21] d1 neutral 1960tips.com                             Signup cta
+  [12] d2 mark    precyclingsa.ch                          Mostbet mb_link
+[12] dead_end https://precyclingsa.ch/mostbet-registration-verification-how-to-sign- → 
+  [24] d1 neutral getpocket.com                            Pocket mb_link
+  [24] d1 error   forward                                   mb_link
+  [22] d0 mark    menlohomes.amebaownd.com                 menlohomes's Ownd serp
+[22] dead_end https://menlohomes.amebaownd.com/ → 
+  [26] d0 mark    cricketweb.net                           Mostbet serp
+  [24] d1 neutral digg.com                                  mb_link
+  [23] d1 error   send                                      mb_link
+[23] dead_end https://swifthawksports.com/fast-access-to-the-mostbet-casino-what-to- → 
+  [26] d1 mark    mostbets.in                              Mostbet mb_link
+  [28] d0 mark    cricnerds.com                            Mostbet serp
+  [27] d0 blocked thehansindia.com                         Just a moment... serp
+[27] blocked https://www.thehansindia.com/games/how-to-bet-on-cricket-via-mostbet-a → 
+  [28] d1 error   send                                      mb_link
+  [26] d1 mark    cricketweb.net                           Mostbet mb_link
+[26] dead_end https://www.cricketweb.net/mostbet-app-how-to-download-and-what-it-giv → 
+  [28] d1 neutral cricnerds.com                            Cricnerds mb_link
+  [24] d1 error   jwqp816kmst.com                           mb_link
+[24] dead_end https://mostbet-bonus.in/registration/ → 
+  [28] d1 mostbet kakyfzmb.com                             Mostbet mb_link
+  [29] d0 blocked egamersworld.com                         Just a moment... serp
+[29] blocked https://egamersworld.com/blog/what-games-are-available-at-mostbet-casi → 
+  [31] d0 mark    gambling.com                             Mostbet serp
+  [28] d1 mark    cricnerds.com                            Mostbet mb_link
+  [28] d2 error   send                                      mb_link
+  [31] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [30] d0 mark    betdiary.io                              Mostbet serp
+[30] dead_end https://betdiary.io/popular-matches/ → 
+  [32] d0 mark    pgnow.in                                 Mostbet serp
+  [31] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [28] d2 neutral cricnerds.com                            Cricnerds mb_link
+[28] mostbet https://cricnerds.com/cricket-betting/mostbet-india-review/ → 
+  [31] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [32] d1 mark    mostbet-sportslk.com                     Mostbet mb_link
+  [34] d0 mark    cricketbettingadvice.com                 Mostbet serp
+  [31] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [32] d1 mark    pgnow.in                                 Mostbet mb_link
+  [31] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+[31] mostbet https://www.gambling.com/in/betting-sites/reviews/mostbet-sportsbook → 
+  [34] d1 mostbet ppkrtvmb.com                             Mostbet mb_link
+  [25] d1 error   mostbet1-indian.com                      Mostbet mb_link
+  [25] d1 mark    mostbet1-indian.com                      Mostbet mb_link
+  [25] d2 mark    mostbet1-indian.com                      Mostbet mb_link
+[25] dead_end https://mostbet1.in/money/ → 
+  [33] d0 blocked oddspedia.com                            Just a moment... serp
+[33] blocked https://oddspedia.com/bookmakers/mostbet/bonus/india → 
+  [21] d2 mostbet znx64tmb.com                              cta
+  [34] d1 mostbet ppkrtvmb.com                             Mostbet mb_link
+[34] mostbet https://www.cricketbettingadvice.com/mostbet-review/ → 
+  [35] d0 mark    isport.in                                Mostbet serp
+  [32] d1 mark    pgnow.in                                 Mostbet mb_link
+  [36] d0 mark    isport.in                                Mostbet serp
+  [21] d2 mark    mostbets-azerbaycan.com                  Mostbet mb_link
+  [37] d0 mark    mostbet.partners                         Mostbet serp
+  [35] d1 mark    isport.in                                Mostbet mb_link
+  [38] d0 neutral clapbox.com                              Clapbox serp
+[38] none    https://www.clapbox.in/mostbet-registration-step-by-step-coaching-for- → 
+  [32] d1 mark    pgnow.in                                 Mostbet mb_link
+  [36] d1 mark    isport.in                                Mostbet mb_link
+  [21] d2 mark    mostbets-azerbaycan.com                  Mostbet mb_link
+  [35] d1 mark    isport.in                                Mostbet mb_link
+  [39] d0 mark    mostbet1-indian.com                      Mostbet serp
+  [32] d1 mark    pgnow.in                                 Mostbet mb_link
+  [21] d2 mark    mostbets-azerbaycan.com                  Mostbet mb_link
+  [21] d2 mark    mostbets-azerbaycan.com                  Mostbet mb_link
+  [32] d2 mostbet diuyajmb.com                             Mostbet mb_link
+[21] cross   https://www.1960tips.com/blog/top-games-to-play-on-mostbet-casino → domain:1960tips.com(site)
+  [32] d2 mark    mostbet-sportslk.com                     Mostbet mb_link
+  [37] d1 error   resolve                                   mb_link
+[37] dead_end https://mostbet.partners/ → 
+  [32] d2 mark    pgnow.in                                 Mostbet mb_link
+  [41] d0 mark    mostbet-apks.com                         Mostbet serp
+  [40] d0 mark    registermostbet.com                      Mostbet serp
+[40] dead_end https://registermostbet.com/ → 
+  [32] d2 mark    mostbet-apk-azerbaycan.com               Mostbet mb_link
+  [41] d1 mark    mostbet-apks.com                         Mostbet mb_link
+[41] dead_end https://mostbet-apks.com/ → 
+  [42] d0 mark    mcmsecuritysrl.com                       MCM Security S.R.L. serp
+  [32] d2 mark    pgnow.in                                 Mostbet mb_link
+  [43] d0 mark    lifestylebyps.com                        Mostbet serp
+  [42] d1 neutral pedallovers.com                          Pedal Lovers mb_link
+  [32] d2 mark    pgnow.in                                 Mostbet mb_link
+  [42] d1 mark    mcmsecuritysrl.com                       Mostbet mb_link
+  [42] d1 mark    mcmsecuritysrl.com                       Mostbet mb_link
+  [32] d2 mark    mostbet-uz-apk.com                       Mostbet mb_link
+  [43] d1 blocked mostbet-bangladesh.bet                   Mostbet mb_link
+  [42] d1 mark    mcmsecuritysrl.com                       Mostbet mb_link
+  [32] d2 mark    pgnow.in                                 Mostbet mb_link
+  [43] d1 mark    arcarrierpoint.net                       Mostbet mb_link
+  [42] d1 mark    mcmsecuritysrl.com                       Mostbet mb_link
+  [32] d3 mark    mostbet-sportslk.com                     Mostbet mb_link
+[32] mostbet https://pgnow.in/mostbet-register-147/ → 
+  [36] d2 error   isportin.com                              mb_link
+  [43] d1 neutral shopify.com                              Sign in cta
+  [35] d2 error   isportin.com                              mb_link
+  [42] d2 error   mostbet-mosbet-777.com                   Mostbet mb_link
+  [44] d0 mark    mostbookie.com                           Mostbet serp
+  [39] d1 error   mostbet1-indian.com                      Mostbet mb_link
+  [39] d1 mark    mostbet1-indian.com                      Mostbet mb_link
+  [39] d1 mark    mostbet1-indian.com                      Mostbet mb_link
+  [39] d2 mark    mostbet1-indian.com                      Mostbet mb_link
+  [39] d2 mark    mostbet1-indian.com                      Mostbet mb_link
+[39] dead_end https://mostbet1.in/bonuses/ → 
+  [36] d2 mark    isport.in                                Mostbet mb_link
+  [43] d1 mark    lifestylebyps.com                        Mostbet mb_link
+  [35] d2 mark    isport.in                                Mostbet mb_link
+  [42] d2 error   mostbet-mosbet-777.com                   Mostbet mb_link
+  [45] d0 mark    mostbetapks.com                          Mostbet serp
+  [36] d2 mark    isport.in                                Mostbet mb_link
+  [44] d1 mark    mostbet.com                              Mostbet mb_link
+  [35] d2 mark    isport.in                                Mostbet mb_link
+  [42] d2 mark    mcmsecuritysrl.com                       Mostbet mb_link
+  [36] d2 mark    isport.in                                Mostbet mb_link
+  [45] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [35] d2 mark    isport.in                                Mostbet mb_link
+  [42] d2 mark    mcmsecuritysrl.com                       Mostbet mb_link
+  [43] d2 blocked mostbet-bangladesh.bet                   Mostbet mb_link
+  [36] d2 mark    isport.in                                Mostbet mb_link
+  [36] d3 mark    isport.in                                Mostbet mb_link
+  [44] d1 mark    mostbet.com                              Mostbet mb_link
+  [45] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [35] d2 mark    isport.in                                Mostbet mb_link
+  [42] d2 mark    mcmsecuritysrl.com                       Mostbet mb_link
+  [43] d2 cross   ufabet.forsale                           UFABET cta
+  [36] d3 mark    isport.in                                Mostbet mb_link
+  [36] d3 mark    isport.in                                Mostbet mb_link
+  [35] d2 mark    isport.in                                Mostbet mb_link
+  [35] d3 mark    isport.in                                Mostbet mb_link
+  [45] d1 neutral muktidrughelpline.com                    Mukti Drug Helpline mb_link
+[45] mostbet https://mostbetapks.com/ → 
+  [42] d2 mark    mcmsecuritysrl.com                       Mostbet mb_link
+  [36] d3 mark    isport.in                                Mostbet mb_link
+  [44] d1 mark    mostbet.com                              Mostbet mb_link
+  [35] d3 mark    isport.in                                Mostbet mb_link
+  [43] d2 error   tfmafslankenboxmeer.nl                    cta
+  [42] d2 mark    mcmsecuritysrl.com                       Mostbet mb_link
+  [36] d3 mark    isport.in                                Mostbet mb_link
+  [36] d4 mark    isport.in                                Mostbet mb_link
+  [46] d0 mark    tealinternational.in                     Mostbet serp
+  [35] d3 mark    isport.in                                Mostbet mb_link
+  [44] d1 neutral report.shinystat.com                      mb_link
+  [42] d2 mark    mcmsecuritysrl.com                       Mostbet mb_link
+  [43] d2 mark    arcarrierpoint.net                       Mostbet mb_link
+  [36] d4 mark    isport.in                                Mostbet mb_link
+[36] dead_end https://isport.in/risk-free-bet-in-mostbet/ → 
+  [35] d4 mark    isport.in                                Mostbet mb_link
+[35] dead_end https://isport.in/mostbet-deposit/ → 
+  [42] d2 mark    mcmsecuritysrl.com                       Mostbet mb_link
+[42] dead_end https://mcmsecuritysrl.com/1737-2/ → 
+  [43] d2 neutral mostbet-app.pk                           Mostbet mb_link
+  [46] d1 mark    mostbet.direct                           Mostbet mb_link
+  [44] d1 error   mostebet.com                              cta
+[44] dead_end https://www.mostbookie.com/ → 
+  [47] d0 neutral talaatmultiactivities.com                Page not found serp
+[47] none    https://talaatmultiactivities.com/mostbet-online-casino-step-by-step-r → 
+  [48] d0 mark    nostrabet.com                            Mostbet serp
+  [49] d0 mark    instalacionesbioclima.com                Mostbet serp
+  [43] d2 error   ptvsportstv.com.pk                        mb_link
+  [50] d0 mark    most-bet.online                          Mostbet serp
+  [46] d1 neutral topx9.top                                 cta
+  [48] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [49] d1 neutral fascinateaileadership.com                Page not found mb_link
+  [46] d1 mark    tealinternational.in                     Mostbet mb_link
+  [49] d1 mark    instalacionesbioclima.com                Mostbet mb_link
+[49] dead_end https://instalacionesbioclima.com/mostbet-platform-overview-mostbet-re → 
+[43] cross   https://lifestylebyps.com/blogs/make-money-online/top-payment-methods- → url:https://lifestylebyps.com/blogs/make-money-online/(hacked), url:https://arcarrierpoint.net/mostbet-promo-codes-ban(media)
+  [46] d2 mostbet bjtuqfmb.com                             Mostbet mb_link
+[46] mostbet https://tealinternational.in/mostbet-online-casino-registration-and-lo → 
+  [51] d0 mark    sites.google.com                         Mostbet serp
+[51] dead_end https://sites.google.com/view/023-mostbet-mir-f485f8e80a6e4f → 
+  [53] d0 cross   one-vv1526.com                           1win serp
+[53] cross   https://influencesbeauty.fr/how-to-deposit-in-mostbet/ → url:https://influencesbeauty.fr/how-to-deposit-in-most(redirect)
+  [52] d0 mark    boombetting.in                           Mostbet serp
+  [54] d0 mark    top100bookmakers.com                     Mostbet serp
+  [55] d0 mark    ksfesonline.in                           Mostbet serp
+  [56] d0 mark    mostbetdeposit.com                       Mostbet serp
+  [54] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [55] d1 mostbet hiebdjmb.com                             Mostbet cta
+[55] mostbet https://ksfesonline.in/ → 
+  [56] d1 blocked dk88sg-170.com                           Access Deny mb_link
+  [54] d1 mark    top100bookmakers.com                     Mostbet mb_link
+  [57] d0 mark    tunuyan.gov.ar                           Mostbet serp
+  [56] d1 mark    api.whatsapp.com                         WhatsApp.com mb_link
+  [54] d1 mark    top100bookmakers.com                     Mostbet mb_link
+  [56] d1 mark    mostbetdeposit.com                       Mostbet mb_link
+  [56] d2 error   get.microsoft.com                         cta
+  [54] d1 mark    top100bookmakers.com                     Mostbet mb_link
+  [56] d2 error   get.microsoft.com                         cta
+  [56] d2 mark    api.whatsapp.com                         WhatsApp.com mb_link
+[56] dead_end https://mostbetdeposit.com/ → 
+  [54] d2 cross   x.com                                    X (formerly Twitter) cta
+  [58] d0 mark    onlinecricketbetting.tv                  Mostbet serp
+  [54] d2 error   instagram.com                             cta
+  [58] d1 mostbet vzlfaomb.com                              mb_link
+[54] cross   https://www.top100bookmakers.com/bookies_mostbet.php → domain:top100bookmakers.com(site), domain:top100bookmakers.com(site)
+  [58] d1 mark    onlinecricketbetting.tv                  Mostbet mb_link
+  [48] d1 error   mostbet-bd1.com                          Mostbet mb_link
+  [59] d0 mark    possible11.com                           Mostbet serp
+  [58] d1 mark    onlinecricketbetting.tv                  Mostbet mb_link
+  [48] d1 blocked mostbet-bd3.com                          Mostbet mb_link
+  [59] d1 mark    bettingsitebangladesh.com                Mostbet mb_link
+  [58] d1 mark    onlinecricketbetting.tv                  Mostbet mb_link
+  [48] d1 mark    nostrabet.com                            Mostbet mb_link
+  [58] d2 mark    onlinecricketbetting.tv                  Mostbet mb_link
+  [59] d2 error   sitebdredir.com                           mb_link
+  [48] d1 mark    nostrabet.com                            Mostbet mb_link
+  [58] d2 blocked 10cric2027.com                           Attention Required! cta
+[58] mostbet https://onlinecricketbetting.tv/bonuses/mostbet/ → 
+  [59] d2 cross   1xlite-88560.pro                         1xBet mb_link
+  [48] d2 mostbet netzqimb.com                             Mostbet mb_link
+  [60] d0 mark    mostbet-bonus.in                         Mostbet serp
+[59] cross   https://possible11.com/blog/mostbet-cricket-betting-review-2022/ → url:https://possible11.com/blog/mostbet-cricket-bettin(media), domain:bettingsitebangladesh.com(site)
+  [60] d1 neutral getpocket.com                            Pocket mb_link
+  [60] d1 error   forward                                   mb_link
+  [60] d1 neutral digg.com                                  mb_link
+  [57] d1 blocked mostbeter.com                            Mostbet mb_link
+[57] dead_end https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registratio → 
+  [62] d0 mark    mykhel.com                               Mostbet serp
+  [50] d1 error   most-bet.online                           cta
+[50] dead_end https://most-bet.online/ → 
+  [63] d0 mark    electroncart.in                          Mostbet serp
+  [63] d1 neutral pedallovers.com                          Pedal Lovers mb_link
+  [48] d2 mark    mostbet-partner.com                      Mostbet mb_link
+[48] mostbet https://nostrabet.com/en/mostbet/ → 
+  [62] d1 neutral media-partners.io                        media-partners.io mb_link
+[62] dead_end https://www.mykhel.com/igaming/mostbet-promo-code-mybpl-400-329897.htm → 
+  [60] d1 error   jwqp816kmst.com                           mb_link
+[60] dead_end https://mostbet-bonus.in/money/ → 
+  [63] d1 mark    electroncart.in                          Mostbet mb_link
+  [64] d0 mark    femalecricket.com                        Mostbet serp
+  [65] d0 mark    cricnerds.com                            Mostbet serp
+  [63] d1 mark    electroncart.in                          Mostbet mb_link
+  [65] d1 error   send                                      mb_link
+  [65] d1 neutral cricnerds.com                            Cricnerds mb_link
+  [65] d1 mostbet kakyfzmb.com                             Mostbet mb_link
+  [66] d0 mark    gambling.com                             Mostbet serp
+  [64] d1 mark    indianhomestays.org                      Mostbet mb_link
+  [63] d1 mark    electroncart.in                          Mostbet mb_link
+  [66] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [65] d1 mark    cricnerds.com                            Mostbet mb_link
+  [65] d2 error   send                                      mb_link
+  [65] d2 neutral cricnerds.com                            Cricnerds mb_link
+[65] mostbet https://cricnerds.com/bonus-code/mostbet-promo-code/ → 
+  [66] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [64] d1 mark    femalecricket.com                        Mostbet mb_link
+  [63] d2 mark    electroncart.in                          Mostbet mb_link
+  [61] d0 mark    mostbets.net.in                          Mostbet serp
+  [61] d1 mostbet tzcwzdmb.com                             Mostbet click
+  [61] d1 mostbet tzcwzdmb.com                             Mostbet click
+  [61] d1 mostbet tzcwzdmb.com                             Mostbet click
+  [61] d1 mostbet tzcwzdmb.com                             Mostbet click
+[61] mostbet https://mostbets.net.in/registration/ → 
+  [66] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [67] d0 mostbet rhrshrmb.com                             Mostbet serp
+[67] mostbet https://mostbet-game.cfd/ → 
+  [63] d2 mark    electroncart.in                          Mostbet mb_link
+  [64] d1 mark    femalecricket.com                        Mostbet mb_link
+  [66] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [68] d0 neutral drc.uog.edu.et                           Page not found serp
+[68] none    https://drc.uog.edu.et/mostbet-registration-create-a-new-account-543/ → 
+  [69] d0 mark    mostbetapp.bet                           Mostbet serp
+  [66] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+[66] mostbet https://www.gambling.com/in/online-casinos/reviews/mostbet-casino → 
+  [63] d2 mark    electroncart.in                          Mostbet mb_link
+[63] dead_end https://electroncart.in/mostbet-deposit-methods-limits-bonus-how-to-ma → 
+  [64] d1 mark    femalecricket.com                        Mostbet mb_link
+  [52] d1 error   xmnylu0l12nymst.com                       mb_link
+[52] dead_end https://boombetting.in/mostbet/ → 
+  [70] d0 mark    bazergi.net                              Mostbet serp
+  [71] d0 mark    mostbet-ru.org                           Mostbet serp
+  [72] d0 mark    valshleathers.com                        Mostbet serp
+  [73] d0 mark    mostbethub.com                           Mostbet serp
+  [64] d2 cross   hungeractionnys.org                      404 mb_link
+  [70] d1 mark    mostbetz2.in                             Mostbet mb_link
+  [71] d1 mark    mostbet-ru.org                           Mostbet mb_link
+  [72] d1 mark    mostbet.expert                           Mostbet mb_link
+  [72] d1 neutral topx9.top                                 cta
+  [64] d2 mark    eecaac2018.org                           Mostbet mb_link
+  [73] d1 cross   lil.bet                                  lilbet mb_link
+[73] cross   https://mostbethub.com/ → domain:mostbethub.com(site)
+  [72] d1 mark    valshleathers.com                        Mostbet mb_link
+  [64] d2 mark    eecaac2018.org                           Mostbet mb_link
+  [74] d0 mark    bookmaker-mostbet.in                     Mostbet serp
+  [64] d2 mark    mgmteh.ru                                Mostbet mb_link
+  [72] d2 mostbet bjtuqfmb.com                             Mostbet mb_link
+[72] mostbet https://valshleathers.com/mostbet-online-casino-step-by-step-registrat → 
+  [74] d1 mark    bookmaker-mostbet.in                     Mostbet mb_link
+  [74] d1 mark    bookmaker-mostbet.in                     Mostbet mb_link
+  [74] d1 mark    bookmaker-mostbet.in                     Mostbet mb_link
+  [74] d1 mark    bookmaker-mostbet.in                     Mostbet mb_link
+  [74] d2 mark    bookmaker-mostbet.in                     Mostbet mb_link
+  [74] d2 mark    bookmaker-mostbet.in                     Mostbet mb_link
+[74] dead_end https://bookmaker-mostbet.in/bonus/ → 
+  [64] d2 mark    mevzuedebiyat.com                        Mostbet mb_link
+  [75] d0 mark    mostbet-blog.in                          Mostbet serp
+  [75] d1 mark    mostbet-blog.in                          Mostbet mb_link
+  [75] d2 mark    mostbet-blog.in                          Mostbet mb_link
+[75] dead_end https://mostbet-blog.in/reviews/ → 
+  [76] d0 mark    mostbet-login.click                      Mostbet serp
+  [77] d0 mark    mostbet-online.in                        Mostbet serp
+  [76] d1 mostbet weg96sbmb.com                             cta
+  [77] d1 mark    mostbet-online.in                        Mostbet mb_link
+  [70] d2 error   point-play.org                            mb_link
+  [64] d2 blocked mostbetbangladesh.net                    Mostbet mb_link
+  [76] d1 mark    mostbet-login.click                      Mostbet mb_link
+  [70] d2 mark    mostbetz2.in                             Mostbet mb_link
+  [77] d1 error   casinorealmoneyonline.su                  cta
+[77] dead_end https://mostbet-online.in/ → 
+  [64] d2 mark    femalecricket.com                        Mostbet mb_link
+  [76] d1 mark    mostbet-login.click                      Mostbet mb_link
+  [70] d2 mark    mostbetz2.in                             Mostbet mb_link
+  [78] d0 mark    mostbet.app                              Mostbet serp
+  [64] d2 mark    femalecricket.com                        Mostbet mb_link
+  [76] d1 mark    mostbet-login.click                      Mostbet mb_link
+  [70] d2 mark    mostbetz2.in                             Mostbet mb_link
+  [64] d2 blocked mostbetbd.biz                            Mostbet mb_link
+  [78] d1 mostbet bjtuqfmb.com                             Mostbet mb_link
+  [76] d1 mark    mostbet-login.click                      Mostbet mb_link
+  [69] d1 error   mostbetapp.bet                           Mostbet mb_link
+  [70] d2 mark    mostbetz2.in                             Mostbet mb_link
+[70] dead_end https://bazergi.net/mostbet-review-in-indi/ → 
+  [64] d2 mark    femalecricket.com                        Mostbet mb_link
+  [78] d1 mostbet mdacaimb.com                             Mostbet mb_link
+  [76] d2 mark    mostbet-app.vip                          Mostbet mb_link
+  [78] d1 mostbet mdacaimb.com                             Mostbet mb_link
+[78] mostbet https://mostbet.app/ → 
+  [71] d1 error   pniurl.com                                cta
+[64] cross   https://femalecricket.com/women-cricket-news/25088-register-at-mostbet → url:https://femalecricket.com/women-cricket-news/25088(hacked), domain:indianhomestays.org(site), domain:opiomgallery.com(redirect)
+  [71] d1 mostbet n37ztcmb.com                              cta
+[71] mostbet https://mostbet-ru.org/ → 
+  [76] d3 blocked cert.cga.cw                              cga.cw mb_link
+  [69] d1 error   mostbetapp.bet                           Mostbet mb_link
+  [76] d3 mostbet kxfmqfgmb.com                             cta
+[76] mostbet https://mostbet-login.click/ → 
+  [69] d1 error   mostbetapp.bet                           Mostbet mb_link
+  [69] d1 error   mostbetapp.bet                           Mostbet mb_link
+  [69] d1 error   mostbetapp.bet                           Mostbet mb_link
+[69] dead_end https://mostbetapp.bet/ → 
+takedown:
+  domain site     efirbet.com
+  domain site     1960tips.com
+  url    hacked   https://lifestylebyps.com/blogs/make-money-online/top-payment-methods-for-bangladeshi-players-on-mostbet-a-complete-guide
+  url    media    https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+  url    redirect https://influencesbeauty.fr/how-to-deposit-in-mostbet/
+  domain site     top100bookmakers.com
+  url    media    https://possible11.com/blog/mostbet-cricket-betting-review-2022/
+  domain site     bettingsitebangladesh.com
+  url    hacked   https://femalecricket.com/women-cricket-news/25088-register-at-mostbet-right-now.html
+  domain site     indianhomestays.org
+  domain redirect opiomgallery.com
+  domain site     mostbethub.com

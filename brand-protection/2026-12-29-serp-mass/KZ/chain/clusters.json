@@ -2,25 +2,6 @@
  "exit": "217.138.11.12",
  "clusters": [
   {
-   "start": "https://bookmaker-ratings.kz/ru/app-reviews/prylozhenye-mostbet-dlya-android-skachat-obzor/",
-   "verdict": "cross",
-   "crosses": [
-    "Bukmekerlar reytingi"
-   ],
-   "takedown": [
-    {
-     "target": "bookmaker-ratings.kz",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    }
-   ],
-   "tds": [
-    "bookmaker-ratings-uz.com"
-   ],
-   "visited": 5
-  },
-  {
    "start": "https://shymkent.royalfitness.kz/royal/royal2/mostbet-kz/promocodes.html",
    "verdict": "mostbet",
    "crosses": [],
@@ -37,52 +18,12 @@
    "visited": 5
   },
   {
-   "start": "https://otzovik.com/review_17464257.html",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://guidebook-mostbet-amp-ru.xyz/login-ru/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 14
-  },
-  {
    "start": "https://casino.ru/bonusy-casino-mostbet/",
    "verdict": "mostbet",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 7
-  },
-  {
-   "start": "https://vprognoze.kz/feedbacks/mostbet-com-kz/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://betonmobile.ru/promokod-bk-mostbet",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 6
-  },
-  {
-   "start": "https://partnerkin.com/tribuna/blog_mostbetpartners/samye_populyarnye_sloty_mostbe",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
   },
   {
    "start": "https://portal.kundelik.kz/ru",
@@ -93,36 +34,12 @@
    "visited": 1
   },
   {
-   "start": "https://otzovik.com/review_16957955.html",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
    "start": "https://www.election.gov.kz/rus/",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 1
-  },
-  {
-   "start": "https://otzovik.com/review_18298927.html",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://d3mxr7ovsq5s2o.cloudfront.net/by-tribuna-com/amp/casino/casino-reviews/mostbet/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
   },
   {
    "start": "https://beeline.kz/",
@@ -133,28 +50,12 @@
    "visited": 1
   },
   {
-   "start": "http://www.microteknik.com/blogs/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 8
-  },
-  {
    "start": "https://zeta.kz/catalog/tovary-dlya-doma/dekor-i-interer/zerkala",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 1
-  },
-  {
-   "start": "https://guidebook-mostbet-amp-ru.xyz/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 10
   },
   {
    "start": "https://champion92ry.livejournal.com/778726.html",
@@ -179,112 +80,6 @@
    "takedown": [],
    "tds": [],
    "visited": 9
-  },
-  {
-   "start": "https://www.melbournecabservice.com/blog/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://www.lada.kz/company_news/102692-most-bet-kz-oyynyn-alay-bastaua-bolady.html",
-   "verdict": "cross",
-   "crosses": [
-    "404"
-   ],
-   "takedown": [
-    {
-     "target": "https://www.lada.kz/company_news/102692-most-bet-kz-oyynyn-alay-bastaua-bolady.html",
-     "level": "url",
-     "why": "media",
-     "node": 0
-    },
-    {
-     "target": "eecaac2018.org",
-     "level": "domain",
-     "why": "site",
-     "node": 1
-    },
-    {
-     "target": "limmudny.org",
-     "level": "domain",
-     "why": "redirect",
-     "node": 1
-    },
-    {
-     "target": "eecaac2018.org",
-     "level": "domain",
-     "why": "site",
-     "node": 6
-    }
-   ],
-   "tds": [
-    "wcflcr2017.com"
-   ],
-   "visited": 15
-  },
-  {
-   "start": "https://centregop.org/mostbet-kz-com-onlayn-oynau/",
-   "verdict": "cross",
-   "crosses": [
-    "404"
-   ],
-   "takedown": [
-    {
-     "target": "centregop.org",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    },
-    {
-     "target": "eecaac2018.org",
-     "level": "domain",
-     "why": "site",
-     "node": 1
-    },
-    {
-     "target": "limmudny.org",
-     "level": "domain",
-     "why": "redirect",
-     "node": 1
-    },
-    {
-     "target": "eecaac2018.org",
-     "level": "domain",
-     "why": "site",
-     "node": 6
-    }
-   ],
-   "tds": [
-    "wcflcr2017.com"
-   ],
-   "visited": 15
-  },
-  {
-   "start": "https://grand-market.kz/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 3
-  },
-  {
-   "start": "https://www.passalacte.com/mostbet-pakistan-sholu-eң-үlken-oyyn-baғdarlamasy/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 3
   },
   {
    "start": "https://www.gov.kz/org/akimat-munayli/press/news/details/1347136?lang=ru",
@@ -335,22 +130,6 @@
    "visited": 1
   },
   {
-   "start": "https://computerstorethailand.com/kak-ne-upustit-vygodnye-mostbet-bonusy-i-aktsii-kz/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 6
-  },
-  {
-   "start": "https://ceforpat.com/1746-2/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
    "start": "https://champion92ry.livejournal.com/535504.html",
    "verdict": "none",
    "crosses": [],
@@ -359,24 +138,8 @@
    "visited": 1
   },
   {
-   "start": "https://www.sikayetvar.com/ru/mostbet-ru?page=2",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 15
-  },
-  {
    "start": "https://www.akorda.kz/ru",
    "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://m.vk.ru/mostbet_zerkalov",
-   "verdict": "dead_end",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -397,22 +160,6 @@
    "takedown": [],
    "tds": [],
    "visited": 1
-  },
-  {
-   "start": "https://www.premiumclassdreams.com/category/news/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
-   "start": "https://www.lada.kz/company_news/113686-otzyvy-igrokov-o-bk-mostbet.html",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
   },
   {
    "start": "https://ranking.kz/",
@@ -439,42 +186,6 @@
    "visited": 1
   },
   {
-   "start": "https://bookmaker-ratings.kz/ru/wiki/mostbet-zerkalo/",
-   "verdict": "cross",
-   "crosses": [
-    "Bukmekerlar reytingi",
-    "Winline"
-   ],
-   "takedown": [
-    {
-     "target": "bookmaker-ratings.kz",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    },
-    {
-     "target": "bookmaker-ratings.by",
-     "level": "domain",
-     "why": "site",
-     "node": 1
-    }
-   ],
-   "tds": [
-    "b.winline.by",
-    "bookmaker-ratings-uz.com",
-    "mediaaff.com"
-   ],
-   "visited": 9
-  },
-  {
-   "start": "https://guidebook-mostbet-amp-ru.xyz/download-app-ru/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 10
-  },
-  {
    "start": "https://zakon.uchet.kz/kaz/docs/Z070000310_",
    "verdict": "none",
    "crosses": [],
@@ -483,50 +194,12 @@
    "visited": 1
   },
   {
-   "start": "https://bookmaker-ratings.kz/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obhoda-blokirovki-zarubezhnogo-sajta-bk/",
-   "verdict": "cross",
-   "crosses": [
-    "Bukmekerlar reytingi",
-    "Winline",
-    "pm.by"
-   ],
-   "takedown": [
-    {
-     "target": "bookmaker-ratings.kz",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    },
-    {
-     "target": "bookmaker-ratings.by",
-     "level": "domain",
-     "why": "site",
-     "node": 1
-    }
-   ],
-   "tds": [
-    "b.winline.by",
-    "bookmaker-ratings-uz.com",
-    "click.affpart.org",
-    "mediaaff.com"
-   ],
-   "visited": 8
-  },
-  {
    "start": "https://stan.kz/qazaqstanda-oqusylardyn-qysqy-demalys-kestesi-bekitildi-443371/",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 1
-  },
-  {
-   "start": "https://www.gipsyteam.ru/betting/mostbet-casino-bonus-uzbekistan",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 3
   },
   {
    "start": "https://www.reefcasino.com.au/",
@@ -545,22 +218,6 @@
    "visited": 1
   },
   {
-   "start": "https://ozamiz.deped.gov.ph/2022/03/28/mostbet-zerkalo-rabochee-segodnja-i-sejchas-ofitsialnyj-sajt-mostbet/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
-   "start": "https://vitalise.com.br/category/mostbet-kz-онлайн-казино-ресми-сайты-слоттар-250-fs/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
    "start": "https://kase.kz/",
    "verdict": "none",
    "crosses": [],
@@ -577,22 +234,6 @@
    "visited": 1
   },
   {
-   "start": "https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 12
-  },
-  {
-   "start": "https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompanij-petropavlovska/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
    "start": "https://kazakhstan.travel/ru",
    "verdict": "none",
    "crosses": [],
@@ -607,22 +248,6 @@
    "takedown": [],
    "tds": [],
    "visited": 1
-  },
-  {
-   "start": "https://www.yandex.com.tr/video/touch/preview/4587802221708069587?parent-reqid=1777471215089386-7068815029358686829-balancer-l7leveler-kubr-yp-klg-271-BAL&text=tecavüz+filmleri",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://herobet.by/mostbet-review/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
   },
   {
    "start": "https://baq.kz/tagy-bir-onirde-100-azamatqa-300-myn-tengeden-beriletin-boldy-320058076/",
@@ -649,22 +274,6 @@
    "visited": 1
   },
   {
-   "start": "https://www.sikayetvar.com/ru/mostbet-ru",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 15
-  },
-  {
-   "start": "https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
    "start": "https://promokodus.com/kz",
    "verdict": "none",
    "crosses": [],
@@ -679,14 +288,6 @@
    "takedown": [],
    "tds": [],
    "visited": 9
-  },
-  {
-   "start": "https://blog.phoenixcontact.com/marketing-br/mostbet-мостбет-зеркало-свободное-и-обзор-са/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
   },
   {
    "start": "https://kz.siberianwellness.com/kz-ru/",
@@ -769,22 +370,6 @@
    "visited": 1
   },
   {
-   "start": "https://www.chicagoconstructionnews.com/obzor-onlajn-kazino-mostbet-v-kazahstane/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-dl-kshrmes-bonustar/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
    "start": "https://ertenmedia.kz/biyl-kazakstanda-kys-kanday-bolady-sinoptikter-ush-aydyn-bolzhamyn-zhariyalady/",
    "verdict": "none",
    "crosses": [],
@@ -795,22 +380,6 @@
   {
    "start": "https://www.casinonyc.info/",
    "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.diariocontexto.com.ar/bukmekerskaja-kompanija-mostbet-stavki-na-sport-onlaj/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://wooprugs.com/category/мостбет-зеркало-рабочее-на-сейчас-как/",
-   "verdict": "dead_end",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -850,14 +419,6 @@
   },
   {
    "start": "https://prg.kz/document/?doc_id=51003592",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://1490.com.tw/site-news/chasto-zadavaemye-voprosy-o-mostbet-bonusakh-dlia-igrokov-v-kazakhstane/",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
@@ -913,44 +474,12 @@
    "visited": 1
   },
   {
-   "start": "https://igrat.kz/mostbet/registraciya/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 9
-  },
-  {
-   "start": "https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stavk/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 5
-  },
-  {
    "start": "https://ult.kz/kz/post/qazaqstanda-kun-qasan-zylynady-sinoptikter-aldagy-us-kunge-bolzam-zasady",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 1
-  },
-  {
-   "start": "https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualnyj-zerkalo-ofitsialnogo-sajta-bk-mostbet3/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 5
-  },
-  {
-   "start": "https://vprognoze.kz/bookmakers/mostbet-com-kz/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
   },
   {
    "start": "https://www.sandiacasino.com/",
@@ -1001,23 +530,7 @@
    "visited": 1
   },
   {
-   "start": "https://www.yandex.com.tr/video/touch/preview/8910478932554830443?parent-reqid=1777471195200334-1273585958360697134-balancer-l7leveler-kubr-yp-vla-123-BAL&text=tecavüz+filmleri",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://ecco.kz/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.cybersecitservices.com/mostbet-promokod-kazakhstan-obzor-dostupnykh-bonusov-i-aktsii/",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
@@ -1049,14 +562,6 @@
    "visited": 1
   },
   {
-   "start": "https://by.tribuna.com/casino/casino-reviews/mostbet/",
-   "verdict": "blocked",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://shymkent.royalfitness.kz/royal/royal2/mostbet-kz/promo.html",
    "verdict": "mostbet",
    "crosses": [],
@@ -1065,7 +570,47 @@
    "visited": 4
   },
   {
+   "start": "https://by.tribuna.com/casino/casino-reviews/mostbet/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://bookmaker-ratings.kz/ru/app-reviews/prylozhenye-mostbet-dlya-android-skachat-obzor/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
    "start": "https://bookmaker-ratings.ru/wiki/kak-zaregistrirovatsya-na-mostbet/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://guidebook-mostbet-amp-ru.xyz/login-ru/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 10
+  },
+  {
+   "start": "https://voentorgkz.kz/catalog/furnitura/30911/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://betonmobile.ru/promokod-bk-mostbet",
    "verdict": "dead_end",
    "crosses": [],
    "takedown": [],
@@ -1073,12 +618,39 @@
    "visited": 7
   },
   {
-   "start": "https://voentorgkz.kz/catalog/furnitura/30911/",
+   "start": "https://otzovik.com/review_17464257.html",
    "verdict": "dead_end",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 2
+   "visited": 6
+  },
+  {
+   "start": "https://partnerkin.com/tribuna/blog_mostbetpartners/samye_populyarnye_sloty_mostbe",
+   "verdict": "cross",
+   "crosses": [
+    "Приложения в Google Play"
+   ],
+   "takedown": [
+    {
+     "target": "https://partnerkin.com/tribuna/blog_mostbetpartners/samye_populyarnye_sloty_mostbe",
+     "level": "url",
+     "why": "media",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "prtnk.in"
+   ],
+   "visited": 14
+  },
+  {
+   "start": "https://vprognoze.kz/feedbacks/mostbet-com-kz/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
   },
   {
    "start": "https://www.krupatom.com/education_34727",
@@ -1089,12 +661,113 @@
    "visited": 1
   },
   {
-   "start": "https://lauromuller.sc.gov.br/обзор-букмекерской-компании-mostbet-в-казах/",
-   "verdict": "none",
+   "start": "https://guidebook-mostbet-amp-ru.xyz/",
+   "verdict": "dead_end",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 1
+   "visited": 10
+  },
+  {
+   "start": "https://d3mxr7ovsq5s2o.cloudfront.net/by-tribuna-com/amp/casino/casino-reviews/mostbet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://otzovik.com/review_16957955.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://www.lada.kz/company_news/102692-most-bet-kz-oyynyn-alay-bastaua-bolady.html",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://centregop.org/mostbet-kz-com-onlayn-oynau/",
+   "verdict": "cross",
+   "crosses": [
+    "404"
+   ],
+   "takedown": [
+    {
+     "target": "centregop.org",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    },
+    {
+     "target": "eecaac2018.org",
+     "level": "domain",
+     "why": "site",
+     "node": 1
+    },
+    {
+     "target": "limmudny.org",
+     "level": "domain",
+     "why": "redirect",
+     "node": 1
+    },
+    {
+     "target": "eecaac2018.org",
+     "level": "domain",
+     "why": "site",
+     "node": 6
+    }
+   ],
+   "tds": [
+    "wcflcr2017.com"
+   ],
+   "visited": 15
+  },
+  {
+   "start": "https://otzovik.com/review_18298927.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "http://www.microteknik.com/blogs/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 10
+  },
+  {
+   "start": "https://lauromuller.sc.gov.br/обзор-букмекерской-компании-mostbet-в-казах/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://www.melbournecabservice.com/blog/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
   },
   {
    "start": "https://by.tribuna.com/casino/blogs/3276522-aviator-mostbet-2025-kak-igrat-i-vyigryvat/",
@@ -1103,6 +776,167 @@
    "takedown": [],
    "tds": [],
    "visited": 1
+  },
+  {
+   "start": "https://www.sikayetvar.com/ru/mostbet-ru?page=2",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://bookmaker-ratings.kz/ru/wiki/mostbet-zerkalo/",
+   "verdict": "cross",
+   "crosses": [
+    "Bukmekerlar reytingi"
+   ],
+   "takedown": [
+    {
+     "target": "bookmaker-ratings.kz",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "bookmaker-ratings-uz.com"
+   ],
+   "visited": 10
+  },
+  {
+   "start": "https://grand-market.kz/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://www.passalacte.com/mostbet-pakistan-sholu-eң-үlken-oyyn-baғdarlamasy/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://bookmaker-ratings.kz/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obhoda-blokirovki-zarubezhnogo-sajta-bk/",
+   "verdict": "cross",
+   "crosses": [
+    "?",
+    "Bukmekerlar reytingi",
+    "Fonbet"
+   ],
+   "takedown": [
+    {
+     "target": "bookmaker-ratings.kz",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    },
+    {
+     "target": "bookmaker-ratings.by",
+     "level": "domain",
+     "why": "site",
+     "node": 1
+    }
+   ],
+   "tds": [
+    "af-ru2e2e.com",
+    "bookmaker-ratings-uz.com",
+    "click.affpart.org",
+    "mediaaff.com"
+   ],
+   "visited": 13
+  },
+  {
+   "start": "https://computerstorethailand.com/kak-ne-upustit-vygodnye-mostbet-bonusy-i-aktsii-kz/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 7
+  },
+  {
+   "start": "https://ceforpat.com/1746-2/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://guidebook-mostbet-amp-ru.xyz/download-app-ru/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 10
+  },
+  {
+   "start": "https://m.vk.ru/mostbet_zerkalov",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://www.premiumclassdreams.com/category/news/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.lada.kz/company_news/113686-otzyvy-igrokov-o-bk-mostbet.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://www.gipsyteam.ru/betting/mostbet-casino-bonus-uzbekistan",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://ozamiz.deped.gov.ph/2022/03/28/mostbet-zerkalo-rabochee-segodnja-i-sejchas-ofitsialnyj-sajt-mostbet/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://vitalise.com.br/category/mostbet-kz-онлайн-казино-ресми-сайты-слоттар-250-fs/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompanij-petropavlovska/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
   },
   {
    "start": "https://betonmobile.kz/promokod-bk-mostbet",
@@ -1114,11 +948,51 @@
   },
   {
    "start": "https://infosport.ru/partners1/mostbet-aviator-tips-and-secrets",
-   "verdict": "error",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://www.yandex.com.tr/video/touch/preview/4587802221708069587?parent-reqid=1777471215089386-7068815029358686829-balancer-l7leveler-kubr-yp-klg-271-BAL&text=tecavüz+filmleri",
+   "verdict": "dead_end",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 1
+  },
+  {
+   "start": "https://herobet.by/mostbet-review/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://www.sikayetvar.com/ru/mostbet-ru",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://blog.phoenixcontact.com/marketing-br/mostbet-мостбет-зеркало-свободное-и-обзор-са/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
+  },
+  {
+   "start": "https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
   },
   {
    "start": "https://www.rhythmcitycasino.com/",
@@ -1129,12 +1003,28 @@
    "visited": 1
   },
   {
+   "start": "https://www.diariocontexto.com.ar/bukmekerskaja-kompanija-mostbet-stavki-na-sport-onlaj/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
    "start": "https://zhzh.info/publ/3-1-0-21585",
    "verdict": "blocked",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 1
+  },
+  {
+   "start": "https://www.chicagoconstructionnews.com/obzor-onlajn-kazino-mostbet-v-kazahstane/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
   },
   {
    "start": "https://www.hoga.marketing/mostbet-kz-telefoningizga-mostbet-kazino-ilovasini-yuklab/",
@@ -1145,6 +1035,22 @@
    "visited": 1
   },
   {
+   "start": "https://wooprugs.com/category/мостбет-зеркало-рабочее-на-сейчас-как/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-dl-kshrmes-bonustar/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
    "start": "https://www.mechta.kz/",
    "verdict": "blocked",
    "crosses": [],
@@ -1153,8 +1059,32 @@
    "visited": 1
   },
   {
+   "start": "https://igrat.kz/mostbet/registraciya/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stavk/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
+  },
+  {
    "start": "https://app.ktalk.ru/download/app",
    "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://1490.com.tw/site-news/chasto-zadavaemye-voprosy-o-mostbet-bonusakh-dlia-igrokov-v-kazakhstane/",
+   "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -1201,8 +1131,40 @@
    "visited": 1
   },
   {
+   "start": "https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualnyj-zerkalo-ofitsialnogo-sajta-bk-mostbet3/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 8
+  },
+  {
+   "start": "https://vprognoze.kz/bookmakers/mostbet-com-kz/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://www.yandex.com.tr/video/touch/preview/8910478932554830443?parent-reqid=1777471195200334-1273585958360697134-balancer-l7leveler-kubr-yp-vla-123-BAL&text=tecavüz+filmleri",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
    "start": "https://w1.dwar.ru/info/forum/topic.php?id=748651",
    "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.cybersecitservices.com/mostbet-promokod-kazakhstan-obzor-dostupnykh-bonusov-i-aktsii/",
+   "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -1219,45 +1181,12 @@
  ],
  "takedown": [
   {
-   "target": "bookmaker-ratings.kz",
-   "level": "domain",
-   "why": "site",
-   "node": 0,
-   "starts": [
-    "https://bookmaker-ratings.kz/ru/app-reviews/prylozhenye-mostbet-dlya-android-skachat-obzor/",
-    "https://bookmaker-ratings.kz/ru/wiki/mostbet-zerkalo/",
-    "https://bookmaker-ratings.kz/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obhoda-blokirovki-zarubezhnogo-sajta-bk/"
-   ]
-  },
-  {
-   "target": "https://www.lada.kz/company_news/102692-most-bet-kz-oyynyn-alay-bastaua-bolady.html",
+   "target": "https://partnerkin.com/tribuna/blog_mostbetpartners/samye_populyarnye_sloty_mostbe",
    "level": "url",
    "why": "media",
    "node": 0,
    "starts": [
-    "https://www.lada.kz/company_news/102692-most-bet-kz-oyynyn-alay-bastaua-bolady.html"
-   ]
-  },
-  {
-   "target": "eecaac2018.org",
-   "level": "domain",
-   "why": "site",
-   "node": 1,
-   "starts": [
-    "https://www.lada.kz/company_news/102692-most-bet-kz-oyynyn-alay-bastaua-bolady.html",
-    "https://www.lada.kz/company_news/102692-most-bet-kz-oyynyn-alay-bastaua-bolady.html",
-    "https://centregop.org/mostbet-kz-com-onlayn-oynau/",
-    "https://centregop.org/mostbet-kz-com-onlayn-oynau/"
-   ]
-  },
-  {
-   "target": "limmudny.org",
-   "level": "domain",
-   "why": "redirect",
-   "node": 1,
-   "starts": [
-    "https://www.lada.kz/company_news/102692-most-bet-kz-oyynyn-alay-bastaua-bolady.html",
-    "https://centregop.org/mostbet-kz-com-onlayn-oynau/"
+    "https://partnerkin.com/tribuna/blog_mostbetpartners/samye_populyarnye_sloty_mostbe"
    ]
   },
   {
@@ -1270,15 +1199,92 @@
    ]
   },
   {
+   "target": "eecaac2018.org",
+   "level": "domain",
+   "why": "site",
+   "node": 1,
+   "starts": [
+    "https://centregop.org/mostbet-kz-com-onlayn-oynau/",
+    "https://centregop.org/mostbet-kz-com-onlayn-oynau/"
+   ]
+  },
+  {
+   "target": "limmudny.org",
+   "level": "domain",
+   "why": "redirect",
+   "node": 1,
+   "starts": [
+    "https://centregop.org/mostbet-kz-com-onlayn-oynau/"
+   ]
+  },
+  {
+   "target": "bookmaker-ratings.kz",
+   "level": "domain",
+   "why": "site",
+   "node": 0,
+   "starts": [
+    "https://bookmaker-ratings.kz/ru/wiki/mostbet-zerkalo/",
+    "https://bookmaker-ratings.kz/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obhoda-blokirovki-zarubezhnogo-sajta-bk/"
+   ]
+  },
+  {
    "target": "bookmaker-ratings.by",
    "level": "domain",
    "why": "site",
    "node": 1,
    "starts": [
-    "https://bookmaker-ratings.kz/ru/wiki/mostbet-zerkalo/",
     "https://bookmaker-ratings.kz/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obhoda-blokirovki-zarubezhnogo-sajta-bk/"
    ]
   }
  ],
- "homes": {}
+ "homes": {
+  "partnerkin.com": {
+   "mb": 0,
+   "gambling": true,
+   "gambling_title": false,
+   "title": "Рейтинг партнерских программ, партнерок",
+   "final": "https://partnerkin.com/",
+   "error": null
+  },
+  "centregop.org": {
+   "mb": 9,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Казино pin up kz",
+   "final": "https://centregop.org/",
+   "error": null
+  },
+  "eecaac2018.org": {
+   "mb": 7,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Mostbet KZ",
+   "final": "https://eecaac2018.org/",
+   "error": null
+  },
+  "limmudny.org": {
+   "mb": 7,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Mostbet KZ",
+   "final": "https://eecaac2018.org/",
+   "error": null
+  },
+  "bookmaker-ratings.kz": {
+   "mb": 5,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Рейтинг Букмекеров Казахстан (РБ Казахстан) | Онлайн ставки на спорт КЗ",
+   "final": "https://bookmaker-ratings.kz/ru/",
+   "error": null
+  },
+  "bookmaker-ratings.by": {
+   "mb": 1,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Рейтинг Букмекеров Беларусь (РБ) | Онлайн ставки на спорт",
+   "final": "https://bookmaker-ratings.by/ru/",
+   "error": null
+  }
+ }
 }
