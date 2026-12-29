@@ -21,7 +21,7 @@ A start already in <out-dir>/clusters.jsonl is skipped, so an interrupted run co
 
 Writes <out-dir>/nodes.jsonl (one line a visited page) and <out-dir>/clusters.json (per start URL: verdict and takedown).
 """
-import argparse, asyncio, json, os, re, subprocess, sys, time, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+import argparse, asyncio, gzip, hashlib, json, os, re, subprocess, sys, time, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -38,13 +38,17 @@ CTA = re.compile(r"бонус|\bbonus|регистрац|\bregist|\bsign ?up\b|�
 GATE = re.compile(r"/(go|out|link|click|redirect|visit|goto|away|ref|play|reg|register|bonus|promo|bk)(/|\?|$|\.php)", re.I)
 BLOCKED = re.compile(r"just a moment|un momento|um momento|chwileczk|okamžik|один момент|attention required|checking your browser|ddos|access denied|403 forbidden", re.I)
 SKIP = re.compile(r"(^|\.)(google\.|facebook\.|t\.me|telegram|vk\.com|youtube\.|instagram\.|twitter\.|x\.com|yandex\.|apple\.com|"
-                  r"wikipedia|cloudflare|adobe\.com|dmca\.com|uptodown\.com|apps\.apple\.com|tiktok\.|whatsapp|linkedin\.com/share|pinterest\.com/pin/create)", re.I)
+                  r"wikipedia|cloudflare|adobe\.com|dmca\.com|uptodown\.com|apps\.apple\.com|tiktok\.|whatsapp|linkedin\.com|pinterest\.\w+|reddit\.com|connect\.mail\.ru|connect\.ok\.ru|tumblr\.com|perplexity\.ai|grok\.com|"
+                  r"chatgpt\.com|openai\.com|claude\.ai|gemini\.google|namecheap\.com|liveinternet\.ru|gordonmoody|gamcare|gamstop|gambleaware|gamblingtherapy|gamblersanonymous|gamblingcommission|begambleaware)", re.I)
 PLATFORMS = re.compile(
     r"(^|\.)(behance\.net|medium\.com|blogspot\.com|wordpress\.com|telegra\.ph|teletype\.in|sites\.google\.com|github\.io|"
     r"gitlab\.io|tumblr\.com|notion\.site|wixsite\.com|weebly\.com|webflow\.io|pages\.dev|netlify\.app|vercel\.app|"
     r"glitch\.me|tilda\.ws|ucoz\.\w+|livejournal\.com|dzen\.ru|substack\.com|gitbook\.io|issuu\.com|scribd\.com|"
     r"slideshare\.net|reddit\.com|quora\.com|pinterest\.\w+|linkedin\.com|trustpilot\.com|dribbble\.com|deviantart\.com|"
     r"carrd\.co|strikingly\.com|jimdosite\.com|yolasite\.com|mystrikingly\.com|bitbucket\.io|codepen\.io|hashnode\.dev)$", re.I)
+# Mostbet's own mirrors: <random>mb.com with a partner or client id, e.g. rhrshrmb.com/casino?registration=1&cid=8583935237&pid=318504
+MIRROR = re.compile(r"https?://[a-z0-9]+mb\.com/(\S*[?&](cid|pid)=\d|\w{4}(\s|$))", re.I)
+CHALLENGE = re.compile(r"_cf_chl_opt|cf-error-details|sgcaptcha", re.I)  # Cloudflare's page in any language
 GEO = {"KZ": (2398, "ru"), "PK": (2586, "en"), "AR": (2032, "es"), "CZ": (2203, "cs"), "PL": (2616, "pl"),
        "PT": (2620, "pt"), "MX": (2484, "es"), "IN": (2356, "en"), "DE": (2276, "de")}
 
@@ -112,7 +116,8 @@ def pick(links, page_host, mono, fanout):
 async def settle(page, wait=20):
     for _ in range(wait):
         t = (await page.title()) or ""
-        if not re.search(r"just a moment|один момент|attention required|checking your browser|ddos", t, re.I):
+        wait_more = re.search(r"just a moment|один момент|checking your browser|ddos|^loading https?://|^redirecting", t, re.I)
+        if not wait_more and not await page.evaluate("() => !!window._cf_chl_opt"):
             return t
         await asyncio.sleep(1)
     return await page.title()
@@ -257,7 +262,7 @@ async def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("out"); ap.add_argument("--proxy", required=True)
     ap.add_argument("--urls"); ap.add_argument("--query"); ap.add_argument("--cc")
-    ap.add_argument("--depth", type=int, default=4); ap.add_argument("--fanout", type=int, default=3)
+    ap.add_argument("--depth", type=int, default=4); ap.add_argument("--fanout", type=int, default=5)
     ap.add_argument("--max-nodes", type=int, default=25, help="pages visited per start URL")
     ap.add_argument("--concurrency", type=int, default=3)
     ap.add_argument("--ours", default=str(ROOT / "brand-protection/our-domains.txt"))
@@ -298,9 +303,18 @@ async def main():
                             "final": r.get("final"), "error": r.get("error")}
             return homes[h]
 
+        def keep(start, n, r):
+            """The page a judge will read: its text and every link, one file a node."""
+            (out / "pages").mkdir(exist_ok=True)
+            name = hashlib.sha1(start.encode()).hexdigest()[:12] + f"-{n['id']}.json.gz"
+            with gzip.open(out / "pages" / name, "wt") as g:
+                json.dump({"url": n["url"], "final": n["final"], "title": n["title"], "text": (r.get("text") or "")[:20000],
+                           "links": r.get("links") or []}, g, ensure_ascii=False)
+            n["page"] = "pages/" + name
+
         async def chain(start, idx):
             ctx = await light(await browser.new_context())
-            nodes, seen, by_id = [], set(), {}
+            nodes, seen, by_id, clicked = [], set(), {}, False
             frontier = [(start, "https://www.google.com/", None, {"edge": "serp", "text": "", "head": ""}, 0, None)]
             try:
                 while frontier and len(nodes) < a.max_nodes:
@@ -320,15 +334,20 @@ async def main():
                     n["others"] = other_brands(text)
                     ident = lb.identify(fin, r.get("title") or "", r.get("html") or "", r.get("text") or "")
                     n["landing"] = {k: ident[k] for k in ("kind", "brand", "evidence", "pid")}
+                    moved = d == 0 and not same_site(fh, host(start))  # the result itself redirects to another site
+                    if r.get("html"):
+                        keep(start, n, r)
                     if fh in ours:
                         n["role"] = "ours"
+                    elif MIRROR.search(fin + " " + (r.get("title") or "") + " " + url):
+                        n["role"] = "mostbet"
                     elif r.get("error") and not r.get("html"):
                         n["role"] = "error"
                     elif ident["kind"] == "mostbet" and ident["evidence"] == "mostbet_assets":
                         n["role"] = "mostbet"
-                    elif BLOCKED.search(r.get("title") or ""):
+                    elif BLOCKED.search(r.get("title") or "") or (CHALLENGE.search(r.get("html") or "") and len(r.get("text") or "") < 2500):
                         n["role"] = "blocked"
-                    elif ident["kind"] == "other_gambling" and n["mb"] == 0 and d > 0 and not same_site(fh, by_id[parent]["host"]):
+                    elif ident["kind"] == "other_gambling" and n["mb"] == 0 and (moved or d > 0 and not same_site(fh, by_id[parent]["host"])):
                         n["role"] = "cross"
                     elif d > 0 and n["mb"] == 0 and lb.GAMBLING.search(fh) and not MB.search(fh) and \
                             not same_site(fh, by_id[parent]["host"]):
@@ -346,9 +365,14 @@ async def main():
                             for l in picked:
                                 frontier.append((l["href"], fin, n["id"], l, d + 1, None))
                             if not picked and mono:  # nothing to follow by address: click the calls to action
+                                clicked = True
                                 for t, r2 in await click_through(ctx, fin, ref, a.fanout):
                                     frontier.append((r2["final"], fin, n["id"], {"edge": "click", "text": t, "head": ""}, d + 1, r2))
                     nodes.append(n); by_id[n["id"]] = n
+                    if not frontier and not clicked and nodes[0]["role"] == "mark" and not any(x["role"] in ("mostbet", "cross") for x in nodes):
+                        clicked = True  # the links led nowhere: click the start page's buttons
+                        for t, r2 in await click_through(ctx, nodes[0]["final"], "https://www.google.com/", a.fanout):
+                            frontier.append((r2["final"], nodes[0]["final"], 0, {"edge": "click", "text": t, "head": ""}, 1, r2))
                     print(f"  [{idx}] d{d} {n['role']:7} {fh[:40]:40} {n['landing']['brand'] or ''} {n['edge']}", flush=True)
                 # a cross anywhere below a mark node makes every mark node on its path a takedown node
                 by = {n["id"]: n for n in nodes}
@@ -390,7 +414,11 @@ async def main():
                 landed = [n for n in nodes if n["role"] in ("mostbet", "cross")]
                 marks = [n for n in nodes if n["role"] == "mark"]
                 # dead_end: pages with the mark, but no followed link reached any landing — not "clean", just unresolved
-                verdict = "cross" if hot else "mostbet" if landed else "error" if nodes and nodes[0]["role"] == "error" else \
+                direct = nodes and nodes[0]["role"] == "cross"  # the result redirects straight to another operator
+                if direct:
+                    named = bool(MB.search(host(start)))
+                    take.append({"target": host(start) if named else start, "level": "domain" if named else "url", "why": "redirect", "node": 0})
+                verdict = "cross" if hot or direct else "mostbet" if landed else "error" if nodes and nodes[0]["role"] == "error" else \
                           "blocked" if nodes and nodes[0]["role"] == "blocked" else "dead_end" if marks else "none"
                 c = {"start": start, "verdict": verdict, "crosses": crosses, "takedown": take, "tds": tds,
                      "visited": len(nodes)}

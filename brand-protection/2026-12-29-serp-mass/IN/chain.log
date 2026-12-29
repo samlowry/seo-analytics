@@ -520,3 +520,6 @@ takedown:
   url    hacked   https://valshleathers.com/mostbet-online-casino-step-by-step-registration-process/
   domain site     mostbet.expert
   domain site     mostbethub.com
+exit 146.70.142.131 starts 9
+/Users/samlowry/.cache/uv/archive-v0/rsxkclBe204iW6739aWet/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")

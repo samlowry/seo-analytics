@@ -1,0 +1,1256 @@
+{
+ "exit": "79.135.105.205",
+ "clusters": [
+  {
+   "start": "https://sport.ua/betting/bookmakers/mostbet/prilozhenie",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.ua-football.com/ru-uz/betting/bookmakers/mostbet/app",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://sport.ua/bookmakers-uzbekistan/mostbet/android",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.ua-football.com/ru-uz/betting/bookmakers/mostbet/app-android",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbet-mostbetkirish.com/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 14
+  },
+  {
+   "start": "https://www.ua-football.com/ru-uz/betting/bookmakers/mostbet",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://betnbetuz.com/bonus/promokodi-mostbet-uzbekistan",
+   "verdict": "cross",
+   "crosses": [
+    "Olimpbet"
+   ],
+   "takedown": [
+    {
+     "target": "betnbetuz.com",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    },
+    {
+     "target": "betnbetuz.com",
+     "level": "domain",
+     "why": "site",
+     "node": 3
+    }
+   ],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://lacayena.net/category/mostbet-kirish/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://cliftonbc.webnode.page/guestbook/discussioncbm_904961/360/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://jcbodyshop.com/mostbet-onlayn-kazino-ozbekistonda-royxatdan-otish-214/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://casino-bonuses-uz.com/mostbet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://siliconus.com/category/mostbet-oynash/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 8
+  },
+  {
+   "start": "https://my.uzbmb.uz/site/sign-up",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://audiomack.com/mostbetuzbeki/re-ups",
+   "verdict": "cross",
+   "crosses": [
+    "My Lotteries PLAY Casino"
+   ],
+   "takedown": [
+    {
+     "target": "https://audiomack.com/mostbetuzbeki/re-ups",
+     "level": "url",
+     "why": "hacked",
+     "node": 0
+    },
+    {
+     "target": "mostbet-uzbeki.com",
+     "level": "domain",
+     "why": "site",
+     "node": 1
+    },
+    {
+     "target": "mostbet-uzbeki.com",
+     "level": "domain",
+     "why": "site",
+     "node": 4
+    }
+   ],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://www.casedepariurilegale.ro/mostbet-promokod-b",
+   "verdict": "cross",
+   "crosses": [
+    "Linebet",
+    "PariPesa"
+   ],
+   "takedown": [
+    {
+     "target": "casedepariurilegale.ro",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "al23pp.org",
+    "combodef.com",
+    "lb-aff.com",
+    "redlinebet2377.com"
+   ],
+   "visited": 4
+  },
+  {
+   "start": "http://m3a2.de/about/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://betnbetuz.com/blog/zerkalo-mostbet-uz",
+   "verdict": "cross",
+   "crosses": [
+    "Olimpbet"
+   ],
+   "takedown": [
+    {
+     "target": "betnbetuz.com",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    },
+    {
+     "target": "betnbetuz.com",
+     "level": "domain",
+     "why": "site",
+     "node": 3
+    }
+   ],
+   "tds": [],
+   "visited": 7
+  },
+  {
+   "start": "https://sportclan.ru/bk/bonus-pri-registracii-v-1xstavka-kakoj-vzyat/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://biosuministros.com/mostbet-kirish-yangi-foydalanuvchilar-uchun-toliq-qollanma/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://legalbet.ru/shkola-bettinga/vivod-sredstv-bk-mostbet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://stavkinasport.com/kak-vyvesti-dengi-mostbet/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://legalbet.ru/shkola-bettinga/kak-popolnit-schet-v-mostbet-varianti-popolneniya-balansa/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://meta-ratings.kz/best-bookmakers/mostbet-popolnit-schyet/",
+   "verdict": "cross",
+   "crosses": [
+    "1xBet",
+    "Parimatch",
+    "Winline"
+   ],
+   "takedown": [
+    {
+     "target": "meta-ratings.kz",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    },
+    {
+     "target": "metaratings.ru",
+     "level": "domain",
+     "why": "site",
+     "node": 1
+    },
+    {
+     "target": "metaratings.ru",
+     "level": "domain",
+     "why": "site",
+     "node": 2
+    },
+    {
+     "target": "metaratings.tj",
+     "level": "domain",
+     "why": "site",
+     "node": 6
+    },
+    {
+     "target": "meta-ratings.kz",
+     "level": "domain",
+     "why": "site",
+     "node": 7
+    }
+   ],
+   "tds": [
+    "affcl.org",
+    "refpa0861.com"
+   ],
+   "visited": 15
+  },
+  {
+   "start": "https://raffles-international.org/mostbet-da-qanday-qilib-tez-va-oson-pul-kiritish-va-yechish-mumkin/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbetuz-kirish-uzbekistan.com/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 14
+  },
+  {
+   "start": "https://spectaris-trendforum.de/category/kazino-mostbet-uz-registratsiia-bonusy-aviator-mostbet-845",
+   "verdict": "cross",
+   "crosses": [
+    "1win"
+   ],
+   "takedown": [
+    {
+     "target": "https://spectaris-trendforum.de/category/kazino-mostbet-uz-registratsiia-bonusy-aviator-mostbet-845",
+     "level": "url",
+     "why": "hacked",
+     "node": 0
+    },
+    {
+     "target": "lkpt.ru",
+     "level": "domain",
+     "why": "site",
+     "node": 1
+    },
+    {
+     "target": "mostbetuztop.com",
+     "level": "domain",
+     "why": "redirect",
+     "node": 1
+    }
+   ],
+   "tds": [],
+   "visited": 5
+  },
+  {
+   "start": "https://glamp.stayminty.com/tag/mostbet-oynash/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://planeasevilla.com/category/mostbet-casino-uz-online/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://my.gov.uz/uz/page/registration-ONEID-system",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://hamkorbank.uz/uz/physical/money-transfers/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "http://www.commune-ksouressef.com/tag/mostbet-uz/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbetuz-kirish-uzbekistan.com/royxatdan-olish/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 14
+  },
+  {
+   "start": "https://www.gazeta.uz/ru/2026/12/08/ida21/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://fotiou.com/mostbet-ozbekistonda/skachat-prilozhenie-mostbet-dlia-android-apk-i-ios-posetiteliam/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://jpg.pe/category/mostbet-kirish/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://betnbetuz.com/bonuses/mostbet-uz",
+   "verdict": "cross",
+   "crosses": [
+    "Olimpbet"
+   ],
+   "takedown": [
+    {
+     "target": "betnbetuz.com",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [],
+   "visited": 7
+  },
+  {
+   "start": "https://hamkorbank.uz/uz/business/cash-management-services/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://seropedica.rj.gov.br/category/mostbet-kirish/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.ticketfederation.com/category/kazino-mostbet-uz-registratsiia-bonusy-aviator-mostbet-738/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://back9parlor.com/category/mostbet-oynash-211/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://giffinbakerfamily.webnode.page/guestbook/discussioncbm_629577/720/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://cbu.uz/upload/iblock/705/qhtb9ym1i82se1lvfve6beqfr4kftbib/Naqd-pul-muomalasi-bo_yicha-sharh-_-final.pdf",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://hoteldepasoprincesa.com/category/мостбет-mostbet-уз-узбекистан-букмекерская/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://metaratings.ru/best-bookmakers/mostbet-popolnit-schyet/",
+   "verdict": "cross",
+   "crosses": [
+    "1xBet",
+    "Parimatch",
+    "Winline"
+   ],
+   "takedown": [
+    {
+     "target": "metaratings.ru",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    },
+    {
+     "target": "metaratings.by",
+     "level": "domain",
+     "why": "site",
+     "node": 1
+    },
+    {
+     "target": "metaratings.tj",
+     "level": "domain",
+     "why": "site",
+     "node": 3
+    },
+    {
+     "target": "metaratings.ru",
+     "level": "domain",
+     "why": "site",
+     "node": 5
+    },
+    {
+     "target": "meta-ratings.kz",
+     "level": "domain",
+     "why": "site",
+     "node": 10
+    }
+   ],
+   "tds": [
+    "affcl.org",
+    "refpa0861.com"
+   ],
+   "visited": 15
+  },
+  {
+   "start": "https://podrobno.uz/cat/obchestvo/v-uzbekistane-prekratili-rabotu-bolee-chetverti-musornykh-poligonov-do-kontsa-goda-zakroyut-eshche-1/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.winstanleyhouse.co.uk/category/mostbet-promokod-982/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://play-apk.net/12722-mostbet.html",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.gipsyteam.ru/betting/mostbet-casino-depozit-uzbekistan",
+   "verdict": "cross",
+   "crosses": [
+    "?",
+    "Marathonbet"
+   ],
+   "takedown": [
+    {
+     "target": "gipsyteam.ru",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "clicks.af-pb06e2.com",
+    "mrthn.ru"
+   ],
+   "visited": 4
+  },
+  {
+   "start": "https://betteam.pro/blog/kak-popolnit-schet-mostbet",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mobi.uz/uz/uslugi/account/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://open.spotify.com/episode/5OQ4iMo782fJIEgF2TEDKd",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.mygroglass.com/category/mostbet-oynash/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 8
+  },
+  {
+   "start": "https://www.mersineimza.com/2026/11/17/obzor-funktsionala-saita-kak-mostbet-voiti-v-lichnyi-kabinet/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://garpeval.com/category/mostbet-uz-kirish/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://aloqabank.uz/uz/press_center/adverts/zoomrad-mobil-ilovasida-https-zoomrad-uz-kartadan-kartaga-pul-o-tkazmalari-p2p-shartlariga-o-zgartir/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://vinodelsol.com/tag/mostbet-uz/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.uzairways.com/uz/onlayn-royxatdan-otish",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://nova24.uz/uzbekistan/v-uzbekistane-bloger-prisvoil-bolshe-polmilliarda-sumov-na-sborah-dlya-bednoj-semi/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.factorys.com.mx/mostbet-onlayn-mobil-ilovasi-har-joyda-tikish-qanday-ishlaydi/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 8
+  },
+  {
+   "start": "https://www.strategya.com/bonuses/bonusy-mostbet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://my.gov.uz/uz/service/707",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.hoteldario.com/tag/kingdom-uz/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 11
+  },
+  {
+   "start": "https://lp.dicadehoje7.com/category/mostbet-oynash/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://journallemonteregien.com/mostbet-stavki-vash-shag.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://ipakyulibank.uz/physical/tolovlar-va-pul-otkazmalari/visa-direct",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://cdek-express.uz/ru/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.apkfiles.com/apk-617150/mostbet",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://stavkinasport.com/otzyvy-bk-mostbet-com/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://betzona.ru/bookmakers-articles/kak-vyvesti-dengi-v-bk-mostbet",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://ach.gov.uz/uz/events-nav/news/detail/6abd1dfc10b396e9037e1fb3",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://developer.android.com/studio?hl=ru",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://guldu.uz/uz/faoliyat/news/18876-otmlarga-kirish-uchun-onlayn-royxatdan-otish-video.html",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://cbu.uz/uz/monetary-policy/publications/reviews/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://gatesit.ac.in/category/приложение-mostbet-uz-скачать-на-андроид-apk-айфо/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.firefox.com/ru/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.konstsud.uz/ru",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.mamabonus.com/casino/mostbet-casino-bonus-codes",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://vprognoze.uz/wiki/vyvod-sredstv-s-bukmekerskoj-kontory-mostbet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://bookmaker-ratings.by/casino/wiki/depozit-v-mostbet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://mostbetomad.com/mostbet/yechib-olish/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 7
+  },
+  {
+   "start": "https://turonbank.uz/uz/corporate/operations-of-foreign-economic-activity/opening-and-maintaining-accounts/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://maagilinepesa.ee/obsuzhdenie-oshibok-i-reshenii-mostbet-voiti/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
+  },
+  {
+   "start": "https://www.hayatlikonak.com/category/prilozhenie-mostbet-uz-skachat-na-android-apk-aifon-ios-698/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://nestone.uz/assets/pages/?registraciya_i_verifikaciya_na_mostbet__2.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://mkbank.uz/uz/press_center/news/mikrokreditbank-va-payporter-o-zbekiston-va-turkiya-o-rtasida-tezkor-pul-o-tkazmalari/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://faretty.co/tag/мостбет-узбекистан/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 7
+  },
+  {
+   "start": "https://customs.uz/ru",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://lex.uz/docs/-7897630",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mover.uz/watch/vGBoqqqm",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://ipakyulibank.uz/physical/tolovlar-va-pul-otkazmalari/unionpay-money-express",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.op2000.com/tag/kingdom-uz/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://saylov.uz/ru",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://on2architects.com/en/kak-ustanovit-i-skachat-prilozhenie-mostbet-na-aifon-polnoe-rukovodstvo.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://sporttikishuz.com/mostbet-reviews/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://betslive.ru/bonus-bk/mostbet/mostbet-bonus-pri-registratsii/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 9
+  },
+  {
+   "start": "https://www.esisaojoserocasales.com.br/mobilnye-prilozhenija-mostbet-dlja-android-i-ios-174/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://mostbetomad.com/mostbet/registratsiya/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 8
+  },
+  {
+   "start": "https://mainstreetpiercings.com/tag/mostbet-uz/page/3/",
+   "verdict": "cross",
+   "crosses": [
+    "1win"
+   ],
+   "takedown": [
+    {
+     "target": "https://mainstreetpiercings.com/tag/mostbet-uz/page/3/",
+     "level": "url",
+     "why": "hacked",
+     "node": 0
+    },
+    {
+     "target": "https://mainstreetpiercings.com/%d1%81%d0%ba%d0%b0%d1%87%d0%b0%d1%82%d1%8c-%d0%bc%d0%be%d1%81%d1%82%d0%b1%d0%b5%d1%82-%d1%83%d0%b7%d0%b1%d0%b5%d0%ba%d0%b8%d1%81%d1%82%d0%b0%d0%bd-skachat-mostbet-android-apk-ios-96/",
+     "level": "url",
+     "why": "hacked",
+     "node": 2
+    },
+    {
+     "target": "lkpt.ru",
+     "level": "domain",
+     "why": "site",
+     "node": 6
+    },
+    {
+     "target": "mostbetuztop.com",
+     "level": "domain",
+     "why": "redirect",
+     "node": 6
+    }
+   ],
+   "tds": [],
+   "visited": 11
+  },
+  {
+   "start": "https://www.crescent-restaurant-bath.co.uk/category/приложение-mostbet-uz-скачать-на-андроид-apk-айфо/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://guidebook-mostbet-amp-uz.com/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 10
+  }
+ ],
+ "takedown": [
+  {
+   "target": "betnbetuz.com",
+   "level": "domain",
+   "why": "site",
+   "node": 0,
+   "starts": [
+    "https://betnbetuz.com/bonus/promokodi-mostbet-uzbekistan",
+    "https://betnbetuz.com/bonus/promokodi-mostbet-uzbekistan",
+    "https://betnbetuz.com/blog/zerkalo-mostbet-uz",
+    "https://betnbetuz.com/blog/zerkalo-mostbet-uz",
+    "https://betnbetuz.com/bonuses/mostbet-uz"
+   ]
+  },
+  {
+   "target": "https://audiomack.com/mostbetuzbeki/re-ups",
+   "level": "url",
+   "why": "hacked",
+   "node": 0,
+   "starts": [
+    "https://audiomack.com/mostbetuzbeki/re-ups"
+   ]
+  },
+  {
+   "target": "mostbet-uzbeki.com",
+   "level": "domain",
+   "why": "site",
+   "node": 1,
+   "starts": [
+    "https://audiomack.com/mostbetuzbeki/re-ups",
+    "https://audiomack.com/mostbetuzbeki/re-ups"
+   ]
+  },
+  {
+   "target": "casedepariurilegale.ro",
+   "level": "domain",
+   "why": "site",
+   "node": 0,
+   "starts": [
+    "https://www.casedepariurilegale.ro/mostbet-promokod-b"
+   ]
+  },
+  {
+   "target": "meta-ratings.kz",
+   "level": "domain",
+   "why": "site",
+   "node": 0,
+   "starts": [
+    "https://meta-ratings.kz/best-bookmakers/mostbet-popolnit-schyet/",
+    "https://meta-ratings.kz/best-bookmakers/mostbet-popolnit-schyet/",
+    "https://metaratings.ru/best-bookmakers/mostbet-popolnit-schyet/"
+   ]
+  },
+  {
+   "target": "metaratings.ru",
+   "level": "domain",
+   "why": "site",
+   "node": 1,
+   "starts": [
+    "https://meta-ratings.kz/best-bookmakers/mostbet-popolnit-schyet/",
+    "https://meta-ratings.kz/best-bookmakers/mostbet-popolnit-schyet/",
+    "https://metaratings.ru/best-bookmakers/mostbet-popolnit-schyet/",
+    "https://metaratings.ru/best-bookmakers/mostbet-popolnit-schyet/"
+   ]
+  },
+  {
+   "target": "metaratings.tj",
+   "level": "domain",
+   "why": "site",
+   "node": 6,
+   "starts": [
+    "https://meta-ratings.kz/best-bookmakers/mostbet-popolnit-schyet/",
+    "https://metaratings.ru/best-bookmakers/mostbet-popolnit-schyet/"
+   ]
+  },
+  {
+   "target": "https://spectaris-trendforum.de/category/kazino-mostbet-uz-registratsiia-bonusy-aviator-mostbet-845",
+   "level": "url",
+   "why": "hacked",
+   "node": 0,
+   "starts": [
+    "https://spectaris-trendforum.de/category/kazino-mostbet-uz-registratsiia-bonusy-aviator-mostbet-845"
+   ]
+  },
+  {
+   "target": "lkpt.ru",
+   "level": "domain",
+   "why": "site",
+   "node": 1,
+   "starts": [
+    "https://spectaris-trendforum.de/category/kazino-mostbet-uz-registratsiia-bonusy-aviator-mostbet-845",
+    "https://mainstreetpiercings.com/tag/mostbet-uz/page/3/"
+   ]
+  },
+  {
+   "target": "mostbetuztop.com",
+   "level": "domain",
+   "why": "redirect",
+   "node": 1,
+   "starts": [
+    "https://spectaris-trendforum.de/category/kazino-mostbet-uz-registratsiia-bonusy-aviator-mostbet-845",
+    "https://mainstreetpiercings.com/tag/mostbet-uz/page/3/"
+   ]
+  },
+  {
+   "target": "metaratings.by",
+   "level": "domain",
+   "why": "site",
+   "node": 1,
+   "starts": [
+    "https://metaratings.ru/best-bookmakers/mostbet-popolnit-schyet/"
+   ]
+  },
+  {
+   "target": "gipsyteam.ru",
+   "level": "domain",
+   "why": "site",
+   "node": 0,
+   "starts": [
+    "https://www.gipsyteam.ru/betting/mostbet-casino-depozit-uzbekistan"
+   ]
+  },
+  {
+   "target": "https://mainstreetpiercings.com/tag/mostbet-uz/page/3/",
+   "level": "url",
+   "why": "hacked",
+   "node": 0,
+   "starts": [
+    "https://mainstreetpiercings.com/tag/mostbet-uz/page/3/"
+   ]
+  },
+  {
+   "target": "https://mainstreetpiercings.com/%d1%81%d0%ba%d0%b0%d1%87%d0%b0%d1%82%d1%8c-%d0%bc%d0%be%d1%81%d1%82%d0%b1%d0%b5%d1%82-%d1%83%d0%b7%d0%b1%d0%b5%d0%ba%d0%b8%d1%81%d1%82%d0%b0%d0%bd-skachat-mostbet-android-apk-ios-96/",
+   "level": "url",
+   "why": "hacked",
+   "node": 2,
+   "starts": [
+    "https://mainstreetpiercings.com/tag/mostbet-uz/page/3/"
+   ]
+  }
+ ],
+ "homes": {
+  "audiomack.com": {
+   "mb": 0,
+   "gambling": false,
+   "gambling_title": false,
+   "title": "Audiomack - Music platform empowering artists & fans | Audiomack",
+   "final": "https://audiomack.com/",
+   "error": null
+  },
+  "betnbetuz.com": {
+   "mb": 0,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "betnbet: ставки на спорт и букмекерские конторы Узбекистана",
+   "final": "https://betnbetuz.com/",
+   "error": null
+  },
+  "mostbet-uzbeki.com": {
+   "mb": 67,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Mostbet O'zbekiston: Top Kazino & Pul O'yinlar",
+   "final": "https://mostbet-uzbeki.com/",
+   "error": null
+  },
+  "casedepariurilegale.ro": {
+   "mb": 1,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Case de Pariuri Legale: Casă de pariuri licențiate, Cazino Romania - RO",
+   "final": "https://www.casedepariurilegale.ro/",
+   "error": null
+  },
+  "spectaris-trendforum.de": {
+   "mb": 0,
+   "gambling": false,
+   "gambling_title": false,
+   "title": "SPECTARIS trendFORUM",
+   "final": "https://spectaris-trendforum.de/",
+   "error": null
+  },
+  "lkpt.ru": {
+   "mb": 14,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Мостбет – вход на официальный сайт БК Mostbet и казино",
+   "final": "https://lkpt.ru/",
+   "error": null
+  },
+  "gipsyteam.ru": {
+   "mb": 0,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Покер онлайн — лучшие покер-румы, бонусы и фрироллы | GipsyTeam.Ru",
+   "final": "https://www.gipsyteam.ru/",
+   "error": null
+  },
+  "metaratings.ru": {
+   "mb": 0,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Ставки на спорт и букмекерские конторы – Metaratings",
+   "final": "https://metaratings.ru/",
+   "error": null
+  },
+  "meta-ratings.kz": {
+   "mb": 0,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Новости спорта: спортивная аналитика, эксклюзивы, интервью, статьи, прогнозы – meta-ratings.kz",
+   "final": "https://meta-ratings.kz/",
+   "error": null
+  },
+  "metaratings.by": {
+   "mb": 0,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Ставки на спорт онлайн и букмекерские конторы Беларуси – Все о интернет БК в РБ",
+   "final": "https://metaratings.by/",
+   "error": null
+  },
+  "metaratings.tj": {
+   "mb": 0,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Metaratings - про букмекерские конторы и ставки на спорт в Таджикистане",
+   "final": "https://metaratings.tj/",
+   "error": null
+  },
+  "mainstreetpiercings.com": {
+   "mb": 0,
+   "gambling": false,
+   "gambling_title": false,
+   "title": "Hypoallergenic Earrings | Main Street Piercing",
+   "final": "https://mainstreetpiercings.com/",
+   "error": null
+  }
+ }
+}

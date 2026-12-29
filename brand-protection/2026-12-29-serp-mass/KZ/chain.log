@@ -533,3 +533,65 @@ takedown:
   domain redirect limmudny.org
   domain site     centregop.org
   domain site     bookmaker-ratings.by
+exit 217.138.11.12 starts 21
+/Users/samlowry/.cache/uv/archive-v0/rsxkclBe204iW6739aWet/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+  [5] d0 neutral lauromuller.sc.gov.br                    Loading https://lauromuller.sc.gov.br/%D0%BE%D0%B1%D0%B7%D0% serp
+[5] none    https://lauromuller.sc.gov.br/обзор-букмекерской-компании-mostbet-в-ка → 
+  [3] d0 mark    voentorgkz.kz                            Loading https://voentorgkz.kz/catalog/furnitura/30911/ serp
+  [0] d0 blocked by.tribuna.com                           Один момент… serp
+[0] blocked https://by.tribuna.com/casino/casino-reviews/mostbet/ → 
+  [4] d0 blocked krupatom.com                             Один момент… serp
+[4] blocked https://www.krupatom.com/education_34727 → 
+  [6] d0 blocked by.tribuna.com                           Один момент… serp
+[6] blocked https://by.tribuna.com/casino/blogs/3276522-aviator-mostbet-2025-kak-i → 
+  [1] d0 mark    shymkent.royalfitness.kz                 Mostbet serp
+  [3] d1 neutral voentorgkz.kz                             mb_link
+[3] dead_end https://voentorgkz.kz/catalog/furnitura/30911/ → 
+  [2] d0 mark    bookmaker-ratings.ru                     Mostbet serp
+  [10] d0 blocked zhzh.info                                Один момент… serp
+[10] blocked https://zhzh.info/publ/3-1-0-21585 → 
+  [11] d0 error   hoga.marketing                            serp
+[11] error   https://www.hoga.marketing/mostbet-kz-telefoningizga-mostbet-kazino-il → 
+  [12] d0 blocked mechta.kz                                Один момент… serp
+[12] blocked https://www.mechta.kz/ → 
+  [9] d0 error   rhythmcitycasino.com                      serp
+[9] error   https://www.rhythmcitycasino.com/ → 
+  [7] d0 error   betonmobile.kz                            serp
+[7] error   https://betonmobile.kz/promokod-bk-mostbet → 
+  [8] d0 error   infosport.ru                              serp
+[8] error   https://infosport.ru/partners1/mostbet-aviator-tips-and-secrets → 
+  [1] d1 error   vqsxe536mb.com                            mb_link
+  [14] d0 error   annk.kz                                   serp
+[14] error   https://www.annk.kz/forum/instrumenty/obzor-platformy-mostbet-v-kazaxs → 
+  [17] d0 error   incaventures.com                          serp
+[17] error   https://incaventures.com/en/2026/01/06/mostbet-online-622/ → 
+  [18] d0 error   parlam.kz                                 serp
+[18] error   https://www.parlam.kz/en/ → 
+  [1] d1 mostbet mostbetkazinokazakhstan.com              Mostbet mb_link
+  [1] d1 neutral shymkent.royalfitness.kz                  mb_link
+[1] mostbet https://shymkent.royalfitness.kz/royal/royal2/mostbet-kz/promo.html → 
+  [2] d1 error   bookmaker-ratings.ru                      mb_link
+  [15] d0 blocked pricom.kz                                Один момент… serp
+[15] blocked https://pricom.kz/obshhestvo/bk-mostbet-vhod-v-lichnyj-kabinet-na-ofit → 
+  [20] d0 blocked misto.vn.ua                              Один момент… serp
+[20] blocked https://misto.vn.ua/novini-kompaniy/mostbet-te-zhii-kezdesetin-mәselel → 
+  [2] d1 mark    bookmaker-ratings.ru                     Mostbet mb_link
+  [13] d0 error   app.ktalk.ru                              serp
+[13] error   https://app.ktalk.ru/download/app → 
+  [2] d1 mark    bookmaker-ratings.ru                     Mostbet mb_link
+  [2] d2 mark    bookmaker-ratings.ru                     Mostbet mb_link
+  [16] d0 error   gosuslugi.ru                              serp
+[16] error   https://www.gosuslugi.ru/myschool → 
+  [19] d0 error   w1.dwar.ru                                serp
+[19] error   https://w1.dwar.ru/info/forum/topic.php?id=748651 → 
+  [2] d2 error   bookmaker-ratings.ru                      mb_link
+  [2] d2 mark    bookmaker-ratings.ru                     Mostbet mb_link
+[2] dead_end https://bookmaker-ratings.ru/wiki/kak-zaregistrirovatsya-na-mostbet/ → 
+takedown:
+  domain site     bookmaker-ratings.kz
+  url    media    https://www.lada.kz/company_news/102692-most-bet-kz-oyynyn-alay-bastaua-bolady.html
+  domain site     eecaac2018.org
+  domain redirect limmudny.org
+  domain site     centregop.org
+  domain site     bookmaker-ratings.by
