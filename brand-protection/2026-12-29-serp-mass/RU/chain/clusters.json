@@ -1,5 +1,5 @@
 {
- "exit": "146.70.231.5",
+ "exit": "146.70.231.12",
  "clusters": [
   {
    "start": "https://www.sports.ru/betting/blogs/1753526.html",
@@ -18,43 +18,8 @@
    "visited": 1
   },
   {
-   "start": "https://mos-hydro-grid07.top/",
-   "verdict": "cross",
-   "crosses": [
-    "br3eze-l4ca-9.com"
-   ],
-   "takedown": [
-    {
-     "target": "mos-hydro-grid07.top",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    }
-   ],
-   "tds": [
-    "hustle-every-day.top"
-   ],
-   "visited": 2
-  },
-  {
-   "start": "https://bookmaker-ratings.ru/app-reviews/prylozhenye-mostbet-dlya-android-skachat-obzor/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 15
-  },
-  {
    "start": "https://www.sports.ru/betting/blogs/3119886.html",
    "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://mostbetjz.ru/bonus-125/",
-   "verdict": "error",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -69,124 +34,8 @@
    "visited": 1
   },
   {
-   "start": "https://freesoft.ru/android/mostbet/download/199356",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 9
-  },
-  {
-   "start": "https://vprognoze.ru/wiki/registraciya-v-bk-mostbet/",
-   "verdict": "cross",
-   "crosses": [
-    "Betcity",
-    "Fonbet",
-    "Loading https://fon.bet/?deepLink=%7B%22name%22%3A%22start_a"
-   ],
-   "takedown": [
-    {
-     "target": "vprognoze.ru",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    }
-   ],
-   "tds": [
-    "clicks.af-ru2e2e.com"
-   ],
-   "visited": 4
-  },
-  {
-   "start": "https://www.sikayetvar.com/ru/mostbet-ru/mostbet-ne-vyvodat-dengi-nov-sisteme-ukazano-cto-vyplata-proizvedena",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 15
-  },
-  {
    "start": "https://sfr.gov.ru/",
    "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.kabev.org/2026/10/27/na-kakie-sportivnye-sobytiia-mozhno-delat-stavki-v-mostbet-kazhdyi-den/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://betzona.ru/bookmakers-articles/kak-proyti-registraciyu-na-oficialnom-sayte-mostbet",
-   "verdict": "cross",
-   "crosses": [
-    "Betboom",
-    "Leon"
-   ],
-   "takedown": [
-    {
-     "target": "betzona.ru",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    }
-   ],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://guidebook-mostbet-amp.net/casino/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 7
-  },
-  {
-   "start": "https://gus-info.ru/digest/digest_1507.html",
-   "verdict": "cross",
-   "crosses": [
-    "LiveInternet @ Статистика и дневники, почта и поиск"
-   ],
-   "takedown": [
-    {
-     "target": "https://gus-info.ru/digest/digest_1507.html",
-     "level": "url",
-     "why": "media",
-     "node": 0
-    },
-    {
-     "target": "betislot.ru",
-     "level": "domain",
-     "why": "site",
-     "node": 2
-    },
-    {
-     "target": "gou.ru",
-     "level": "domain",
-     "why": "redirect",
-     "node": 2
-    }
-   ],
-   "tds": [],
-   "visited": 9
-  },
-  {
-   "start": "https://apk.lenobl.ru/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://ekoniva-apk.ru/",
-   "verdict": "error",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -201,12 +50,12 @@
    "visited": 1
   },
   {
-   "start": "https://www.apkfiles.com/apk-616650/mostbet",
-   "verdict": "dead_end",
+   "start": "https://apk.lenobl.ru/",
+   "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
+   "visited": 1
   },
   {
    "start": "https://1c-prosto.ru/text/1c-mk-apk",
@@ -231,6 +80,195 @@
    "takedown": [],
    "tds": [],
    "visited": 1
+  },
+  {
+   "start": "https://sberdevices.ru/help-b2b/sberbox-salute-telecom/apps/install-apps/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.orientmuseum.ru/iskusstvo_afriki_segodnya/index.php",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://support.kaspersky.ru/16085",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.aeroflot.ru/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "http://www.admkrsk.ru/citytoday/Pages/default.aspx",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://minfin.gov.ru/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.cleverence.ru/downloads/result/50671/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://russia.ru/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mos-hydro-grid07.top/",
+   "verdict": "cross",
+   "crosses": [
+    "1win"
+   ],
+   "takedown": [
+    {
+     "target": "mos-hydro-grid07.top",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "hustle-every-day.top",
+    "r1wupqe.com"
+   ],
+   "visited": 2
+  },
+  {
+   "start": "https://bookmaker-ratings.ru/app-reviews/prylozhenye-mostbet-dlya-android-skachat-obzor/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://mostbetjz.ru/bonus-125/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://freesoft.ru/android/mostbet/download/199356",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://vprognoze.ru/wiki/registraciya-v-bk-mostbet/",
+   "verdict": "cross",
+   "crosses": [
+    "Betcity",
+    "FONBET",
+    "Fonbet",
+    "Marathonbet",
+    "Melbet"
+   ],
+   "takedown": [
+    {
+     "target": "vprognoze.ru",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "click.ppmelbet.ru",
+    "clicks.af-ru2e2e.com",
+    "mrthnnn.ru"
+   ],
+   "visited": 6
+  },
+  {
+   "start": "https://www.sikayetvar.com/ru/mostbet-ru/mostbet-ne-vyvodat-dengi-nov-sisteme-ukazano-cto-vyplata-proizvedena",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://www.kabev.org/2026/10/27/na-kakie-sportivnye-sobytiia-mozhno-delat-stavki-v-mostbet-kazhdyi-den/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://betzona.ru/bookmakers-articles/kak-proyti-registraciyu-na-oficialnom-sayte-mostbet",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://guidebook-mostbet-amp.net/casino/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 11
+  },
+  {
+   "start": "https://gus-info.ru/digest/digest_1507.html",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://ekoniva-apk.ru/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.apkfiles.com/apk-616650/mostbet",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
   },
   {
    "start": "https://veterinary.arriah.ru/jour",
@@ -262,26 +300,10 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
+   "visited": 8
   },
   {
    "start": "https://www.nalog.gov.ru/rn77/",
-   "verdict": "error",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://sberdevices.ru/help-b2b/sberbox-salute-telecom/apps/install-apps/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.orientmuseum.ru/iskusstvo_afriki_segodnya/index.php",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
@@ -297,30 +319,6 @@
    "visited": 2
   },
   {
-   "start": "https://support.kaspersky.ru/16085",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.aeroflot.ru/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "http://www.admkrsk.ru/citytoday/Pages/default.aspx",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://androidtop.net/7726-mostbet.html",
    "verdict": "dead_end",
    "crosses": [],
@@ -334,15 +332,15 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 8
+   "visited": 11
   },
   {
    "start": "https://mediotejo.net/mostbet-online-mostbet-ofitsialnomu-sajt-bukmekerskoj-kompanii-i-kazin/",
-   "verdict": "none",
+   "verdict": "dead_end",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 1
+   "visited": 6
   },
   {
    "start": "https://onlybet.ru/bonusy/bonusy-mostbet",
@@ -368,22 +366,6 @@
     "tracker.partnersmelbet.ru"
    ],
    "visited": 4
-  },
-  {
-   "start": "https://minfin.gov.ru/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.cleverence.ru/downloads/result/50671/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
   },
   {
    "start": "https://www.geofloortex.com/ofitsialnyi-sait-mostbet-rabochie-zerkala-a-segodnia-registratsiia-i-vkhod-na-sait-mostbet/",
@@ -415,15 +397,7 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://russia.ru/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 6
   },
   {
    "start": "https://wvstavke.ru/bonusy/mostbet",
@@ -454,42 +428,6 @@
    ]
   },
   {
-   "target": "betzona.ru",
-   "level": "domain",
-   "why": "site",
-   "node": 0,
-   "starts": [
-    "https://betzona.ru/bookmakers-articles/kak-proyti-registraciyu-na-oficialnom-sayte-mostbet"
-   ]
-  },
-  {
-   "target": "https://gus-info.ru/digest/digest_1507.html",
-   "level": "url",
-   "why": "media",
-   "node": 0,
-   "starts": [
-    "https://gus-info.ru/digest/digest_1507.html"
-   ]
-  },
-  {
-   "target": "betislot.ru",
-   "level": "domain",
-   "why": "site",
-   "node": 2,
-   "starts": [
-    "https://gus-info.ru/digest/digest_1507.html"
-   ]
-  },
-  {
-   "target": "gou.ru",
-   "level": "domain",
-   "why": "redirect",
-   "node": 2,
-   "starts": [
-    "https://gus-info.ru/digest/digest_1507.html"
-   ]
-  },
-  {
    "target": "onlybet.ru",
    "level": "domain",
    "why": "site",
@@ -509,44 +447,12 @@
    "final": "https://mos-hydro-grid07.top/",
    "error": null
   },
-  "betzona.ru": {
-   "mb": 0,
-   "gambling": true,
-   "gambling_title": true,
-   "title": "Прогнозы и ставки на спорт на сегодня от профессионалов",
-   "final": "https://betzona.ru/",
-   "error": null
-  },
   "vprognoze.ru": {
    "mb": 0,
    "gambling": true,
    "gambling_title": true,
    "title": "Прогнозы на спорт на сегодня и завтра, аналитика и ставки | Впрогнозе",
    "final": "https://vprognoze.ru/",
-   "error": null
-  },
-  "gus-info.ru": {
-   "mb": 0,
-   "gambling": true,
-   "gambling_title": false,
-   "title": "Гусь-Инфо. Официальный сайт города Гусь-Хрустальный.",
-   "final": "https://gus-info.ru/",
-   "error": null
-  },
-  "betislot.ru": {
-   "mb": 6,
-   "gambling": true,
-   "gambling_title": true,
-   "title": "Рейтинг капперов, букмекеров | Ставки на спорт и прогнозы | betislot.ru",
-   "final": "https://betislot.ru/",
-   "error": null
-  },
-  "gou.ru": {
-   "mb": 6,
-   "gambling": true,
-   "gambling_title": true,
-   "title": "Рейтинг капперов, букмекеров | Ставки на спорт и прогнозы | betislot.ru",
-   "final": "https://betislot.ru/",
    "error": null
   },
   "onlybet.ru": {

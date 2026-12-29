@@ -2,64 +2,7 @@
  "exit": "217.113.171.12",
  "clusters": [
   {
-   "start": "https://mostbetonline.pk/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 3
-  },
-  {
-   "start": "https://www.transfermarkt.com/betting/mostbet-app-apk-download/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 5
-  },
-  {
-   "start": "https://mostbetonline.pk/aviator-game/",
-   "verdict": "cross",
-   "crosses": [
-    "Game"
-   ],
-   "takedown": [
-    {
-     "target": "mostbetonline.pk",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    }
-   ],
-   "tds": [],
-   "visited": 2
-  },
-  {
-   "start": "https://www.trustpilot.com/review/mostbet.com",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://tribuna.com/en/casino/casino-reviews/mostbet/",
-   "verdict": "blocked",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://code.org/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.pokerlistings.com/casino-sites/mostbet-casino",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
@@ -83,22 +26,6 @@
    "visited": 1
   },
   {
-   "start": "https://mxg.com.pk/registration-steps-for-mostbet-and-mobile-app-functionality/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
-   "start": "https://nefsagroup.com/most-bet-betting-platform-a-complete-guide/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://m.imdb.com/title/tt1049413/",
    "verdict": "none",
    "crosses": [],
@@ -107,92 +34,12 @@
    "visited": 1
   },
   {
-   "start": "https://www.bigdaddysmokehouse.com/how-to-earn-money-online-with-mostbet/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 3
-  },
-  {
-   "start": "https://www.sports.gov.pk/",
-   "verdict": "error",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://mostbetonline.pk/casino/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 3
-  },
-  {
-   "start": "https://www.transfermarkt.com/betting/bonus/mostbet/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://dailysports.net/bookmakers/mostbet/aviator/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 8
-  },
-  {
    "start": "https://www.teamviewer.com/en-us/download/windows/",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 1
-  },
-  {
-   "start": "https://www.stakegains.com/blogs/registration-and-authorization-on-mostbet-in-pakistan-a-complete-guide/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://www.crunchbase.com/organization/mostbet",
-   "verdict": "blocked",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://pakistan.gov.pk/",
-   "verdict": "error",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://beam.pk/mostbet-app-pakistan-review-thrilling-mobile-experience/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://vivi.fitactive.it/tour/mostbet-uz-onlayn-bonusi-va-promoaksiya-tushunchasi/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 12
   },
   {
    "start": "https://www.teamviewer.com/en/download/windows/",
@@ -219,28 +66,12 @@
    "visited": 1
   },
   {
-   "start": "https://pkmostbetapp.com/en/register.html",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://www.intel.com/content/www/us/en/download/785597/intel-arc-graphics-windows.html",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 1
-  },
-  {
-   "start": "https://www.livescore.com/en-tz/betting-sites/mostbet-review/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
   },
   {
    "start": "https://www.elastic.co/downloads/elasticsearch",
@@ -259,14 +90,6 @@
    "visited": 1
   },
   {
-   "start": "https://nettv4u.com/information-technology/article/games/how-to-register-an-account-in-app-mostbet-for-android",
-   "verdict": "blocked",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://www.rottentomatoes.com/m/up",
    "verdict": "none",
    "crosses": [],
@@ -275,23 +98,7 @@
    "visited": 1
   },
   {
-   "start": "https://emagrecimentoeqlibri.com.br/maximize-your-earnings-with-mostbet-betting/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 3
-  },
-  {
    "start": "https://www.fbr.gov.pk/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.climatecasechart.com/document/envol-vert-et-al-v-casino_fad5",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
@@ -307,49 +114,8 @@
    "visited": 1
   },
   {
-   "start": "https://anydesk.com/en/downloads/windows",
-   "verdict": "blocked",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.sportsindiashow.com/comprehensive-guide-mostbet-bonuses-pakistan/",
-   "verdict": "blocked",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://virtuguardtt.com/mostbet-registration-304/mostbet-casino-804/",
-   "verdict": "cross",
-   "crosses": [
-    "Loading https://diuyajmb.com/casino?registration=1&cid=85836"
-   ],
-   "takedown": [
-    {
-     "target": "https://virtuguardtt.com/mostbet-registration-304/mostbet-casino-804/",
-     "level": "url",
-     "why": "hacked",
-     "node": 0
-    },
-    {
-     "target": "mostbet-club-world.pk",
-     "level": "domain",
-     "why": "site",
-     "node": 1
-    }
-   ],
-   "tds": [
-    "redir.mostbet-club-world.pk"
-   ],
-   "visited": 6
-  },
-  {
-   "start": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5lp-sg-jjjjjjjjjjjjj",
-   "verdict": "error",
+   "start": "https://www.climatecasechart.com/document/envol-vert-et-al-v-casino_fad5",
+   "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -372,14 +138,6 @@
    "visited": 1
   },
   {
-   "start": "https://www.ppsc.gop.pk/",
-   "verdict": "error",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://www.greenbrier.com/casino/",
    "verdict": "none",
    "crosses": [],
@@ -396,40 +154,8 @@
    "visited": 1
   },
   {
-   "start": "https://pkmostbetapp.com/register.html",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://tourism.gov.pk/",
-   "verdict": "error",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://jrsurfaces.com/review-of-the-official-website-of-mostbet-in-uzbekistan/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
    "start": "https://code.ngo/",
    "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.livecasinocomparer.com/online-casino/mostbet-review/",
-   "verdict": "blocked",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -442,14 +168,6 @@
    "takedown": [],
    "tds": [],
    "visited": 1
-  },
-  {
-   "start": "https://www.hoteldario.com/mostbet-official-site-in-india-25000-for-free-bets-login-registratio/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 12
   },
   {
    "start": "https://www.anaconda.com/download",
@@ -484,22 +202,6 @@
    "visited": 1
   },
   {
-   "start": "https://wwwmostbet.com/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
-   "start": "https://mostbetapks.com/aviator/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
    "start": "https://internationalaccord.org/countries/pakistan/",
    "verdict": "none",
    "crosses": [],
@@ -508,32 +210,8 @@
    "visited": 1
   },
   {
-   "start": "https://mostbet-pak.com/guides/app-download/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://casinobonus2.co/mostbet-casino-50-free-spins-6741",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 7
-  },
-  {
    "start": "https://www.pixar.com/upfilm",
    "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.sportsindiashow.com/mostbet-site-login-registration/",
-   "verdict": "blocked",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -564,36 +242,12 @@
    "visited": 1
   },
   {
-   "start": "https://www.trustpilot.com/review/mostbet-bangladesh.bet",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://www.betensured.com/blog/mostbet-bookmaker-a-winning-choice-for-pakistani-players/",
-   "verdict": "blocked",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://studio.code.org/",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 1
-  },
-  {
-   "start": "https://www.gamingdebugged.com/2024/06/11/mostbet-pakistan-and-its-feature-rich-app/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 5
   },
   {
    "start": "https://www.hec.gov.pk/",
@@ -620,49 +274,8 @@
    "visited": 1
   },
   {
-   "start": "https://www.mostbetrk.com/",
-   "verdict": "cross",
-   "crosses": [
-    "Купить домен"
-   ],
-   "takedown": [
-    {
-     "target": "mostbetrk.com",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    }
-   ],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://www.nfsautomation.com/mostbet-partners-simple-method-earning-money-from-players",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://www.disneyplus.com/browse/entity-f820c0a3-e646-4b75-8dd1-87f6d776c32b",
    "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://mostbet.web.pk/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://www.fpsc.gov.pk/",
-   "verdict": "error",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -685,6 +298,408 @@
    "visited": 1
   },
   {
+   "start": "https://www.milsport.one/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbetonline.pk/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.transfermarkt.com/betting/mostbet-app-apk-download/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 7
+  },
+  {
+   "start": "https://mostbetonline.pk/aviator-game/",
+   "verdict": "cross",
+   "crosses": [
+    "Game"
+   ],
+   "takedown": [
+    {
+     "target": "mostbetonline.pk",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.trustpilot.com/review/mostbet.com",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://tribuna.com/en/casino/casino-reviews/mostbet/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.pokerlistings.com/casino-sites/mostbet-casino",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mxg.com.pk/registration-steps-for-mostbet-and-mobile-app-functionality/",
+   "verdict": "cross",
+   "crosses": [
+    "1win"
+   ],
+   "takedown": [
+    {
+     "target": "https://mxg.com.pk/registration-steps-for-mostbet-and-mobile-app-functionality/",
+     "level": "url",
+     "why": "media",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "bobaffs.org",
+    "r1wxdat.life"
+   ],
+   "visited": 2
+  },
+  {
+   "start": "https://nefsagroup.com/most-bet-betting-platform-a-complete-guide/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.bigdaddysmokehouse.com/how-to-earn-money-online-with-mostbet/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.sports.gov.pk/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbetonline.pk/casino/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://www.transfermarkt.com/betting/bonus/mostbet/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 8
+  },
+  {
+   "start": "https://dailysports.net/bookmakers/mostbet/aviator/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 12
+  },
+  {
+   "start": "https://www.stakegains.com/blogs/registration-and-authorization-on-mostbet-in-pakistan-a-complete-guide/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 9
+  },
+  {
+   "start": "https://www.crunchbase.com/organization/mostbet",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://pakistan.gov.pk/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://beam.pk/mostbet-app-pakistan-review-thrilling-mobile-experience/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://vivi.fitactive.it/tour/mostbet-uz-onlayn-bonusi-va-promoaksiya-tushunchasi/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://pkmostbetapp.com/en/register.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.livescore.com/en-tz/betting-sites/mostbet-review/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://nettv4u.com/information-technology/article/games/how-to-register-an-account-in-app-mostbet-for-android",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://emagrecimentoeqlibri.com.br/maximize-your-earnings-with-mostbet-betting/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://anydesk.com/en/downloads/windows",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.sportsindiashow.com/comprehensive-guide-mostbet-bonuses-pakistan/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://virtuguardtt.com/mostbet-registration-304/mostbet-casino-804/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://pakistancode.gov.pk/english/UY2FqaJw1-apaUY2Fqa-apaUY2Npa5lp-sg-jjjjjjjjjjjjj",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.ppsc.gop.pk/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://pkmostbetapp.com/register.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://tourism.gov.pk/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://jrsurfaces.com/review-of-the-official-website-of-mostbet-in-uzbekistan/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.livecasinocomparer.com/online-casino/mostbet-review/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.hoteldario.com/mostbet-official-site-in-india-25000-for-free-bets-login-registratio/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://wwwmostbet.com/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://mostbetapks.com/aviator/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://mostbet-pak.com/guides/app-download/",
+   "verdict": "cross",
+   "crosses": [
+    "Megapari"
+   ],
+   "takedown": [
+    {
+     "target": "mostbet-pak.com",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "a2qn61.megapari-285001.com",
+    "firstredirect.top"
+   ],
+   "visited": 6
+  },
+  {
+   "start": "https://casinobonus2.co/mostbet-casino-50-free-spins-6741",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 10
+  },
+  {
+   "start": "https://www.sportsindiashow.com/mostbet-site-login-registration/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.trustpilot.com/review/mostbet-bangladesh.bet",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://www.betensured.com/blog/mostbet-bookmaker-a-winning-choice-for-pakistani-players/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.gamingdebugged.com/2024/06/11/mostbet-pakistan-and-its-feature-rich-app/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
+  },
+  {
+   "start": "https://www.mostbetrk.com/",
+   "verdict": "cross",
+   "crosses": [
+    "Купить домен"
+   ],
+   "takedown": [
+    {
+     "target": "mostbetrk.com",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://www.nfsautomation.com/mostbet-partners-simple-method-earning-money-from-players",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbet.web.pk/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://www.fpsc.gov.pk/",
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
    "start": "https://radiantacademy.co.in/",
    "verdict": "dead_end",
    "crosses": [],
@@ -694,7 +709,7 @@
   },
   {
    "start": "https://mostbet.net.pk/registration/",
-   "verdict": "dead_end",
+   "verdict": "mostbet",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -706,15 +721,7 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 13
-  },
-  {
-   "start": "https://www.milsport.one/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 15
   },
   {
    "start": "https://animationxpress.com/latest-news/understanding-betting-odds-mostbet-pakistan/",
@@ -722,7 +729,7 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
+   "visited": 10
   },
   {
    "start": "https://www.bookmakers.bet/review/mostbet/",
@@ -738,7 +745,7 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
+   "visited": 3
   }
  ],
  "takedown": [
@@ -752,21 +759,21 @@
    ]
   },
   {
-   "target": "https://virtuguardtt.com/mostbet-registration-304/mostbet-casino-804/",
+   "target": "https://mxg.com.pk/registration-steps-for-mostbet-and-mobile-app-functionality/",
    "level": "url",
-   "why": "hacked",
+   "why": "media",
    "node": 0,
    "starts": [
-    "https://virtuguardtt.com/mostbet-registration-304/mostbet-casino-804/"
+    "https://mxg.com.pk/registration-steps-for-mostbet-and-mobile-app-functionality/"
    ]
   },
   {
-   "target": "mostbet-club-world.pk",
+   "target": "mostbet-pak.com",
    "level": "domain",
    "why": "site",
-   "node": 1,
+   "node": 0,
    "starts": [
-    "https://virtuguardtt.com/mostbet-registration-304/mostbet-casino-804/"
+    "https://mostbet-pak.com/guides/app-download/"
    ]
   },
   {
@@ -788,20 +795,20 @@
    "final": "https://mostbetonline.pk/",
    "error": null
   },
-  "virtuguardtt.com": {
+  "mxg.com.pk": {
    "mb": 0,
-   "gambling": false,
+   "gambling": true,
    "gambling_title": false,
-   "title": "Page not found – VirtuGuard Ltd",
-   "final": "https://virtuguardtt.com/",
+   "title": "Home - Maxgrowthconsultants",
+   "final": "https://mxg.com.pk/",
    "error": null
   },
-  "mostbet-club-world.pk": {
-   "mb": 74,
+  "mostbet-pak.com": {
+   "mb": 35,
    "gambling": true,
    "gambling_title": true,
-   "title": "Mostbet Application ᐉ Get Mostbet APK ᐉ Available for Android & iPhone 1",
-   "final": "https://mostbet-club-world.pk/",
+   "title": "Mostbet casino review: bonuses, slots and support tested",
+   "final": "https://mostbet-pak.com/",
    "error": null
   },
   "mostbetrk.com": {

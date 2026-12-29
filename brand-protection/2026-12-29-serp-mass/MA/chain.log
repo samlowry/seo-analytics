@@ -384,3 +384,343 @@ takedown:
   domain site     mostbet-mar.net
   domain site     gamblerslab.com
   url    media    https://nyerogep.com/mostbet-ingyen-porgetes/
+exit 74.118.126.139 starts 59
+/Users/samlowry/.cache/uv/archive-v0/rsxkclBe204iW6739aWet/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+  [0] d0 mark    johnnybet.com                            Mostbet serp
+  [3] d0 mark    afrik-foot.com                           Mostbet serp
+  [5] d0 mark    forum.askgamblers.com                    Mostbet serp
+  [5] d1 cross   hollywoodbets.co.uk                      hollywoodbets.co.uk cta
+  [5] d1 mark    forum.askgamblers.com                    Mostbet mb_link
+  [1] d0 blocked tribuna.com                              Just a moment... serp
+[1] blocked https://tribuna.com/en/casino/casino-reviews/mostbet/bonuses/ → 
+  [4] d0 blocked oddspedia.com                            Just a moment... serp
+[4] blocked https://oddspedia.com/bookmakers/mostbet/bonus → 
+  [5] d1 mark    forum.askgamblers.com                    Mostbet mb_link
+  [5] d1 mark    forum.askgamblers.com                    Mostbet mb_link
+  [7] d0 mark    sportsboom.com                           Mostbet serp
+  [6] d0 mark    moroccobymarrakech.com                   Morocco By Marrakech serp
+  [5] d1 mark    forum.askgamblers.com                    Mostbet mb_link
+  [7] d1 mark    sportsboom.com                           Mostbet mb_link
+[5] cross   https://forum.askgamblers.com/topic/27052-mostbet-casino-50-free-spins → domain:forum.askgamblers.com(site)
+  [7] d1 mark    sportsboom.cl                            Mostbet mb_link
+  [6] d1 error   mostbetz.in                              Mostbet mb_link
+[6] dead_end https://www.moroccobymarrakech.com/mostbet-revie/ → 
+  [7] d1 mark    sportsboom.com                           Mostbet mb_link
+  [8] d0 mark    aquaseal.me                              Mostbet serp
+  [7] d1 mark    sportsboom.com                           Mostbet mb_link
+  [7] d1 mark    sportsboom.com                           Mostbet mb_link
+  [8] d1 blocked mostbetsonline.com                       Mostbet mb_link
+[8] dead_end https://aquaseal.me/how-to-withdraw-bonus-money-from-mostbet-rules-and → 
+  [7] d2 mark    sportsboom.com                           Mostbet mb_link
+  [10] d0 mark    mostbet-morocco.com                      Mostbet serp
+  [7] d2 mark    sportsboom.com                           Mostbet mb_link
+  [9] d0 blocked wincomparator.com                        Just a moment... serp
+[9] blocked https://www.wincomparator.com/bookmakers/mostbet/bonus/ → 
+  [7] d2 mark    sportsboom.com                           Mostbet mb_link
+  [11] d0 neutral transfermarkt.fr                         ERROR: The request could not be satisfied serp
+[11] none    https://www.transfermarkt.fr/paris-sportifs/telecharger-application/mo → 
+  [7] d2 mark    sportsboom.com                           Mostbet mb_link
+  [2] d0 mark    chipy.com                                Mostbet serp
+[2] dead_end https://chipy.com/bonus-blog/casino/mostbet-casino-bonus-codes → 
+  [7] d2 mark    sportsboom.com                           Mostbet mb_link
+  [7] d2 mark    sportsboom.cl                            Mostbet mb_link
+  [13] d0 mark    spinmybonus.com                          Mostbet serp
+  [7] d2 mark    sportsboom.cl                            Mostbet mb_link
+  [0] d1 mostbet urrgbemb.com                              mb_link
+  [7] d2 mark    sportsboom.cl                            Mostbet mb_link
+  [7] d2 mark    sportsboom.cl                            Mostbet mb_link
+[7] dead_end https://www.sportsboom.com/betting/reviews/mostbet/withdrawal/ → 
+  [3] d1 mostbet igppzcmb.com                              mb_link
+[3] mostbet https://www.afrik-foot.com/code-promo-mostbet → 
+  [0] d1 cross   1xlite-69945.com                         1xBet mb_section
+  [14] d0 mark    fr.johnnybet.com                         Mostbet serp
+  [0] d1 cross   1xbit1.com                               1xBit mb_section
+  [0] d1 cross   roobet.com                               Roobet mb_section
+[0] cross   https://www.johnnybet.com/mostbet-promo-code-b-1 → domain:johnnybet.com(site)
+  [15] d0 blocked betting-insider.com                      Just a moment... serp
+[15] blocked https://betting-insider.com/en/betting/best-bookmakers/mostbet/bonuses → 
+  [16] d0 mark    sportsboom.com                           Mostbet serp
+  [16] d1 mark    sportsboom.com                           Mostbet mb_link
+  [16] d1 mark    sportsboom.com                           Mostbet mb_link
+  [16] d1 mark    sportsboom.com                           Mostbet mb_link
+  [16] d1 mark    sportsboom.com                           Mostbet mb_link
+  [16] d1 mark    sportsboom.com                           Mostbet mb_link
+[16] dead_end https://www.sportsboom.com/betting/reviews/mostbet/bonus/ → 
+  [17] d0 cross   one-vv1526.com                           1win serp
+[17] cross   https://howtofight.fr/mostbet-minimum-deposit/ → url:https://howtofight.fr/mostbet-minimum-deposit/(redirect)
+  [18] d0 mark    betbrain.com                             Mostbet serp
+  [18] d1 mark    betbrain.com                             Mostbet mb_link
+  [10] d1 mostbet vzlfaomb.com                              mb_link
+  [18] d1 mark    betbrain.com                             Mostbet mb_link
+  [19] d0 blocked oddspedia.com                            Just a moment... serp
+[19] blocked https://oddspedia.com/bookmakers/mostbet → 
+  [18] d1 mark    betbrain.com                             Mostbet mb_link
+  [20] d0 mark    an1.com                                  Mostbet serp
+  [12] d0 mark    nodepositfriend.org                      Mostbet serp
+[12] dead_end https://www.nodepositfriend.org/mostbet-casino/ → 
+  [18] d2 mark    betbrain.com                             Mostbet mb_link
+  [20] d1 neutral ldplayer.net                             LDPlayer - Lightweight & Fast Android Emulator for PC mb_link
+  [21] d0 neutral bloomberg.com                            Bloomberg serp
+[21] none    https://www.bloomberg.com/news/videos/2026-07-17/betmgm-ceo-most-bet-f → 
+  [20] d1 neutral an1.com                                  Free Link for Android cta
+  [20] d1 error   files.an1.net                             cta
+  [18] d2 mark    betbrain.com                             Mostbet mb_link
+  [13] d1 mostbet rhrshrmb.com                              mb_link
+  [20] d1 mark    an1.com                                  Mostbet mb_link
+  [18] d2 mark    betbrain.com                             Mostbet mb_link
+  [13] d1 mark    spinmybonus.com                          Lucky Streak 3 Slot by Endorphina 🎰✨ Free Demo Play mb_section
+  [18] d3 mark    betbrain.com                             Mostbet mb_link
+[18] dead_end https://www.betbrain.com/bonus-codes/mostbet-codes → 
+  [14] d1 mostbet urrgbemb.com                              mb_link
+  [13] d1 mark    spinmybonus.com                          3 Hot Chillies Slot by Booongo 🎰✨ Free Demo Play mb_section
+  [23] d0 mark    hitxgh.com                               Mostbet serp
+  [13] d1 mark    spinmybonus.com                          The Emirate Slot by Endorphina 🎰✨ Free Demo Play mb_section
+  [14] d1 cross   1xlite-69945.com                         1xBet mb_section
+  [13] d1 mark    spinmybonus.com                          Ultra Fresh Slot by Endorphina 🎰✨ Free Demo Play mb_section
+  [14] d1 cross   1xbit1.com                               1xBit mb_section
+  [14] d1 cross   roobet.com                               Roobet mb_section
+  [13] d2 cross   142spinto.casino                         Spinto casino cta
+[14] cross   https://fr.johnnybet.com/code-promo-mostbet-b-1 → domain:fr.johnnybet.com(site)
+  [13] d2 neutral spinmybonus.com                          Lucky Streak 1000 Dice Slot by Endorphina 🎰✨ Free Demo Play cta
+  [24] d0 mark    grenoblefoot.info                        Mostbet serp
+  [10] d1 error   vs66cd75semb.com                          cta
+  [13] d2 neutral spinmybonus.com                          Lucky Streak 1000 Slot by Endorphina 🎰✨ Free Demo Play cta
+  [24] d1 mark    mostbetmorocco.net                       Mostbet mb_link
+  [10] d1 mark    mostbet-morocco.com                      Mostbet mb_link
+  [24] d1 mark    grenoblefoot.info                        Mostbet mb_link
+  [22] d0 mark    promow.in                                Aviator serp
+  [22] d1 cross   1wfwlx.life                              1win click
+  [22] d1 cross   1wfwlx.life                              1win click
+  [10] d1 mark    mostbet-morocco.com                      Mostbet mb_link
+  [24] d2 mark    mostbetmorocco.net                       Mostbet mb_link
+  [10] d1 mark    mostbet-morocco.com                      Mostbet mb_link
+  [20] d1 error   an1.com                                   mb_link
+  [13] d2 blocked nikaspin.pro                             Just a moment... mb_section
+[22] cross   https://yeewu.net/ → domain:promow.in(site), domain:yeewu.net(redirect)
+  [24] d2 mark    most-bet.com.pt                          Mostbet mb_link
+  [10] d2 mark    mostbet-morocco.com                      Mostbet mb_link
+  [25] d0 mark    artysoul.net                             Finest Sports Activities Wagers Nowadays: Discover The Great serp
+  [10] d3 mark    mostbet-morocco.com                      Mostbet mb_link
+  [24] d2 mark    mostbetdeutschland.de                    Mostbet mb_link
+  [13] d2 error   winlegends.do                             cta
+  [24] d2 error   mostbets-uzb.com                         Mostbet mb_link
+  [25] d1 error   mostbetbonus.ma                          Mostbet mb_link
+  [10] d3 mark    mostbet-morocco.com                      Mostbet mb_link
+  [23] d1 error   mostbet-mad.bet                          Mostbet mb_link
+  [13] d2 cross   flywin.co                                ? cta
+  [24] d2 mark    mostbet-nepal.org                        Mostbet mb_link
+  [25] d1 mark    artysoul.net                             Mostbet mb_link
+  [10] d4 mark    mostbet-morocco.com                      Mostbet mb_link
+  [23] d1 mark    snapchat.com                             Snapchat mb_link
+[23] dead_end https://www.hitxgh.com/mostbet-promo-codes-for-players-from-morocco-fe → 
+  [13] d2 mark    spinmybonus.com                          Lucky Dice 3 Slot by Endorphina 🎰✨ Free Demo Play cta
+  [24] d3 mark    mostbetmorocco.net                       Mostbet mb_link
+  [25] d1 mark    artysoul.net                             Mostbet mb_link
+  [10] d4 mark    mostbet-morocco.com                      Mostbet mb_link
+[10] mostbet https://mostbet-morocco.com/en/ → 
+  [26] d0 neutral slotscalendar.com                        www.slotscalendar.com/uk serp
+[26] none    https://www.slotscalendar.com/nz/casino-bonuses/100-usd-free-no-deposi → 
+  [13] d2 mark    spinmybonus.com                          Chance Machine 5 Slot by Endorphina 🎰✨ Free Demo Play cta
+  [24] d3 mark    most-bet.com.pt                          Mostbet mb_link
+  [25] d1 mark    artysoul.net                             Mostbet mb_link
+[13] cross   https://www.spinmybonus.com/bonus-by-casino/mostbet-casino-free-spins → domain:spinmybonus.com(site), domain:spinmybonus.com(site), domain:spinmybonus.com(site)
+  [27] d0 cross   one-vv1526.com                           1win serp
+[27] cross   https://les1001creas.fr/mostbet-minimum-deposit/ → url:https://les1001creas.fr/mostbet-minimum-deposit/(redirect)
+  [28] d0 mark    cyrusproximity.com                       Mostbet serp
+  [25] d1 mark    artysoul.net                             Finest Sports Activities Wagers Nowadays: Discover The Great mb_link
+  [24] d3 mark    mostbets-uzb.com                         Mostbet mb_link
+  [29] d0 mark    zarkachat.com                            Mostbet serp
+  [30] d0 mark    mostbet-morocco.com                      Mostbet serp
+  [30] d1 mark    mostbet-morocco.com                      Mostbet mb_link
+  [29] d1 error   share                                     mb_link
+  [28] d1 error   mostbet-india24.in                       Mostbet mb_link
+  [25] d2 mark    artysoul.net                             Mostbet mb_link
+  [24] d3 blocked baomenangxkasiho.com                     Attention Required! mb_link
+  [29] d1 mark    zarkachat.com                            Mostbet mb_link
+[29] dead_end https://www.zarkachat.com/mostbet-app/ → 
+  [28] d1 mark    cyrusproximity.com                       Mostbet mb_link
+  [25] d2 mark    artysoul.net                             Mostbet mb_link
+  [24] d3 mark    mostbet-nepal.org                        Mostbet mb_link
+  [31] d0 mark    nonstopbonus.com                         Mostbet serp
+  [28] d1 mark    cyrusproximity.com                       Mostbet mb_link
+  [25] d2 mark    artysoul.net                             Mostbet mb_link
+  [24] d4 mark    mostbetmorocco.net                       Mostbet mb_link
+[24] dead_end https://www.grenoblefoot.info/avis-sur-mostbet-votre-application-ultim → 
+  [25] d2 mark    artysoul.net                             Mostbet mb_link
+  [28] d2 error   onda80radio.com                           mb_link
+  [25] d2 mark    artysoul.net                             Mostbet mb_link
+  [28] d2 mark    cyrusproximity.com                       Mostbet mb_link
+[28] dead_end https://cyrusproximity.com/mostbet-withdrawal-guide/ → 
+  [25] d2 mark    artysoul.net                             Mostbet mb_link
+  [33] d0 mark    mostbet-mobile.app                       Mostbet serp
+  [25] d2 mark    artysoul.net                             Mostbet mb_link
+  [33] d1 mark    mostbet-mobile.app                       Mostbet mb_link
+  [33] d1 mark    mostbet-mobile.app                       Mostbet mb_link
+  [25] d2 mark    artysoul.net                             Mostbet mb_link
+  [20] d2 error   an1.com                                   mb_link
+[20] dead_end https://an1.com/7544-mostbets-2027-apk.html → 
+  [33] d1 error   mostbet-mobile.app                       Mostbet mb_link
+  [25] d2 mark    artysoul.net                             Mostbet mb_link
+[25] dead_end https://artysoul.net/mostbet-maroc-263/ → 
+  [33] d2 mark    mostbet-mobile.app                       Mostbet mb_link
+  [34] d0 mark    asportsi.com                             Mostbet serp
+  [32] d0 mark    mostbet-aviator.ink                      Mostbet serp
+[32] dead_end https://mostbet-aviator.ink/ → 
+  [35] d0 mark    drpinkeshthakkar.com                     Mostbet serp
+  [33] d2 mark    mostbet-mobile.app                       Mostbet mb_link
+  [34] d1 mark    mostbetmorocco.net                       Mostbet mb_link
+  [34] d2 mark    mostbetmorocco.net                       Mostbet mb_link
+  [34] d3 mark    mostbetmorocco.net                       Mostbet mb_link
+  [34] d3 mark    mostbetmorocco.net                       Mostbet mb_link
+  [34] d4 mark    most-bet.com.pt                          Mostbet mb_link
+  [34] d4 mark    mostbetdeutschland.de                    Mostbet mb_link
+  [36] d0 mark    fr.revieweek.com                         Mostbet serp
+  [35] d1 mark    geotechsupply.com                        Mostbet mb_link
+  [30] d1 mostbet vzlfaomb.com                              mb_link
+  [33] d2 mark    mostbet-mobile.app                       Mostbet mb_link
+  [34] d4 mark    mostbets-uzb.com                         Mostbet mb_link
+[34] dead_end https://asportsi.com/mostbet-promo-codes/ → 
+  [35] d1 cross   1mlnbet-ma.io                            1mlnbet-ma.io cta
+  [33] d2 mark    mostbet-mobile.app                       Mostbet mb_link
+[33] dead_end https://mostbet-mobile.app/ → 
+  [35] d1 mark    drpinkeshthakkar.com                     Mostbet mb_link
+  [37] d0 mark    emvisao.com                              Mostbet serp
+  [31] d1 mostbet rhrshrmb.com                              mb_link
+  [38] d0 error   mostbet-registration42.top               Mostbet serp
+[38] error   https://mostbet-registration42.top/ → 
+  [39] d0 neutral antoniocampeggio.it                      Antonio Campeggio | Arte Bianca serp
+[39] none    https://antoniocampeggio.it/how-to-withdraw-bonus-money-from-mostbet-w → 
+  [35] d2 mostbet w4sq2xb2k1x6.top                          cta
+  [40] d0 mark    mostbetdownload.org                      Mostbet serp
+  [35] d2 mark    geotechsupply.com                        Mostbet mb_link
+  [40] d1 mostbet weg96sbmb.com                             mb_link
+[40] mostbet https://mostbetdownload.org/ → 
+  [35] d2 mark    thecathedralfaribault.com                Mostbet mb_link
+  [35] d3 neutral epcrbvpkrts.top                           cta
+  [41] d0 blocked betting-insider.com                      Just a moment... serp
+[41] blocked https://betting-insider.com/fr/parier-en-ligne/meilleurs-bookmakers/mo → 
+[35] cross   https://www.drpinkeshthakkar.com/mostbet-online-casino-fast-and-secure → domain:drpinkeshthakkar.com(site)
+  [37] d1 blocked mostbet35.com                            Mostbet mb_link
+[37] dead_end https://emvisao.com/mostbet-reviews/ → 
+  [43] d0 mark    africatopsports.com                      Mostbet serp
+  [36] d1 mostbet vs66cd75semb.com                          mb_link
+  [30] d1 error   vs66cd75semb.com                          cta
+  [30] d1 mark    mostbet-morocco.com                      Mostbet mb_link
+  [30] d2 mark    mostbet-morocco.com                      Mostbet mb_link
+  [30] d2 mark    mostbet-morocco.com                      Mostbet mb_link
+  [30] d3 mark    mostbet-morocco.com                      Mostbet mb_link
+  [43] d1 blocked parimobile.sn                            Attention Required! cta
+  [44] d0 mark    aviatormostbet.com                       Mostbet serp
+  [36] d1 cross   1xlite-69945.com                         1xBet mb_section
+  [43] d1 mark    africatopsports.com                      Mostbet mb_link
+  [30] d4 mark    mostbet-morocco.com                      Mostbet mb_link
+[30] mostbet https://mostbet-morocco.com/fr/ → 
+  [43] d1 error   africatopsports.com                       mb_link
+  [36] d1 neutral miki.com                                 Miki mb_section
+  [44] d1 cross   1xlite-69945.com                         1xBet mb_link
+  [31] d1 mostbet rhrshrmb.com                              mb_link
+  [45] d0 mark    ar.apkshki.com                           Mostbet serp
+  [44] d1 cross   verdeslots.com                           Verde Casino mb_link
+  [43] d1 mark    africatopsports.com                      Mostbet mb_link
+  [45] d1 mark    en.apkshki.com                           Mostbet mb_link
+  [44] d1 cross   hitnspincasino.org                       Hitnspin mb_link
+  [43] d2 mark    africatopsports.com                      Mostbet mb_link
+[43] dead_end https://africatopsports.com/bookmakers/code-promo-mostbet/ → 
+  [44] d1 cross   icecasino777.com                         Ice Casino mb_link
+  [45] d1 mark    es.apkshki.com                           Mostbet mb_link
+  [46] d0 neutral 3vstars.com                               serp
+[46] none    https://3vstars.com/mostbet-online-casino-fast-and-secure-withdrawal-p → 
+  [44] d1 cross   moneymoononline.com                      MoneyMoon Casino mb_link
+  [45] d1 mark    pt.apkshki.com                           Mostbet mb_link
+  [47] d0 mark    mostbetapk.eu                            Mostbet serp
+[44] cross   https://aviatormostbet.com/ → domain:aviatormostbet.com(site)
+  [45] d1 mark    id.apkshki.com                           Mostbet mb_link
+  [45] d1 mark    tr.apkshki.com                           Mostbet mb_link
+[45] dead_end https://ar.apkshki.com/app/mostbet → 
+  [49] d0 mark    m.johnnybetru.com                        Mostbet serp
+  [42] d0 error   esysvision.com                            serp
+[42] error   https://esysvision.com/?p=2298 → 
+  [50] d0 mark    bestbettingcasinos.com                   Mostbet serp
+  [49] d1 neutral m.johnnybetru.com                        JohnnyBet mb_link
+[49] dead_end https://m.johnnybetru.com/fr/mostbet-promocode-b → 
+  [50] d1 mostbet bestbettingcasinos.com                   Loading https://vzlfaomb.com/?registration=1&cid=8584249097& mb_link
+  [36] d1 error   fr.revieweek.com                          mb_section
+  [31] d1 mostbet netzqimb.com                              mb_link
+  [51] d0 blocked roger.com                                Attention Required! serp
+[51] blocked https://www.roger.com/articles/tips-and-tricks/how-to-withdraw-from-mo → 
+  [48] d0 mark    mostbet-app.world                        Mostbet serp
+[48] dead_end https://mostbet-app.world/ → 
+[36] cross   https://fr.revieweek.com/review/mostbet/ → url:https://fr.revieweek.com/review/mostbet/(media)
+  [52] d0 mark    revieweek.com                            Mostbet serp
+  [53] d0 mark    mostbet-mar.net                          Mostbet serp
+  [54] d0 mark    mostbet-apk.an1.ca                       Mostbet serp
+  [50] d1 mostbet bestbettingcasinos.com                   Loading https://vzlfaomb.com/?registration=1&cid=8584250397& mb_link
+  [54] d1 error   file.yuhvi.com                            cta
+  [50] d1 blocked instantcasino-34.com                     Attention Required! cta
+  [53] d1 cross   megapari.africa                          Megapari mb_link
+  [47] d1 mostbet vzlfaomb.com                              mb_link
+  [53] d1 cross   megapari.africa                          Megapari mb_link
+  [53] d1 cross   megapari.africa                          Megapari mb_link
+  [53] d1 cross   megapari.africa                          Megapari mb_link
+  [50] d1 blocked goldenpanda.com                          Just a moment... cta
+  [53] d1 cross   megapari.africa                          Megapari mb_link
+[53] cross   https://mostbet-mar.net/guide/coupon/ → domain:mostbet-mar.net(site)
+  [50] d1 cross   winningz5.com                            Winningz cta
+  [55] d0 mark    gamblerslab.com                          Mostbet serp
+[50] cross   https://bestbettingcasinos.com/free-spins/mostbet-50-free-spins/ → domain:bestbettingcasinos.com(site)
+  [56] d0 mark    aicloud.com.tr                           My Blog serp
+  [56] d1 neutral aicloud.com.tr                            mb_link
+  [56] d1 neutral aicloud.com.tr                            mb_link
+  [56] d1 neutral aicloud.com.tr                            mb_link
+  [56] d1 neutral aicloud.com.tr                            mb_link
+  [31] d1 mostbet rhrshrmb.com                              mb_link
+  [52] d1 mostbet vs66cd75semb.com                          mb_link
+  [47] d1 mostbet vzlfaomb.com                              mb_link
+  [54] d1 error   mostbet-apk.an1.ca                       Mostbet mb_link
+  [52] d1 cross   83-spinmama-1.com                        Spinmama Official Site ᐉ Spinmama Casino Login mb_section
+  [47] d1 neutral hazardni-hrani.cz                        Home mb_link
+  [52] d1 cross   betus.com.pa                             BetUS Online Casino Bonuses mb_section
+  [47] d1 neutral niegram.org                              Stowarzyszenie "Nie Gram" mb_link
+  [52] d1 cross   1xlite-69945.com                         1xBet mb_section
+[52] cross   https://revieweek.com/review/mostbet/ → url:https://revieweek.com/review/mostbet/(media)
+  [47] d1 neutral egeszsegvonal.gov.hu                     Szerencsejáték-függőség mb_link
+[47] mostbet https://mostbetapk.eu/ → 
+  [58] d0 mark    nyerogep.com                             Mostbet serp
+  [55] d1 mostbet netzqimb.com                              mb_link
+  [58] d1 cross   spinbetter3p.com                         Spinbetter cta
+  [55] d1 cross   islandreels.com                          Island Reels cta
+  [58] d1 cross   5voxcasino.com                           5voxcasino.com cta
+  [57] d0 blocked casino.guru                              Just a moment... serp
+[57] blocked https://casino.guru/mostbet-casino-review → 
+  [58] d1 cross   promo-push.com                           XON.bet cta
+  [55] d1 cross   bets.io                                  Crypto Casino & Sportsbook cta
+[58] cross   https://nyerogep.com/mostbet-ingyen-porgetes/ → url:https://nyerogep.com/mostbet-ingyen-porgetes/(media)
+  [55] d1 cross   lobby.slotsplus.eu                       SlotsPlus Casino cta
+  [55] d1 cross   lobby.sunpalacecasino.eu                 Sun Palace Casino cta
+  [56] d1 neutral aicloud.com.tr                            mb_link
+[56] dead_end https://aicloud.com.tr/ → 
+[55] cross   https://www.gamblerslab.com/b/637364/5-no-deposit-bonus-at-mostbet-cas → domain:gamblerslab.com(site)
+  [31] d1 mostbet rhrshrmb.com                              mb_link
+[31] mostbet https://www.nonstopbonus.com/BC/Mostbet-Casino-Bonus-Codes → 
+  [54] d1 error   mostbet-apk.an1.ca                       Mostbet mb_link
+  [54] d1 error   mostbet-apk.an1.ca                       Mostbet mb_link
+  [54] d1 error   mostbet-apk.an1.ca                       Mostbet mb_link
+[54] dead_end https://mostbet-apk.an1.ca/ → 
+takedown:
+  domain site     johnnybet.com
+  domain site     forum.askgamblers.com
+  domain site     spinmybonus.com
+  domain site     fr.johnnybet.com
+  url    redirect https://howtofight.fr/mostbet-minimum-deposit/
+  domain site     promow.in
+  domain redirect yeewu.net
+  url    redirect https://les1001creas.fr/mostbet-minimum-deposit/
+  domain site     drpinkeshthakkar.com
+  url    media    https://fr.revieweek.com/review/mostbet/
+  domain site     aviatormostbet.com
+  domain site     bestbettingcasinos.com
+  url    media    https://revieweek.com/review/mostbet/
+  domain site     mostbet-mar.net
+  domain site     gamblerslab.com
+  url    media    https://nyerogep.com/mostbet-ingyen-porgetes/

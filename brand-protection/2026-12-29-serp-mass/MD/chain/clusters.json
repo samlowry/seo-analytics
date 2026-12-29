@@ -2,12 +2,60 @@
  "exit": "130.195.240.12",
  "clusters": [
   {
-   "start": "https://www.casino.org/canada/bonus/mostbet/",
-   "verdict": "blocked",
+   "start": "https://www.museivaticani.va/",
+   "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 1
+  },
+  {
+   "start": "https://eur-lex.europa.eu/oj/direct-access.html",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.basilicasanpietro.va/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.oecd.org/en/topics/oda-dac-list.html",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.fcbarcelona.com/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://en.chateauversailles.fr/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.casino.org/canada/bonus/mostbet/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
   },
   {
    "start": "https://herobet.by/mostbet-registration/",
@@ -24,15 +72,7 @@
     }
    ],
    "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://www.museivaticani.va/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 6
   },
   {
    "start": "https://www.wincomparator.com/bookmakers/mostbet/promo-code/",
@@ -61,7 +101,7 @@
     "pepe.it.com",
     "slothub88.vip"
    ],
-   "visited": 3
+   "visited": 4
   },
   {
    "start": "https://www.merriam-webster.com/dictionary/official",
@@ -77,30 +117,25 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 3
-  },
-  {
-   "start": "https://eur-lex.europa.eu/oj/direct-access.html",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.basilicasanpietro.va/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 5
   },
   {
    "start": "https://www.slotscalendar.com/casinos/mostbet/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
+   "verdict": "cross",
+   "crosses": [
+    "www.slotscalendar.ro"
+   ],
+   "takedown": [
+    {
+     "target": "https://www.slotscalendar.com/casinos/mostbet/",
+     "level": "url",
+     "why": "redirect",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "slotscalendar.com"
+   ],
    "visited": 1
   },
   {
@@ -109,15 +144,7 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 7
-  },
-  {
-   "start": "https://www.oecd.org/en/topics/oda-dac-list.html",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 12
   },
   {
    "start": "https://www.manchathon.com/download-mostbet-app-for-android-in-bangladesh/",
@@ -128,28 +155,12 @@
    "visited": 2
   },
   {
-   "start": "https://en.chateauversailles.fr/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://partnerkin.com/c/28/mostbetpartners",
    "verdict": "dead_end",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://www.fcbarcelona.com/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 9
   },
   {
    "start": "https://www.colegioesperanza.cl/2023/02/10/tgmostbet-ceska-mobilni-aplikace-stahnout-pro-android-apk-a-iostg/",
@@ -161,7 +172,7 @@
   },
   {
    "start": "https://tips.gg/article/mostbet-promo-code-sign-up-offers/",
-   "verdict": "none",
+   "verdict": "blocked",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -181,7 +192,7 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 2
+   "visited": 3
   },
   {
    "start": "https://www.treking.cz/servis/452_mostbet-bonus-podminky-pro-cechy.htm",
@@ -209,6 +220,15 @@
    "node": 0,
    "starts": [
     "https://dailynewshungary.com/registration-in-mostbet-detailed-instructions/"
+   ]
+  },
+  {
+   "target": "https://www.slotscalendar.com/casinos/mostbet/",
+   "level": "url",
+   "why": "redirect",
+   "node": 0,
+   "starts": [
+    "https://www.slotscalendar.com/casinos/mostbet/"
    ]
   }
  ],

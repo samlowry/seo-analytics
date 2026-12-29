@@ -245,3 +245,203 @@ takedown:
   domain site     metaratings.by
   domain site     gipsyteam.ru
   domain site     it-khas.ru
+exit 79.135.105.185 starts 41
+/Users/samlowry/.cache/uv/archive-v0/rsxkclBe204iW6739aWet/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+  [3] d0 mark    mostbet-tj.site.je                       Mostbet serp
+  [4] d0 mark    hr.johnnybet.com                         Mostbet serp
+  [4] d1 mostbet urrgbemb.com                             Mostbet mb_link
+  [4] d1 cross   1xbit6.com                               1xBit mb_section
+  [3] d1 ours    mostbet-tj-app.info                      Mostbet mb_link
+[3] dead_end https://mostbet-tj.site.je/ → 
+  [6] d0 error   online.sberbank.ru                        serp
+[6] error   https://online.sberbank.ru/ → 
+  [7] d0 mark    legalbet.tj                              Mostbet serp
+  [7] d1 mark    legalbet.ru                              Mostbet mb_link
+  [7] d2 mark    legalbet.ru                              Mostbet mb_link
+  [7] d2 neutral legalbet.ru                              legalbet.ru mb_link
+  [7] d2 mark    legalbet.ru                              Mostbet mb_link
+  [7] d2 mark    legalbet.ru                              Mostbet mb_link
+  [7] d3 mark    legalbet.ru                              Mostbet mb_link
+  [4] d1 error   refpa14435.com                            mb_section
+  [1] d0 error   sportclan.ru                              serp
+[1] error   https://sportclan.ru/bonusy/1hstavka-promokod-dlya-registratsii/ → 
+  [2] d0 error   service.nalog.ru                          serp
+[2] error   https://service.nalog.ru/gosreg/ → 
+  [5] d0 error   dekorativn.ucoz.ua                        serp
+[5] error   https://dekorativn.ucoz.ua/gb/ → 
+  [0] d0 mark    metaratings.tj                           Mostbet serp
+[0] dead_end https://metaratings.tj/best-bookmakers/mostbet-skachat-prilozhenie-na- → 
+  [8] d0 neutral konkurent.net.ua                         Требуется проверка безопасности serp
+[8] none    https://www.konkurent.net.ua/mostbet-kazino-bozi-az-telefon-yo-planshe → 
+  [10] d0 mark    metaratings.tj                           Mostbet serp
+  [12] d0 mark    yurukov.net                              Блогът на Юруков serp
+  [4] d1 neutral bwaabc.top                                mb_section
+  [10] d1 cross   parimatch.tj                             Parimatch mb_link
+  [9] d0 mark    weekly.chosun.com                        주간조선 serp
+[9] dead_end https://m.weekly.chosun.com/bbs/view.html?reply_page=117&idxno=72&cate → 
+  [10] d1 cross   parimatch.tj                             Parimatch mb_link
+[4] cross   https://hr.johnnybet.com/mostbet-promokod-b → domain:hr.johnnybet.com(site)
+  [10] d1 mark    metaratings.tj                           Mostbet mb_link
+  [14] d0 mark    saketa.com                               Saketa serp
+  [10] d1 mark    metaratings.tj                           Mostbet mb_link
+  [10] d1 mark    metaratings.tj                           Mostbet mb_link
+  [11] d0 mark    metaratings.ru                           Mostbet serp
+  [14] d1 mark    fhccr.org.tw                             財團法人古都保存再生文教基金會 mb_link
+  [11] d1 mark    metaratings.by                           Mostbet mb_link
+  [11] d1 mark    metaratings.tj                           Mostbet mb_link
+  [10] d2 mark    metaratings.ru                           Mostbet mb_link
+  [12] d1 mark    mostbet84551.shop                        Mostbet mb_link
+  [10] d3 mark    metaratings.ru                           Mostbet mb_link
+  [14] d1 blocked hssgroup.com.my                          Один момент… mb_link
+  [10] d3 cross   winline.ru                               Winline mb_link
+  [11] d1 cross   winline.ru                               Winline mb_link
+  [7] d4 mark    legalbet.ru                              Mostbet mb_link
+[7] dead_end https://legalbet.tj/bukmekerskye-kontory/mostbet-com/ → 
+  [14] d1 neutral ramza.pk                                 Ramza Pakistan mb_link
+  [10] d3 cross   winline.ru                               Winline mb_link
+  [11] d1 mark    metaratings.ru                           Mostbet mb_link
+  [10] d3 mark    metaratings.ru                           Mostbet mb_link
+  [11] d1 mark    metaratings.ru                           Mostbet mb_link
+  [14] d1 neutral crh.uv.cl                                Clínica de Reproducción Humana UV mb_link
+  [10] d3 mark    metaratings.ru                           Mostbet mb_link
+  [15] d0 neutral say-q.com                                糙米餅+洛神 serp
+[15] none    http://www.say-q.com/product/糙米餅洛神/ → 
+  [10] d4 mark    metaratings.ru                           Mostbet mb_link
+  [10] d4 mark    metaratings.ru                           Mostbet mb_link
+  [16] d0 mark    bukmetr.com                              Mostbet serp
+  [12] d1 mark    mostbet84551.shop                        Mostbet mb_link
+[12] dead_end https://yurukov.net/blog/2026/iz2026-glasuvam/ → 
+  [10] d4 mark    metaratings.ru                           Mostbet mb_link
+  [16] d1 mark    bukmetr.com                              Mostbet mb_link
+  [17] d0 mark    englishworkvietnam.com                   Mostbet serp
+  [14] d1 blocked mostbet.giris-resmi3.it.com              Mostbet mb_link
+[14] dead_end https://saketa.com/ → 
+[10] cross   https://metaratings.tj/best-bookmakers/mostbet-vyvod-sredstv/ → domain:metaratings.tj(site), domain:metaratings.tj(site), domain:metaratings.ru(site)
+  [13] d0 error   moh.tj                                    serp
+[13] error   https://moh.tj/sistemai-elektronii-sabti-tavallud-va-favt-adami-mu-imi → 
+  [16] d1 mark    bukmetr.com                              Mostbet mb_link
+  [19] d0 mark    gipsyteam.ru                             Mostbet serp
+  [16] d1 mark    bukmetr.com                              Bukmetr mb_link
+  [19] d1 neutral gipsyteam.ru                             Покер, покер новости, покер онлайн cta
+  [19] d1 neutral pari.ru                                  PARI cta
+  [19] d1 cross   marathonbet.ru                           Marathonbet cta
+  [19] d1 cross   fon.bet                                  FONBET cta
+  [19] d1 cross   ligastavok.ru                            Liga Stavok cta
+[19] cross   https://www.gipsyteam.ru/betting/mostbet-casino-vyvod-uzbekistan → domain:gipsyteam.ru(site)
+  [21] d0 mark    open.kg                                  Mostbet serp
+  [21] d1 mark    api.whatsapp.com                         WhatsApp.com mb_link
+  [11] d2 error   metaratings.by                            mb_link
+  [21] d1 mark    open.kg                                  Mostbet mb_link
+  [11] d2 mark    metaratings.by                           Mostbet mb_link
+  [21] d1 mark    open.kg                                  Mostbet mb_link
+  [21] d2 error   get.microsoft.com                         cta
+  [11] d2 mark    metaratings.by                           Mostbet mb_link
+  [11] d2 cross   parimatch.tj                             Parimatch mb_link
+  [11] d2 cross   parimatch.tj                             Parimatch mb_link
+  [11] d2 mark    metaratings.tj                           Mostbet mb_link
+  [11] d2 mark    metaratings.tj                           Mostbet mb_link
+  [11] d2 mark    metaratings.tj                           Mostbet mb_link
+  [21] d2 error   get.microsoft.com                         cta
+  [11] d2 mark    meta-ratings.kz                          Mostbet mb_link
+[11] cross   https://metaratings.ru/best-bookmakers/mostbet-vyvod-sredstv/ → domain:metaratings.ru(site), domain:metaratings.tj(site)
+  [21] d2 mark    api.whatsapp.com                         WhatsApp.com mb_link
+  [17] d1 mostbet fr6sivntmb.com                            cta
+  [21] d2 mark    api.whatsapp.com                         WhatsApp.com mb_link
+[21] dead_end https://open.kg/news/exclusive/37399-mostbet-tadzhikistan-uspeshnaja-b → 
+  [17] d1 mark    englishworkvietnam.com                   Mostbet cta
+  [18] d0 error   edavlat.tj                                serp
+[18] error   https://edavlat.tj/ru/adliya/vacancies/193 → 
+  [20] d0 error   eurostavka.ru                             serp
+[20] error   https://eurostavka.ru/betting-school/bookmakers/kak-vyvesti-dengi-s-bk → 
+  [17] d1 mark    englishworkvietnam.com                   Mostbet mb_link
+  [23] d0 error   myhouseholds.net                          serp
+[23] error   https://myhouseholds.net/category/casino/ → 
+  [24] d0 mark    topnews.kg                               Mostbet serp
+  [16] d1 error   bukmetr.com                               mb_link
+  [17] d1 mark    englishworkvietnam.com                   Mostbet mb_link
+[17] mostbet https://englishworkvietnam.com/ → 
+  [25] d0 mark    sports.tj                                Mostbet serp
+  [24] d1 mark    api.whatsapp.com                         WhatsApp.com mb_link
+  [24] d2 error   get.microsoft.com                         cta
+  [16] d2 mark    bukmetr.com                              Mostbet mb_link
+  [27] d0 mark    knews.kg                                 Mostbet serp
+  [16] d2 mark    bukmetr.com                              Bukmetr mb_link
+  [27] d1 mark    mostbet.com.tj                           Mostbet mb_link
+  [27] d1 neutral threads.com                              Threads mb_link
+  [22] d0 mark    it-khas.ru                               Mostbet serp
+  [22] d1 cross   one-vv1729.com                           1win click
+  [22] d1 cross   one-vv7944.com                           1win click
+  [22] d1 cross   one-vv3907.com                           1win click
+[22] cross   https://it-khas.ru/ → domain:it-khas.ru(site)
+  [28] d0 error   mfa.tj                                    serp
+[28] error   https://mfa.tj/tg/islamabad/view/20025/sabti-videoii-baromadi-hunarii- → 
+  [29] d0 mark    mostbet-m8kjj.pro                        Mostbet serp
+  [29] d1 blocked dynadot.com                              Один момент… mb_link
+[29] dead_end http://mostbet-m8kjj.pro/ → 
+  [26] d0 mark    mostbetmostbet.com                       Mostbet serp
+  [26] d1 neutral tiffanyluck11.com                        403 click
+  [26] d1 neutral tiffanyluck11.com                        403 click
+[26] dead_end https://mostbetmostbet.com/ → 
+  [24] d2 error   get.microsoft.com                         cta
+[24] dead_end https://topnews.kg/exclusive/69706-mostbet-tadzhikistan-uspeshnaja-buk → 
+  [25] d1 mark    mostbetvhod.com                          Mostbet mb_link
+  [32] d0 mark    xn--80abmrlmvcgcd.com                    Mostbet serp
+[32] dead_end https://мостбетсайт.com/ → 
+  [25] d1 mark    sports.tj                                Mostbet mb_link
+  [25] d2 mostbet rqqxja.com                               Mostbet click
+[25] mostbet https://sports.tj/pochemu-mostbet-mozhet-perestat-otkryvatsya-i-gde-na → 
+  [34] d0 mark    gta5-mods.com                            Mostbet serp
+  [33] d0 mark    napp.uz                                  Национальное агентство перспективных проектов Республики Узб serp
+[33] dead_end https://napp.uz/ru/news/rbglr → 
+  [34] d1 neutral gta5-mods.com                            GTA5-Mods.com mb_link
+  [16] d2 error   bukmetr.com                               mb_link
+  [34] d1 error   mostbet-tajikistan.com                   Mostbet mb_link
+  [27] d1 error   net.kg                                    mb_link
+  [34] d1 mark    gta5-mods.com                            Mostbet mb_link
+  [34] d1 mark    gta5-mods.com                            Mostbet mb_link
+  [27] d2 mostbet rhrshrmb.com                             Mostbet mb_link
+  [34] d1 mark    gta5-mods.com                            Mostbet mb_link
+  [27] d2 mostbet netzqimb.com                             Mostbet mb_link
+[27] mostbet https://knews.kg/2025/10/15/mostbet-tadzhikistan-uspeshnaya-bukmekersk → 
+  [34] d2 neutral gta5-mods.com                            GTA5-Mods.com mb_link
+  [36] d0 blocked culvercity.gov                           Access Denied serp
+[36] blocked https://www.culvercity.gov/Services/Building-Development/N-DOBI-and-OD → 
+  [34] d2 neutral gta5-mods.com                            GTA5-Mods.com mb_link
+  [37] d0 mark    forum.runesofmagic.gameforge.com         Mostbet serp
+  [37] d1 mark    mostbet.com.tj                           Mostbet mb_link
+  [34] d2 neutral gta5-mods.com                            GTA5-Mods.com mb_link
+[34] dead_end https://www.gta5-mods.com/mk/users/mostbet-tajikistan → 
+  [37] d1 neutral play.runesofmagic.gameforge.com          Runes of Magic cta
+  [38] d0 mark    betteam.pro                              Mostbet serp
+  [37] d1 neutral forum.runesofmagic.gameforge.com         Runes of Magic cta
+  [30] d0 error   santaretail.by                            serp
+[30] error   https://santaretail.by/novaya-programma-loyalnosti/ → 
+  [31] d0 error   favoritnr1.com                            serp
+[31] error   https://favoritnr1.com/151769-mostbet-casino-promocod.html → 
+  [37] d1 mark    forum.runesofmagic.gameforge.com         Mostbet mb_link
+  [40] d0 mark    missinginillinois.org                    Mostbet serp
+  [37] d1 mark    forum.runesofmagic.gameforge.com         Mostbet mb_link
+  [37] d2 mostbet rhrshrmb.com                             Mostbet mb_link
+  [37] d2 mostbet netzqimb.com                             Mostbet mb_link
+[37] mostbet https://forum.runesofmagic.gameforge.com/user/6780-mostbettajikistan/ → 
+  [40] d1 mark    missinginillinois.org                    Mostbet cta
+[40] dead_end https://www.fairplayeur.com/ → 
+  [35] d0 error   kazan.aero                                serp
+[35] error   https://www.kazan.aero/on-line-schedule/ → 
+  [38] d1 mark    betteam.pro                              Mostbet mb_link
+[38] dead_end https://betteam.pro/blog/vyvod-deneg-mostbet → 
+  [16] d2 error   bukmetr.com                               mb_link
+  [16] d2 mark    bukmetr.com                              Bukmetr mb_link
+  [16] d3 mark    bukmetr.com                              Bukmetr mb_link
+  [39] d0 error   gosuslugi.ru                              serp
+[39] error   https://www.gosuslugi.ru/671331/1/form → 
+  [16] d3 error   bukmetr.com                               mb_link
+  [16] d3 error   bukmetr.com                               mb_link
+[16] dead_end https://bukmetr.com/tj/ru/obzory/mostbet/skachat/ → 
+takedown:
+  domain site     hr.johnnybet.com
+  domain site     metaratings.tj
+  domain site     metaratings.ru
+  domain site     gipsyteam.ru
+  domain site     it-khas.ru

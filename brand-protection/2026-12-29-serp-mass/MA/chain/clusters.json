@@ -1,78 +1,6 @@
 {
- "exit": "74.118.126.137",
+ "exit": "74.118.126.139",
  "clusters": [
-  {
-   "start": "https://www.johnnybet.com/mostbet-promo-code-b-1",
-   "verdict": "cross",
-   "crosses": [
-    "1xBet",
-    "1xBit"
-   ],
-   "takedown": [
-    {
-     "target": "johnnybet.com",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    }
-   ],
-   "tds": [
-    "reffpa.com",
-    "refpa04636.pro"
-   ],
-   "visited": 4
-  },
-  {
-   "start": "https://tribuna.com/en/casino/casino-reviews/mostbet/bonuses/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 3
-  },
-  {
-   "start": "https://chipy.com/bonus-blog/casino/mostbet-casino-bonus-codes",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.afrik-foot.com/code-promo-mostbet",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
-   "start": "https://oddspedia.com/bookmakers/mostbet/bonus",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://forum.askgamblers.com/topic/27052-mostbet-casino-50-free-spins-no-deposit-bonus/",
-   "verdict": "cross",
-   "crosses": [
-    "hollywoodbets.co.uk"
-   ],
-   "takedown": [
-    {
-     "target": "forum.askgamblers.com",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    }
-   ],
-   "tds": [
-    "askgamblers.com"
-   ],
-   "visited": 4
-  },
   {
    "start": "https://sigma.world/play/games/spribe/aviator/",
    "verdict": "none",
@@ -90,60 +18,12 @@
    "visited": 1
   },
   {
-   "start": "https://www.moroccobymarrakech.com/mostbet-revie/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
    "start": "https://mbc-agent.com/en/index.php",
    "verdict": "mostbet",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 4
-  },
-  {
-   "start": "https://www.sportsboom.com/betting/reviews/mostbet/withdrawal/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 11
-  },
-  {
-   "start": "https://aquaseal.me/how-to-withdraw-bonus-money-from-mostbet-rules-and-even-problems-explained/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
-   "start": "https://fr.trustpilot.com/review/mostbet.com",
-   "verdict": "mostbet",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 5
-  },
-  {
-   "start": "https://www.wincomparator.com/bookmakers/mostbet/bonus/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://mostbet-morocco.com/en/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 5
   },
   {
    "start": "https://rgpq.org/fr/comprehensive-guidance-for-understanding-mo-192671/",
@@ -154,89 +34,12 @@
    "visited": 1
   },
   {
-   "start": "https://www.transfermarkt.fr/paris-sportifs/telecharger-application/mostbet/",
-   "verdict": "none",
+   "start": "https://fr.trustpilot.com/review/mostbet.com",
+   "verdict": "mostbet",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.nodepositfriend.org/mostbet-casino/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.spinmybonus.com/bonus-by-casino/mostbet-casino-free-spins",
-   "verdict": "cross",
-   "crosses": [
-    "Spinto casino"
-   ],
-   "takedown": [
-    {
-     "target": "spinmybonus.com",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    },
-    {
-     "target": "spinmybonus.com",
-     "level": "domain",
-     "why": "site",
-     "node": 2
-    }
-   ],
-   "tds": [
-    "dealgo-redirect.com",
-    "topwinlink.com"
-   ],
-   "visited": 6
-  },
-  {
-   "start": "https://fr.johnnybet.com/code-promo-mostbet-b-1",
-   "verdict": "cross",
-   "crosses": [
-    "1xBet"
-   ],
-   "takedown": [
-    {
-     "target": "fr.johnnybet.com",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    }
-   ],
-   "tds": [
-    "reffpa.com"
-   ],
-   "visited": 4
-  },
-  {
-   "start": "https://betting-insider.com/en/betting/best-bookmakers/mostbet/bonuses/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.sportsboom.com/betting/reviews/mostbet/bonus/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://howtofight.fr/mostbet-minimum-deposit/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 5
   },
   {
    "start": "https://www.visitmorocco.com/fr",
@@ -245,14 +48,6 @@
    "takedown": [],
    "tds": [],
    "visited": 1
-  },
-  {
-   "start": "https://www.hoteldario.com/mostbet-withdrawal-and-deposit-time-limits-and-methods-in-indi/",
-   "verdict": "mostbet",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 12
   },
   {
    "start": "https://apkgroup.eu/fr/accueil/",
@@ -271,60 +66,12 @@
    "visited": 1
   },
   {
-   "start": "https://www.betbrain.com/bonus-codes/mostbet-codes",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://oddspedia.com/bookmakers/mostbet",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://an1.com/7544-mostbets-2027-apk.html",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://www.bloomberg.com/news/videos/2026-07-17/betmgm-ceo-most-bet-fifa-world-cup-in-our-history-video",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://rmz.gg/",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 1
-  },
-  {
-   "start": "https://yeewu.net/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.hitxgh.com/mostbet-promo-codes-for-players-from-morocco-features-and-application/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 3
   },
   {
    "start": "https://maroc.ma/fr",
@@ -335,22 +82,6 @@
    "visited": 1
   },
   {
-   "start": "https://www.grenoblefoot.info/avis-sur-mostbet-votre-application-ultime-pour-les-paris-et-le-casino/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 11
-  },
-  {
-   "start": "https://artysoul.net/mostbet-maroc-263/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 15
-  },
-  {
    "start": "https://developer.android.com/studio/debug/apk-debugger?hl=fr",
    "verdict": "none",
    "crosses": [],
@@ -359,23 +90,15 @@
    "visited": 1
   },
   {
+   "start": "https://www.hoteldario.com/mostbet-withdrawal-and-deposit-time-limits-and-methods-in-indi/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 12
+  },
+  {
    "start": "https://www.sgg.gov.ma/BO/AR/3111/2026/BO_7485_Ar.pdf",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.slotscalendar.com/nz/casino-bonuses/100-usd-free-no-deposit-bonus-from-mostbet/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.coteetsport.ma/mdjs-app",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
@@ -391,28 +114,20 @@
    "visited": 1
   },
   {
+   "start": "https://www.coteetsport.ma/mdjs-app",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
    "start": "https://www.jeuneafrique.com/pays/maroc/",
    "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 1
-  },
-  {
-   "start": "https://les1001creas.fr/mostbet-minimum-deposit/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://cyrusproximity.com/mostbet-withdrawal-guide/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 6
   },
   {
    "start": "https://fr-be.trustpilot.com/review/mostbet.com?page=2",
@@ -439,22 +154,6 @@
    "visited": 1
   },
   {
-   "start": "https://www.zarkachat.com/mostbet-app/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 3
-  },
-  {
-   "start": "https://mostbet-morocco.com/fr/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
    "start": "https://sa.arabianoud.com/ar/0301020531-رمز-١٠٠-مل",
    "verdict": "none",
    "crosses": [],
@@ -471,14 +170,6 @@
    "visited": 1
   },
   {
-   "start": "https://mostbet.direct/",
-   "verdict": "mostbet",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 2
-  },
-  {
    "start": "https://slotcatalog.com/en/slots/Aviator",
    "verdict": "none",
    "crosses": [],
@@ -487,12 +178,12 @@
    "visited": 1
   },
   {
-   "start": "https://www.nonstopbonus.com/BC/Mostbet-Casino-Bonus-Codes",
-   "verdict": "dead_end",
+   "start": "https://mostbet.direct/",
+   "verdict": "mostbet",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
+   "visited": 2
   },
   {
    "start": "https://hhp.ufl.edu/academics/applied-physiology-kinesiology-apk/apk-student-resources/apk-advising/",
@@ -519,6 +210,464 @@
    "visited": 1
   },
   {
+   "start": "https://www.cleiss.fr/docs/textes/conv_maroc.html",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.bbc.com/uzbek/watch/cm4g1208keywo/cyr",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.opera.com/fr/download",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.landrover-maroc.com/shop/fr/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.intel.fr/content/www/fr/fr/download-center/home.html",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://bethap.com/en/mostbet-no-deposit-bonus/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://www.hannamaroc.com/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://jobs.apkgroup.eu/fr/emplois/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://addyosmani.com/blog/agentic-code-review/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://snaptik.fi/ar/download-tiktok-video",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.scamadviser.com/fr/verifier-site/mostbet.com",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
+  },
+  {
+   "start": "https://www.johnnybet.com/mostbet-promo-code-b-1",
+   "verdict": "cross",
+   "crosses": [
+    "1xBet",
+    "1xBit",
+    "Roobet"
+   ],
+   "takedown": [
+    {
+     "target": "johnnybet.com",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "go.roobet.com",
+    "reffpa.com",
+    "refpa04636.pro"
+   ],
+   "visited": 5
+  },
+  {
+   "start": "https://tribuna.com/en/casino/casino-reviews/mostbet/bonuses/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://chipy.com/bonus-blog/casino/mostbet-casino-bonus-codes",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.afrik-foot.com/code-promo-mostbet",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://oddspedia.com/bookmakers/mostbet/bonus",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://forum.askgamblers.com/topic/27052-mostbet-casino-50-free-spins-no-deposit-bonus/",
+   "verdict": "cross",
+   "crosses": [
+    "hollywoodbets.co.uk"
+   ],
+   "takedown": [
+    {
+     "target": "forum.askgamblers.com",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "askgamblers.com"
+   ],
+   "visited": 6
+  },
+  {
+   "start": "https://www.moroccobymarrakech.com/mostbet-revie/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.sportsboom.com/betting/reviews/mostbet/withdrawal/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://aquaseal.me/how-to-withdraw-bonus-money-from-mostbet-rules-and-even-problems-explained/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 2
+  },
+  {
+   "start": "https://www.wincomparator.com/bookmakers/mostbet/bonus/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mostbet-morocco.com/en/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 11
+  },
+  {
+   "start": "https://www.transfermarkt.fr/paris-sportifs/telecharger-application/mostbet/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.nodepositfriend.org/mostbet-casino/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.spinmybonus.com/bonus-by-casino/mostbet-casino-free-spins",
+   "verdict": "cross",
+   "crosses": [
+    "?",
+    "Spinto casino"
+   ],
+   "takedown": [
+    {
+     "target": "spinmybonus.com",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    },
+    {
+     "target": "spinmybonus.com",
+     "level": "domain",
+     "why": "site",
+     "node": 2
+    },
+    {
+     "target": "spinmybonus.com",
+     "level": "domain",
+     "why": "site",
+     "node": 3
+    }
+   ],
+   "tds": [
+    "dealgo-redirect.com",
+    "flyaffs.cxclick.com",
+    "topwinlink.com"
+   ],
+   "visited": 14
+  },
+  {
+   "start": "https://fr.johnnybet.com/code-promo-mostbet-b-1",
+   "verdict": "cross",
+   "crosses": [
+    "1xBet",
+    "1xBit",
+    "Roobet"
+   ],
+   "takedown": [
+    {
+     "target": "fr.johnnybet.com",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "go.roobet.com",
+    "reffpa.com",
+    "refpa04636.pro"
+   ],
+   "visited": 5
+  },
+  {
+   "start": "https://betting-insider.com/en/betting/best-bookmakers/mostbet/bonuses/",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.sportsboom.com/betting/reviews/mostbet/bonus/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://howtofight.fr/mostbet-minimum-deposit/",
+   "verdict": "cross",
+   "crosses": [
+    "1win"
+   ],
+   "takedown": [
+    {
+     "target": "https://howtofight.fr/mostbet-minimum-deposit/",
+     "level": "url",
+     "why": "redirect",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "howtofight.fr",
+    "one-vv6178.com"
+   ],
+   "visited": 1
+  },
+  {
+   "start": "https://www.betbrain.com/bonus-codes/mostbet-codes",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 8
+  },
+  {
+   "start": "https://oddspedia.com/bookmakers/mostbet",
+   "verdict": "blocked",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://an1.com/7544-mostbets-2027-apk.html",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 7
+  },
+  {
+   "start": "https://www.bloomberg.com/news/videos/2026-07-17/betmgm-ceo-most-bet-fifa-world-cup-in-our-history-video",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://yeewu.net/",
+   "verdict": "cross",
+   "crosses": [
+    "1win"
+   ],
+   "takedown": [
+    {
+     "target": "promow.in",
+     "level": "domain",
+     "why": "site",
+     "node": 0
+    },
+    {
+     "target": "yeewu.net",
+     "level": "domain",
+     "why": "redirect",
+     "node": 0
+    }
+   ],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://www.hitxgh.com/mostbet-promo-codes-for-players-from-morocco-features-and-application/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://www.grenoblefoot.info/avis-sur-mostbet-votre-application-ultime-pour-les-paris-et-le-casino/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 14
+  },
+  {
+   "start": "https://artysoul.net/mostbet-maroc-263/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 15
+  },
+  {
+   "start": "https://www.slotscalendar.com/nz/casino-bonuses/100-usd-free-no-deposit-bonus-from-mostbet/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://les1001creas.fr/mostbet-minimum-deposit/",
+   "verdict": "cross",
+   "crosses": [
+    "1win"
+   ],
+   "takedown": [
+    {
+     "target": "https://les1001creas.fr/mostbet-minimum-deposit/",
+     "level": "url",
+     "why": "redirect",
+     "node": 0
+    }
+   ],
+   "tds": [
+    "les1001creas.fr",
+    "one-vv6178.com"
+   ],
+   "visited": 1
+  },
+  {
+   "start": "https://cyrusproximity.com/mostbet-withdrawal-guide/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
+   "start": "https://www.zarkachat.com/mostbet-app/",
+   "verdict": "dead_end",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://mostbet-morocco.com/fr/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 9
+  },
+  {
+   "start": "https://www.nonstopbonus.com/BC/Mostbet-Casino-Bonus-Codes",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 6
+  },
+  {
    "start": "https://mostbet-aviator.ink/",
    "verdict": "dead_end",
    "crosses": [],
@@ -540,15 +689,7 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 6
-  },
-  {
-   "start": "https://www.cleiss.fr/docs/textes/conv_maroc.html",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 8
   },
   {
    "start": "https://www.drpinkeshthakkar.com/mostbet-online-casino-fast-and-secure-withdrawal-process-explained/",
@@ -586,7 +727,7 @@
    "tds": [
     "affpa.top"
    ],
-   "visited": 4
+   "visited": 5
   },
   {
    "start": "https://emvisao.com/mostbet-reviews/",
@@ -597,38 +738,6 @@
    "visited": 2
   },
   {
-   "start": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.bbc.com/uzbek/watch/cm4g1208keywo/cyr",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.opera.com/fr/download",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://bethap.com/en/mostbet-no-deposit-bonus/",
-   "verdict": "mostbet",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 6
-  },
-  {
    "start": "https://mostbet-registration42.top/",
    "verdict": "error",
    "crosses": [],
@@ -637,16 +746,8 @@
    "visited": 1
   },
   {
-   "start": "https://www.landrover-maroc.com/shop/fr/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://antoniocampeggio.it/how-to-withdraw-bonus-money-from-mostbet-with-a-verified-account/",
-   "verdict": "dead_end",
+   "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -654,24 +755,15 @@
   },
   {
    "start": "https://mostbetdownload.org/",
-   "verdict": "cross",
-   "crosses": [
-    "GamCare"
-   ],
-   "takedown": [
-    {
-     "target": "mostbetdownload.org",
-     "level": "domain",
-     "why": "site",
-     "node": 0
-    }
-   ],
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
    "tds": [],
-   "visited": 4
+   "visited": 2
   },
   {
    "start": "https://betting-insider.com/fr/parier-en-ligne/meilleurs-bookmakers/mostbet/",
-   "verdict": "none",
+   "verdict": "blocked",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -686,20 +778,12 @@
    "visited": 1
   },
   {
-   "start": "https://www.intel.fr/content/www/fr/fr/download-center/home.html",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://africatopsports.com/bookmakers/code-promo-mostbet/",
    "verdict": "dead_end",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
+   "visited": 6
   },
   {
    "start": "https://aviatormostbet.com/",
@@ -707,6 +791,8 @@
    "crosses": [
     "1xBet",
     "Hitnspin",
+    "Ice Casino",
+    "MoneyMoon Casino",
     "Verde Casino"
    ],
    "takedown": [
@@ -719,18 +805,11 @@
    ],
    "tds": [
     "go.luckymash.com",
+    "icecasinos.org",
     "reffpa.com",
     "verdecasinos.com"
    ],
-   "visited": 4
-  },
-  {
-   "start": "https://www.hannamaroc.com/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 6
   },
   {
    "start": "https://ar.apkshki.com/app/mostbet",
@@ -738,7 +817,7 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
+   "visited": 6
   },
   {
    "start": "https://3vstars.com/mostbet-online-casino-fast-and-secure-withdrawal-process-explained/",
@@ -750,27 +829,11 @@
   },
   {
    "start": "https://mostbetapk.eu/",
-   "verdict": "dead_end",
+   "verdict": "mostbet",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://jobs.apkgroup.eu/fr/emplois/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://addyosmani.com/blog/agentic-code-review/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 6
   },
   {
    "start": "https://mostbet-app.world/",
@@ -786,13 +849,13 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
+   "visited": 2
   },
   {
    "start": "https://bestbettingcasinos.com/free-spins/mostbet-50-free-spins/",
    "verdict": "cross",
    "crosses": [
-    "لحظة…"
+    "Winningz"
    ],
    "takedown": [
     {
@@ -803,7 +866,7 @@
     }
    ],
    "tds": [],
-   "visited": 4
+   "visited": 6
   },
   {
    "start": "https://www.roger.com/articles/tips-and-tricks/how-to-withdraw-from-mostbet/",
@@ -817,6 +880,7 @@
    "start": "https://revieweek.com/review/mostbet/",
    "verdict": "cross",
    "crosses": [
+    "1xBet",
     "BetUS Online Casino Bonuses",
     "Spinmama Official Site ᐉ Spinmama Casino Login"
    ],
@@ -831,17 +895,10 @@
    "tds": [
     "koraly7.com",
     "record.revmasters.com",
+    "reffpa.com",
     "track.betmenaffiliates.com"
    ],
-   "visited": 4
-  },
-  {
-   "start": "https://snaptik.fi/ar/download-tiktok-video",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 5
   },
   {
    "start": "https://mostbet-mar.net/guide/coupon/",
@@ -861,7 +918,7 @@
     "firstredirect.top",
     "w2kp93.megapari-248291.com"
    ],
-   "visited": 4
+   "visited": 6
   },
   {
    "start": "https://mostbet-apk.an1.ca/",
@@ -869,14 +926,16 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
+   "visited": 6
   },
   {
    "start": "https://www.gamblerslab.com/b/637364/5-no-deposit-bonus-at-mostbet-casino",
    "verdict": "cross",
    "crosses": [
+    "Crypto Casino & Sportsbook",
     "Island Reels",
-    "كازينو العملات الرقمية والمراهنات الرياضية"
+    "SlotsPlus Casino",
+    "Sun Palace Casino"
    ],
    "takedown": [
     {
@@ -889,9 +948,10 @@
    "tds": [
     "bts-links.io",
     "btsiwvn.me",
+    "link.totalaffiliates.com",
     "number1affiliates.com"
    ],
-   "visited": 4
+   "visited": 6
   },
   {
    "start": "https://aicloud.com.tr/",
@@ -899,19 +959,11 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://www.scamadviser.com/fr/verifier-site/mostbet.com",
-   "verdict": "mostbet",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 5
+   "visited": 6
   },
   {
    "start": "https://casino.guru/mostbet-casino-review",
-   "verdict": "none",
+   "verdict": "blocked",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -966,6 +1018,7 @@
    "node": 0,
    "starts": [
     "https://www.spinmybonus.com/bonus-by-casino/mostbet-casino-free-spins",
+    "https://www.spinmybonus.com/bonus-by-casino/mostbet-casino-free-spins",
     "https://www.spinmybonus.com/bonus-by-casino/mostbet-casino-free-spins"
    ]
   },
@@ -976,6 +1029,42 @@
    "node": 0,
    "starts": [
     "https://fr.johnnybet.com/code-promo-mostbet-b-1"
+   ]
+  },
+  {
+   "target": "https://howtofight.fr/mostbet-minimum-deposit/",
+   "level": "url",
+   "why": "redirect",
+   "node": 0,
+   "starts": [
+    "https://howtofight.fr/mostbet-minimum-deposit/"
+   ]
+  },
+  {
+   "target": "promow.in",
+   "level": "domain",
+   "why": "site",
+   "node": 0,
+   "starts": [
+    "https://yeewu.net/"
+   ]
+  },
+  {
+   "target": "yeewu.net",
+   "level": "domain",
+   "why": "redirect",
+   "node": 0,
+   "starts": [
+    "https://yeewu.net/"
+   ]
+  },
+  {
+   "target": "https://les1001creas.fr/mostbet-minimum-deposit/",
+   "level": "url",
+   "why": "redirect",
+   "node": 0,
+   "starts": [
+    "https://les1001creas.fr/mostbet-minimum-deposit/"
    ]
   },
   {
@@ -994,15 +1083,6 @@
    "node": 0,
    "starts": [
     "https://fr.revieweek.com/review/mostbet/"
-   ]
-  },
-  {
-   "target": "mostbetdownload.org",
-   "level": "domain",
-   "why": "site",
-   "node": 0,
-   "starts": [
-    "https://mostbetdownload.org/"
    ]
   },
   {
@@ -1085,6 +1165,22 @@
    "final": "https://fr.johnnybet.com/",
    "error": null
   },
+  "promow.in": {
+   "mb": 5,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Aviator Game by Spribe ᐈ Official Site in India 2026",
+   "final": "https://www.promow.in/",
+   "error": null
+  },
+  "yeewu.net": {
+   "mb": 5,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "Aviator Game by Spribe ᐈ Official Site in India 2026",
+   "final": "https://www.promow.in/",
+   "error": null
+  },
   "spinmybonus.com": {
    "mb": 0,
    "gambling": true,
@@ -1101,12 +1197,12 @@
    "final": "https://www.drpinkeshthakkar.com/",
    "error": null
   },
-  "mostbetdownload.org": {
-   "mb": 15,
+  "aviatormostbet.com": {
+   "mb": 33,
    "gambling": true,
-   "gambling_title": false,
-   "title": "Dοwnlοаd Μοѕtbеt Αрр (.арk) - Lаtеѕt Vеrѕіοn fοr Αndrοіd & іОЅ [2026]",
-   "final": "https://mostbetdownload.org/",
+   "gambling_title": true,
+   "title": "Aviator Mostbet | Official Site 🛩",
+   "final": "https://aviatormostbet.com/",
    "error": null
   },
   "fr.revieweek.com": {
@@ -1117,6 +1213,14 @@
    "final": "https://fr.revieweek.com/",
    "error": null
   },
+  "mostbet-mar.net": {
+   "mb": 41,
+   "gambling": true,
+   "gambling_title": true,
+   "title": "هل Mostbet موثوق؟ مراجعة الخبراء — السلوت والعروض",
+   "final": "https://mostbet-mar.net/",
+   "error": null
+  },
   "bestbettingcasinos.com": {
    "mb": 0,
    "gambling": true,
@@ -1125,20 +1229,12 @@
    "final": "https://bestbettingcasinos.com/",
    "error": null
   },
-  "aviatormostbet.com": {
-   "mb": 33,
+  "revieweek.com": {
+   "mb": 1,
    "gambling": true,
-   "gambling_title": true,
-   "title": "Aviator Mostbet | Official Site 🛩",
-   "final": "https://aviatormostbet.com/",
-   "error": null
-  },
-  "mostbet-mar.net": {
-   "mb": 41,
-   "gambling": true,
-   "gambling_title": true,
-   "title": "هل Mostbet موثوق؟ مراجعة الخبراء — السلوت والعروض",
-   "final": "https://mostbet-mar.net/",
+   "gambling_title": false,
+   "title": "Online Reviews | Revieweek™",
+   "final": "https://revieweek.com/",
    "error": null
   },
   "nyerogep.com": {
@@ -1155,14 +1251,6 @@
    "gambling_title": true,
    "title": "GamblersLab.com - Trusted & Valid No Deposit Bonus Codes 🎁",
    "final": "https://www.gamblerslab.com/",
-   "error": null
-  },
-  "revieweek.com": {
-   "mb": 1,
-   "gambling": true,
-   "gambling_title": false,
-   "title": "Online Reviews | Revieweek™",
-   "final": "https://revieweek.com/",
    "error": null
   }
  }

@@ -2,6 +2,102 @@
  "exit": "66.234.157.12",
  "clusters": [
   {
+   "start": "https://www.revampco.com/blog/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://ru.wiktionary.org/wiki/официальный",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://president.kg/ru",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.drzozo.com/test-title/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://asiastore.kg/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://zakupki.gov.kg/popp/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.nbkr.kg/index.jsp?lang=RUS",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.uzairways.com/ru",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://bukmekerhub-kg.com/ru/obzory/mostbet/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://kenesh.kg/ru",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "http://www.auraesuperfood.com/mostbet-kyrgyzstan-skachat/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 7
+  },
+  {
+   "start": "https://oshcity.gov.kg/ru/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
    "start": "https://sport.ua/betting/bookmakers/mostbet/app-android",
    "verdict": "blocked",
    "crosses": [],
@@ -42,24 +138,8 @@
    "visited": 1
   },
   {
-   "start": "https://www.revampco.com/blog/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://mostbet-kg.kg/promo-mostbet-kg/",
    "verdict": "blocked",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://ru.wiktionary.org/wiki/официальный",
-   "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -71,14 +151,16 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
+   "visited": 6
   },
   {
    "start": "https://ratingbet.com/ru/bookmakers/mostbet/android/",
    "verdict": "cross",
    "crosses": [
     "1win",
-    "Melbet"
+    "1xBet",
+    "Melbet",
+    "zora-58.bet"
    ],
    "takedown": [
     {
@@ -90,17 +172,20 @@
    ],
    "tds": [
     "go.ratingbet.com",
+    "grwptraq.com",
     "r1iqpj.life",
+    "reffpa.com",
     "refpa-06992.com"
    ],
-   "visited": 4
+   "visited": 6
   },
   {
    "start": "https://ratingbet.com/ru/bookmakers/mostbet/registration/",
    "verdict": "cross",
    "crosses": [
     "1win",
-    "Melbet"
+    "Melbet",
+    "zora-58.bet"
    ],
    "takedown": [
     {
@@ -112,34 +197,19 @@
    ],
    "tds": [
     "go.ratingbet.com",
+    "grwptraq.com",
     "r1iqpj.life",
     "refpa-06992.com"
    ],
-   "visited": 4
-  },
-  {
-   "start": "https://www.drzozo.com/test-title/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://president.kg/ru",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 6
   },
   {
    "start": "https://akchabet.com/mostbet/",
-   "verdict": "dead_end",
+   "verdict": "mostbet",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 3
+   "visited": 5
   },
   {
    "start": "https://restaurants.coraya1.jazhotels.com/mostbet-oficialnyy-sayt-i-zerkalo-rabochee-vhod-v-bk-mostbet-2/",
@@ -154,7 +224,9 @@
    "verdict": "cross",
    "crosses": [
     "1win",
-    "Melbet"
+    "1xBet",
+    "Melbet",
+    "zora-58.bet"
    ],
    "takedown": [
     {
@@ -166,10 +238,12 @@
    ],
    "tds": [
     "go.ratingbet.com",
+    "grwptraq.com",
     "r1iqpj.life",
+    "reffpa.com",
     "refpa-06992.com"
    ],
-   "visited": 4
+   "visited": 6
   },
   {
    "start": "https://vprognoze.by/feedbacks/mostbet-com/",
@@ -177,31 +251,7 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://asiastore.kg/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "http://www.auraesuperfood.com/mostbet-kyrgyzstan-skachat/",
-   "verdict": "mostbet",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 7
-  },
-  {
-   "start": "https://zakupki.gov.kg/popp/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 6
   },
   {
    "start": "https://sport.kg/miscellaneous/79369-otzyvy-pro-bk-mostbet.html",
@@ -209,7 +259,7 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 5
+   "visited": 7
   },
   {
    "start": "https://www.santarosa.gob.ec/web/category/mostbet-apk/page/10/",
@@ -222,14 +272,6 @@
   {
    "start": "https://www.kgma.kg/",
    "verdict": "error",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.nbkr.kg/index.jsp?lang=RUS",
-   "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -260,14 +302,6 @@
    "visited": 1
   },
   {
-   "start": "https://www.uzairways.com/ru",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://marabella.net/kak-skachat-prilozhenie-mostbet-v-kazakhstane-chto-nuzhno-znat/",
    "verdict": "dead_end",
    "crosses": [],
@@ -276,28 +310,12 @@
    "visited": 3
   },
   {
-   "start": "https://bukmekerhub-kg.com/ru/obzory/mostbet/",
-   "verdict": "mostbet",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 3
-  },
-  {
-   "start": "https://kenesh.kg/ru",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://roswellentclinic.com/mostbet-stavki-na-sport-v-uzbekistane-432/",
    "verdict": "dead_end",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 5
+   "visited": 12
   },
   {
    "start": "https://otzyvmarketing.ru/mostpartner/",
@@ -330,15 +348,7 @@
     }
    ],
    "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://oshcity.gov.kg/ru/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 9
   },
   {
    "start": "https://houseofcandy.co.za/2024/10/18/prilozhenie-mostbet-i-kazahstane-skachajte-v-android-26-ios-i-poluchite-140-000-kz/",
@@ -346,7 +356,7 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 9
+   "visited": 15
   },
   {
    "start": "https://favoritnr1.com/73003-mostbet-ios.html",

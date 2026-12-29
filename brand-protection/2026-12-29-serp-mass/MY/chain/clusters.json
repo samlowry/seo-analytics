@@ -2,6 +2,158 @@
  "exit": "45.83.126.10",
  "clusters": [
   {
+   "start": "https://271.best/en/pertaruhan-sukan",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mforum2.cari.com.my/home.php?mod=space&uid=3217746&do=blog&id=516671&mobile=2",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://mforum.cari.com.my/home.php?mod=space&uid=3217746&do=blog&id=516671&mobile=2",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://ch.trustpilot.com/review/mostbet.com",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://de.trustpilot.com/review/mostbet.com",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://malaysiavisa.imi.gov.my/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://winrm27.net/en/pertaruhan-sukan",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.samsung.com/my/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.formula1.com/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://nl.trustpilot.com/review/mostbet.com",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
+   "start": "https://mostvip.bet/en/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://truelab.games/games/hot-money-slot",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.aboutslots.com/reviews/mostbet-casino",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 3
+  },
+  {
+   "start": "https://www.fightmatrix.com/2024/08/21/beginners-guide-slot-games-mostbet/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 9
+  },
+  {
+   "start": "https://mostvip.bet/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.konami.com/efootball/en/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.chelseafc.com/en",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.trustpilot.com/review/mostbet.com?page=2",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 4
+  },
+  {
    "start": "https://unlockalock.ca/is-mostbet-vip-dasturi-worth-it/",
    "verdict": "cross",
    "crosses": [
@@ -16,7 +168,7 @@
     }
    ],
    "tds": [],
-   "visited": 6
+   "visited": 8
   },
   {
    "start": "https://bellyupsports.com/2023/03/the-top-5-most-popular-casino-games-at-mostbet/",
@@ -24,19 +176,11 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 5
-  },
-  {
-   "start": "https://271.best/en/pertaruhan-sukan",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 6
   },
   {
    "start": "https://labebe.com.my/jak-pouzit-mostbet-promo-kod-pro-maximalni-vyhody/",
-   "verdict": "dead_end",
+   "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -51,16 +195,8 @@
    "visited": 2
   },
   {
-   "start": "https://mforum2.cari.com.my/home.php?mod=space&uid=3217746&do=blog&id=516671&mobile=2",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://www.casino.org/canada/reviews/mostbet/",
-   "verdict": "none",
+   "verdict": "blocked",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -99,28 +235,12 @@
    "visited": 2
   },
   {
-   "start": "https://mforum.cari.com.my/home.php?mod=space&uid=3217746&do=blog&id=516671&mobile=2",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://ch.trustpilot.com/review/mostbet.com",
+   "start": "https://techgraph.co/gaming/how-to-win-at-mostbet-slots/",
    "verdict": "mostbet",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://techgraph.co/gaming/how-to-win-at-mostbet-slots/",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
+   "visited": 5
   },
   {
    "start": "https://mercugroup.com.my/mostbet-online-casino-honest-reviews-and-player-experiences/",
@@ -147,43 +267,11 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 11
-  },
-  {
-   "start": "https://www.fightmatrix.com/2024/08/21/beginners-guide-slot-games-mostbet/",
-   "verdict": "mostbet",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 9
+   "visited": 14
   },
   {
    "start": "https://www.laradiodelsur.com.ve/mostbet-your-best-online-gaming-solution-in-bangladesh/",
    "verdict": "error",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://de.trustpilot.com/review/mostbet.com",
-   "verdict": "mostbet",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://malaysiavisa.imi.gov.my/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://winrm27.net/en/pertaruhan-sukan",
-   "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -195,51 +283,19 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 3
-  },
-  {
-   "start": "https://www.samsung.com/my/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 4
   },
   {
    "start": "https://pl.topkasynoonline.com/review/mostbet/",
-   "verdict": "dead_end",
+   "verdict": "mostbet",
    "crosses": [],
    "takedown": [],
    "tds": [],
    "visited": 5
   },
   {
-   "start": "https://www.formula1.com/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://nl.trustpilot.com/review/mostbet.com",
-   "verdict": "mostbet",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://mostvip.bet/en/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://ayuntamientotenares.gob.do/mostbet-sayti-katta-bonuslar-va-promotsiyalar/",
-   "verdict": "none",
+   "verdict": "blocked",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -254,28 +310,12 @@
    "visited": 1
   },
   {
-   "start": "https://truelab.games/games/hot-money-slot",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.aboutslots.com/reviews/mostbet-casino",
+   "start": "https://www.airchecklab.com/wp-content/pgs/?mostbet-app-mobile-features-and-user-guide.html",
    "verdict": "mostbet",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 3
-  },
-  {
-   "start": "https://www.airchecklab.com/wp-content/pgs/?mostbet-app-mobile-features-and-user-guide.html",
-   "verdict": "dead_end",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 6
+   "visited": 14
   },
   {
    "start": "https://eaglepredict.com/betting-bonuses/nigeria/mostbet/",
@@ -299,15 +339,7 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
-  },
-  {
-   "start": "https://mostvip.bet/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 6
   },
   {
    "start": "https://inka.bet/mostbet-10-mejores-juegos-tragamonedas/",
@@ -326,16 +358,8 @@
    "visited": 1
   },
   {
-   "start": "https://www.konami.com/efootball/en/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://www.casino.com/in/mostbet/",
-   "verdict": "dead_end",
+   "verdict": "mostbet",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -343,7 +367,7 @@
   },
   {
    "start": "https://www.footballgroundmap.com/articles/mostbet-app-bangladesh-great-choice-for-sports-betting-and-online-casino",
-   "verdict": "none",
+   "verdict": "blocked",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -358,16 +382,8 @@
    "visited": 1
   },
   {
-   "start": "https://www.chelseafc.com/en",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "https://dappgambl.com/casinos/mostbet-review/",
-   "verdict": "none",
+   "verdict": "blocked",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -382,28 +398,12 @@
    "visited": 5
   },
   {
-   "start": "https://www.dfat.gov.au/people-to-people/australia-awards/australia-awards-scholarships",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.trustpilot.com/review/mostbet.com?page=2",
-   "verdict": "mostbet",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 4
-  },
-  {
    "start": "https://croatian.wine/art/mostbet--a-leading-platform-for-online-betting-and-casino-games_15.html",
    "verdict": "dead_end",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 4
+   "visited": 15
   }
  ],
  "takedown": [

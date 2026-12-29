@@ -69,3 +69,84 @@ exit 130.195.240.12 starts 21
 takedown:
   domain site     herobet.by
   url    hacked   https://dailynewshungary.com/registration-in-mostbet-detailed-instructions/
+exit 130.195.240.12 starts 15
+/Users/samlowry/.cache/uv/archive-v0/rsxkclBe204iW6739aWet/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+  [0] d0 mark    casino.org                               Mostbet serp
+  [1] d0 mark    herobet.by                               Superbet serp
+  [3] d0 mark    dailynewshungary.com                     Mostbet serp
+  [5] d0 mark    betrating.org                            Mostbet serp
+  [2] d0 blocked wincomparator.com                        Doar un moment... serp
+[2] blocked https://www.wincomparator.com/bookmakers/mostbet/promo-code/ → 
+  [4] d0 blocked merriam-webster.com                      Doar un moment... serp
+[4] blocked https://www.merriam-webster.com/dictionary/official → 
+  [5] d1 mark    betrating.org                            Mostbet mb_link
+  [6] d0 cross   slotscalendar.ro                         www.slotscalendar.ro serp
+[6] cross   https://www.slotscalendar.com/casinos/mostbet/ → url:https://www.slotscalendar.com/casinos/mostbet/(redirect)
+  [7] d0 mark    dailysports.net                          Mostbet serp
+  [1] d1 cross   mostbet.superbets.guru                   Superbet mb_link
+  [3] d1 cross   m.bethesabi1.com                         39bet.date mb_link
+  [5] d1 mark    betrating.org                            Mostbet mb_link
+  [0] d1 mostbet vzlfaomb.com                             Mostbet mb_link
+  [7] d1 mark    dailysports.net                          Mostbet mb_link
+  [8] d0 mark    manchathon.com                           Mostbet serp
+  [5] d1 mark    betrating.org                            Mostbet mb_link
+  [3] d1 cross   m.bethesabi1.com                         39bet.date mb_link
+  [0] d1 blocked stake.com                                Stake mb_section
+  [3] d1 mark    dailynewshungary.com                     Mostbet mb_link
+  [5] d1 neutral betrating.org                            404 mb_link
+[5] dead_end https://betrating.org/en/news/obzor-bukmekera-mostbet-proverka-otzyvov → 
+[3] cross   https://dailynewshungary.com/registration-in-mostbet-detailed-instruct → url:https://dailynewshungary.com/registration-in-mostb(hacked)
+  [0] d1 neutral casino.org                               Casino.org mb_section
+  [9] d0 mark    partnerkin.com                           Mostbet serp
+  [10] d0 mark    colegioesperanza.cl                      Mostbet serp
+  [0] d1 neutral casino.org                               Casino.org mb_section
+  [9] d1 neutral play.google.com                          Partnerkin.com mb_section
+  [10] d1 error   mostbetuzc.com                           Mostbet mb_link
+  [7] d1 mark    dailysports.net                          Mostbet mb_link
+  [8] d1 error   mostbetuzc.com                           Mostbet mb_link
+[8] dead_end https://www.manchathon.com/download-mostbet-app-for-android-in-banglad → 
+  [10] d1 mark    colegioesperanza.cl                      Mostbet mb_link
+  [0] d1 neutral casino.org                               Casino.org mb_section
+[0] mostbet https://www.casino.org/canada/bonus/mostbet/ → 
+  [9] d1 neutral pocketpartners.me                         mb_section
+  [7] d1 mark    dailysports.net                          Mostbet mb_link
+  [12] d0 error   radiozelenograd.ru                        serp
+[12] error   http://www.radiozelenograd.ru/radio/76260/?element_id=76260/&mid=25226 → 
+  [10] d2 blocked metropolisvintageonline.com              Attention Required! mb_link
+  [7] d1 mark    dailysports.net                          Mostbet mb_link
+  [13] d0 mark    myfutureme.ie                            Mostbet serp
+  [9] d1 mark    partnerkin.com                           Mostbet mb_link
+  [10] d2 blocked metropolisvintageonline.com              Attention Required! mb_link
+  [9] d1 mark    partnerkin.com                           На что лить в октябре: подборка акций и спортивных событий д mb_link
+  [7] d1 mark    dailysports.net                          Mostbet mb_link
+  [10] d2 blocked metropolisvintageonline.com              Attention Required! mb_section
+[10] dead_end https://www.colegioesperanza.cl/2023/02/10/tgmostbet-ceska-mobilni-apl → 
+  [1] d1 blocked mostbet-az.bet                           Mostbet mb_link
+  [9] d1 mark    partnerkin.com                           Кейс: от тестов до 300 дейли в KG и UZ mb_link
+  [7] d2 mark    dailysports.net                          Afropari Promo Code: afr_19844 → Boost Your Welcome Bonus by mb_section
+  [11] d0 blocked tips.gg                                   serp
+[11] blocked https://tips.gg/article/mostbet-promo-code-sign-up-offers/ → 
+  [9] d2 mark    mostbet.partners                         Mostbet mb_link
+  [7] d2 mark    dailysports.net                          Sports Betting Promo Codes for 2026 mb_section
+  [13] d1 neutral prod.aonhub.ie                           Login cta
+  [13] d1 neutral prod.aonhub.ie                           Login click
+[13] dead_end https://www.myfutureme.ie/blog/category/mostbet-apk/ → 
+  [9] d2 mark    mostbet.partners                         Mostbet mb_link
+  [9] d3 error   resolve                                   mb_link
+[9] dead_end https://partnerkin.com/c/28/mostbetpartners → 
+  [7] d2 error   dailysports.net                           mb_section
+  [7] d2 mark    dailysports.net                          Bonuses and promotional codes of bookmakers mb_section
+  [7] d2 mark    dailysports.net                          Paddy Power Sign Up Offer & Promo Code for New Customer mb_section
+  [7] d2 mark    dailysports.net                          Mostbet mb_link
+[7] dead_end https://dailysports.net/bookmakers/mostbet/ → 
+  [14] d0 error   treking.cz                                serp
+[14] error   https://www.treking.cz/servis/452_mostbet-bonus-podminky-pro-cechy.htm → 
+  [1] d1 blocked mostbet-az.bet                           Mostbet mb_link
+  [1] d1 neutral herobet.by                                cta
+  [1] d1 neutral herobet.by                                cta
+[1] cross   https://herobet.by/mostbet-registration/ → domain:herobet.by(site)
+takedown:
+  domain site     herobet.by
+  url    hacked   https://dailynewshungary.com/registration-in-mostbet-detailed-instructions/
+  url    redirect https://www.slotscalendar.com/casinos/mostbet/

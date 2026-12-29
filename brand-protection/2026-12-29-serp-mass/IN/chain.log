@@ -523,3 +523,49 @@ takedown:
 exit 146.70.142.131 starts 9
 /Users/samlowry/.cache/uv/archive-v0/rsxkclBe204iW6739aWet/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
   alias(globals(), "camoucore.camoucat")
+  [2] d0 blocked cio.com                                  Attention Required! serp
+[2] blocked https://www.cio.com/videos/demo/ → 
+  [6] d0 mark    mostbetmirror.org                        Mostbet serp
+  [6] d1 mark    mostbetmirror.org                        Mostbet mb_link
+  [6] d1 neutral jw8sgd.online                             mb_link
+  [6] d1 mark    mostbetmirror.org                        Mostbet mb_link
+[6] dead_end https://mostbetmirror.org/ → 
+  [7] d0 error   sportsmrt.in                              serp
+[7] error   https://sportsmrt.in/mostbet-online-casino-step-by-step-registration-p → 
+  [8] d0 mark    nikkianaw.livejournal.com                Mostbet serp
+  [5] d0 error   igrsup.gov.in                             serp
+[5] error   https://igrsup.gov.in/ → 
+  [4] d0 error   academiadiscipulos.com                    serp
+[4] error   https://academiadiscipulos.com/mostbet-free-bet-other-bonuses-welcome- → 
+  [0] d0 error   mrspolka-dot.com                          serp
+[0] error   https://mrspolka-dot.com/a-deep-dive-into-the-history-and-development- → 
+  [1] d0 error   registration.telangana.gov.in             serp
+[1] error   https://registration.telangana.gov.in/ → 
+  [3] d0 error   betclone.com                              serp
+[3] error   https://betclone.com/mirrors/mostbet.shtml → 
+  [8] d1 mark    livejournal.com                          Click on an external link mb_link
+  [8] d1 mark    livejournal.com                          Click on an external link mb_link
+  [8] d1 neutral livejournal.com                          Click on an external link cta
+  [8] d2 mark    ksfesonline.in                           Mostbet mb_link
+  [8] d2 neutral livejournal.com                          The page was not found! cta
+  [8] d2 neutral everytomorrow.org                        Every Tomorrow mb_link
+  [8] d3 mark    hiebdjmb.com                             Mostbet cta
+[8] dead_end https://nikkianaw.livejournal.com/178491.html → 
+takedown:
+  domain site     solnce.co.in
+  domain site     mostbet.guide
+  domain site     mostbet1-indian.com
+  domain redirect mostbet1.in
+  domain site     efirbet.com
+  url    hacked   https://pgnow.in/mostbet-register-147/
+  domain site     mostbet-sportslk.com
+  url    hacked   https://lifestylebyps.com/blogs/make-money-online/top-payment-methods-for-bangladeshi-players-on-mostbet-a-complete-guide
+  url    media    https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+  url    media    https://possible11.com/blog/mostbet-cricket-betting-review-2022/
+  domain site     bettingsitebangladesh.com
+  url    hacked   https://femalecricket.com/women-cricket-news/25088-register-at-mostbet-right-now.html
+  domain site     indianhomestays.org
+  domain redirect opiomgallery.com
+  domain site     mostbethub.com
+  url    hacked   https://valshleathers.com/mostbet-online-casino-step-by-step-registration-process/
+  domain site     mostbet.expert

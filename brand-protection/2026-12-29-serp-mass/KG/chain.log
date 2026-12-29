@@ -140,3 +140,145 @@ exit 66.234.157.12 starts 38
 takedown:
   domain site     ratingbet.com
   domain site     metaratings.ru
+exit 66.234.157.12 starts 26
+/Users/samlowry/.cache/uv/archive-v0/rsxkclBe204iW6739aWet/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+  [5] d0 blocked mostbet-kg.kg                            Mostbet serp
+[5] blocked https://mostbet-kg.kg/promo-mostbet-kg/ → 
+  [1] d0 blocked mostbet-kg.kg                            Mostbet serp
+[1] blocked https://mostbet-kg.kg/ → 
+  [2] d0 blocked mostbet-kg.kg                            Mostbet serp
+[2] blocked https://mostbet-kg.kg/mostbet-casino/ → 
+  [7] d0 mark    ratingbet.com                            Mostbet serp
+  [0] d0 blocked sport.ua                                 Just a moment... serp
+[0] blocked https://sport.ua/betting/bookmakers/mostbet/app-android → 
+  [4] d0 blocked by.tribuna.com                           Just a moment... serp
+[4] blocked https://by.tribuna.com/betting/blogs/3276783-mostbet-promokod/ → 
+  [8] d0 mark    ratingbet.com                            Mostbet serp
+  [6] d0 mark    training-center.bg                       Mostbet serp
+  [10] d0 error   restaurants.coraya1.jazhotels.com         serp
+[10] error   https://restaurants.coraya1.jazhotels.com/mostbet-oficialnyy-sayt-i-ze → 
+  [9] d0 mark    akchabet.com                             Mostbet serp
+  [7] d1 mostbet hmjgvcmb.com                             Mostbet mb_link
+  [8] d1 mostbet hmjgvcmb.com                             Mostbet mb_link
+  [6] d1 blocked delo.kg                                  Attention Required! mb_link
+  [11] d0 mark    ratingbet.com                            Mostbet serp
+  [11] d1 mostbet hmjgvcmb.com                             Mostbet cta
+  [9] d1 mostbet rhrshrmb.com                             Mostbet mb_link
+  [7] d1 cross   melbet5.com                              Melbet mb_section
+  [6] d1 neutral celmamagazine.com                        Everything Inc. cta
+  [8] d1 cross   melbet5.com                              Melbet mb_section
+  [11] d1 cross   melbet5.com                              Melbet cta
+  [9] d1 mark    akchabet.com                             Akchabet mb_link
+  [7] d1 cross   1wsvyz.com                               1win mb_section
+  [6] d1 neutral seomax.bg                                Дигитална агенция SEOMAX cta
+  [8] d1 cross   one-vv7871.com                           1win mb_section
+  [11] d1 cross   1wsvyz.com                               1win cta
+  [7] d1 cross   1xlite-15988.pro                         1xBet mb_section
+  [9] d1 mark    akchabet.com                             Mostbet mb_link
+  [9] d2 mark    akchabet.com                             Akchabet mb_link
+[9] mostbet https://akchabet.com/mostbet/ → 
+  [8] d1 neutral 1xlite-15988.pro                          mb_section
+  [12] d0 mark    vprognoze.by                             Mostbet serp
+  [11] d1 cross   1xlite-15988.pro                         1xBet cta
+  [8] d1 cross   zora-58.bet                              zora-58.bet mb_section
+[8] cross   https://ratingbet.com/ru/bookmakers/mostbet/registration/ → domain:ratingbet.com(site)
+  [11] d1 cross   zora-58.bet                              zora-58.bet cta
+[11] cross   https://ratingbet.com/ru/bonuses/mostbet/ → domain:ratingbet.com(site)
+  [14] d0 mark    santarosa.gob.ec                         Mostbet serp
+  [7] d1 cross   zora-58.bet                              zora-58.bet mb_section
+[7] cross   https://ratingbet.com/ru/bookmakers/mostbet/android/ → domain:ratingbet.com(site)
+  [15] d0 error   kgma.kg                                   serp
+[15] error   https://www.kgma.kg/ → 
+  [13] d0 mark    sport.kg                                 Mostbet serp
+  [14] d1 mark    santarosa.gob.ec                         Mostbet mb_link
+  [16] d0 neutral versia.kg                                 serp
+[16] none    https://versia.kg/tag/mostbet/ → 
+  [13] d1 mark    superbets.guru                           Superbet mb_link
+  [14] d1 mark    santarosa.gob.ec                         Mostbet mb_link
+  [13] d2 neutral superbets.guru                           Superbet mb_link
+  [14] d1 mark    santarosa.gob.ec                         Mostbet mb_link
+  [13] d2 mark    superbets.guru                           Superbet mb_link
+  [17] d0 blocked stavkinasport.com                        Just a moment... serp
+[17] blocked https://stavkinasport.com/promokody-mostbet-com/ → 
+  [3] d0 mark    footballwhispers.com                     Mostbet serp
+[3] dead_end https://footballwhispers.com/ru/blog/мостбет-промокод/ → 
+  [14] d1 mark    santarosa.gob.ec                         Mostbet mb_link
+  [19] d0 mark    marabella.net                            Mostbet serp
+  [14] d1 mark    santarosa.gob.ec                         Mostbet mb_link
+  [19] d1 blocked hckb.ru                                  Attention Required! mb_link
+  [12] d1 error   mosttbetxcl9.xyz                          mb_link
+  [14] d2 blocked mostbet-royxatga-olish.com               Mostbet mb_link
+  [19] d1 mark    marabella.net                            Mostbet mb_link
+[19] dead_end https://marabella.net/kak-skachat-prilozhenie-mostbet-v-kazakhstane-ch → 
+  [14] d2 blocked mostbet-royxatga-olish.com               Mostbet mb_link
+  [20] d0 mark    roswellentclinic.com                     Mostbet serp
+  [13] d2 mark    superbets.guru                           Superbet mb_link
+  [14] d2 mark    santarosa.gob.ec                         Mostbet mb_link
+  [13] d2 mark    superbets.guru                           Superbet mb_link
+  [14] d2 mark    santarosa.gob.ec                         Mostbet mb_link
+  [18] d0 error   vprognoze.ru                              serp
+[18] error   https://vprognoze.ru/wiki/prilozhenie-mostbet-na-ajfon/ → 
+  [13] d3 mark    superbets.guru                           Superbet mb_link
+[13] dead_end https://sport.kg/miscellaneous/79369-otzyvy-pro-bk-mostbet.html → 
+  [14] d2 mark    santarosa.gob.ec                         Mostbet mb_link
+  [14] d2 mark    santarosa.gob.ec                         Mostbet mb_link
+  [12] d1 error   vprognoze.by                              mb_link
+  [14] d2 mark    santarosa.gob.ec                         Mostbet mb_link
+  [20] d1 mark    lkpt.ru                                  Mostbet mb_link
+  [6] d1 neutral training-center.bg                       Problem loading page mb_link
+  [6] d1 neutral celmamagazine.com                        Everything Inc. click
+[6] dead_end https://training-center.bg/mostbet-kyrgyzstan-vkhod-seichas/ → 
+  [20] d1 mark    roswellentclinic.com                     Mostbet mb_link
+  [23] d0 mark    metaratings.ru                           Mostbet serp
+  [23] d1 mark    metaratings.ru                           Mostbet mb_link
+  [20] d1 mark    roswellentclinic.com                     Mostbet mb_link
+  [22] d0 error   fon.bet                                   serp
+[22] error   https://fon.bet/ → 
+  [21] d0 mark    otzyvmarketing.ru                        Mostbet serp
+[21] dead_end https://otzyvmarketing.ru/mostpartner/ → 
+  [12] d1 neutral vprognoze.by                             Впрогнозе mb_link
+  [23] d1 neutral metaratings.ru                           Metaratings mb_link
+  [20] d1 mark    roswellentclinic.com                     Mostbet mb_link
+  [14] d2 mark    santarosa.gob.ec                         Mostbet mb_link
+  [24] d0 mark    houseofcandy.co.za                       Mostbet serp
+  [23] d1 cross   winline.ru                               Winline mb_link
+  [12] d1 neutral vprognoze.by                             Впрогнозе cta
+  [14] d2 neutral santarosa.gob.ec                         Problem loading page mb_link
+[14] dead_end https://www.santarosa.gob.ec/web/category/mostbet-apk/page/10/ → 
+  [24] d1 mark    mostbet-install.com                      Mostbet mb_link
+  [23] d1 mark    metaratings.ru                           Mostbet mb_link
+  [20] d1 mark    roswellentclinic.com                     Mostbet mb_link
+  [20] d2 neutral traff-link-sky.net                        click
+  [23] d1 mark    metaratings.ru                           Mostbet mb_link
+  [20] d2 mark    roswellentclinic.com                     Mostbet mb_link
+  [23] d2 mark    metaratings.ru                           Mostbet mb_link
+  [23] d3 mark    metaratings.ru                           Mostbet mb_link
+  [20] d2 error   mostbet-azerbaijan.xyz                   Mostbet mb_link
+  [24] d1 mark    houseofcandy.co.za                       Mostbet mb_link
+  [20] d2 mark    roswellentclinic.com                     Mostbet mb_link
+  [20] d2 blocked mostbet-turkey4.com                      Mostbet mb_link
+  [24] d1 mark    houseofcandy.co.za                       Mostbet mb_link
+  [20] d2 mark    roswellentclinic.com                     Mostbet mb_link
+[20] dead_end https://roswellentclinic.com/mostbet-stavki-na-sport-v-uzbekistane-432 → 
+  [24] d1 mark    houseofcandy.co.za                       Mostbet mb_link
+  [24] d2 blocked 5sisterscup.ru                           Attention Required! mb_link
+  [24] d2 mark    mostbet-install.com                      Mostbet mb_link
+  [25] d0 error   favoritnr1.com                            serp
+[25] error   https://favoritnr1.com/73003-mostbet-ios.html → 
+  [23] d4 mark    metaratings.ru                           Mostbet mb_link
+[23] cross   https://metaratings.ru/bookmakersrating/mostbet-com/reviews/ → domain:metaratings.ru(site)
+  [24] d2 blocked 5sisterscup.ru                           Attention Required! cta
+  [24] d2 mark    houseofcandy.co.za                       Mostbet mb_link
+  [24] d2 blocked bikepackinghungary.com                   Attention Required! mb_link
+  [24] d2 mark    houseofcandy.co.za                       Mostbet mb_link
+  [24] d2 mark    houseofcandy.co.za                       Mostbet mb_link
+  [24] d2 blocked italymostbetlogin.com                    Mostbet mb_link
+  [24] d2 mark    houseofcandy.co.za                       Mostbet mb_link
+  [24] d2 mark    houseofcandy.co.za                       Mostbet mb_link
+[24] dead_end https://houseofcandy.co.za/2024/10/18/prilozhenie-mostbet-i-kazahstane → 
+  [12] d1 error   vprognoze.by                              cta
+[12] dead_end https://vprognoze.by/feedbacks/mostbet-com/ → 
+takedown:
+  domain site     ratingbet.com
+  domain site     metaratings.ru

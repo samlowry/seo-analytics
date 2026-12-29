@@ -1,5 +1,5 @@
 {
- "exit": "74.118.126.75",
+ "exit": "74.118.126.73",
  "clusters": [
   {
    "start": "https://www.msport.com/gh",
@@ -8,6 +8,86 @@
    "takedown": [],
    "tds": [],
    "visited": 1
+  },
+  {
+   "start": "https://gh.usembassy.gov/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://atu.edu.gh/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://cocobod.gh/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://erasmus-plus.ec.europa.eu/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.bog.gov.gh/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://bookmakers.global/gh/mostbet/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 7
+  },
+  {
+   "start": "https://www.msport.com/gh/sign_in",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://www.ug.edu.gh/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://htu.edu.gh/",
+   "verdict": "none",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 1
+  },
+  {
+   "start": "https://booldo.com/gh/mostbet/",
+   "verdict": "mostbet",
+   "crosses": [],
+   "takedown": [],
+   "tds": [],
+   "visited": 5
   },
   {
    "start": "https://nissolinocorsi.com/mostbet-register-a-comprehensive-guide-to-getting/",
@@ -42,22 +122,6 @@
    "visited": 1
   },
   {
-   "start": "https://gh.usembassy.gov/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://atu.edu.gh/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
    "start": "http://emotioncrew.org/mostbet-online-casino-step-by-step-registration-process/",
    "verdict": "error",
    "crosses": [],
@@ -66,61 +130,20 @@
    "visited": 1
   },
   {
-   "start": "https://booldo.com/gh/mostbet/",
-   "verdict": "mostbet",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 5
-  },
-  {
-   "start": "https://cocobod.gh/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://erasmus-plus.ec.europa.eu/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://bookmakers.global/gh/mostbet/",
-   "verdict": "mostbet",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 7
-  },
-  {
    "start": "https://ghanaiantimes.com.gh/mostbet-casino-best-bonuses-africa/",
-   "verdict": "cross",
-   "crosses": [
-    "Gambling Commission"
-   ],
-   "takedown": [
-    {
-     "target": "https://ghanaiantimes.com.gh/mostbet-casino-best-bonuses-africa/",
-     "level": "url",
-     "why": "media",
-     "node": 0
-    }
-   ],
+   "verdict": "error",
+   "crosses": [],
+   "takedown": [],
    "tds": [],
-   "visited": 12
+   "visited": 1
   },
   {
    "start": "https://ghanaiantimes.com.gh/how-to-play-best-on-mostbet-mobile-app-or-website-on-a-computer/",
-   "verdict": "dead_end",
+   "verdict": "error",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 2
+   "visited": 1
   },
   {
    "start": "https://www.hitxgh.com/features-of-registration-at-mostbet/",
@@ -132,19 +155,11 @@
   },
   {
    "start": "https://www.betensured.com/blog/mostbet-bonuses-conditions-tips-and-tricks/",
-   "verdict": "dead_end",
+   "verdict": "mostbet",
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 9
-  },
-  {
-   "start": "https://www.bog.gov.gh/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
+   "visited": 10
   },
   {
    "start": "https://www.xadtechnologies.com/mostbet-review/",
@@ -152,35 +167,11 @@
    "crosses": [],
    "takedown": [],
    "tds": [],
-   "visited": 11
+   "visited": 15
   },
   {
    "start": "https://pentvars.edu.gh/",
    "verdict": "error",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.msport.com/gh/sign_in",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://www.ug.edu.gh/",
-   "verdict": "none",
-   "crosses": [],
-   "takedown": [],
-   "tds": [],
-   "visited": 1
-  },
-  {
-   "start": "https://htu.edu.gh/",
-   "verdict": "none",
    "crosses": [],
    "takedown": [],
    "tds": [],
@@ -203,25 +194,6 @@
    "visited": 1
   }
  ],
- "takedown": [
-  {
-   "target": "https://ghanaiantimes.com.gh/mostbet-casino-best-bonuses-africa/",
-   "level": "url",
-   "why": "media",
-   "node": 0,
-   "starts": [
-    "https://ghanaiantimes.com.gh/mostbet-casino-best-bonuses-africa/"
-   ]
-  }
- ],
- "homes": {
-  "ghanaiantimes.com.gh": {
-   "mb": 0,
-   "gambling": true,
-   "gambling_title": false,
-   "title": "HomePage - Ghanaian Times",
-   "final": "https://ghanaiantimes.com.gh/",
-   "error": null
-  }
- }
+ "takedown": [],
+ "homes": {}
 }
