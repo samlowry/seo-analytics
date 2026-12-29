@@ -639,7 +639,7 @@ async def record(browser, p, att, tmp: Path, start: str):
                                            cls=CLASS_RU.get(p["category"], p["category"]), plan=PLAN_RU[scenario(p)]))
         await page.wait_for_timeout(2500)
         try:
-            resp = await page.goto(start, wait_until="domcontentloaded", timeout=45_000, referer=p["referer"])
+            resp = await goto_retry(page, start, tries=2, wait_until="domcontentloaded", timeout=45_000, referer=p["referer"])
             log(f"open {start}" + (" (referer Google)" if p["referer"] else "") + (" phone" if p["phone"] else "")
                 + f" → HTTP {resp.status if resp else '?'}, {page.url[:100]}")
         except Exception as e:  # noqa: BLE001
@@ -893,6 +893,20 @@ async def proxy_alive() -> bool:
         return rep[1] == 0
     except Exception:  # noqa: BLE001
         return False
+
+
+TUNNEL = re.compile(r"NS_ERROR_NET_|NS_BINDING_ABORTED|NS_ERROR_PROXY|NS_ERROR_UNKNOWN_HOST|Timeout \d+ms", re.I)
+
+
+async def goto_retry(page, url, tries=3, **kw):
+    """Open a page; a dropped connection of the VPN exit (reset, timeout) is not the site's answer: try again."""
+    for k in range(tries):
+        try:
+            return await page.goto(url, **kw)
+        except Exception as e:  # noqa: BLE001
+            if k == tries - 1 or not TUNNEL.search(str(e)):
+                raise
+            await asyncio.sleep(3 + 4 * k)
 
 
 async def wait_proxy():
