@@ -1,0 +1,15 @@
+11 to record, 1 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 66.234.157.12
+[1] REJ 1x mono_hidden     mostbet-kg.kg                  bot_check: bot check did not clear by itself; not clicked
+[1] REJ 1x mono_hidden     mostbet02171.shop              bot_check: bot check did not clear by itself; not clicked
+[1] REJ 2x mono_hidden     mostbet05638.help              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 1x mono_hidden     mostbet05924.online            bot_check: bot check did not clear by itself; not clicked
+[0] REJ 4x mono_other      delo.kg                        open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 1x mono_hidden     mostbet09547.help              bot_check: bot check did not clear by itself; not clicked
+[0] REJ 1x mono_hidden     mostbet1122.help               bot_check: bot check did not clear by itself; not clicked
+[1] REJ 1x mono_hidden     mostbet11528.online            bot_check: bot check did not clear by itself; not clicked
+[0] REJ 4x bait            mostbet47129.help              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 5x bait            mostbet98724.help              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 5x mono_other      mostbetkyrgyzstan.com          open_failed: Error: Page.goto: NS_ERROR_NET_RESET

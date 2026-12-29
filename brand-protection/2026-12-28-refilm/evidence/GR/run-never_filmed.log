@@ -1,0 +1,8 @@
+4 to record, 6 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 45.92.33.172
+[0] REJ 1x mono_mixed      mostbet-greek.com              bot_check: bot check did not clear by itself; not clicked
+[1] REJ 1x mono_mixed      mostbetcasino-greece.com       bot_check: bot check did not clear by itself; not clicked
+[1] REJ 1x mono_mixed      mostbets-greece.com            bot_check: bot check did not clear by itself; not clicked
+[0] REJ 1x mono_mixed      mostbets-gr.com                bot_check: bot check did not clear by itself; not clicked

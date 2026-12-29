@@ -1,0 +1,14 @@
+10 to record, 0 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 79.135.105.206
+[0] REJ 1x bait            mostbet-uz.space               no other brand recognised on the page (non_gambling 1win)
+[1] REJ 1x bait            mostbet-uz.store               no other brand recognised on the page (non_gambling 1win)
+[1] OK  3x mono_other      mostbet-u.com                  
+[0] REJ 6x mono_other      mostbet-no.eu.com              landed on non_gambling
+[0] REJ 4x mono_other      mostbet-uzbeki.com             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 4x mono_other      mostbet-uz-uzb.com             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 6x mono_other      mostbet7.org                   landed on non_gambling
+[1] REJ 7x mono_other      mostbetkirish.com              clicked_stayed
+[0] REJ 5x mono_other      mostbetuzuzb.com               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 6x mono_other      uz-mostbetkirish.com           clicked_stayed

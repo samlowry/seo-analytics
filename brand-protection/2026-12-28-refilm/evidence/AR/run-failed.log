@@ -1,0 +1,10 @@
+6 to record, 1 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 84.252.114.5
+[1] OK  1x mono_mixed      argentino-mostbet.com          
+[0] OK  2x mono_other      ar-mostbet.com                 
+[0] OK  2x mono_other      mostbet-argent.com             
+[1] REJ 4x mono_other      armostbet.com                  link_not_found: no call to action #3
+[1] OK  3x mono_other      mostbetcasino-argentina.com    
+[0] REJ 4x mono_other      mostbetcasino-ar.com           clicked_stayed

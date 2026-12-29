@@ -1,0 +1,138 @@
+== ma-mostbet.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      18.7s open https://ma-mostbet.com/ → HTTP 200, https://ma-mostbet.com/
+      30.1s link https://ma-mostbet.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Maroc 2026: Jouez Gagnez Réel'
+  -- attempt cta0: clicked_stayed
+       5.9s open https://ma-mostbet.com/ → HTTP 200, https://ma-mostbet.com/
+       8.7s call to action #1: 'Casino En Ligne'
+      12.8s click at 641,41
+      52.0s stayed on the site: https://ma-mostbet.com/casino
+  -- attempt cta1: open_failed
+      11.7s open https://ma-mostbet.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: clicked_stayed
+       5.6s open http://ma-mostbet.com/ → HTTP 200, https://ma-mostbet.com/
+       8.5s call to action #2: 'Bonus'
+      12.6s click at 315,41
+      51.7s stayed on the site: https://ma-mostbet.com/bonus
+  -- attempt cta2: clicked_stayed
+       5.5s open http://ma-mostbet.com/ → HTTP 200, https://ma-mostbet.com/
+       8.3s call to action #3: 'Profitez du Bonus 2026'
+      13.6s click at 640,187
+      52.8s stayed on the site: https://ma-mostbet.com/
+== code-promo-mostbet-maroc.com [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      18.0s open https://code-promo-mostbet-maroc.com/ → HTTP 200, https://code-promo-mostbet-maroc.com/
+      20.9s link https://pingoosplash.fr/q7tQR3 (scan: 1win) found: "S'INSCRIRE"
+      25.4s click at 1186,40
+      32.5s left the site → https://1wzpdo.life/?p=9hmt
+      40.5s landing: other_gambling 1win (fields:1wzpdo)
+== crashbooster.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+      13.3s open https://crashbooster.com/ → HTTP 200, https://crashbooster.com/fr-ma/
+      16.1s link https://ddoner.com/jTYzJj (scan: AzimutBet) found: ''
+      22.6s click at 131,39
+      49.2s left the site → https://ddoner.com/jTYzJj?sub_id_1=crashbooster.com
+      57.3s landing: non_gambling  (no_gambling_words)
+  -- attempt link0: open_failed
+       7.9s open https://crashbooster.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       5.6s open http://crashbooster.com/ → HTTP 200, https://crashbooster.com/fr-ma/
+       8.2s link https://ddoner.com/jTYzJj (scan: AzimutBet) found: ''
+      12.8s click at 131,39
+      36.1s left the site → https://ddoner.com/jTYzJj?sub_id_1=crashbooster.com
+      44.1s landing: non_gambling  (no_gambling_words)
+  -- attempt cta0: open_failed
+      16.6s open http://crashbooster.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-apk-ma.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       9.4s open https://mostbet-apk-ma.com/ → HTTP 200, https://mostbet-apk-ma.com/
+      12.5s link https://pingoosplash.fr/YOs1vT (scan: 1win) found: 'TÉLÉCHARGER →'
+      16.9s click at 1166,48
+      49.5s left the site → https://pingoosplash.fr/YOs1vT
+      49.5s landing: non_gambling Problem loading page (no_gambling_words)
+  -- attempt link0: open_failed
+       7.0s open https://mostbet-apk-ma.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       7.1s open http://mostbet-apk-ma.com/ → HTTP 200, https://mostbet-apk-ma.com/
+      10.2s link https://pingoosplash.fr/YOs1vT (scan: 1win) found: 'TÉLÉCHARGER →'
+      14.5s click at 1166,48
+      53.1s left the site → https://pingoosplash.fr/YOs1vT
+      53.2s landing: non_gambling Problem loading page (no_gambling_words)
+  -- attempt cta0: clicked_stayed
+       7.4s open http://mostbet-apk-ma.com/ → HTTP 200, https://mostbet-apk-ma.com/
+      10.7s call to action #1: 'MOSTBETMAXBONUS'
+      18.3s click at 166,246
+      57.5s stayed on the site: https://mostbet-apk-ma.com/
+  -- attempt cta1: open_failed
+      24.7s open http://mostbet-apk-ma.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-casino-ma.com [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      26.9s open https://mostbet-casino-ma.com/ → HTTP 200, https://mostbet-casino-ma.com/
+      30.0s link https://pingoosplash.fr/gIzyvD (scan: 1win) found: 'OUVRIR UN COMPTE →'
+      35.0s click at 1145,48
+      70.6s left the site → https://pingoosplash.fr/gIzyvD
+      70.6s landing: non_gambling Problem loading page (no_gambling_words)
+  -- attempt link0: open_failed
+       6.6s open https://mostbet-casino-ma.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       8.6s open http://mostbet-casino-ma.com/ → HTTP 200, https://mostbet-casino-ma.com/
+      26.2s link https://pingoosplash.fr/gIzyvD (scan: 1win) found: 'OUVRIR UN COMPTE →'
+      31.1s click at 1145,48
+      38.1s left the site → https://1wzpdo.life/?p=9hmt
+      46.3s landing: other_gambling 1win (fields:1wzpdo)
+== mostbetmaroc-ma.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+      31.1s open https://mostbetmaroc-ma.com/ → HTTP 200, https://mostbetmaroc-ma.com/
+      34.3s link https://pingoosplash.fr/qWg2xT (scan: 1win) found: "S'INSCRIRE →"
+      39.5s click at 1176,48
+      77.4s left the site → https://pingoosplash.fr/qWg2xT
+      77.4s landing: non_gambling Problem loading page (no_gambling_words)
+  -- attempt link0: open_failed
+      14.0s open https://mostbetmaroc-ma.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       8.6s open http://mostbetmaroc-ma.com/ → HTTP 200, https://mostbetmaroc-ma.com/
+      11.6s link https://pingoosplash.fr/qWg2xT (scan: 1win) found: "S'INSCRIRE →"
+      16.4s click at 1176,48
+      55.1s left the site → https://1wzpdo.life/?p=9hmt
+      55.1s landing: other_gambling 1win (fields:1wzpdo)
+  -- attempt cta0: open_failed
+       7.6s open http://mostbetmaroc-ma.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-marc.com [bait] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      13.9s open https://mostbet-marc.com/ → HTTP 200, https://mostbet-marc.com/
+      17.6s page brand by content: mostbet Mostbet
+      23.2s cursor to brand mark <IMG> ''
+      28.5s call to action 'Moroccan Casinos': click at 176,33
+      41.5s stayed on the site: https://mostbet-marc.com/
+== marocmatchs.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: landed
+      15.8s open https://marocmatchs.com/ → HTTP 200, https://marocmatchs.com/fr-ma/
+      19.0s link https://ddoner.com/jTYzJj (scan: AzimutBet) found: ''
+      27.6s click at 131,39
+      58.2s left the site → https://ddoner.com/jTYzJj?sub_id_1=marocmatchs.com
+      58.2s landing: non_gambling Erreur de chargement de la page (no_gambling_words)
+  -- attempt link0: landed
+       7.5s open https://marocmatchs.com/ → HTTP 200, https://marocmatchs.com/fr-ma/
+      10.2s link https://ddoner.com/jTYzJj (scan: AzimutBet) found: ''
+      14.6s click at 131,39
+      52.8s left the site → https://ddoner.com/jTYzJj?sub_id_1=marocmatchs.com
+      52.8s landing: non_gambling Erreur de chargement de la page (no_gambling_words)
+  -- attempt cta0: landed
+       5.5s open https://marocmatchs.com/ → HTTP 200, https://marocmatchs.com/fr-ma/
+       8.1s call to action #1: 'BONUS SPORT\nOffres sport\n\nDécouvrir les conditions'
+      12.0s click at 194,363
+      18.5s left the site → https://ddoner.com/jTYzJj?sub_id_1=marocmatchs.com
+      26.5s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: open_failed
+      14.3s open https://marocmatchs.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: landed
+       9.8s open http://marocmatchs.com/ → HTTP 200, https://marocmatchs.com/fr-ma/
+      12.5s call to action #2: 'APP MOSTBET\nAndroid et web\n\nLe sport sur mobile'
+      17.0s click at 788,459
+      23.6s left the site → https://ddoner.com/jTYzJj?sub_id_1=marocmatchs.com
+      31.6s landing: non_gambling  (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       6.2s open http://marocmatchs.com/ → HTTP 200, https://marocmatchs.com/fr-ma/
+       8.9s call to action #3: 'Application Mostbet'
+      16.9s click at 334,544
+      56.1s stayed on the site: https://marocmatchs.com/fr-ma/application/

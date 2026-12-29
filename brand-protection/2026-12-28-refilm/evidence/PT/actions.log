@@ -1,0 +1,962 @@
+== mostbet-bonus.net [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      56.6s open https://mostbet-bonus.net/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      60.0s open http://mostbet-bonus.net/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== brians-schoolofmotoring.co.uk [mono_other] → REJECTED: link_not_found: no element with https://one-vv1469.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0cq&castId=1b22b581-794b-4270-8c86-ad2ae33bf2ff
+  -- attempt link0: link_not_found
+      34.5s open https://brians-schoolofmotoring.co.uk/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=3r54qft17u1si&castId=7ba4cf0b-3b03-48bb-b2
+      45.6s link https://tripensation.com/go (scan: 1win) not on the page now; page now: other_gambling 1w, title '1w: Cassino Online e Apostas Esportivas - 1066639.6087550235'
+  -- attempt link1: link_not_found
+      27.3s open https://brians-schoolofmotoring.co.uk/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=2q4pild17u1sr&castId=4a2335ff-d951-4925-aa
+      38.9s link https://one-vv5043.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0cq&castId=1b22b581-794b-4270 (scan: one-vv5043.com) not on the page now; page now: other_gambling 1w, title '1w: Cassino Online e Apostas Esportivas - 8124155.568769446'
+  -- attempt link2: open_failed
+      21.5s open https://brians-schoolofmotoring.co.uk/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link2: link_not_found
+      10.9s open http://brians-schoolofmotoring.co.uk/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=uof8ho17u1th&castId=ea7e4006-2613-47f6-881
+      21.8s link https://one-vv4739.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0cq&castId=1b22b581-794b-4270 (scan: one-vv4739.com) not on the page now; page now: other_gambling 1w, title '1w: Cassino Online e Apostas Esportivas - 9910380.930543123'
+  -- attempt link3: link_not_found
+       9.2s open http://brians-schoolofmotoring.co.uk/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=uof8ho17u1tp&castId=ef85424e-65f9-4304-bcc
+      20.1s link https://one-vv3591.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0cq&castId=1b22b581-794b-4270 (scan: one-vv3591.com) not on the page now; page now: other_gambling 1w, title '1w: Cassino Online e Apostas Esportivas - 7303835.385603818'
+  -- attempt link4: link_not_found
+      10.4s open http://brians-schoolofmotoring.co.uk/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=2c1eb0317u1u6&castId=b63826ae-cea0-4447-a3
+      21.3s link https://one-vv1469.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0cq&castId=1b22b581-794b-4270 (scan: one-vv1469.com) not on the page now; page now: other_gambling 1w, title '1w: Cassino Online e Apostas Esportivas - 1058334.8088454304'
+== mostbetcasinopotrugal.net [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       7.5s open https://mostbetcasinopotrugal.net/ → HTTP 200, https://mostbetcasinopotrugal.net/
+      18.1s link https://mostbetcasinopotrugal.net/go/login (scan: RocketPlay Casino) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: Diversão e Prêmios à Distância de um Clique'
+  -- attempt cta0: clicked_stayed
+      17.3s open https://mostbetcasinopotrugal.net/ → HTTP 200, https://mostbetcasinopotrugal.net/
+      20.0s call to action #1: 'PLAY NOW'
+      23.6s click at 95,321
+      62.8s stayed on the site: https://mostbetcasinopotrugal.net/
+  -- attempt cta1: open_failed
+      10.6s open https://mostbetcasinopotrugal.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: clicked_stayed
+       9.1s open http://mostbetcasinopotrugal.net/ → HTTP 200, https://mostbetcasinopotrugal.net/
+      11.8s call to action #2: 'Mostbet Casino App'
+      17.1s click at 589,270
+      56.3s stayed on the site: https://mostbetcasinopotrugal.net/app
+  -- attempt cta2: link_not_found
+      16.4s open http://mostbetcasinopotrugal.net/ → HTTP 200, https://mostbetcasinopotrugal.net/
+      19.3s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Casino: Diversão e Prêmios à Distância de um Clique'
+== mostbetlink.com [mono_mixed] → REJECTED: link_not_found: no element with https://csbmaffptpt.com/?faff=316
+  -- attempt link0: link_not_found
+      29.5s open https://mostbetlink.com/ → HTTP 200, https://mostbetlink.com/
+      41.8s link https://csbmaffptpt.com/?faff=316 (scan: Casibom) not on the page now; page now: mostbet Mostbet, title 'Mostbet Portugal | Acesso Permanente às Apostas Desportivas '
+== mostbetcassino.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      18.8s open https://mostbetcassino.com/ → HTTP 200, https://mostbetcassino.com/
+      29.9s link https://mostbetcassino.com/go/login (scan: RocketPlay Casino) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: Diversão e Prêmios em Cada Jogo'
+  -- attempt cta0: open_failed
+      11.1s open https://mostbetcassino.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       9.1s open http://mostbetcassino.com/ → HTTP 200, https://mostbetcassino.com/
+      12.0s call to action #1: 'PLAY NOW'
+      15.7s click at 100,328
+      54.9s stayed on the site: https://mostbetcassino.com/
+  -- attempt cta1: clicked_stayed
+      17.6s open http://mostbetcassino.com/ → HTTP 200, https://mostbetcassino.com/
+      20.6s call to action #2: 'login'
+      25.8s click at 667,124
+      65.0s stayed on the site: https://mostbetcassino.com/login
+  -- attempt cta2: link_not_found
+       9.4s open http://mostbetcassino.com/ → HTTP 200, https://mostbetcassino.com/
+      12.1s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Casino: Diversão e Prêmios em Cada Jogo'
+== besthousecastellon.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.5s open https://besthousecastellon.com/ → HTTP 200, https://besthousecastellon.com/
+      17.2s link https://besthousecastellon.com/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Official Site ᐉ Mostbet Login'
+  -- attempt cta0: landed
+       9.8s open https://besthousecastellon.com/ → HTTP 200, https://besthousecastellon.com/
+      12.7s call to action #1: 'Registar'
+      17.4s click at 1222,33
+      19.1s new tab https://luckyvtcm.life/casino?open=register&sub1=6b32cf710294710001a0ddd9&sub2=202&sub4=cross → opened in the recorded page
+      26.4s left the site → https://luckyvtcm.life/casino?open=register&sub1=6b32cf710294710001a0ddd9&sub2=202&sub4=cross
+      34.5s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== altazorlabs.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      13.0s open https://altazorlabs.com/ → HTTP 200, https://altazorlabs.com/
+      23.8s link https://altazorlabs.com/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Site Oficial ᐉ Login Mostbet'
+  -- attempt cta0: open_failed
+      16.2s open https://altazorlabs.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+      13.0s open http://altazorlabs.com/ → HTTP 200, https://altazorlabs.com/
+      15.8s call to action #1: 'Registar'
+      20.5s click at 1222,33
+      21.5s new tab https://luckyfvst.life/casino/list?p=dqar&open=register&sub5=rezerv&sub1=2p9e44epidbp → opened in the recorded page
+      29.1s left the site → https://luckyfvst.life/casino/list?open=register&sub5=rezerv&sub1=2p9e44epidbp
+      37.4s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== divine-park.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      11.8s open https://divine-park.com/ → HTTP 200, https://divine-park.com/
+      22.5s link https://divine-park.com/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Official Site ᐉ Mostbet Login'
+  -- attempt cta0: landed
+       7.2s open https://divine-park.com/ → HTTP 200, https://divine-park.com/
+       9.8s call to action #1: 'Registar'
+      14.0s click at 1222,33
+      27.9s new tab https://luckyfvst.life/casino/list?p=dqar&open=register&sub5=rezerv&sub1=2kfknkapidcf → opened in the recorded page
+      35.0s left the site → https://luckyfvst.life/casino/list?open=register&sub5=rezerv&sub1=2kfknkapidcf
+      43.1s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== directobras.pt [mono_other] → REJECTED: link_not_found: no element with https://one-vv1469.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0d2&castId=ee204911-80e2-4da0-af93-aad7b8d45845
+  -- attempt link0: link_not_found
+      21.2s open https://directobras.pt/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=3r54qft17u211&castId=86a122b4-af1a-4a66-b1
+      32.1s link https://tripensation.com/go (scan: 1win) not on the page now; page now: other_gambling 1w, title '1w: Cassino Online e Apostas Esportivas - 1143069.3350985888'
+  -- attempt link1: link_not_found
+       9.2s open https://directobras.pt/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=3r54qft17u216&castId=450073d7-f011-4fe6-b2
+      19.9s link https://one-vv5043.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0d2&castId=ee204911-80e2-4da0 (scan: one-vv5043.com) not on the page now; page now: other_gambling Loading https://f1w-9231.com/casino/list?open=register&p=17f, title 'Loading https://f1w-9231.com/casino/list?open=register&p=17f'
+  -- attempt link2: link_not_found
+       9.0s open https://directobras.pt/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=3r54qft17u21j&castId=92fead71-6ed9-43ca-bb
+      19.8s link https://one-vv4739.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0d2&castId=ee204911-80e2-4da0 (scan: one-vv4739.com) not on the page now; page now: other_gambling 1w, title '1w: Cassino Online e Apostas Esportivas - 7996625.009372501'
+  -- attempt link3: link_not_found
+       6.8s open https://directobras.pt/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=3r54qft17u21p&castId=ba8bdabf-2433-49ca-a9
+      17.5s link https://one-vv3591.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0d2&castId=ee204911-80e2-4da0 (scan: one-vv3591.com) not on the page now; page now: other_gambling 1w, title '1w: Cassino Online e Apostas Esportivas - 64087.40255999579'
+  -- attempt link4: link_not_found
+      10.2s open https://directobras.pt/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=uof8ho17u21u&castId=94a5b229-741b-4287-8cc
+      21.0s link https://one-vv1469.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0d2&castId=ee204911-80e2-4da0 (scan: one-vv1469.com) not on the page now; page now: other_gambling 1w, title '1w: Cassino Online e Apostas Esportivas - 133224.3072654271'
+== drsalinastrauma.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      21.8s open https://drsalinastrauma.com/ → HTTP 200, https://drsalinastrauma.com/
+      32.5s link https://drsalinastrauma.com/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Portugal: Casino, Bónus, Login e Apostas'
+  -- attempt cta0: open_failed
+      16.5s open https://drsalinastrauma.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+      10.1s open http://drsalinastrauma.com/ → HTTP 200, https://drsalinastrauma.com/
+      12.7s call to action #1: 'Registar'
+      17.0s click at 1222,33
+      18.3s new tab https://luckyvtcm.life/casino?open=register&sub1=6b32d01eb65e4f00013735a6&sub2=202&sub4=cross → opened in the recorded page
+      25.5s left the site → https://luckyvtcm.life/casino?open=register&sub1=6b32d01eb65e4f00013735a6&sub2=202&sub4=cross
+      33.7s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== esjpakistan.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      22.3s open https://esjpakistan.com/ → HTTP 200, https://esjpakistan.com/
+      33.0s link https://esjpakistan.com/visit/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Site Oficial ᐉ Mostbet Login'
+  -- attempt cta0: landed
+       7.3s open https://esjpakistan.com/ → HTTP 200, https://esjpakistan.com/
+       9.9s call to action #1: 'Registar'
+      14.4s click at 1222,33
+      15.6s new tab https://luckyvtcm.life/casino?open=register&sub1=6b32d02b28097a0001db5454&sub2=202&sub4=cross → opened in the recorded page
+      36.9s left the site → https://luckyvtcm.life/casino?open=register&sub1=6b32d02b28097a0001db5454&sub2=202&sub4=cross
+      44.9s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== framingboca.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      13.5s open https://framingboca.com/ → HTTP 200, https://framingboca.com/
+      24.3s link https://framingboca.com/click/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Official Site ᐉ Mostbet Login'
+  -- attempt cta0: landed
+      16.8s open https://framingboca.com/ → HTTP 200, https://framingboca.com/
+      19.4s call to action #1: 'Registar'
+      23.6s click at 1222,33
+      24.5s new tab https://luckyfvst.life/casino/list?p=dqar&open=register&sub5=rezerv&sub1=19ul51jpide1 → opened in the recorded page
+      31.5s left the site → https://luckyfvst.life/casino/list?open=register&sub5=rezerv&sub1=19ul51jpide1
+      39.5s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== lacasa-gran.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      16.5s open https://lacasa-gran.com/ → HTTP 200, https://lacasa-gran.com/
+      27.1s link https://lacasa-gran.com/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Official Site ᐉ Mostbet Login'
+  -- attempt cta0: landed
+       6.4s open https://lacasa-gran.com/ → HTTP 200, https://lacasa-gran.com/
+       9.0s call to action #1: 'Registar'
+      13.2s click at 1222,33
+      27.4s new tab https://luckyvtcm.life/casino?open=register&sub1=6b32d0ad395feb0001efbfe2&sub2=202&sub4=cross → opened in the recorded page
+      34.5s left the site → https://luckyvtcm.life/casino?open=register&sub1=6b32d0ad395feb0001efbfe2&sub2=202&sub4=cross
+      42.5s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== iowarenegades.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      17.4s open https://iowarenegades.com/ → HTTP 200, https://iowarenegades.com/
+      28.0s link https://iowarenegades.com/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Official Site ᐉ Mostbet Login'
+  -- attempt cta0: clicked_stayed
+       5.9s open https://iowarenegades.com/ → HTTP 200, https://iowarenegades.com/
+       8.5s call to action #1: 'Registar'
+      12.6s click at 1222,33
+      51.9s stayed on the site: https://iowarenegades.com/
+  -- attempt cta1: landed
+      13.9s open https://iowarenegades.com/ → HTTP 200, https://iowarenegades.com/
+      16.4s call to action #2: 'Jogar agora'
+      20.5s click at 640,172
+      22.0s new tab https://luckyvtcm.life/casino?open=register&sub1=6b32d0b49e0d3f0001c73ce9&sub2=202&sub4=cross → opened in the recorded page
+      29.3s left the site → https://luckyvtcm.life/casino?open=register&sub1=6b32d0b49e0d3f0001c73ce9&sub2=202&sub4=cross
+      37.4s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== larrypageddsphd.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      13.2s open https://larrypageddsphd.com/ → HTTP 200, https://larrypageddsphd.com/
+      23.8s link https://larrypageddsphd.com/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Site Oficial ᐉ Login Mostbet'
+  -- attempt cta0: landed
+      17.6s open https://larrypageddsphd.com/ → HTTP 200, https://larrypageddsphd.com/
+      20.2s call to action #1: 'Registar'
+      24.4s click at 1222,33
+      25.3s new tab https://luckyfvst.life/casino/list?p=dqar&open=register&sub5=rezerv&sub1=333pn76pidfk → opened in the recorded page
+      32.5s left the site → https://luckyfvst.life/casino/list?open=register&sub5=rezerv&sub1=333pn76pidfk
+      40.5s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== miamigranitemarble.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       8.4s open https://miamigranitemarble.com/ → HTTP 200, https://miamigranitemarble.com/
+      19.6s link https://miamigranitemarble.com/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Portugal: Casino, Bónus, Login e Apostas'
+  -- attempt cta0: open_failed
+      13.1s open https://miamigranitemarble.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       6.7s open http://miamigranitemarble.com/ → HTTP 200, https://miamigranitemarble.com/
+       9.2s call to action #1: 'Registar'
+      13.3s click at 1222,33
+      14.3s new tab https://luckyfvst.life/casino/list?p=dqar&open=register&sub5=rezerv&sub1=gm0sivpidfm → opened in the recorded page
+      21.5s left the site → https://luckyfvst.life/casino/list?open=register&sub5=rezerv&sub1=gm0sivpidfm
+      29.5s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== most-betpt.com [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      38.6s open https://most-betpt.com/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+  -- attempt link0: open_failed
+      54.5s open http://most-betpt.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-casino-pt.pt [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      10.2s open https://mostbet-casino-pt.pt/ → HTTP 200, https://mostbet-casino-pt.pt/
+      26.6s link https://mostbet-casino-pt.pt/navigate-tunnel?source=nav-login (scan: BetLabel) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Portugal 2026 | Jogue e Ganhe Agora'
+  -- attempt cta0: landed
+      10.0s open https://mostbet-casino-pt.pt/ → HTTP 200, https://mostbet-casino-pt.pt/
+      13.6s call to action #1: 'Jogar'
+      17.6s click at 138,374
+      25.6s left the site → https://one-vv1239.com/fr-CI/casino?p=kxkx&sub1=2p9e44e.8af.4puo1
+      25.7s landing: other_gambling 1win (fields:one-vv1)
+== mostbet-casino2.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      22.5s open https://mostbet-casino2.com/ → HTTP 200, https://mostbet-casino2.com/
+      34.3s link https://mostbet-casino2.com/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Portugal: Casino, Bónus, Login e Apostas'
+  -- attempt cta0: landed
+      26.7s open https://mostbet-casino2.com/ → HTTP 200, https://mostbet-casino2.com/
+      29.4s call to action #1: 'Registar'
+      33.8s click at 1222,33
+      36.3s new tab https://luckyvtcm.life/casino?open=register&sub1=6b32d1ea47558400017ad225&sub2=202&sub4=cross → opened in the recorded page
+      43.5s left the site → https://luckyvtcm.life/casino?open=register&sub1=6b32d1ea47558400017ad225&sub2=202&sub4=cross
+      51.6s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== mostbet-casino-pt.net [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      27.3s open https://mostbet-casino-pt.net/ → HTTP 200, https://mostbet-casino-pt.net/
+      38.5s link https://mostbet-casino-pt.net/go/login (scan: RocketPlay Casino) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: Diversão e Prêmios ao Seu Alcance'
+  -- attempt cta0: clicked_stayed
+      15.3s open https://mostbet-casino-pt.net/ → HTTP 200, https://mostbet-casino-pt.net/
+      18.4s call to action #1: 'PLAY NOW'
+      21.9s click at 100,328
+      62.7s stayed on the site: https://mostbet-casino-pt.net/
+  -- attempt cta1: open_failed
+      51.8s open https://mostbet-casino-pt.net/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta1: clicked_stayed
+      11.0s open http://mostbet-casino-pt.net/ → HTTP 200, https://mostbet-casino-pt.net/
+      14.0s call to action #2: 'Mostbet Casino App'
+      19.3s click at 288,172
+      58.5s stayed on the site: https://mostbet-casino-pt.net/app
+  -- attempt cta2: clicked_stayed
+      11.7s open http://mostbet-casino-pt.net/ → HTTP 200, https://mostbet-casino-pt.net/
+      14.3s call to action #3: 'login'
+      19.3s click at 676,238
+      58.7s stayed on the site: https://mostbet-casino-pt.net/login
+== mostbet-casinons.cyou [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      52.9s open https://mostbet-casinons.cyou/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      51.9s open http://mostbet-casinons.cyou/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-portugal.games [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      49.4s open https://mostbet-portugal.games/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+  -- attempt link0: open_failed
+      52.8s open http://mostbet-portugal.games/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-portuguesa.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      18.5s open https://mostbet-portuguesa.com/ → HTTP 200, https://mostbet-portuguesa.com/
+      29.3s link https://mostbet-portuguesa.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Portugal: Jogue no Casino Oficial'
+  -- attempt cta0: landed
+       6.8s open https://mostbet-portuguesa.com/ → HTTP 200, https://mostbet-portuguesa.com/
+       9.8s call to action #1: 'Registe-se e jogue'
+      13.1s click at 937,375
+      23.6s left the site → https://twin225.com/registration?qtag=a44902_t60392_c546_s7n9qpc.5.d7eh
+      23.7s landing: other_gambling Twin (gambling_words_unrecognized)
+== mostbetcasino-portugal.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.4s open https://mostbetcasino-portugal.com/ → HTTP 200, https://mostbetcasino-portugal.com/
+      17.6s link https://gotogame1.com/8R4vjg?sub_id_1=6784&amp;sub_id_10=Mostbet+Casino (scan: via gotogame1.com) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino Portugal 💎 Oferta 4000€ + 300 Rodadas Grátis'
+  -- attempt cta0: open_failed
+      21.7s open https://mostbetcasino-portugal.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       6.6s open http://mostbetcasino-portugal.com/ → HTTP 200, https://mostbetcasino-portugal.com/
+       9.8s call to action #1: 'JOGAR AGORA'
+      14.0s click at 939,42
+      48.5s left the site → https://ginjinha-casino.io/pt/registration/?x_pm_click=8c2d9750983fcdd623d88bae28d0e1b8&qtag=a92831_t61367690_c7260_sfc6
+      48.6s landing: other_gambling ginjinha-casino.io (gambling_words_unrecognized)
+== mostbetcasino-portugal.net [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      22.7s open https://mostbetcasino-portugal.net/ → HTTP 200, https://mostbetcasino-portugal.net/
+      34.0s link https://mostbetcasino-portugal.net/go/login (scan: RocketPlay Casino) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: Diversão e Prêmios à Distância de um Clique'
+  -- attempt cta0: open_failed
+      13.7s open https://mostbetcasino-portugal.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       7.7s open http://mostbetcasino-portugal.net/ → HTTP 200, https://mostbetcasino-portugal.net/
+      10.5s call to action #1: 'PLAY NOW'
+      14.3s click at 100,328
+      53.5s stayed on the site: https://mostbetcasino-portugal.net/
+  -- attempt cta1: clicked_stayed
+      25.2s open http://mostbetcasino-portugal.net/ → HTTP 200, https://mostbetcasino-portugal.net/
+      28.0s call to action #2: 'login'
+      32.5s click at 515,199
+      71.6s stayed on the site: https://mostbetcasino-portugal.net/login
+  -- attempt cta2: link_not_found
+      23.2s open http://mostbetcasino-portugal.net/ → HTTP 200, https://mostbetcasino-portugal.net/
+      26.1s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Casino: Diversão e Prêmios à Distância de um Clique'
+== mostbetcasino-portugal.pt [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      23.3s open https://mostbetcasino-portugal.pt/ → HTTP 200, https://play.mostbetcasino-portugal.pt/
+      34.0s link https://go.mostbetcasino-portugal.pt/v8rrdylp (scan: BitStarz) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino - Bónus até 300 €: veja as condições da ofert'
+  -- attempt cta0: open_failed
+      21.8s open https://mostbetcasino-portugal.pt/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       8.0s open http://mostbetcasino-portugal.pt/ → HTTP 200, https://play.mostbetcasino-portugal.pt/
+      11.0s call to action #1: 'Registar'
+      14.7s click at 105,299
+      15.4s new tab https://play.mostbetcasino-portugal.pt/go → opened in the recorded page
+      68.9s stayed on the site: https://t.mostbetcasino-portugal.pt/dW4GkP?sub_id1=direct&sub_id2=play.mostbetcasino-portugal.pt&sub_id3=Mozilla%2F5.0+%
+  -- attempt cta1: link_not_found
+       7.1s open http://mostbetcasino-portugal.pt/ → HTTP 200, https://play.mostbetcasino-portugal.pt/
+       9.8s no call to action #2 on the page; page now: mostbet Mostbet, title 'MostBet Casino - Bónus até 300 €: veja as condições da ofert'
+  -- attempt cta2: link_not_found
+       6.9s open http://mostbetcasino-portugal.pt/ → HTTP 200, https://play.mostbetcasino-portugal.pt/
+       9.7s no call to action #3 on the page; page now: mostbet Mostbet, title 'MostBet Casino - Bónus até 300 €: veja as condições da ofert'
+== mostbetpt.com [mono_mixed] → REJECTED: clicked_stayed
+  -- attempt link0: landed
+       6.1s open https://mostbetpt.com/ → HTTP 200, https://mostbetpt.com/
+       9.2s link https://traf-link.com/mostbetpt (scan: Glory) found: 'LINHA'
+      13.4s click at 122,142
+      66.1s left the site → https://traf-link.com/mostbetpt
+      74.1s landing: non_gambling Problema ao carregar página (no_gambling_words)
+  -- attempt link0: clicked_stayed
+       6.3s open https://mostbetpt.com/ → HTTP 200, https://mostbetpt.com/
+       9.2s link https://traf-link.com/mostbetpt (scan: Glory) found: 'LINHA'
+      13.3s click at 122,142
+      52.5s stayed on the site: https://mostbetpt.com/
+== mostbetcasinopotrugal.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       6.6s open https://mostbetcasinopotrugal.com/ → HTTP 200, https://mostbetcasinopotrugal.com/
+      17.7s link https://mostbetcasinopotrugal.com/go/login (scan: RocketPlay Casino) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: Um Paraíso de Jogos Online'
+  -- attempt cta0: clicked_stayed
+       6.3s open https://mostbetcasinopotrugal.com/ → HTTP 200, https://mostbetcasinopotrugal.com/
+       9.2s call to action #1: 'PLAY NOW'
+      12.8s click at 100,328
+      51.9s stayed on the site: https://mostbetcasinopotrugal.com/
+  -- attempt cta1: clicked_stayed
+       8.8s open https://mostbetcasinopotrugal.com/ → HTTP 200, https://mostbetcasinopotrugal.com/
+      12.1s call to action #2: 'Mostbet Casino login'
+      15.8s click at 631,236
+      55.0s stayed on the site: https://mostbetcasinopotrugal.com/
+  -- attempt cta2: clicked_stayed
+       6.4s open https://mostbetcasinopotrugal.com/ → HTTP 200, https://mostbetcasinopotrugal.com/
+      10.0s call to action #3: 'Mostbet Casino App'
+      14.6s click at 949,174
+      53.8s stayed on the site: https://mostbetcasinopotrugal.com/app
+== mostbetscasino.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       8.0s open https://mostbetscasino.net/ → HTTP 200, https://mostbetscasino.net/
+      20.2s link https://gotogame1.com/8R4vjg?sub_id_1=6783&amp;sub_id_10=Mostbet+Casino (scan: via gotogame1.com) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino Portugal ⭐ Registo + 4000€ + 300 FS'
+  -- attempt cta0: open_failed
+      14.0s open https://mostbetscasino.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       7.6s open http://mostbetscasino.net/ → HTTP 200, https://mostbetscasino.net/
+      11.6s call to action #1: 'Jogar agora'
+      15.8s click at 1038,41
+      55.0s stayed on the site: https://mostbetscasino.net/
+  -- attempt cta1: landed
+       6.2s open http://mostbetscasino.net/ → HTTP 200, https://mostbetscasino.net/
+      23.8s call to action #2: 'Registar-se'
+      28.0s click at 1187,41
+      36.5s left the site → https://ginjinha-casino.io/pt/registration/?x_pm_click=437a546708f467a49f3f7c1aa4095389&qtag=a92831_t61367690_c7260_s69e
+      36.5s landing: other_gambling ginjinha-casino.io (gambling_words_unrecognized)
+== mostbetscasino.com.pt [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       7.3s open https://mostbetscasino.com.pt/ → HTTP 200, https://mostbetscasino.com.pt/
+      19.5s link https://signup-page.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbetscasino.com.pt%2F&elem (scan: Vulkan) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Portugal'
+  -- attempt link1: link_not_found
+      15.6s open https://mostbetscasino.com.pt/ → HTTP 200, https://mostbetscasino.com.pt/
+      26.7s link https://click-game.com/l/6aa3ee79907ccf99d50d5322?click_id=2t20l9f.a.9heh (scan: starwindirect.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Portugal'
+  -- attempt cta0: landed
+       6.6s open https://mostbetscasino.com.pt/ → HTTP 200, https://mostbetscasino.com.pt/
+       9.3s call to action #1: 'Registre-se'
+      15.9s click at 640,385
+      32.7s new tab https://1woala.life/casino/list?open=register&p=qbva&sub1=3cm33ff.a.tsk4 → opened in the recorded page
+      39.1s left the site → https://1woala.life/casino/list?open=register&p=qbva&sub1=3cm33ff.a.tsk4
+      39.1s landing: non_gambling Redirecting... (no_gambling_words)
+  -- attempt cta1: landed
+      20.6s open https://mostbetscasino.com.pt/ → HTTP 200, https://mostbetscasino.com.pt/
+      23.2s call to action #2: 'Jogue'
+      30.4s click at 640,295
+      31.8s new tab https://1woala.life/casino/list?open=register&p=qbva&sub1=2c1eb03.a.tsk5 → opened in the recorded page
+      38.5s left the site → https://1woala.life/casino/list?open=register&p=qbva&sub1=2c1eb03.a.tsk5
+      46.5s landing: non_gambling Redirecting... (no_gambling_words)
+  -- attempt cta2: open_failed
+      22.1s open https://mostbetscasino.com.pt/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta2: clicked_stayed
+       6.8s open http://mostbetscasino.com.pt/ → HTTP 200, https://mostbetscasino.com.pt/
+       9.5s call to action #3: 'support@mostbetscasino.com.pt'
+      18.2s click at 1029,668
+      57.4s stayed on the site: https://mostbetscasino.com.pt/
+== theplaceinkeyport.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.9s open https://theplaceinkeyport.com/ → HTTP 200, https://theplaceinkeyport.com/
+      33.6s link https://theplaceinkeyport.com/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Portugal: Casino, Bónus, Login e Apostas'
+  -- attempt cta0: landed
+       8.3s open https://theplaceinkeyport.com/ → HTTP 200, https://theplaceinkeyport.com/
+      10.9s call to action #1: 'Registar'
+      15.1s click at 1222,33
+      29.2s new tab https://luckyvtcm.life/casino?open=register&sub1=6b32d4ec7f61860001d6d7e7&sub2=202&sub4=cross → opened in the recorded page
+      36.3s left the site → https://luckyvtcm.life/casino?open=register&sub1=6b32d4ec7f61860001d6d7e7&sub2=202&sub4=cross
+      44.4s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== vidareal-rp-portugal.pt [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      52.4s open https://vidareal-rp-portugal.pt/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      25.5s open http://vidareal-rp-portugal.pt/ → HTTP 522, https://www.vidareal-rp-portugal.pt/
+      36.3s link https://www.vidareal-rp-portugal.pt/play/ (scan: 1win) not on the page now; page now: non_gambling vidareal-rp-portugal.pt, title 'vidareal-rp-portugal.pt | 522: Connection timed out'
+  -- attempt cta0: open_failed
+      51.5s open http://vidareal-rp-portugal.pt/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== wisecars.pt [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      40.4s open https://wisecars.pt/ → HTTP 522, https://wisecars.pt/
+      51.1s link https://wisecars.pt/play/ (scan: 1win) not on the page now; page now: non_gambling wisecars.pt, title 'wisecars.pt | 522: Connection timed out'
+  -- attempt cta0: open_failed
+      51.8s open https://wisecars.pt/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta0: open_failed
+      51.6s open http://wisecars.pt/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== wtg.pt [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      51.4s open https://wtg.pt/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      20.4s open http://wtg.pt/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== c-a-s-u-l-o.com [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.8s open https://c-a-s-u-l-o.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: landed
+       7.3s open http://c-a-s-u-l-o.com/ → HTTP 200, https://c-a-s-u-l-o.com/
+      10.5s link https://c-a-s-u-l-o.com/go/ (scan: 1xBet) found: 'Conecte-se'
+      14.6s click at 926,43
+      39.9s left the site → https://gyeeifmb.com/?cid=8581551173&pid=9278&sip=0
+      39.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: open_failed
+      50.3s open http://c-a-s-u-l-o.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== freddy-miller.eu [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       6.3s open https://freddy-miller.eu/ → HTTP 200, https://freddy-miller.eu/
+      16.9s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap0vp&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Portugal - Apostas Desportivas e Jogos Online'
+  -- attempt cta0: link_not_found
+      15.3s open https://freddy-miller.eu/ → HTTP 200, https://freddy-miller.eu/
+      17.9s no call to action #1 on the page; page now: mostbet Mostbet, title 'Mostbet Casino Portugal - Apostas Desportivas e Jogos Online'
+  -- attempt cta1: link_not_found
+       7.8s open https://freddy-miller.eu/ → HTTP 200, https://freddy-miller.eu/
+      10.7s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet Casino Portugal - Apostas Desportivas e Jogos Online'
+  -- attempt cta2: link_not_found
+      24.9s open https://freddy-miller.eu/ → HTTP 200, https://freddy-miller.eu/
+      27.6s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Casino Portugal - Apostas Desportivas e Jogos Online'
+== cidadeimaginaria.org [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: clicked_stayed
+      34.1s open https://cidadeimaginaria.org/ (referer Google) → HTTP 200, https://cidadeimaginaria.org/
+      37.0s link https://cidadeimaginaria.org/play (scan: 1xBet) found: 'BAIXAR PARA\n\nIOS'
+      40.4s click at 120,394
+      79.6s stayed on the site: https://cidadeimaginaria.org/
+  -- attempt link0: clicked_stayed
+       9.0s open https://cidadeimaginaria.org/ (referer Google) → HTTP 200, https://cidadeimaginaria.org/
+      12.5s link https://cidadeimaginaria.org/play (scan: 1xBet) found: 'BAIXAR PARA\n\nIOS'
+      15.8s click at 120,394
+      55.0s stayed on the site: https://cidadeimaginaria.org/
+  -- attempt cta0: landed
+       6.2s open https://cidadeimaginaria.org/ (referer Google) → HTTP 200, https://cidadeimaginaria.org/
+       9.4s call to action #1: 'Registro'
+      14.0s click at 172,574
+      21.5s left the site → https://gyeeifmb.com/?cid=8581553585&pid=9278&sip=0
+      21.5s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: landed
+      19.4s open https://cidadeimaginaria.org/ (referer Google) → HTTP 200, https://cidadeimaginaria.org/
+      22.7s call to action #2: 'Login'
+      27.2s click at 68,574
+      34.2s left the site → https://zcgirumb.com/?cid=8581554837&pid=9278&sip=0
+      34.2s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: link_not_found
+      23.8s open https://cidadeimaginaria.org/ (referer Google) → HTTP 200, https://cidadeimaginaria.org/
+      27.2s no call to action #3 on the page; page now: mostbet Mostbet, title 'MostBet Portugal — Casino Online e Apostas com Bónus'
+== pessoaseprocessos.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT_EXTERNAL
+  -- attempt link0: link_not_found
+      10.7s open https://pessoaseprocessos.com/ → HTTP 200, https://www.dropcatch.com/domain/pessoaseprocessos.com
+      21.5s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: non_gambling DropCatch.com, title 'DropCatch.com'
+  -- attempt link1: open_failed
+      24.6s open https://pessoaseprocessos.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       7.4s open http://pessoaseprocessos.com/ → HTTP 200, https://www.dropcatch.com/domain/pessoaseprocessos.com
+      18.0s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap4vc&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: non_gambling DropCatch.com, title 'DropCatch.com'
+  -- attempt cta0: open_failed
+      13.7s open http://pessoaseprocessos.com/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT_EXTERNAL
+== tripensation.com [mono_other] → REJECTED: link_not_found: no element with https://one-vv1469.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0cq&castId=1b22b581-794b-4270-8c86-ad2ae33bf2ff
+  -- attempt link0: link_not_found
+       7.7s open https://tripensation.com/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=3cm33ff17u65c&castId=bd231438-7c69-4ecf-a6
+      18.5s link https://tripensation.com/go (scan: 1win) not on the page now; page now: other_gambling 1w, title '1w: Cassino Online e Apostas Esportivas - 9462503.85865339'
+  -- attempt link1: link_not_found
+       6.9s open https://tripensation.com/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=3cm33ff17u65k&castId=92378a70-e969-482b-bf
+      17.6s link https://one-vv5043.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0cq&castId=1b22b581-794b-4270 (scan: one-vv5043.com) not on the page now; page now: other_gambling 1win, title 'Loading https://one-vv5417.com/casino/list?open=register&p=1'
+  -- attempt link2: link_not_found
+       9.6s open https://tripensation.com/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=3r54qft17u65v&castId=eea05656-2d07-4d85-b9
+      20.4s link https://one-vv4739.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0cq&castId=1b22b581-794b-4270 (scan: one-vv4739.com) not on the page now; page now: other_gambling 1w, title '1w: Cassino Online e Apostas Esportivas - 5254685.967007986'
+  -- attempt link3: link_not_found
+      20.8s open https://tripensation.com/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=2q4pild17u66a&castId=0c0ffbef-96ce-47a0-b3
+      31.6s link https://one-vv3591.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0cq&castId=1b22b581-794b-4270 (scan: one-vv3591.com) not on the page now; page now: other_gambling 1w, title '1w: Cassino Online e Apostas Esportivas - 4100792.048754317'
+  -- attempt link4: link_not_found
+       7.3s open https://tripensation.com/ (referer Google) → HTTP 200, https://r1waflv.com/casino/list?open=register&p=17f8&sub1=2q4pild17u66j&castId=72fc0242-f80d-48f1-8d
+      18.0s link https://one-vv1469.com/casino/list?open=register&p=17f8&sub1=2js03nb15b0cq&castId=1b22b581-794b-4270 (scan: one-vv1469.com) not on the page now; page now: other_gambling 1w, title '1w: Cassino Online e Apostas Esportivas - 1136789.7855914356'
+== crcquintadoslombos.pt [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      11.6s open https://crcquintadoslombos.pt/ → HTTP 200, https://www.wfg2022.pt/
+      22.5s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap0m6&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: other_gambling www.wfg2022.pt, title 'Casinos sem verificação: Bónus, pagamentos e KYC'
+  -- attempt cta0: link_not_found
+      35.4s open https://crcquintadoslombos.pt/ → HTTP 200, https://www.wfg2022.pt/
+      52.9s no call to action #1 on the page; page now: other_gambling www.wfg2022.pt, title 'Casinos sem verificação: Bónus, pagamentos e KYC'
+  -- attempt cta1: link_not_found
+       7.8s open https://crcquintadoslombos.pt/ → HTTP 200, https://www.wfg2022.pt/
+      11.2s no call to action #2 on the page; page now: other_gambling www.wfg2022.pt, title 'Casinos sem verificação: Bónus, pagamentos e KYC'
+  -- attempt cta2: link_not_found
+       8.2s open https://crcquintadoslombos.pt/ → HTTP 200, https://www.wfg2022.pt/
+      11.3s no call to action #3 on the page; page now: other_gambling www.wfg2022.pt, title 'Casinos sem verificação: Bónus, pagamentos e KYC'
+== detailsquad.pt [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      22.0s open https://detailsquad.pt/ → HTTP 200, https://detailsquad.pt/
+      32.7s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap0n7&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Portugal: Apostas Desportivas e Casino Online'
+  -- attempt cta0: clicked_stayed
+      17.2s open https://detailsquad.pt/ → HTTP 200, https://detailsquad.pt/
+      19.8s call to action #1: '💲 Jogar Agora'
+      23.4s click at 640,335
+      62.6s stayed on the site: https://detailsquad.pt/#
+  -- attempt cta1: link_not_found
+      22.0s open https://detailsquad.pt/ → HTTP 200, https://detailsquad.pt/
+      24.6s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet Portugal: Apostas Desportivas e Casino Online'
+  -- attempt cta2: link_not_found
+       7.0s open https://detailsquad.pt/ → HTTP 200, https://detailsquad.pt/
+      10.6s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Portugal: Apostas Desportivas e Casino Online'
+== forajournal.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      21.7s open https://forajournal.com/ → HTTP 200, https://forajournal.com/
+      35.6s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: non_gambling , title ''
+  -- attempt link1: link_not_found
+      12.0s open https://forajournal.com/ → HTTP 200, https://forajournal.com/
+      25.1s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap0uq&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: non_gambling , title ''
+  -- attempt cta0: link_not_found
+      16.6s open https://forajournal.com/ → HTTP 200, https://forajournal.com/
+      23.8s no call to action #1 on the page; page now: non_gambling , title ''
+  -- attempt cta1: open_failed
+      10.8s open https://forajournal.com/ → failed: Error: Page.goto: SSL_ERROR_UNKNOWN
+  -- attempt cta1: link_not_found
+       6.9s open http://forajournal.com/ → HTTP 200, https://forajournal.com/
+      24.6s no call to action #2 on the page; page now: non_gambling , title ''
+  -- attempt cta2: link_not_found
+      12.3s open http://forajournal.com/ → HTTP 200, https://forajournal.com/
+      16.4s no call to action #3 on the page; page now: non_gambling , title ''
+== most-bet-casino.app [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+       9.0s open https://most-bet-casino.app/ → HTTP 200, https://most-bet-casino.app/
+      13.4s page brand by content: mostbet Mostbet
+      15.4s cursor to brand mark <DIV> ''
+      21.5s scrolled down two screens and back
+== hersenbloeding.eu [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      19.5s open https://hersenbloeding.eu/ → HTTP 200, https://hersenbloeding.eu/
+      30.2s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap129&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Portugal - Apostas Desportivas e Jogos Online'
+  -- attempt cta0: clicked_stayed
+       6.1s open https://hersenbloeding.eu/ → HTTP 200, https://hersenbloeding.eu/
+       8.6s call to action #1: '✨ Jogar Agora'
+      12.3s click at 640,173
+      51.5s stayed on the site: https://hersenbloeding.eu/#
+  -- attempt cta1: clicked_stayed
+       7.3s open https://hersenbloeding.eu/ → HTTP 200, https://hersenbloeding.eu/
+       9.9s call to action #2: 'Mostbet Casino Online Portugal 2026'
+      16.4s click at 394,574
+      55.6s stayed on the site: https://hersenbloeding.eu/
+  -- attempt cta2: link_not_found
+      20.4s open https://hersenbloeding.eu/ → HTTP 200, https://hersenbloeding.eu/
+      23.0s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Casino Portugal - Apostas Desportivas e Jogos Online'
+== mostbet-casino.com.pt [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.2s open https://mostbet-casino.com.pt/ → HTTP 200, https://mostbet-casino.com.pt/
+      32.8s link https://gotogame1.com/8R4vjg?sub_id_1=6785&amp;sub_id_10=Mostbet+Casino (scan: via gotogame1.com) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino Site Oficial 🇵🇹 Regista-te e recebe 4000€ + 3'
+  -- attempt cta0: landed
+      26.1s open https://mostbet-casino.com.pt/ → HTTP 200, https://mostbet-casino.com.pt/
+      29.2s call to action #1: 'Jogar agora'
+      33.4s click at 1027,30
+      68.4s left the site → https://ginjinha-casino.io/pt/registration/?x_pm_click=c55afb31a82225f37d3d2deff6c64cf2&qtag=a92831_t61367690_c7260_s959
+      68.4s landing: other_gambling ginjinha-casino.io (gambling_words_unrecognized)
+== mostbet-casinos-pt.com [mono_other] → ACCEPTED
+  -- attempt link0: open_failed
+      50.1s open https://mostbet-casinos-pt.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      24.1s open http://mostbet-casinos-pt.com/ → HTTP 200, https://mostbet-casinos-pt.com/
+      35.1s link https://gotogame1.com/8R4vjg?sub_id_1=6986&amp;sub_id_10=Mostbet+Casino (scan: via gotogame1.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Portugal ▷ Rodadas Grátis 300 + 4000€'
+  -- attempt cta0: clicked_stayed
+      23.5s open http://mostbet-casinos-pt.com/ → HTTP 200, https://mostbet-casinos-pt.com/
+      26.5s call to action #1: 'Jogar agora'
+      30.7s click at 980,41
+      69.8s stayed on the site: https://mostbet-casinos-pt.com/
+  -- attempt cta1: landed
+       8.2s open http://mostbet-casinos-pt.com/ → HTTP 200, https://mostbet-casinos-pt.com/
+      11.4s call to action #2: 'Registar-se'
+      15.5s click at 1129,41
+      26.8s left the site → https://ginjinha-casino.io/pt/registration/?x_pm_click=4100440476c9ef063c4258ac6d3edd70&qtag=a92831_t61367690_c7260_sb70
+      26.9s landing: other_gambling ginjinha-casino.io (gambling_words_unrecognized)
+== mostbet-portu.net [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      27.2s open https://mostbet-portu.net/ → HTTP 200, https://www.amigosdomindelo.pt/
+      39.4s link https://clickfrbt-2.com/BJpk477W (scan: via clickfrbt-2.com) not on the page now; page now: other_gambling amigosdomindelo.pt, title 'Melhores Casinos Online em Portugal – Jogos e Bónus'
+  -- attempt cta0: landed
+       7.5s open https://mostbet-portu.net/ → HTTP 200, https://www.amigosdomindelo.pt/
+      11.0s call to action #1: 'COMECE A JOGAR'
+      14.8s click at 640,358
+      24.7s left the site → https://batery-official.com/authProcess/registration?affijet-click=u05d623f92f3843e1b0ad8efa1ab1f81c&utm_source=forbeste
+      24.7s landing: other_gambling Batery (fields:Batery)
+== mostbet-official-pt.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       6.8s open https://mostbet-official-pt.com/ → HTTP 200, https://mostbet-official-pt.com/
+      17.9s link https://play-link.org/wzmqNL9S?source=mostbet-bonus.net&pid=241 (scan: Casea) not on the page now; page now: mostbet Mostbet, title 'Mostbet Portugal (2026): Casino, Aviator e Apostas | Bónus €'
+  -- attempt link1: link_not_found
+      11.8s open https://mostbet-official-pt.com/ → HTTP 200, https://mostbet-official-pt.com/
+      23.0s link https://getplay.plseocpa.com/click?offer_id=7288&pid=&sub1=2t20l9f.8.4cv9d&sub2=mostbet-bonus.net%5C (scan: getplay.plseocpa.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Portugal (2026): Casino, Aviator e Apostas | Bónus €'
+  -- attempt cta0: clicked_stayed
+      24.9s open https://mostbet-official-pt.com/ → HTTP 200, https://mostbet-official-pt.com/
+      27.5s call to action #1: 'Registo'
+      43.0s click at 340,661
+      61.5s new tab https://1xbet.com/en/block?tag=d_4858385m_97c_MultiGeoWheelBet_241_SEO&pb=4bb816fccb5b46b5a7afd51e63e547f6&click_id=kt3_ → opened in the recorded page
+      82.2s stayed on the site: https://mostbet-official-pt.com/
+  -- attempt cta1: clicked_stayed
+       8.5s open https://mostbet-official-pt.com/ → HTTP 200, https://mostbet-official-pt.com/
+      11.5s call to action #2: 'COMO POSSO REGISTAR-ME NA MOSTBET?'
+      20.7s click at 452,244
+      59.9s stayed on the site: https://mostbet-official-pt.com/
+  -- attempt cta2: clicked_stayed
+      11.6s open https://mostbet-official-pt.com/ → HTTP 200, https://mostbet-official-pt.com/
+      14.5s call to action #3: 'POSSO JOGAR NA MOSTBET NO MEU TELEMÓVEL?'
+      24.1s click at 452,195
+      63.3s stayed on the site: https://mostbet-official-pt.com/
+== mostbet-portugal.monster [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+       8.1s open https://mostbet-portugal.monster/ → HTTP 200, https://www.amigosdomindelo.pt/
+      21.0s link https://clickfrbt-2.com/BJpk477W (scan: via clickfrbt-2.com) not on the page now; page now: other_gambling amigosdomindelo.pt, title 'Melhores Casinos Online em Portugal – Jogos e Bónus'
+  -- attempt cta0: landed
+      12.8s open https://mostbet-portugal.monster/ → HTTP 200, https://www.amigosdomindelo.pt/
+      15.7s call to action #1: 'COMECE A JOGAR'
+      19.4s click at 640,166
+      30.6s left the site → https://batery-official.com/authProcess/registration?affijet-click=udc996577b3b743d1926d7b3340ddacc1&utm_source=forbeste
+      30.6s landing: other_gambling Batery (fields:Batery)
+== mostbet-pt-login.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.8s open https://mostbet-pt-login.com/ → HTTP 200, https://mostbet-pt-login.com/
+      18.8s link https://gotogame1.com/8R4vjg?sub_id_1=6782&amp;sub_id_10=Mostbet+Casino (scan: via gotogame1.com) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino Site Oficial Portugal 🎰 4000€ + 300 Free Spin'
+  -- attempt cta0: landed
+      13.5s open https://mostbet-pt-login.com/ → HTTP 200, https://mostbet-pt-login.com/
+      17.7s call to action #1: 'Jogar agora'
+      21.9s click at 981,41
+      33.0s left the site → https://ginjinha-casino.io/pt/registration/?x_pm_click=67303fabc28a2dfbad097674e4d0ee88&qtag=a92831_t61367690_c7260_s40e
+      33.1s landing: other_gambling ginjinha-casino.io (gambling_words_unrecognized)
+== mostbet-pt.casino [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      18.6s open https://mostbet-pt.casino/ → HTTP 200, https://mostbet-pt.casino/
+      40.0s link https://gotogame1.com/8R4vjg?sub_id_1=6987&amp;sub_id_10=Mostbet+Casino (scan: via gotogame1.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Portugal 🇵🇹 4000€ + 300 Rodadas Grátis Online'
+  -- attempt cta0: landed
+      19.2s open https://mostbet-pt.casino/ → HTTP 200, https://mostbet-pt.casino/
+      23.1s call to action #1: 'Jogar agora'
+      27.2s click at 1038,41
+      35.3s left the site → https://ginjinha-casino.io/pt/registration/?x_pm_click=2e6ed574ba0bd0c92d3b1dc1dfdf8b0a&qtag=a92831_t61367690_c7260_s8ea
+      35.3s landing: other_gambling ginjinha-casino.io (gambling_words_unrecognized)
+== mostbet-pt.lat [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      22.2s open https://mostbet-pt.lat/ → HTTP 200, https://www.amigosdomindelo.pt/
+      33.2s link https://clickfrbt-2.com/BJpk477W (scan: via clickfrbt-2.com) not on the page now; page now: other_gambling amigosdomindelo.pt, title 'Melhores Casinos Online em Portugal – Jogos e Bónus'
+  -- attempt cta0: landed
+      23.9s open https://mostbet-pt.lat/ → HTTP 200, https://www.amigosdomindelo.pt/
+      26.7s call to action #1: 'COMECE A JOGAR'
+      30.6s click at 640,165
+      38.6s left the site → https://luckyfvst.life/casino/list?open=register&sub1=333pn76.910.lgfmt&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubi
+      46.7s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== mostbet-review-pt.bet [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      17.8s open https://mostbet-review-pt.bet/ → HTTP 200, https://mostbet-review-pt.bet/
+      29.1s link https://play55games.com/click_api/?_lp=1&#38;_token=3i6q9061opjnn3.1790698388.1.f565203731d56a127817 (scan: via play55games.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Análise 2026: Avaliação Independente e Honesta do Ca'
+  -- attempt cta0: landed
+       6.9s open https://mostbet-review-pt.bet/ → HTTP 200, https://mostbet-review-pt.bet/
+       9.7s call to action #1: 'Jogar agora'
+      13.2s click at 640,299
+      43.8s left the site → https://grwptraq.com/?serial=61386144&creative_id=10264&anid=2gtkdgv.ade.2ih2qn_YV
+      51.9s landing: non_gambling Error 403 (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+      43.7s open https://mostbet-review-pt.bet/ → HTTP 200, https://mostbet-review-pt.bet/
+      46.6s call to action #2: 'PLAY'
+      50.7s click at 160,168
+      89.9s stayed on the site: https://mostbet-review-pt.bet/go
+  -- attempt cta2: clicked_stayed
+      32.6s open https://mostbet-review-pt.bet/ → HTTP 200, https://mostbet-review-pt.bet/
+      35.4s call to action #3: 'DOWNLOAD ON THE\nApp Store'
+      39.1s click at 162,235
+      78.3s stayed on the site: https://mostbet-review-pt.bet/
+== mostbet-review-pt.net [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      20.2s open https://mostbet-review-pt.net/ → HTTP 200, https://mostbet-review-pt.net/
+      31.4s link https://play55games.com/click_api/?_lp=1&#38;_token=f9kko13qfav4u.1790698388.1.0ecf343d2e510541511bf (scan: via play55games.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Análise: Avaliação Completa do Casino em Portugal | '
+  -- attempt cta0: open_failed
+      44.8s open https://mostbet-review-pt.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       8.2s open http://mostbet-review-pt.net/ → HTTP 200, https://mostbet-review-pt.net/
+      11.3s call to action #1: 'Jogar agora'
+      14.9s click at 640,298
+      54.1s stayed on the site: https://mostbet-review-pt.net/go
+  -- attempt cta1: clicked_stayed
+      23.6s open http://mostbet-review-pt.net/ → HTTP 200, https://mostbet-review-pt.net/
+      26.6s call to action #2: 'PLAY'
+      30.7s click at 160,164
+      70.0s stayed on the site: https://mostbet-review-pt.net/go
+  -- attempt cta2: clicked_stayed
+       6.9s open http://mostbet-review-pt.net/ → HTTP 200, https://mostbet-review-pt.net/
+       9.7s call to action #3: 'DOWNLOAD ON THE\nApp Store'
+      13.6s click at 162,154
+      52.8s stayed on the site: https://mostbet-review-pt.net/
+== mostbetcasino-pt.bet [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      22.3s open https://mostbetcasino-pt.bet/ (referer Google) phone → HTTP 200, https://mostbetcasino-pt.bet/
+      33.3s link https://play55games.com/click_api/?_lp=1&_token=2qf52p8f365fa.1790804820.1.b7d19bff0fb324e07066c30ea (scan: Casoola) not on the page now; page now: mostbet Mostbet, title 'Jogue no Mostbet Casino: a nossa experiência online em Portu'
+  -- attempt link1: link_not_found
+       6.4s open https://mostbetcasino-pt.bet/ (referer Google) phone → HTTP 200, https://mostbetcasino-pt.bet/
+      17.2s link https://play55games.com/click_api/?_lp=1&_token=20t95m83kjtv4l.1790716817.2.ac5bd4cbe2c7b88ef0bcb25b (scan: Hyper Lucky) not on the page now; page now: mostbet Mostbet, title 'Jogue no Mostbet Casino: a nossa experiência online em Portu'
+  -- attempt link2: link_not_found
+      17.7s open https://mostbetcasino-pt.bet/ (referer Google) phone → HTTP 200, https://mostbetcasino-pt.bet/
+      28.5s link https://play55games.com/click_api/?_lp=1&_token=2er4ra3jtbs4l.1790895862.1.5aefc6a46f7c76311e2cee1fb (scan: Qzino) not on the page now; page now: mostbet Mostbet, title 'Jogue no Mostbet Casino: a nossa experiência online em Portu'
+  -- attempt link3: link_not_found
+      19.6s open https://mostbetcasino-pt.bet/ (referer Google) phone → HTTP 200, https://mostbetcasino-pt.bet/
+      30.4s link https://play55games.com/click_api/?_lp=1&#38;_token=3rgbl542ge9qfd.1790698819.1.4622f012773a5b33610c (scan: via play55games.com) not on the page now; page now: mostbet Mostbet, title 'Jogue no Mostbet Casino: a nossa experiência online em Portu'
+  -- attempt cta0: clicked_stayed
+       8.3s open https://mostbetcasino-pt.bet/ (referer Google) phone → HTTP 200, https://mostbetcasino-pt.bet/
+      11.0s call to action #1: 'Jogar agora'
+      17.8s click at 206,353
+      57.0s stayed on the site: https://mostbetcasino-pt.bet/go
+== mostbet2pt.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      38.1s open https://mostbet2pt.com/ → HTTP 200, https://mostbet2pt.com/
+      51.7s link https://gotraf.com/zpzTm6 (scan: via gotraf.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet - Site Oficial em Portugal: Apostas Esportivas e Cas'
+  -- attempt cta0: landed
+      17.7s open https://mostbet2pt.com/ → HTTP 200, https://mostbet2pt.com/
+      21.5s call to action #1: 'SIGN UP'
+      25.8s click at 1111,30
+      32.4s new tab https://gotraf.com/zpzTm6 → opened in the recorded page
+      38.8s left the site → https://gotraf.com/zpzTm6
+      46.9s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+      17.9s open https://mostbet2pt.com/ → HTTP 200, https://mostbet2pt.com/
+      21.8s call to action #2: 'REGISTRATION'
+      26.2s click at 633,89
+      65.3s stayed on the site: https://mostbet2pt.com/registration/
+  -- attempt cta2: clicked_stayed
+       8.9s open https://mostbet2pt.com/ → HTTP 200, https://mostbet2pt.com/
+      13.0s call to action #3: 'CLAIM'
+      16.8s click at 130,286
+      56.0s stayed on the site: https://mostbet2pt.com/
+== mostbetcasino-pt.cyou [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      27.3s open https://mostbetcasino-pt.cyou/ → HTTP 200, https://www.amigosdomindelo.pt/
+      38.5s link https://clickfrbt-2.com/BJpk477W (scan: via clickfrbt-2.com) not on the page now; page now: other_gambling amigosdomindelo.pt, title 'Melhores Casinos Online em Portugal – Jogos e Bónus'
+  -- attempt cta0: landed
+       9.6s open https://mostbetcasino-pt.cyou/ → HTTP 200, https://www.amigosdomindelo.pt/
+      12.4s call to action #1: 'COMECE A JOGAR'
+      16.1s click at 640,165
+      29.2s the click did not move the page; the button's own address (data-href) https://onlinecasinoportugal.vip/play opened as its script does
+      42.3s left the site → https://luckyfvst.life/casino/list?open=register&sub1=19ul51j.910.lggg2&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubi
+      50.3s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== mostbetcasino-pt.sbs [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      18.1s open https://mostbetcasino-pt.sbs/ → HTTP 200, https://www.amigosdomindelo.pt/
+      30.2s link https://clickfrbt-2.com/BJpk477W (scan: via clickfrbt-2.com) not on the page now; page now: other_gambling amigosdomindelo.pt, title 'Melhores Casinos Online em Portugal – Jogos e Bónus'
+  -- attempt cta0: landed
+      10.0s open https://mostbetcasino-pt.sbs/ → HTTP 200, https://www.amigosdomindelo.pt/
+      12.9s call to action #1: 'COMECE A JOGAR'
+      16.7s click at 640,166
+      29.8s the click did not move the page; the button's own address (data-href) https://onlinecasinoportugal.vip/play opened as its script does
+      43.9s left the site → https://luckyfvst.life/casino/list?open=register&sub1=2q4pild.910.lggg8&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubi
+      52.0s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== mostbetlusitania.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      22.5s open https://mostbetlusitania.com/ → HTTP 200, https://mostbetlusitania.com/
+      33.6s link https://mostbetlusitania.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Portugal: Casino e Apostas Oficiais'
+  -- attempt cta0: landed
+      24.7s open https://mostbetlusitania.com/ → HTTP 200, https://mostbetlusitania.com/
+      27.7s call to action #1: 'Registe-se Já'
+      31.2s click at 640,397
+      40.9s left the site → https://ginjinha-casino.io/pt/registration/?x_pm_click=b42aec0ae4891b8b336940ec443f65a8&qtag=a79746_t61372776_c7260_s224
+      41.0s landing: other_gambling ginjinha-casino.io (gambling_words_unrecognized)
+== mostbetoficial-pt.cfd [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      22.4s open https://mostbetoficial-pt.cfd/ → HTTP 200, https://www.amigosdomindelo.pt/
+      33.3s link https://clickfrbt-2.com/BJpk477W (scan: via clickfrbt-2.com) not on the page now; page now: other_gambling amigosdomindelo.pt, title 'Melhores Casinos Online em Portugal – Jogos e Bónus'
+  -- attempt cta0: landed
+      24.3s open https://mostbetoficial-pt.cfd/ → HTTP 200, https://www.amigosdomindelo.pt/
+      28.2s call to action #1: 'COMECE A JOGAR'
+      31.9s click at 640,166
+      43.1s left the site → https://batery-official.com/authProcess/registration?affijet-click=u094488a169714d91b79b4a194df8dd84&utm_source=forbeste
+      45.1s landing: other_gambling Batery (fields:Batery)
+== mostbetoficial-pt.cyou [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      21.2s open https://mostbetoficial-pt.cyou/ → HTTP 200, https://www.amigosdomindelo.pt/
+      32.2s link https://clickfrbt-2.com/BJpk477W (scan: via clickfrbt-2.com) not on the page now; page now: other_gambling amigosdomindelo.pt, title 'Melhores Casinos Online em Portugal – Jogos e Bónus'
+  -- attempt cta0: landed
+       6.3s open https://mostbetoficial-pt.cyou/ → HTTP 200, https://www.amigosdomindelo.pt/
+      12.2s call to action #1: 'COMECE A JOGAR'
+      16.0s click at 640,166
+      29.1s the click did not move the page; the button's own address (data-href) https://onlinecasinoportugal.vip/play opened as its script does
+      41.2s left the site → https://luckyfvst.life/casino/list?open=register&sub1=3r54qft.910.lggru&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubi
+      49.2s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== mostbetoficial-pt.click [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      26.4s open https://mostbetoficial-pt.click/ → HTTP 200, https://www.amigosdomindelo.pt/
+      38.3s link https://clickfrbt-2.com/BJpk477W (scan: via clickfrbt-2.com) not on the page now; page now: other_gambling amigosdomindelo.pt, title 'Melhores Casinos Online em Portugal – Jogos e Bónus'
+  -- attempt cta0: landed
+       8.3s open https://mostbetoficial-pt.click/ → HTTP 200, https://www.amigosdomindelo.pt/
+      12.6s call to action #1: 'COMECE A JOGAR'
+      16.3s click at 640,357
+      29.4s the click did not move the page; the button's own address (data-href) https://onlinecasinoportugal.vip/play opened as its script does
+      41.0s left the site → https://luckysgpe.life/casino/list?open=register&sub1=2kfknka.910.lggs0&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubi
+      49.0s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== mostbetoficial.click [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      11.6s open https://mostbetoficial.click/ → HTTP 200, https://www.amigosdomindelo.pt/
+      22.5s link https://clickfrbt-2.com/BJpk477W (scan: via clickfrbt-2.com) not on the page now; page now: other_gambling amigosdomindelo.pt, title 'Melhores Casinos Online em Portugal – Jogos e Bónus'
+  -- attempt cta0: landed
+       6.8s open https://mostbetoficial.click/ → HTTP 200, https://www.amigosdomindelo.pt/
+       9.9s call to action #1: 'COMECE A JOGAR'
+      13.6s click at 640,165
+      21.6s left the site → https://luckyrkbs.life/casino/list?open=register&sub1=333pn76.910.lggv9&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubi
+      29.7s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== mostbetoficial-pt.rest [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      13.3s open https://mostbetoficial-pt.rest/ → HTTP 200, https://www.amigosdomindelo.pt/
+      24.1s link https://clickfrbt-2.com/BJpk477W (scan: via clickfrbt-2.com) not on the page now; page now: other_gambling amigosdomindelo.pt, title 'Melhores Casinos Online em Portugal – Jogos e Bónus'
+  -- attempt cta0: clicked_stayed
+       6.7s open https://mostbetoficial-pt.rest/ → HTTP 200, https://www.amigosdomindelo.pt/
+       9.5s call to action #1: 'COMECE A JOGAR'
+      13.2s click at 640,166
+      26.3s the click did not move the page; the button's own address (data-href) https://onlinecasinoportugal.vip/play opened as its script does
+      52.4s stayed on the site: https://www.amigosdomindelo.pt/
+  -- attempt cta1: open_failed
+      23.9s open https://mostbetoficial-pt.rest/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: landed
+       6.7s open http://mostbetoficial-pt.rest/ → HTTP 200, https://www.amigosdomindelo.pt/
+       9.4s call to action #2: 'JOGUE AGORA'
+      13.1s click at 640,288
+      26.2s the click did not move the page; the button's own address (data-href) https://onlinecasinoportugal.vip/play opened as its script does
+      36.7s left the site → https://luckysgpe.life/casino/list?open=register&sub1=1d4sg4s.910.lgh3l&sub2=%7Bsubid2%7D&sub3=%7Bsubid3%7D&sub4=%7Bsubi
+      44.8s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== mostbetonline.pt [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.1s open https://mostbetonline.pt/ → HTTP 200, https://mostbetonline.pt/
+      18.4s link https://mostbetonline.pt/go (scan: Baxterbet) not on the page now; page now: mostbet Mostbet, title 'Mostbet ✓ Portugal – Site Oficial | Levantamentos e Bónus at'
+  -- attempt link1: link_not_found
+       7.1s open https://mostbetonline.pt/ → HTTP 200, https://mostbetonline.pt/
+      32.7s link https://mostbetonline.pt/go/ (scan: via track.heroaff.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet ✓ Portugal – Site Oficial | Levantamentos e Bónus at'
+  -- attempt cta0: landed
+      23.3s open https://mostbetonline.pt/ → HTTP 200, https://mostbetonline.pt/
+      26.3s call to action #1: 'Registar'
+      30.4s click at 1173,36
+      37.9s left the site → https://one-vv7944.com/en/casino?sub1=27cvkrc22ou6k&sub2=%7Bsub2%7D
+      46.0s landing: other_gambling 1win (fields:one-vv7)
+== mostbetportugal.sbs [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.1s open https://mostbetportugal.sbs/ → HTTP 200, https://www.amigosdomindelo.pt/
+      17.1s link https://clickfrbt-2.com/BJpk477W (scan: via clickfrbt-2.com) not on the page now; page now: other_gambling amigosdomindelo.pt, title 'Melhores Casinos Online em Portugal – Jogos e Bónus'
+  -- attempt cta0: landed
+       7.2s open https://mostbetportugal.sbs/ → HTTP 200, https://www.amigosdomindelo.pt/
+      10.2s call to action #1: 'COMECE A JOGAR'
+      13.8s click at 640,165
+      26.9s the click did not move the page; the button's own address (data-href) https://onlinecasinoportugal.vip/play opened as its script does
+      36.1s left the site → https://batery-official.com/authProcess/registration?affijet-click=ud6eb31913b1a406e8abe7d10291463ee&utm_source=forbeste
+      36.1s landing: other_gambling Batery (fields:Batery)
+== mostbetportugal.co [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      17.1s open https://mostbetportugal.co/ → HTTP 200, https://www.amigosdomindelo.pt/
+      27.9s link https://clickfrbt-2.com/BJpk477W (scan: via clickfrbt-2.com) not on the page now; page now: other_gambling amigosdomindelo.pt, title 'Melhores Casinos Online em Portugal – Jogos e Bónus'
+  -- attempt cta0: landed
+      25.5s open https://mostbetportugal.co/ → HTTP 200, https://www.amigosdomindelo.pt/
+      28.3s call to action #1: 'COMECE A JOGAR'
+      32.0s click at 640,166
+      57.0s left the site → https://batery-official.com/?affijet-click=ub4f67bda3bea45fc8bbc266d566da58b&deepLink=%7B%22alias%22%3A%22start_auth_pro
+      57.0s landing: other_gambling Batery (fields:batery)
+== mostbets-pt.com [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      22.2s open https://mostbets-pt.com/ → HTTP 200, https://www.amigosdomindelo.pt/
+      33.2s link https://clickfrbt-2.com/BJpk477W (scan: via clickfrbt-2.com) not on the page now; page now: other_gambling amigosdomindelo.pt, title 'Melhores Casinos Online em Portugal – Jogos e Bónus'
+  -- attempt cta0: clicked_stayed
+       6.8s open https://mostbets-pt.com/ → HTTP 200, https://www.amigosdomindelo.pt/
+      10.8s call to action #1: 'COMECE A JOGAR'
+      14.5s click at 640,165
+      27.6s the click did not move the page; the button's own address (data-href) https://onlinecasinoportugal.vip/play opened as its script does
+      53.7s stayed on the site: https://www.amigosdomindelo.pt/
+  -- attempt cta1: landed
+      23.2s open https://mostbets-pt.com/ → HTTP 200, https://www.amigosdomindelo.pt/
+      25.9s call to action #2: 'JOGUE AGORA'
+      29.7s click at 640,284
+      38.6s left the site → https://batery-official.com/authProcess/registration?affijet-click=u0302503255c34e10bde73a751044e93a&utm_source=forbeste
+      46.6s landing: other_gambling Batery (fields:batery)
+== orgavalue.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       9.2s open https://orgavalue.com/ → HTTP 200, https://www.orgavalue.com/
+      21.0s link https://jdixwyedm.top/NyjXNcrG (scan: 1xBet) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino PT – Login no Casino Most Bet Portugal é Conf'
+  -- attempt cta0: landed
+      17.1s open https://orgavalue.com/ → HTTP 200, https://www.orgavalue.com/
+      20.4s call to action #1: 'CASINO AO VIVO'
+      24.7s click at 1100,83
+      32.2s left the site → https://gyeeifmb.com/casino/registration?cid=8581625317&pid=9278&sip=0&registration=1
+      32.2s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: open_failed
+      23.8s open https://orgavalue.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: clicked_stayed
+       7.2s open http://orgavalue.com/ → HTTP 200, https://www.orgavalue.com/
+      11.0s call to action #2: 'CASINO'
+      15.5s click at 977,83
+      54.7s stayed on the site: https://www.orgavalue.com/
+  -- attempt cta2: link_not_found
+      17.9s open http://orgavalue.com/ → HTTP 200, https://www.orgavalue.com/
+      21.4s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Casino PT – Login no Casino Most Bet Portugal é Conf'
+== papershootportugal.com [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      11.4s open https://papershootportugal.com/ → failed: Error: Page.goto: NS_ERROR_REDIRECT_LOOP
+  -- attempt link0: open_failed
+      50.2s open http://papershootportugal.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== ufprazinscorvite.pt [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       4.5s open https://ufprazinscorvite.pt/ → HTTP 200, https://ufprazinscorvite.pt/
+      15.3s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap5gb&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Portugal: Casino Online com Bónus e Jogos Variados'
+  -- attempt cta0: link_not_found
+      19.3s open https://ufprazinscorvite.pt/ → HTTP 200, https://ufprazinscorvite.pt/
+      21.8s no call to action #1 on the page; page now: mostbet Mostbet, title 'Mostbet Portugal: Casino Online com Bónus e Jogos Variados'
+  -- attempt cta1: link_not_found
+       3.9s open https://ufprazinscorvite.pt/ → HTTP 200, https://ufprazinscorvite.pt/
+       6.5s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet Portugal: Casino Online com Bónus e Jogos Variados'
+  -- attempt cta2: open_failed
+      20.3s open https://ufprazinscorvite.pt/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta2: link_not_found
+       3.5s open http://ufprazinscorvite.pt/ → HTTP 200, https://ufprazinscorvite.pt/
+       6.1s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Portugal: Casino Online com Bónus e Jogos Variados'
+== rainhadapaz.pt [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      27.5s open https://rainhadapaz.pt/ → HTTP 200, https://rainhadapaz.pt/
+      39.3s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap521&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Portugal - Apostas Desportivas e Jogos Online'
+  -- attempt cta0: open_failed
+      21.3s open https://rainhadapaz.pt/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       6.2s open http://rainhadapaz.pt/ → HTTP 200, https://rainhadapaz.pt/
+       8.8s call to action #1: 'Mostbet Apostas Desportivas 2026'
+      15.6s click at 331,507
+      54.7s stayed on the site: https://rainhadapaz.pt/
+  -- attempt cta1: link_not_found
+      20.3s open http://rainhadapaz.pt/ → HTTP 200, https://rainhadapaz.pt/
+      22.8s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet Casino Portugal - Apostas Desportivas e Jogos Online'
+  -- attempt cta2: open_failed
+      22.7s open http://rainhadapaz.pt/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== usfsjuliao.pt [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       3.9s open https://usfsjuliao.pt/ → HTTP 200, https://www.wfg2022.pt/
+      14.8s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap5gu&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: other_gambling www.wfg2022.pt, title 'Casinos sem verificação: Bónus, pagamentos e KYC'
+  -- attempt cta0: open_failed
+      20.1s open https://usfsjuliao.pt/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: link_not_found
+       3.8s open http://usfsjuliao.pt/ → HTTP 200, https://www.wfg2022.pt/
+       6.9s no call to action #1 on the page; page now: other_gambling www.wfg2022.pt, title 'Casinos sem verificação: Bónus, pagamentos e KYC'
+  -- attempt cta1: open_failed
+      19.6s open http://usfsjuliao.pt/ → failed: Error: Page.goto: NS_ERROR_NET_RESET

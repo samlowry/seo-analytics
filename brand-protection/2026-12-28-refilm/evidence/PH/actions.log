@@ -1,0 +1,20 @@
+== ph-mostbet.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      13.6s open https://ph-mostbet.com/ → HTTP 200, https://ph-mostbet.com/
+      24.7s link https://ph-mostbet.com/go/login (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet: Real Money Casino in Philippines'
+  -- attempt cta0: landed
+      10.0s open https://ph-mostbet.com/ → HTTP 200, https://ph-mostbet.com/
+      12.6s call to action #1: 'SIGN UP'
+      16.7s click at 1183,41
+      55.1s left the site → https://funpari-89730.pro/en?tag=d_5875992m_69743c_&pb=a84e8cc5de7b47f1aadd52798d8dd448&click_id=2g18qus.5.d7m9
+      55.4s landing: other_gambling FunPari (gambling_words_unrecognized)
+== mostbet-philippine.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      16.4s open https://mostbet-philippine.com/ → HTTP 200, https://mostbet-philippine.com/
+      27.5s link https://mostbet-philippine.com/go/login (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Philippines: Real Money Casino 2026'
+  -- attempt cta0: landed
+      12.6s open https://mostbet-philippine.com/ → HTTP 200, https://mostbet-philippine.com/
+      15.1s call to action #1: 'SIGN UP'
+      19.2s click at 1167,35
+      57.8s left the site → https://funpari-89730.pro/en?tag=d_5875992m_69743c_&pb=a84e8cc5de7b47f1aadd52798d8dd448&click_id=2d3n65i.5.d7ma
+      58.0s landing: other_gambling FunPari (gambling_words_unrecognized)

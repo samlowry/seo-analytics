@@ -1,0 +1,53 @@
+49 to record, 75 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.129.28
+[0] OK  3x mono_other      most-bet-on-line.com           
+[0] REJ 1x mono_other      cz-mostbet.cz                  no other brand recognised on the page (non_gambling Přístup na tuto we
+[1] REJ 5x mb_page_other   botkymanie.cz                  open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 1x mono_other      cz-mostbet.org                 no other brand recognised on the page (non_gambling Přístup na tuto we
+[0] REJ 1x mono_other      divadloustolu.cz               no other brand recognised on the page (non_gambling divadloustolu.cz)
+[1] OK  3x mono_other      cz-mostbett.com                
+[1] OK  4x mono_other      guacamole.cz                   
+[0] REJ 4x mono_other      foundbubbly.com                open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 5x mono_other      hribecek.cz                    open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 1x mono_mixed      moost-bet.com                  link_not_found: no element with https://refpilot.top/LS2SW486
+[0] REJ 5x mono_other      kameny-pardubice.cz            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 1x mono_mixed      mos-t-bet.com                  link_not_found: no element with https://routezen.online/pXjcs94j
+[0] REJ 1x mono_mixed      mosstbeet.cz                   link_not_found: no element with https://routezen.online/wSNSVCMP
+[1] REJ 2x mono_mixed      mosstbet.cz                    link_not_found: no element with https://routezen.online/pXjcs94j
+[0] REJ 1x mono_mixed      most-bet-aplikace.cz           link_not_found: no element with https://refpilot.top/2mBx9vvz
+[0] REJ 1x mono_mixed      most-bet-cz.cz                 link_not_found: no element with https://refpilot.top/YPFYVtzy
+[1] REJ 2x mono_mixed      most-bet-cz.com                link_not_found: no element with https://refpilot.top/LS2SW486
+[1] REJ 1x mono_mixed      most-bet-login.cz              link_not_found: no element with https://refpilot.top/8cTQth95
+[0] REJ 1x mono_mixed      most-bet-cz.net                link_not_found: no element with https://routezen.online/rQrxCm1H
+[1] REJ 1x mono_mixed      most-bets.cz                   link_not_found: no element with https://refpilot.top/djSZVvGQ
+[0] REJ 1x mono_mixed      most-bett.cz                   link_not_found: no element with https://refpilot.top/BNSFHnPQ
+[0] REJ 1x mono_other      mostbet-bonus-cesko.cz         no other brand recognised on the page (mostbet Mostbet)
+[0] REJ 1x mono_other      mostbet-casino-app.cz          no other brand recognised on the page (non_gambling Big things will be
+[0] REJ 1x mono_other      mostbet-casino-bonus.cz        no other brand recognised on the page (mostbet Mostbet)
+[1] REJ 5x mono_other      mostbet-best1.com              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 1x mono_other      mostbet-casinooo.cz            no other brand recognised on the page (mostbet Mostbet)
+[1] OK  2x mono_other      mostbet-cesko-login.cz         
+[1] REJ 2x mono_other      mostbet-cz.eu                  open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[1] OK  3x mono_other      mostbet-czechia.org            
+[1] OK  2x mono_other      mostbet-review-cz.com          
+[0] REJ 5x mono_other      mostbet-cesko.net              landed on non_gambling Millioner
+[0] REJ 4x mono_other      mostbetkasino.cz               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 5x mono_other      mostbet2cz.com                 landed on non_gambling
+[0] OK  4x mono_other      mostbetonlinecasino-cz.com     
+[1] OK  5x mono_other      mostbetonlinecasino-cz.cz      
+[0] OK  4x mono_other      mostbetonlinecasino-cz.eu.com  
+[0] REJ 2x mono_other      mostbetscasino-cz.com          open_failed: Error: Page.goto: NS_ERROR_NET_ERROR_RESPONSE
+[1] OK  2x mono_other      mostbetregistration.cz         
+[0] REJ 1x mono_mixed      mosttbett.cz                   link_not_found: no element with https://routezen.online/kwvnFn6B
+[0] OK  3x mono_other      onocosi.cz                     
+[1] REJ 5x mono_other      odchazimonline.cz              clicked_stayed
+[0] REJ 4x mono_other      oxyd.cz                        clicked_stayed
+[0] OK  4x mono_other      pivnicenamarjance.cz           
+[1] REJ 5x mono_other      piercing-factory.cz            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 1x mono_mixed      rok1938.cz                     link_not_found: no element with https://routezen.online/HBPRfmMs
+[0] OK  3x mono_other      porodniasistentkaolomouc.cz    
+[0] OK  1x mono_other      unicity-living.cz              
+[1] REJ 6x mono_other      schandara.cz                   open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 6x mono_other      zvonyprosumavu.cz              open_failed: Error: Page.goto: NS_ERROR_NET_RESET

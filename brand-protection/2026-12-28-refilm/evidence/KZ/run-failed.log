@@ -1,0 +1,23 @@
+19 to record, 7 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.138.11.12
+[1] REJ 3x mono_other      1mostbet.cc                    open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[0] REJ 2x mono_other      1mostbet.buzz                  open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 2x mono_other      casino-mostbet.cc              open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 2x mono_other      mostbet-rus-casino.top         open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 2x mono_other      mostbet-vip-01.online          open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 2x mono_other      mostbet-vip.win                open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 2x mono_other      mostbet01.cc                   open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 2x mono_other      mostbet01.online               open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[1] REJ 2x mono_other      mostbet2309.online             open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 2x mono_other      mostbetkasino.win              open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 1x mono_mixed      mostbetonlinekz.ru             link_not_found: no element with https://mostbetonlinekz.ru/go-play-ccz
+[0] REJ 2x mono_other      mostbettcasino.top             open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 2x mono_other      mosttbet.online                open_failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+[1] REJ 1x mono_mixed      mostbet-amp.kz                 link_not_found: no element with https://mostbet-amp.kz/go-play-cczpl0k
+[1] REJ 4x mono_other      mostbet-kazakstan.com          link_not_found: no call to action #3
+[1] REJ 1x mono_mixed      mostbetamp.kz                  link_not_found: no element with https://mostbetamp.kz/go-play-cczpl0k.
+[0] REJ 5x mono_other      bastau.kz                      clicked_stayed
+[1] REJ 6x mono_other      mostbetcasino-kz.org           landed on non_gambling 403
+[0] OK  2x bait            mostbetskz.com                 

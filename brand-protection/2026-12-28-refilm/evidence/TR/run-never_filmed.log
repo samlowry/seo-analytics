@@ -1,0 +1,20 @@
+16 to record, 8 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 87.249.139.164
+[1] REJ 1x mono_other      emlakgazetesi.com              bot_check: bot check did not clear by itself; not clicked
+[0] REJ 4x mono_other      2025mostbet.com                open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 2x mono_other      filyosvadisi.com               open_failed: Error: Page.goto: Navigation to "http://filyosvadisi.com/
+[1] OK  1x discredit       mostbet-turkey.vip             
+[0] REJ 1x mono_other      iconjane.com                   bot_check: bot check did not clear by itself; not clicked
+[1] REJ 6x mono_other      mostbetgiris.ink               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 2x mono_other      mostbetguncel.com              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 5x mono_other      mostbetgirisadresi.com         clicked_stayed
+[1] REJ 3x mono_other      mostbetguncel.net              open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[1] REJ 5x mono_other      mostbetyenigirisi.com          link_not_found: no call to action #3
+[1] REJ 1x mono_other      onlinefikirler.com             bot_check: bot check did not clear by itself; not clicked
+[1] REJ 1x mono_other      sc2001.org                     bot_check: bot check did not clear by itself; not clicked
+[0] REJ 5x mono_other      mostbetindir.info              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 1x mono_other      superanne.org                  bot_check: bot check did not clear by itself; not clicked
+[0] REJ 3x mono_other      yenimostbet.com                open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] OK  1x mono_other      yesilenerjiekb.com.tr          

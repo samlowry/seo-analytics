@@ -1,0 +1,28 @@
+== md-mostbet.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      16.8s open https://md-mostbet.com/ → HTTP 200, https://md-mostbet.com/
+      27.7s link https://md-mostbet.com/go/login (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Moldova: Cazinou Online & Pariuri'
+  -- attempt cta0: landed
+      10.2s open https://md-mostbet.com/ → HTTP 200, https://md-mostbet.com/
+      13.0s call to action #1: 'ÎNREGISTRARE'
+      17.3s click at 1156,41
+      57.4s left the site → https://leon112.bet/en-nz/registration?qtag=a44902_t60400_c331_s3rfh9ap.5.d7m3
+      57.4s landing: other_gambling Problemă la încărcarea paginii (gambling_words_unrecognized)
+  -- attempt cta1: landed
+       9.9s open https://md-mostbet.com/ → HTTP 200, https://md-mostbet.com/
+      12.7s call to action #2: 'LOGIN'
+      16.8s click at 982,41
+      26.2s left the site → https://leon112.bet/registration?qtag=a44902_t60400_c331_s3rfh9ap.5.d7m6
+      26.5s landing: other_gambling Leon (fields:Leonbet)
+== mostbet-mold.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      24.6s open https://mostbet-mold.com/ → HTTP 200, https://mostbet-mold.com/
+      35.3s link https://mostbet-mold.com/go/login (scan: Bine ați venit în Lobby-ul Cazinoului Online de la Winairlin) not on the page now; page now: mostbet Mostbet, title 'Mostbet Moldova: Cazinou și Pariuri 2026'
+  -- attempt cta0: open_failed
+      10.3s open https://mostbet-mold.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.1s open http://mostbet-mold.com/ → HTTP 200, https://mostbet-mold.com/
+       5.9s call to action #1: 'ÎNREGISTRARE'
+      10.0s click at 1140,35
+      49.9s left the site → https://leon227.casino/registration?qtag=a44902_t60400_c332_so5j6i6.5.d7m5
+      50.0s landing: other_gambling Leon (gambling_words_unrecognized)

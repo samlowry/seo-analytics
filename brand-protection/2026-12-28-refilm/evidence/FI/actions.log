@@ -1,0 +1,24 @@
+== mostbet2fi.com [mono_other] → REJECTED: landed on non_gambling
+  -- attempt link0: link_not_found
+      34.8s open https://mostbet2fi.com/ → HTTP 200, https://mostbet2fi.com/
+      45.9s link https://gotraf.com/zpzTm6 (scan: via gotraf.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet - Viralliset sivut Suomessa: Pelaa luotettavasti ja '
+  -- attempt cta0: open_failed
+      17.8s open https://mostbet2fi.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       7.1s open http://mostbet2fi.com/ → HTTP 200, https://mostbet2fi.com/
+      10.1s call to action #1: 'SIGN UP'
+      14.3s click at 1105,30
+      15.8s new tab https://gotraf.com/zpzTm6 → opened in the recorded page
+      22.3s left the site → https://gotraf.com/zpzTm6
+      30.4s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       6.0s open http://mostbet2fi.com/ → HTTP 200, https://mostbet2fi.com/
+       9.0s call to action #2: 'REGISTRATION'
+      13.2s click at 633,89
+      52.3s stayed on the site: https://mostbet2fi.com/registration/
+  -- attempt cta2: landed
+       7.7s open http://mostbet2fi.com/ → HTTP 200, https://mostbet2fi.com/
+      10.8s call to action #3: 'CLAIM'
+      14.2s click at 130,286
+      21.7s left the site → https://gotraf.com/zpzTm6
+      29.7s landing: non_gambling  (no_gambling_words)

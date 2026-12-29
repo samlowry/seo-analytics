@@ -1,0 +1,38 @@
+== mostbet-australia.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      19.0s open https://mostbet-australia.com/ → HTTP 200, https://mostbetczechcasino.cz/
+      30.9s link https://mostbetaustralia.com/wp-admin/admin-ajax.php?action=go_url_redirect&go=go&nonce=undefined (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino CZ: automaty, live casino, sázky a bonusy'
+  -- attempt cta0: clicked_stayed
+      13.7s open https://mostbet-australia.com/ → HTTP 200, https://mostbetczechcasino.cz/
+      17.5s call to action #1: 'REGISTRACE'
+      21.9s click at 656,40
+      61.0s stayed on the site: https://mostbetczechcasino.cz/registration/
+  -- attempt cta1: clicked_stayed
+      11.0s open https://mostbet-australia.com/ → HTTP 200, https://mostbetczechcasino.cz/
+      14.8s call to action #2: 'BONUSY'
+      18.9s click at 450,40
+      58.1s stayed on the site: https://mostbetczechcasino.cz/bonus/
+  -- attempt cta2: clicked_stayed
+      14.4s open https://mostbet-australia.com/ → HTTP 200, https://mostbetczechcasino.cz/
+      17.6s call to action #3: 'APP'
+      21.8s click at 371,40
+      60.9s stayed on the site: https://mostbetczechcasino.cz/app/
+== offthetable.org.au [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: link_not_found
+      23.4s open https://offthetable.org.au/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt/ → HTTP 404, https://offthetable.org.au/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt/
+      35.2s link https://w3n7z2qt.top/v1GxGYrB (scan: 1xBet) not on the page now; page now: non_gambling Page not found, title 'Page not found – Off The Table'
+  -- attempt cta0: clicked_stayed
+      24.0s open https://offthetable.org.au/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt/ → HTTP 404, https://offthetable.org.au/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt/
+      41.5s call to action #1: 'Join our campaign'
+      45.4s click at 925,152
+      99.6s stayed on the site: https://offthetable.org.au/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt/
+  -- attempt cta1: error
+      13.3s open https://offthetable.org.au/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt/ → HTTP 404, https://offthetable.org.au/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt/
+      30.8s call to action #2: 'Award winning chefs join the Off the table campaign'
+      34.5s click at 248,84
+      88.7s stayed on the site: https://offthetable.org.au/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt/
+     103.7s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt cta2: open_failed
+      50.2s open https://offthetable.org.au/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta2: open_failed
+      23.5s open http://offthetable.org.au/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt/ → failed: Error: Page.goto: NS_BINDING_ABORTED

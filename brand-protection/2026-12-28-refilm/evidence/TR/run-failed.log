@@ -1,0 +1,12 @@
+8 to record, 0 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 87.249.139.162
+[1] OK  3x mono_other      mostbet-tr-online.com          
+[0] REJ 4x mono_other      mostbet-t.com                  open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 3x mono_other      mostbetclub.com                open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 1x mono_other      mostbetgirisi.net              no other brand recognised on the page (mostbet Mostbet)
+[1] REJ 6x mono_other      mostsbet.com                   open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x bait            trmostbet.info                 open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] OK  3x bait            trmostbetdownload.com          
+[1] REJ 5x bait            trmostbetapp.com               clicked_stayed

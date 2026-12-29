@@ -1,0 +1,109 @@
+105 to record, 40 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 72.251.222.11
+[0] REJ 2x bait            mostbet-nepal.net              open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 7x mono_other      bd-mostbet-app.com             link_not_found: no call to action #3
+[0] REJ 6x mono_other      bd-mostbet-bangladesh.com      open_failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT_EXTERNAL
+[1] REJ 4x mono_other      bd-mostbet-bd.com              link_not_found: no call to action #3
+[1] REJ 5x mono_other      bd-mostbet-online.com          link_not_found: no call to action #3
+[0] REJ 6x mono_other      bd-mostbet-official.com        link_not_found: no call to action #3
+[1] REJ 4x mono_other      bd-mostbet-play.com            open_failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT_EXTERNAL
+[0] REJ 7x mono_other      bd-mostbetbd.club              link_not_found: no call to action #3
+[1] REJ 7x mono_other      bd-mostbetbetting.com          link_not_found: no call to action #3
+[1] REJ 5x mono_other      bd-mostbetofficial.com         link_not_found: no call to action #3
+[0] REJ 5x mono_other      bd-mostbetcasino.com           clicked_stayed
+[1] REJ 7x mono_other      bet-mostbet-app.com            open_failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT_EXTERNAL
+[0] REJ 5x mono_other      bet-mostbet-bd.com             link_not_found: no call to action #3
+[0] REJ 4x mono_other      bet-mostbetonline.com          link_not_found: no call to action #3
+[0] OK  1x mb_page_other   bettingsiteinbangladesh.com    
+[1] REJ 4x mono_other      bet-mostbet-casino.com         link_not_found: no call to action #3
+[1] REJ 4x mono_other      casino-mostbet-bd.com          link_not_found: no call to action #3
+[0] REJ 6x mono_other      casino-mostbet-app.com         link_not_found: no call to action #3
+[1] REJ 6x mono_other      casino-mostbet-casino.com      link_not_found: no call to action #3
+[0] OK  3x mono_mixed      dealluckbangladesh2025.top     
+[0] REJ 2x mono_mixed      forumperlamemoria.org          landed on non_gambling Loading https://piucbo.com/5ewF?sub1=dcpf8o0790
+[1] REJ 5x mono_other      effectivemuaythai.com          link_not_found: no call to action #3
+[1] OK  1x bait            gruhalaxminri.com              
+[0] REJ 5x mono_other      gnomemines.com                 link_not_found: no call to action #3
+[1] REJ 4x mono_other      hannahjohnsonfabrics.com       landed on mostbet Mostbet
+[0] REJ 4x mono_other      mos-tbet.com                   link_not_found: no call to action #3
+[0] REJ 4x mono_other      most-bet.vip                   clicked_stayed
+[1] REJ 4x mono_other      most-bet.pro                   clicked_stayed
+[0] REJ 5x mono_other      mostbet-affiliate.org          link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbet-app.app                clicked_stayed
+[1] OK  2x mono_other      mostbet-app.homes              
+[0] REJ 4x mono_other      mostbet-app.club               clicked_stayed
+[1] REJ 4x mono_other      mostbet-baji.com               link_not_found: no call to action #3
+[0] REJ 1x mono_other      mostbet-banglades.com          no other brand recognised on the page (mostbet Mostbet)
+[0] REJ 4x mono_other      mostbet-bd-1.net               link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbet-bd-login.app           link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbet-bd-1.app               clicked_stayed
+[1] REJ 5x mono_other      mostbet-bd.club                link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbet-bd-login.org           clicked_stayed
+[0] REJ 4x mono_other      mostbet-bd2.app                link_not_found: no call to action #3
+[0] REJ 4x bait            mostbet-bd2.bet                link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbet-bd.one                 clicked_stayed
+[1] REJ 4x mono_other      mostbet-cassino.com            link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbet-bd2.vip                clicked_stayed
+[1] REJ 4x mono_other      mostbet-com-login.com          clicked_stayed
+[0] REJ 4x mono_other      mostbet-com-login.net          clicked_stayed
+[0] REJ 6x mono_other      mostbet-com.org                link_not_found: no call to action #3
+[1] REJ 6x mono_other      mostbet-com.net                link_not_found: no call to action #3
+[0] REJ 5x mono_other      mostbet-deposit.org            link_not_found: no call to action #3
+[1] REJ 6x mono_other      mostbet-download.net           link_not_found: no call to action #3
+[0] REJ 6x mono_other      mostbet-free.org               link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbet-partner.net            link_not_found: no call to action #3
+[0] REJ 5x mono_other      mostbet-promo.org              link_not_found: no call to action #3
+[1] REJ 6x mono_other      mostbet-register.org           link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbet.im                     link_not_found: no call to action #3
+[0] REJ 5x mono_other      mostbet-sign.com               link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbet.wine                   link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbet.ws                     clicked_stayed
+[0] REJ 5x mono_other      mostbet1.id                    link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbet1.bid                   clicked_stayed
+[1] REJ 3x mono_other      mostbet2.club                  open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 4x mono_other      mostbet2.biz                   link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbet2.id                    link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbet2.ws                    link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbet3.bet                   link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbet3.club                  clicked_stayed
+[1] REJ 4x mono_other      mostbet3.id                    link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbet3.ws                    link_not_found: no call to action #3
+[1] OK  1x mono_other      mostbet8.gg                    
+[1] REJ 4x mono_other      mostbetapk.bid                 link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbetapk.bet                 link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbetapk.onl                 link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbetapp.click               link_not_found: no call to action #3
+[0] REJ 5x mono_other      mostbetapp.bid                 clicked_stayed
+[0] OK  4x mono_other      mostbetapp.homes               
+[1] REJ 5x mono_other      mostbetapp.co                  clicked_stayed
+[0] REJ 4x mono_other      mostbetapp.im                  link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbetapp.onl                 link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbetapp.pro                 clicked_stayed
+[1] REJ 4x mono_other      mostbetbangladesh.biz          link_not_found: no call to action #3
+[0] REJ 5x mono_other      mostbetbangladesh.click        link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbetbangladesh.ws           link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbetbd.co                   link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbetbd.fun                  link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbetbd.bid                  clicked_stayed
+[1] REJ 4x mono_other      mostbetbd.onl                  link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbetbd.ws                   link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbetbd.vip                  clicked_stayed
+[1] REJ 4x mono_other      mostbetbd1.id                  link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbetbd1.ws                  link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbetbd2.biz                 link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbetbd2.bet                 link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbetbd2.win                 link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbetbd2.casino              link_not_found: no call to action #3
+[1] OK  2x mono_other      mostbetbet-bd.com              
+[1] OK  1x bait            mostbetsbd.com                 
+[0] REJ 4x mono_other      mostbetloginbd.net             clicked_stayed
+[0] OK  1x mono_other      pbc88.cyou                     
+[1] REJ 5x mono_other      oasiseth.org                   clicked_stayed
+[0] OK  3x mono_mixed      prize-roll-bang2025.top        
+[0] REJ 4x mono_other      slotsmostbet-bd.com            link_not_found: no call to action #3
+[1] REJ 6x mono_other      slotsmostbet-app.com           link_not_found: no call to action #3
+[1] OK  1x bait            tasptrio.org                   
+[0] REJ 6x mono_other      slotsmostbet-casino.com        link_not_found: no call to action #3
+[1] REJ 5x mono_other      zoomostbet.com                 link_not_found: no call to action #3

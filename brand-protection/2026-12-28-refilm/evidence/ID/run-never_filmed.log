@@ -1,0 +1,16 @@
+12 to record, 3 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.14.28
+[0] OK  1x discredit       apk-mostbet-az.com             
+[1] OK  3x bait            casino-mostbet-uz.com          
+[1] OK  1x bait            mostbet-casino-ar.site         
+[0] REJ 5x bait            entermostbet.com               open_failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT_EXTERNAL
+[1] OK  1x bait            mostbet-casino-az.site         
+[0] OK  1x bait            mostbet-casino-es.site         
+[1] OK  1x bait            mostbet-casino-no.site         
+[0] OK  1x bait            mostbet-mirror.space           
+[0] REJ 2x bait            mostbetaze.com                 open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[0] OK  1x bait            mostbetcasino-pt.click         
+[0] REJ 1x bait            mostbetfrlogin.com             no other brand recognised on the page (non_gambling TeePublic)
+[1] REJ 4x bait            mostbet-star.com               open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.

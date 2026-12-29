@@ -1,0 +1,38 @@
+34 to record, 9 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 45.83.124.10
+[1] REJ 2x mono_other      amp-best-play573.cfd           open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 2x mono_other      amp-game-super937.cfd          open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 2x mono_other      amp-game-top915.cfd            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 2x mono_other      amp-site-best-77.cfd           open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 2x mono_other      amp-super-top815.cfd           open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[1] REJ 1x mb_page_other   azerbaijancasinos.com          bot_check: bot check did not clear by itself; not clicked
+[0] REJ 4x mono_other      antoshka.kz                    open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 3x mono_other      best-game-top539.cfd           open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 2x mono_other      bet-lucky-top895.cfd           open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x mono_other      cult-and-art.net               link_not_found: no call to action #3
+[1] OK  5x mono_other      betacular.blog                 
+[0] REJ 5x mono_other      davidstuckenberg.com           open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] OK  2x mono_other      ecolesainthilaire.com          
+[0] OK  4x mono_other      ecovisionafrik.net             
+[0] REJ 5x mono_other      enfeji.com                     link_not_found: no call to action #3
+[1] REJ 6x mono_other      emisco.eu                      open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 1x mono_other      mosbet-kazino.com              bot_check: bot check did not clear by itself; not clicked
+[0] REJ 6x mono_other      gloriaperezsalmeron.org        open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 1x mono_mixed      mostbet-az.app                 link_not_found: no element with http://1wiwbt.com/casino/list?open=reg
+[0] REJ 1x mono_mixed      mostbet-az.wiki                link_not_found: no element with http://1wiwbt.com/casino/list?open=reg
+[1] REJ 6x mono_other      mostbet-az-online.net          error page: about:neterror netReset
+[0] REJ 5x mono_other      mostbet2az.com                 link_not_found: no call to action #3
+[1] REJ 3x mono_other      mostbetaz-casinos.com          open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] OK  2x mono_other      mostbetlogin-az.com            
+[1] OK  1x mono_other      mostbetplayonlinecom.cfd       
+[0] REJ 5x mono_other      mostbetazerbaycan-giris.com    link_not_found: no call to action #3
+[1] OK  1x mono_mixed      mostbetsaz.com                 
+[0] OK  2x mono_other      nadafund.org                   
+[1] REJ 4x mb_page_other   nandigramlive.com              open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[0] OK  1x mono_other      ompu-micro.org                 
+[0] OK  1x mono_other      paseodelahabana147.com         
+[0] REJ 6x mono_other      studiocarnley.com              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 6x mono_other      ozgurlukcudemokrasi.com        link_not_found: no call to action #3
+[0] OK  3x mb_page_other   sunstripe.io                   

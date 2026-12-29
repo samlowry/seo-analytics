@@ -1,0 +1,52 @@
+== fallacepeda.es [mb_page_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      12.9s open https://fallacepeda.es/mostbet-onlayn-kazino-o-zbekistonda-ro-yxatdan-o-tish-va-kirish/ → HTTP 404, https://fallacepeda.es/mostbet-onlayn-kazino-o-zbekistonda-ro-yxatdan-o-tish-va-kirish/
+      23.9s link https://w3n7z2qt.top/v1GxGYrB (scan: 1xBet) not on the page now; page now: non_gambling 404 Bad Gateway, title '404 Bad Gateway'
+  -- attempt cta0: open_failed
+      21.4s open https://fallacepeda.es/mostbet-onlayn-kazino-o-zbekistonda-ro-yxatdan-o-tish-va-kirish/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: open_failed
+      52.9s open http://fallacepeda.es/mostbet-onlayn-kazino-o-zbekistonda-ro-yxatdan-o-tish-va-kirish/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-mexico.com [bait] → ACCEPTED
+  -- attempt page0: open_failed
+      56.0s open https://mostbet-mexico.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt page0: shown
+       8.3s open http://mostbet-mexico.com/ → HTTP 200, https://cdbclarinos.com/
+      10.9s page brand by content: other_gambling cdbclarinos.com
+      25.4s cursor to brand mark <DIV> '2026-12-29 02:33:31 UTC   https://cdbclarinos.com/'
+      30.1s call to action '¿Las casas de apuestas online brindan juegos de casino?': click at 640,296
+      43.1s stayed on the site: https://cdbclarinos.com/
+== mostbet-casino.it.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      34.3s open https://mostbet-casino.it.com/ → HTTP 200, https://mostbet-casino.it.com/
+      45.3s link https://trackgeo.link/mqBtJW?sub_id_1=mostit (scan: lk34--lolajack.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet casino - Login, Bono y Opiniones Reales'
+  -- attempt cta0: open_failed
+      10.1s open https://mostbet-casino.it.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       9.1s open http://mostbet-casino.it.com/ → HTTP 200, https://mostbet-casino.it.com/
+      12.0s call to action #1: 'Ver proceso de Login'
+      15.7s click at 174,300
+      65.4s left the site → https://casonia4.com/?stag=103731_6b331c16003e2061b3f5390f&clickid=6b331c16cffba00001e5574f&http_referrer=https%3A%2F%2F
+      65.5s landing: other_gambling ? (gambling_words_unrecognized)
+== estetiplan.es [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      12.1s open https://estetiplan.es/ → HTTP 200, https://estetiplan.es/
+      15.6s link https://estetiplan.es/go/jasminslots (scan: Jasmin Slots Offers) found: 'Juega ahora!', not visible
+      17.6s click by script (element has no box)
+      27.0s left the site → https://bigwinpromos.com/jasminslots/index.html?btag=36342_688794&utm_source=36342&utm_medium=affiliate&utm_campaign=&co
+      27.0s landing: other_gambling Jasmin Slots Offers (gambling_words_unrecognized)
+== mostbet-online-play.org [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      27.0s open https://mostbet-online-play.org/ → HTTP 200, https://mostbet-online-play.org/
+      37.9s link https://lzr--40lz.com/es/registration?mid=260893_2032367&fluid=d68a6a23-5ae8-4c6a-b58e-acc4677eb206& (scan: Lizaro) not on the page now; page now: mostbet Mostbet, title 'MostBet En Spain: Casino Online Y Juegos | Entra Ya'
+  -- attempt link1: open_failed
+      15.5s open https://mostbet-online-play.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       6.1s open http://mostbet-online-play.org/ → HTTP 200, https://mostbet-online-play.org/
+      16.9s link https://csl--47cs.com/es/registration?mid=253504_2032263&fluid=3d56e48e-e383-4520-8721-0b43a71fcb2d& (scan: Casoola) not on the page now; page now: mostbet Mostbet, title 'MostBet En Spain: Casino Online Y Juegos | Entra Ya'
+  -- attempt cta0: clicked_stayed
+       6.1s open http://mostbet-online-play.org/ → HTTP 200, https://mostbet-online-play.org/
+       8.8s call to action #1: 'Qué datos conviene preparar antes de registrarme?'
+      15.2s click at 640,280
+      54.3s stayed on the site: https://mostbet-online-play.org/
+  -- attempt cta1: open_failed
+      12.9s open http://mostbet-online-play.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET

@@ -1,0 +1,30 @@
+== mostbet.living [bait] → REJECTED: no other brand recognised on the page (non_gambling Match Miracle: Triple 3D Game)
+  -- attempt page0: shown
+      12.8s open https://mostbet.living/ → HTTP 200, https://mostbet.living/
+      19.0s page brand by content: non_gambling Match Miracle: Triple 3D Game
+      21.0s cursor to brand mark <H1> 'Match Miracle: Triple 3D Game'
+      25.7s call to action 'DOWNLOAD': click at 640,283
+      38.8s stayed on the site: https://mostbet.living/
+== jet-x-kenya.com [mb_page_other] → ACCEPTED
+  -- attempt link0: landed
+      15.7s open https://jet-x-kenya.com/mostbet-casino/ → HTTP 200, https://jet-x-kenya.com/mostbet-casino/
+      18.5s link https://jet-x-kenya.com/go-default/ (scan: 1xBet) found: 'PLAY NOW'
+      22.7s click at 1195,24
+      53.7s left the site → https://1xlite-15988.pro/en?tag=d_5929189m_1599c_
+      54.1s landing: other_gambling 1xBet (fields:1xBet)
+== mostbet1.digital [bait] → REJECTED: no other brand recognised on the page (non_gambling Match Miracle: Triple 3D Game)
+  -- attempt page0: shown
+       8.8s open https://mostbet1.digital/ → HTTP 200, https://mostbet1.digital/
+      12.7s page brand by content: non_gambling Match Miracle: Triple 3D Game
+      14.9s cursor to brand mark <H1> 'Match Miracle: Triple 3D Game'
+      19.4s call to action 'DOWNLOAD': click at 640,283
+      40.0s left the site → https://play.google.com/store/apps/details?id=com.tile.triplematch.matching&hl=en; landing: non_gambling Match Miracle: Triple 3D Game
+== mostbet1.world [bait] → REJECTED: no other brand recognised on the page (non_gambling Match Miracle: Triple 3D Game)
+  -- attempt page0: open_failed
+      50.3s open https://mostbet1.world/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt page0: shown
+       6.4s open http://mostbet1.world/ → HTTP 200, https://mostbet1.world/
+      10.3s page brand by content: non_gambling Match Miracle: Triple 3D Game
+      12.3s cursor to brand mark <H1> 'Match Miracle: Triple 3D Game'
+      16.8s call to action 'DOWNLOAD': click at 640,283
+      23.9s left the site → https://play.google.com/store/apps/details?id=com.tile.triplematch.matching&hl=en; landing: non_gambling Match Miracle: Triple 3D Game

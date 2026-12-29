@@ -1,0 +1,18 @@
+14 to record, 15 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.120.220
+[1] REJ 3x mono_other      betlehemfigurak.hu             open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 5x mono_other      befitt.net                     open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 2x mono_other      diablicospanama.com            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 1x mono_other      magyarvistasocialclub.hu       no other brand recognised on the page (mostbet Mostbet)
+[0] REJ 5x mono_other      familiacsaladkutatas.hu        link_not_found: no call to action #3
+[0] REJ 2x mono_other      mostbet-hungary.tech           open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] OK  4x mono_other      mostbet-casino-go.click        
+[0] OK  1x bait            mostbet-onlywin.xyz            
+[0] OK  3x mono_other      mostbetcasino-hungary.org      
+[1] REJ 4x mono_other      mostbet2hu.com                 open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 4x mono_other      numizmatikaclassica.hu         open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 2x mono_other      mostbetmagyar.org              open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 2x mono_other      thecopperacorn.net             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 4x mono_other      satelites-medicina.com         open_failed: Error: Page.goto: NS_ERROR_NET_RESET

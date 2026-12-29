@@ -1,0 +1,26 @@
+== mostbet-ie.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      43.4s open https://mostbet-ie.net/ → HTTP 200, https://mostbet-ie.net/
+      54.3s link https://mostbet-ie.net/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino — Bonus €3.000 + 400 FS + 150 FB in Aviator'
+  -- attempt cta0: open_failed
+      20.6s open https://mostbet-ie.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       7.2s open http://mostbet-ie.net/ → HTTP 200, https://mostbet-ie.net/
+       9.7s call to action #1: 'SIGN UP'
+      13.9s click at 1221,33
+      32.9s new tab https://tip-top.bet/?stag=25950_6b32e917face2f29bca19604&cmp=77137&http_referrer=https%3A%2F%2Fmostbet-ie.net%2F&prm=896 → opened in the recorded page
+      72.3s left the site → https://tip-top.bet/?stag=25950_6b32e917face2f29bca19604&cmp=77137&http_referrer=https%3A%2F%2Fmostbet-ie.net%2F&prm=896
+      80.3s landing: other_gambling Just a moment... (gambling_words_unrecognized)
+== mostbet-ie.org [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      43.7s open https://mostbet-ie.org/ → HTTP 200, https://mostbet-ie.org/
+      54.5s link https://mostbet-ie.org/to/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino — Welcome Bonus €3.000 + 400 Free Spins'
+  -- attempt cta0: open_failed
+      20.2s open https://mostbet-ie.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       7.1s open http://mostbet-ie.org/ → HTTP 200, https://mostbet-ie.org/
+       9.7s call to action #1: 'SIGN UP'
+      13.8s click at 1221,33
+      32.5s new tab https://tip-top.bet/?stag=25950_6b32e9174f8d7bf2ec062672&cmp=77137&prm=89668&tracking_link=http%3A%2F%2Ftip-topplay.com% → opened in the recorded page
+      72.2s left the site → https://tip-top.bet/?stag=25950_6b32e9174f8d7bf2ec062672&cmp=77137&prm=89668&tracking_link=http%3A%2F%2Ftip-topplay.com%
+      80.2s landing: other_gambling Just a moment... (gambling_words_unrecognized)

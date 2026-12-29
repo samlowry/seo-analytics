@@ -1,0 +1,38 @@
+34 to record, 0 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 195.158.248.229
+[0] REJ 2x mono_other      mostbet-bonus.net              open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 6x mono_other      brians-schoolofmotoring.co.uk  link_not_found: no element with https://one-vv1469.com/casino/list?ope
+[0] REJ 5x mono_other      mostbetcasinopotrugal.net      link_not_found: no call to action #3
+[0] REJ 1x mono_mixed      mostbetlink.com                link_not_found: no element with https://csbmaffptpt.com/?faff=316
+[1] REJ 5x mono_other      mostbetcassino.com             link_not_found: no call to action #3
+[1] OK  2x mono_other      besthousecastellon.com         
+[0] OK  3x mono_other      altazorlabs.com                
+[0] OK  2x mono_other      divine-park.com                
+[1] REJ 5x mono_other      directobras.pt                 link_not_found: no element with https://one-vv1469.com/casino/list?ope
+[0] OK  3x mono_other      drsalinastrauma.com            
+[1] OK  2x mono_other      esjpakistan.com                
+[0] OK  2x mono_other      framingboca.com                
+[0] OK  2x mono_other      lacasa-gran.com                
+[1] OK  3x mono_other      iowarenegades.com              
+[0] OK  2x mono_other      larrypageddsphd.com            
+[1] OK  3x mono_other      miamigranitemarble.com         
+[0] REJ 2x mono_other      most-betpt.com                 open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] OK  2x mono_other      mostbet-casino-pt.pt           
+[0] OK  2x mono_other      mostbet-casino2.com            
+[1] REJ 5x mono_other      mostbet-casino-pt.net          clicked_stayed
+[0] REJ 2x mono_other      mostbet-casinons.cyou          open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 2x mono_other      mostbet-portugal.games         open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] OK  2x mono_other      mostbet-portuguesa.com         
+[1] OK  3x mono_other      mostbetcasino-portugal.com     
+[0] REJ 5x mono_other      mostbetcasino-portugal.net     link_not_found: no call to action #3
+[1] REJ 5x mono_other      mostbetcasino-portugal.pt      link_not_found: no call to action #3
+[1] REJ 2x mono_mixed      mostbetpt.com                  clicked_stayed
+[0] REJ 4x mono_other      mostbetcasinopotrugal.com      clicked_stayed
+[0] OK  4x mono_other      mostbetscasino.net             
+[1] REJ 6x mono_other      mostbetscasino.com.pt          clicked_stayed
+[0] OK  2x mono_other      theplaceinkeyport.com          
+[1] REJ 3x mono_other      vidareal-rp-portugal.pt        open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 3x mono_other      wisecars.pt                    open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 2x mono_other      wtg.pt                         open_failed: Error: Page.goto: NS_ERROR_NET_RESET

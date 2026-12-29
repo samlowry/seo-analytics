@@ -1,0 +1,57 @@
+== ecmostbet.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      21.1s open https://ecmostbet.com/ → HTTP 200, https://ecmostbet.com/
+      33.1s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=28395 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'ecmostbet - mostbet y bonos y premios'
+  -- attempt cta0: clicked_stayed
+      15.2s open https://ecmostbet.com/ → HTTP 200, https://ecmostbet.com/
+      18.8s call to action #1: 'Ver Casino'
+      23.1s click at 742,324
+      62.6s stayed on the site: https://ecmostbet.com/online-casino.html
+  -- attempt cta1: clicked_stayed
+      14.2s open https://ecmostbet.com/ → HTTP 200, https://ecmostbet.com/
+      17.8s call to action #2: 'Jugar Ahora'
+      25.3s click at 640,3
+      64.6s stayed on the site: https://ecmostbet.com/
+  -- attempt cta2: clicked_stayed
+      20.0s open https://ecmostbet.com/ → HTTP 200, https://ecmostbet.com/
+      23.5s call to action #3: '¡Empieza a Jugar Ahora!'
+      32.3s click at 640,245
+      71.4s stayed on the site: https://ecmostbet.com/
+== aviatormostbet.net [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      20.0s open https://aviatormostbet.net/ → HTTP 200, https://aviatormostbet.net/
+      45.8s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=28255 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'mostbet en Ecuador | aviatormostbet'
+  -- attempt cta0: clicked_stayed
+      18.2s open https://aviatormostbet.net/ → HTTP 200, https://aviatormostbet.net/
+      21.8s call to action #1: 'Registrarse Ahora'
+      25.7s click at 468,294
+      64.9s stayed on the site: https://aviatormostbet.net/join-now.html
+  -- attempt cta1: clicked_stayed
+      16.2s open https://aviatormostbet.net/ → HTTP 200, https://aviatormostbet.net/
+      19.6s call to action #2: 'Descargar App'
+      23.5s click at 613,294
+      62.7s stayed on the site: https://aviatormostbet.net/jackpot-spin.html
+  -- attempt cta2: clicked_stayed
+      23.8s open https://aviatormostbet.net/ → HTTP 200, https://aviatormostbet.net/
+      27.4s call to action #3: 'Jugar Ahora'
+      36.0s click at 640,353
+      75.2s stayed on the site: https://aviatormostbet.net/
+== mostbetregistration.info [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      18.3s open https://mostbetregistration.info/ → HTTP 200, https://mostbetregistration.info/
+      30.0s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=28420 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'mostbetregistration - mostbet y bonos y jackpots'
+  -- attempt cta0: clicked_stayed
+      15.9s open https://mostbetregistration.info/ → HTTP 200, https://mostbetregistration.info/
+      19.5s call to action #1: '¡Registrarme Ahora!'
+      24.0s click at 640,297
+      63.1s stayed on the site: https://mostbetregistration.info/
+  -- attempt cta1: clicked_stayed
+       8.5s open https://mostbetregistration.info/ → HTTP 200, https://mostbetregistration.info/
+      12.1s call to action #2: 'Registrarse Ahora'
+      19.4s click at 463,73
+      58.6s stayed on the site: https://mostbetregistration.info/
+  -- attempt cta2: clicked_stayed
+       8.5s open https://mostbetregistration.info/ → HTTP 200, https://mostbetregistration.info/
+      12.1s call to action #3: 'Casino'
+      24.6s click at 625,680
+      63.9s stayed on the site: https://mostbetregistration.info/

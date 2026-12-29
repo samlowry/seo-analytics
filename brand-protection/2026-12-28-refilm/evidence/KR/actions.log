@@ -1,0 +1,7 @@
+== mostbet-casino.art [discredit] → ACCEPTED
+  -- attempt page0: shown
+      33.7s open https://mostbet-casino.art/ → HTTP 522, https://mostbet-casino.art/
+      36.9s page brand by content: mostbet Mostbet
+      36.9s Mostbet only in title/meta, logo says 'Connection timed out\n                Err': another brand
+      39.0s cursor to brand mark <H1> 'Connection timed out\n                Error code 522'
+      45.1s scrolled down two screens and back

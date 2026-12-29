@@ -1,0 +1,24 @@
+== mostbetcasino-ro.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      15.2s open https://mostbetcasino-ro.com/ → HTTP 200, https://mostbetcasino-ro.com/
+      27.5s link https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=nav-bonus&brand (scan: Casea) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Online România: Bonusuri, Sloturi, Aplicație '
+  -- attempt cta0: open_failed
+       8.3s open https://mostbetcasino-ro.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       7.1s open http://mostbetcasino-ro.com/ → HTTP 200, https://mostbetcasino-ro.com/
+      10.1s call to action #1: 'Înregistrare'
+      16.4s click at 1102,660
+      43.1s left the site → https://moneymoon41.casino/ro-ro/register?ref=vp_w276405c422552l27829p3913_&affdata%5Bsubdata%5D=a520ea720f29828204d85f4
+      43.1s landing: other_gambling ? (gambling_words_unrecognized)
+== mostbetcasino.ro [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       4.7s open https://mostbetcasino.ro/ → HTTP 200, https://mostbetcasino.ro/
+      15.4s link https://mostbetcasino.ro/log_in (scan: TuffPuff Casino) not on the page now; page now: mostbet Mostbet, title 'Mostbet ™ — Official Site In RO'
+  -- attempt cta0: open_failed
+      14.9s open https://mostbetcasino.ro/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.8s open http://mostbetcasino.ro/ → HTTP 200, https://mostbetcasino.ro/
+       6.4s call to action #1: 'ÎNREGISTRARE'
+      10.6s click at 1164,32
+      45.8s left the site → https://zora-58.bet/ro/registration1/ro?x_pm_click=f2a128604c522dbab41a24b8a9f74054&utm_source=partner&utm_medium=organi
+      45.8s landing: other_gambling zora-58.bet (gambling_words_unrecognized)

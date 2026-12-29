@@ -1,0 +1,55 @@
+== mostbet-promo.nl [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      19.1s open https://mostbet-promo.nl/ → HTTP 200, https://mostbet-promo.nl/
+      21.8s link https://mostbet-promo.nl/play (scan: 1win) found: 'Hand of Anubis'
+      26.0s click at 401,274
+      26.5s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      33.0s left the site → https://luckyboom.com/nl/?stag=74585_6b32e80324598ca20d8256c4&cmp=174418&prm=197837&sub0=SEO&sub1=6b32e80371cbe600016ea4
+      33.2s landing: other_gambling Luckyboom (gambling_words_unrecognized)
+== casino-mostbet-nl.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      40.1s open https://casino-mostbet-nl.com/ → HTTP 200, https://casino-mostbet-nl.com/
+      52.4s link https://luckylinktraff.com/oaodwfbad (scan: Luckygans) not on the page now; page now: mostbet Mostbet, title 'Mostbet Nederland: Casino, Bonussen, Sport & Snelle Crypto P'
+  -- attempt link1: open_failed
+      17.5s open https://casino-mostbet-nl.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       8.5s open http://casino-mostbet-nl.com/ → HTTP 200, https://casino-mostbet-nl.com/
+      20.4s link https://gameingnews.com/SfPcBVV7 (scan: 🎰 Top Online Casino & Sports Betting) not on the page now; page now: mostbet Mostbet, title 'Mostbet Nederland: Casino, Bonussen, Sport & Snelle Crypto P'
+  -- attempt cta0: clicked_stayed
+      11.8s open http://casino-mostbet-nl.com/ → HTTP 200, https://casino-mostbet-nl.com/
+      15.5s call to action #1: 'Registreren'
+      20.1s click at 1190,69
+      59.3s stayed on the site: https://casino-mostbet-nl.com/registreren/
+  -- attempt cta1: open_failed
+      22.6s open http://casino-mostbet-nl.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-be.com [mono_other] → REJECTED: no other brand recognised on the page (non_gambling Toegang tot deze website is beperkt)
+  -- attempt page0: shown
+      17.8s open https://mostbet-be.com/ (referer Google) → HTTP 403, https://mostbet-be.com/
+      20.6s page brand by content: non_gambling Toegang tot deze website is beperkt
+      21.9s cursor to brand mark <H1> 'Toegang tot deze website is beperkt'
+      28.0s scrolled down two screens and back
+== mostbet-nl.net [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      12.1s open https://mostbet-nl.net/ → HTTP 200, https://mostbet-nl.net/
+      14.8s page brand by content: mostbet Mostbet
+      16.8s cursor to brand mark <A> ''
+      22.9s scrolled down two screens and back
+== mostbetnederland.net [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      20.9s open https://mostbetnederland.net/ → HTTP 200, https://mostbetnederland.net/
+      31.7s link https://mostbetnederland.net/go/register (scan: Baxterbet) not on the page now; page now: mostbet Mostbet, title 'Mostbet: Online Casino & Sportweddenschappen NL'
+  -- attempt cta0: landed
+       5.8s open https://mostbetnederland.net/ → HTTP 200, https://mostbetnederland.net/
+      23.3s call to action #1: 'REGISTREREN'
+      27.5s click at 1167,40
+      55.0s left the site → https://foxslotslayer.com/?stag=163910_6b331e8b322b17502c3454aa&click_id=pmptrackerwXeMk8FMUX51&cmp=329929&http_referrer
+      63.1s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: open_failed
+      19.2s open https://mostbetnederland.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: clicked_stayed
+       7.7s open http://mostbetnederland.net/ → HTTP 200, https://mostbetnederland.net/
+      10.5s call to action #2: 'REGISTREREN'
+      14.7s click at 659,40
+      53.8s stayed on the site: https://mostbetnederland.net/register/
+  -- attempt cta2: open_failed
+       7.7s open http://mostbetnederland.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET

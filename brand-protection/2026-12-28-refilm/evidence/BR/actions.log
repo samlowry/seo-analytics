@@ -1,0 +1,316 @@
+== mostbet-22.com [bait] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      55.8s open https://mostbet-22.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      50.4s open http://mostbet-22.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== most-bets.eu.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      13.5s open https://most-bets.eu.com/ → HTTP 403, https://most-bets.eu.com/
+      24.3s link https://1wfafs.life/casino/list?open=register&p=oa30&sub1=3rv99s067571 (scan: 1win) not on the page now; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+  -- attempt link1: link_not_found
+      34.5s open https://most-bets.eu.com/ → HTTP 403, https://most-bets.eu.com/
+      45.1s link https://new-promos.com/l/67ef8c794c31bda68205c53f?click_id=2t20l9f66oib (scan: redirect-verde.com) not on the page now; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+  -- attempt cta0: link_not_found
+      19.7s open https://most-bets.eu.com/ → HTTP 403, https://most-bets.eu.com/
+      22.6s no call to action #1 on the page; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+  -- attempt cta1: link_not_found
+       7.9s open https://most-bets.eu.com/ → HTTP 403, https://most-bets.eu.com/
+      10.5s no call to action #2 on the page; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+  -- attempt cta2: link_not_found
+      23.1s open https://most-bets.eu.com/ → HTTP 403, https://most-bets.eu.com/
+      25.8s no call to action #3 on the page; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+== mostbet-0.com [bait] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      51.0s open https://mostbet-0.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      50.1s open http://mostbet-0.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbetbrazil.net [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      28.5s open https://mostbetbrazil.net/ → HTTP 200, https://mostbetbrazil.net/
+      39.2s link https://bestoffer.wiki/mostbet (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet 🛡️ jogar online no site oficial da Most bet'
+  -- attempt cta0: landed
+      23.9s open https://mostbetbrazil.net/ → HTTP 200, https://mostbetbrazil.net/
+      26.5s call to action #1: 'JOGAR NO MOSTBET'
+      30.2s click at 640,297
+      42.1s left the site → https://www.slotsandcasino.ag/aff/myaff/?landing=reg&ct=1QEyGlWl2jwT0sqmdiigx2Nd7ZgqdRLk&affiliate_id=12338&dynamic=190
+      50.6s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+      10.1s open https://mostbetbrazil.net/ → HTTP 200, https://mostbetbrazil.net/
+      12.7s call to action #2: 'LOGIN'
+      16.1s click at -1258,353
+      55.2s stayed on the site: https://mostbetbrazil.net/
+  -- attempt cta2: link_not_found
+       6.8s open https://mostbetbrazil.net/ → HTTP 200, https://mostbetbrazil.net/
+       9.4s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet 🛡️ jogar online no site oficial da Most bet'
+== mostbetd.com [bait] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+  -- attempt link0: open_failed
+      61.5s open https://mostbetd.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      44.8s open http://mostbetd.com/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+== mostbetp0.com [bait] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      50.9s open https://mostbetp0.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      50.4s open http://mostbetp0.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== acredite.co [mb_page_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      30.2s open https://acredite.co/ → HTTP 200, https://acredite.co/
+      43.8s link https://aff888toertsa.com/bhvnMsxT?domain_id=5217901&aff_id=3281953&campaign_id=64133&possition=%7Bp (scan: megazspins.com) not on the page now; page now: other_gambling penaltygame.com.br, title 'Penalty Shoot-out Brasil • Jogue Grátis ou Ganhe Real'
+  -- attempt link1: link_not_found
+       8.5s open https://acredite.co/ → HTTP 200, https://acredite.co/
+      21.6s link https://r1walrc.life/?p=m91q&open=register&sub1=20260928-1549-0853-8b69-a43ceb6269ae&sub2=18920_pena (scan: r1walrc.life) not on the page now; page now: other_gambling penaltygame.com.br, title 'Penalty Shoot-out Brasil • Jogue Grátis ou Ganhe Real'
+  -- attempt cta0: landed
+      24.6s open https://acredite.co/ → HTTP 200, https://acredite.co/
+      29.5s call to action #1: 'Registrar'
+      33.0s click at 366,421
+      68.1s left the site → https://r1wclcs.com/?open=register&sub1=20261229-0211-1279-a25e-5111484879d3&sub2=18920_penaltygame_br_reg&p=lduw&castId
+      76.2s landing: non_gambling Loading https://f1w-9231.com/?open=register&sub1=20261229-02 (no_gambling_words)
+  -- attempt cta1: landed
+       6.9s open https://acredite.co/ → HTTP 200, https://acredite.co/
+      11.6s call to action #2: 'Jogar Penalty'
+      15.7s click at 1002,39
+      54.3s left the site → https://1wldzp.life/pt/?p=lduw&sub1=20261229-0212-0125-86d8-8902fc58b244&sub2=18920_penaltygame_br_reg
+      54.4s landing: other_gambling 1win (fields:1win)
+== achajogobarato.com.br [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: landed
+      33.7s open https://achajogobarato.com.br/ → HTTP 200, https://achajogobarato.com.br/
+      37.7s link https://achajogobarato.com.br/go/ (scan: 1xBet) found: 'Ir para o site'
+      41.3s click at 179,342
+      76.1s left the site → https://mcxvko223saaskr.top/click?lp=1&bcid=dcphd00790kg009qsdrg&myclickid=dcphd00790kg009qsdrg
+      84.2s landing: non_gambling Loading https://poba3zfmsomst.com/zGLF?sub1=dcphd00790kg009q (no_gambling_words)
+  -- attempt link0: landed
+      11.9s open https://achajogobarato.com.br/ → HTTP 200, https://achajogobarato.com.br/
+      15.3s link https://achajogobarato.com.br/go/ (scan: 1xBet) found: 'Ir para o site'
+      18.9s click at 179,342
+      41.9s left the site → https://mcxvko223saaskr.top/click?lp=1&bcid=dcphd98790kg009qsgog&myclickid=dcphd98790kg009qsgog
+      50.0s landing: non_gambling Loading https://poba3zfmsomst.com/zGLF?sub1=dcphd98790kg009q (no_gambling_words)
+  -- attempt cta0: clicked_stayed
+      19.4s open https://achajogobarato.com.br/ → HTTP 200, https://achajogobarato.com.br/
+      23.2s call to action #1: 'Registro'
+      27.3s click at 984,37
+      66.5s stayed on the site: https://achajogobarato.com.br/
+  -- attempt cta1: clicked_stayed
+       8.8s open https://achajogobarato.com.br/ → HTTP 200, https://achajogobarato.com.br/
+      12.4s call to action #2: 'deneme bonusu veren siteler'
+      16.8s click at 245,575
+      56.0s stayed on the site: https://achajogobarato.com.br/
+  -- attempt cta2: clicked_stayed
+      16.5s open https://achajogobarato.com.br/ → HTTP 200, https://achajogobarato.com.br/
+      19.9s call to action #3: 'султан казино'
+      24.3s click at 461,575
+      63.5s stayed on the site: https://achajogobarato.com.br/
+== brindecommoderacao.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       8.0s open https://brindecommoderacao.com/ → HTTP 200, https://www.brindecommoderacao.com/
+      19.6s link https://conela2020.com.br/go/?sub1=a52 (scan: slotcity.ua) not on the page now; page now: mostbet Mostbet, title 'Mostbet Online Brasil 2025 | Mostbet Bônus ate R$ 2500'
+  -- attempt cta0: landed
+      11.9s open https://brindecommoderacao.com/ → HTTP 200, https://www.brindecommoderacao.com/
+      14.8s call to action #1: 'REGISTRO'
+      18.9s click at 699,110
+      32.9s left the site → https://slotcity.ua/registration?refcode=aff_6b331738e898ca00019e90fb_36&subid=s1_e119d3veju38n4bc_s2_AndriiS_s3_uac_s4_
+      41.0s landing: non_gambling Geo block (no_gambling_words)
+  -- attempt cta1: landed
+       7.4s open https://brindecommoderacao.com/ → HTTP 200, https://www.brindecommoderacao.com/
+      10.1s call to action #2: 'REGISTRO'
+      14.2s click at 699,108
+      53.0s left the site → https://slotcity.ua/registration?refcode=aff_6b33177641d31900011f19f0_36&subid=s1_4ecac3veju33y17c_s2_AndriiS_s3_uac_s4_
+      61.1s landing: non_gambling Geo block (no_gambling_words)
+  -- attempt cta2: link_not_found
+      11.8s open https://brindecommoderacao.com/ → HTTP 200, https://www.brindecommoderacao.com/
+      14.7s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Online Brasil 2025 | Mostbet Bônus ate R$ 2500'
+== demodayopeninnovation.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      27.7s open https://demodayopeninnovation.com/ → HTTP 200, https://www.demodayopeninnovation.com/
+      40.2s link https://conela2020.com.br/go/?sub1=a51 (scan: conela2020.com.br) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: é Confiável Apostas no Brasil | Mostbet Bônu'
+  -- attempt cta0: landed
+      23.6s open https://demodayopeninnovation.com/ → HTTP 200, https://www.demodayopeninnovation.com/
+      27.9s call to action #1: 'Registro'
+      32.1s click at 507,46
+      71.0s left the site → https://slotcity.ua/registration?refcode=aff_6b3317ffa2b67a0001ac2a24_36&subid=s1_aa5683vejy9vrb71_s2_AndriiS_s3_uac_s4_
+      79.2s landing: non_gambling Geo block (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+      18.6s open https://demodayopeninnovation.com/ → HTTP 200, https://www.demodayopeninnovation.com/
+      22.7s call to action #2: 'Registo no site da Mostbet'
+      26.4s click at 640,133
+      65.6s stayed on the site: https://www.demodayopeninnovation.com/go/
+  -- attempt cta2: clicked_stayed
+      12.3s open https://demodayopeninnovation.com/ → HTTP 200, https://www.demodayopeninnovation.com/
+      16.5s call to action #3: '⚽ Apostas esportivas'
+      20.7s click at 181,138
+      59.8s stayed on the site: https://www.demodayopeninnovation.com/go/
+== confeitariacuritibana.com [mono_other] → REJECTED: landed on non_gambling Geo block
+  -- attempt link0: clicked_stayed
+      21.9s open https://confeitariacuritibana.com/ → HTTP 200, https://www.confeitariacuritibana.com/
+      24.9s link https://www.confeitariacuritibana.com/go/ (scan: Slot City) found: 'CASSINO MOSTBET'
+      29.1s click at 388,34
+      68.2s stayed on the site: https://www.confeitariacuritibana.com/
+  -- attempt link0: landed
+      16.4s open https://confeitariacuritibana.com/ → HTTP 200, https://www.confeitariacuritibana.com/
+      19.9s link https://www.confeitariacuritibana.com/go/ (scan: Slot City) found: 'CASSINO MOSTBET'
+      24.0s click at 388,34
+      64.6s left the site → https://slotcity.ua/registration?refcode=aff_6b3317ffaf0f9b0001b87c8b_36&subid=s1_fc6ef3vejy9wja45_s2_AndriiS_s3_uac_s4_
+      72.7s landing: non_gambling Geo block (no_gambling_words)
+  -- attempt link1: link_not_found
+      18.3s open https://confeitariacuritibana.com/ → HTTP 200, https://www.confeitariacuritibana.com/
+      29.4s link https://conela2020.com.br/go/?sub1=a55 (scan: conela2020.com.br) not on the page now; page now: mostbet Mostbet, title 'Mostbet - Online Casino e Apostas Esportivas Brasil'
+  -- attempt cta0: landed
+      16.8s open https://confeitariacuritibana.com/ → HTTP 200, https://www.confeitariacuritibana.com/
+      19.7s call to action #1: 'REGISTRO'
+      23.8s click at 698,110
+      54.5s left the site → https://slotcity.ua/registration?refcode=aff_6b33185d55bf5e0001403181_36&subid=s1_705ae3vejy93y461_s2_AndriiS_s3_uac_s4_
+      62.6s landing: non_gambling Geo block (no_gambling_words)
+  -- attempt cta1: landed
+      19.1s open https://confeitariacuritibana.com/ → HTTP 200, https://www.confeitariacuritibana.com/
+      22.3s call to action #2: 'REGISTRO'
+      26.5s click at 698,109
+      39.5s left the site → https://slotcity.ua/registration?refcode=aff_6b33188e4b560a0001b26036_36&subid=s1_276803vej4ki4114_s2_AndriiS_s3_uac_s4_
+      47.6s landing: non_gambling Geo block (no_gambling_words)
+  -- attempt cta2: landed
+       8.4s open https://confeitariacuritibana.com/ → HTTP 200, https://www.confeitariacuritibana.com/
+      11.2s call to action #3: 'APOSTAS ESPORTIVAS'
+      15.4s click at 552,34
+      28.2s left the site → https://slotcity.ua/registration?refcode=aff_6b3318b49471750001bbae24_36&subid=s1_b0cc33vej4kwj549_s2_AndriiS_s3_uac_s4_
+      36.3s landing: non_gambling Geo block (no_gambling_words)
+== encontrosaude2019.com [mono_other] → REJECTED: landed on non_gambling Geo block
+  -- attempt link0: link_not_found
+      22.8s open https://encontrosaude2019.com/ → HTTP 200, https://www.encontrosaude2019.com/
+      34.1s link https://conela2020.com.br/go/?sub1=a54 (scan: slotcity.ua) not on the page now; page now: mostbet Mostbet, title 'Mostbet Online Casino | Jogos no Brasil Site Oficial'
+  -- attempt cta0: landed
+      33.6s open https://encontrosaude2019.com/ → HTTP 200, https://www.encontrosaude2019.com/
+      37.2s call to action #1: 'REGISTRO'
+      41.3s click at 694,110
+      67.3s left the site → https://slotcity.ua/registration?refcode=aff_6b3318efc4182a0001ce9962_36&subid=s1_ef5433vej4kblaf9_s2_AndriiS_s3_uac_s4_
+      75.4s landing: non_gambling Geo block (no_gambling_words)
+  -- attempt cta1: landed
+       7.4s open https://encontrosaude2019.com/ → HTTP 200, https://www.encontrosaude2019.com/
+      10.5s call to action #2: 'JOGAR'
+      14.7s click at 575,110
+      45.5s left the site → https://slotcity.ua/registration?refcode=aff_6b3319269435230001ce3b9c_36&subid=s1_95da43vej4k6o51a_s2_AndriiS_s3_uac_s4_
+      53.6s landing: non_gambling Geo block (no_gambling_words)
+  -- attempt cta2: landed
+      18.7s open https://encontrosaude2019.com/ → HTTP 200, https://www.encontrosaude2019.com/
+      21.5s call to action #3: 'REGISTRO'
+      25.6s click at 694,110
+      38.3s left the site → https://slotcity.ua/registration?refcode=aff_6b331956248a9e0001bd6208_36&subid=s1_5bb843vej4k3y35f_s2_AndriiS_s3_uac_s4_
+      46.4s landing: non_gambling Geo block (no_gambling_words)
+== guidehighnomad2026.top [mono_mixed] → ACCEPTED
+  -- attempt link0: landed
+      11.8s open https://guidehighnomad2026.top/ → HTTP 200, https://guidehighnomad2026.top/
+      16.6s link https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=guidehighnomad2026.top&utm_medium=or (scan: w-one909485.life) found: 'RESGATAR BÔNUS AGORA'
+      20.5s click at 939,191
+      62.1s left the site → https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=guidehighnomad2026.top&utm_medium=organic&utm_campaign=B
+      62.1s landing: non_gambling Problema ao carregar página (no_gambling_words)
+  -- attempt link0: clicked_stayed
+       7.2s open https://guidehighnomad2026.top/ → HTTP 200, https://guidehighnomad2026.top/
+      11.7s link https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=guidehighnomad2026.top&utm_medium=or (scan: w-one909485.life) found: 'RESGATAR BÔNUS AGORA'
+      15.6s click at 939,95
+      54.8s stayed on the site: https://guidehighnomad2026.top/
+  -- attempt link1: landed
+      13.9s open https://guidehighnomad2026.top/ → HTTP 200, https://guidehighnomad2026.top/
+      18.5s link https://reffpa.com/L?tag=d_5333101m_97c_&site=5333101&ad=97&utm_source=guidehighnomad2026.top&utm_me (scan: reffpa.com) found: 'RESGATAR BÔNUS AGORA'
+      22.4s click at 939,280
+      32.1s left the site → https://bra.1xbet.com/br/block?tag=d_5333101m_97c_&utm_source=guidehighnomad2026.top&utm_medium=organic&utm_campaign=BR-
+      40.2s landing: other_gambling 1xBet (fields:1xBet)
+== most-bet-brasil.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       8.0s open https://most-bet-brasil.com/ → HTTP 200, https://most-bet-brasil.com/
+      19.4s link https://conela2020.com.br/go/?sub1=a56 (scan: conela2020.com.br) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino Brasil - é Confiável Jogos e Apostas 2025'
+  -- attempt cta0: link_not_found
+      37.2s open https://most-bet-brasil.com/ → HTTP 200, https://most-bet-brasil.com/
+      40.6s no call to action #1 on the page; page now: mostbet Mostbet, title 'MostBet Casino Brasil - é Confiável Jogos e Apostas 2025'
+  -- attempt cta1: link_not_found
+       7.1s open https://most-bet-brasil.com/ → HTTP 200, https://most-bet-brasil.com/
+      10.3s no call to action #2 on the page; page now: mostbet Mostbet, title 'MostBet Casino Brasil - é Confiável Jogos e Apostas 2025'
+  -- attempt cta2: link_not_found
+      21.6s open https://most-bet-brasil.com/ → HTTP 200, https://most-bet-brasil.com/
+      24.9s no call to action #3 on the page; page now: mostbet Mostbet, title 'MostBet Casino Brasil - é Confiável Jogos e Apostas 2025'
+== livedocelive.com.br [mono_other] → REJECTED: landed on non_gambling Geo block
+  -- attempt link0: link_not_found
+      13.3s open https://livedocelive.com.br/ → HTTP 200, https://livedocelive.com.br/
+      24.7s link https://conela2020.com.br/go/?sub1=a57 (scan: conela2020.com.br) not on the page now; page now: mostbet Mostbet, title 'MostBet Apostas no Brasil 2023 | Bônus é de 100% até R$ 1.61'
+  -- attempt cta0: landed
+      21.0s open https://livedocelive.com.br/ → HTTP 200, https://livedocelive.com.br/
+      24.3s call to action #1: 'Registre-se no site'
+      28.4s click at 215,46
+      41.0s left the site → https://slotcity.ua/registration?refcode=aff_6b3319a170d9a80001c35ec5_36&subid=s1_90bd63vejtwfe654_s2_AndriiS_s3_uac_s4_
+      49.1s landing: non_gambling Geo block (no_gambling_words)
+  -- attempt cta1: landed
+      19.1s open https://livedocelive.com.br/ → HTTP 200, https://livedocelive.com.br/
+      22.4s call to action #2: 'Apostas esportivas Mostbet'
+      26.6s click at 1021,46
+      57.3s left the site → https://slotcity.ua/registration?refcode=aff_6b3319e446782c0001ad05ab_36&subid=s1_2c55f3vejtwdz4d2_s2_AndriiS_s3_uac_s4_
+      65.3s landing: non_gambling Geo block (no_gambling_words)
+  -- attempt cta2: landed
+      18.6s open https://livedocelive.com.br/ → HTTP 200, https://livedocelive.com.br/
+      21.9s call to action #3: 'Apostas esportivas'
+      25.9s click at 640,100
+      58.0s left the site → https://slotcity.ua/registration?refcode=aff_6b331a274b560a0001b8348a_36&subid=s1_84c153vejwffe3c5_s2_AndriiS_s3_uac_s4_
+      66.1s landing: non_gambling Geo block (no_gambling_words)
+== mostbet2br.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      27.7s open https://mostbet2br.com/ → HTTP 200, https://mostbet2br.com/
+      40.5s link https://gotraf.com/zpzTm6 (scan: via gotraf.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet - Site Oficial no Brasil | Apostas Esportivas e Cass'
+  -- attempt cta0: clicked_stayed
+      22.1s open https://mostbet2br.com/ → HTTP 200, https://mostbet2br.com/
+      26.6s call to action #1: 'SIGN UP'
+      30.8s click at 1105,30
+      70.0s stayed on the site: https://mostbet2br.com/
+  -- attempt cta1: clicked_stayed
+       7.8s open https://mostbet2br.com/ → HTTP 200, https://mostbet2br.com/
+      12.0s call to action #2: 'REGISTRATION'
+      16.4s click at 633,89
+      70.5s stayed on the site: https://mostbet2br.com/registration/
+  -- attempt cta2: clicked_stayed
+      20.0s open https://mostbet2br.com/ → HTTP 200, https://mostbet2br.com/
+      24.3s call to action #3: 'CLAIM'
+      27.8s click at 130,286
+      67.0s stayed on the site: https://mostbet2br.com/
+== offer-pot-braza3.top [mono_mixed] → ACCEPTED
+  -- attempt link0: clicked_stayed
+       8.7s open https://offer-pot-braza3.top/ → HTTP 200, https://offer-pot-braza3.top/
+      13.9s link https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=offer-pot-braza3.top&utm_medium=orga (scan: w-one909485.life) found: 'RESGATAR BÔNUS AGORA'
+      18.2s click at 939,383
+      57.3s stayed on the site: https://offer-pot-braza3.top/
+  -- attempt link0: landed
+       7.0s open https://offer-pot-braza3.top/ → HTTP 200, https://offer-pot-braza3.top/
+      11.5s link https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=offer-pot-braza3.top&utm_medium=orga (scan: w-one909485.life) found: 'RESGATAR BÔNUS AGORA'
+      15.5s click at 939,191
+      37.0s left the site → https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=offer-pot-braza3.top&utm_medium=organic&utm_campaign=BR-
+      37.0s landing: non_gambling Problema ao carregar página (no_gambling_words)
+  -- attempt link1: landed
+      26.2s open https://offer-pot-braza3.top/ → HTTP 200, https://offer-pot-braza3.top/
+      31.0s link https://reffpa.com/L?tag=d_5333101m_97c_&site=5333101&ad=97&utm_source=offer-pot-braza3.top&utm_medi (scan: reffpa.com) found: 'RESGATAR BÔNUS AGORA'
+      34.9s click at 939,209
+      44.1s left the site → https://bra.1xbet.com/br/block?tag=d_5333101m_97c_&utm_source=offer-pot-braza3.top&utm_medium=organic&utm_campaign=BR-bo
+      52.2s landing: other_gambling 1xBet (fields:1xBet)
+== plinkoapostas.com [mb_page_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      24.6s open https://plinkoapostas.com/review/mostbet-casino/ → HTTP 200, https://plinkoapostas.com/review/mostbet-casino/
+      35.2s link https://plinkoapostas.com/go/Librabet_Casino (scan: Librabet) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino - plinkoapostas.com'
+  -- attempt link1: landed
+      13.0s open https://plinkoapostas.com/review/mostbet-casino/ → HTTP 200, https://plinkoapostas.com/review/mostbet-casino/
+      16.7s link https://plinkoapostas.com/go/Booi_Casino (scan: Booi) found: 'Play Now'
+      20.3s click at 216,172
+      70.0s left the site → https://booi.com/pt
+      78.0s landing: other_gambling Booi (fields:Booi)
+== sloterman-br.com [mb_page_other] → REJECTED: link_not_found: no element with https://sloterman-br.com/many-game/C+aBrF9CoDPcF+hnkEOxGII5GbtgFjaJ3K0FqvBGDbvOhYDdzB9PRqpT1Zu2pDHaBrF9CoDBK6etS4q9cizyY
+  -- attempt link0: link_not_found
+      14.5s open https://sloterman-br.com/ → HTTP 200, https://sloterman-br.com/
+      26.0s link https://sloterman-br.com/many-game/C+aBrF9CoDPcF+hnkEOxGII5Dm4jlaBrF9CoDLcXy6RKncHTnpLT0oejloegKxClB (scan: 20Bet) not on the page now; page now: other_gambling sloterman-br.com, title 'Melhores Cassinos Online no Brasil em 2026, Plataformas de C'
+  -- attempt link1: link_not_found
+      10.8s open https://sloterman-br.com/ → HTTP 200, https://sloterman-br.com/
+      21.6s link https://sloterman-br.com/many-game/C+aBrF9CoDPcF+hnkEOxGII5Dm6jlaBrF9CoDLcXy6RKncHTnpLT0oejloegKxClB (scan: 22Bet) not on the page now; page now: other_gambling sloterman-br.com, title 'Melhores Cassinos Online no Brasil em 2026, Plataformas de C'
+  -- attempt link2: link_not_found
+      27.2s open https://sloterman-br.com/ → HTTP 200, https://sloterman-br.com/
+      38.1s link https://sloterman-br.com/many-game/C+aBrF9CoDPcF+hnkEOxGII5Gbti1vPMiLxFveRBy7lMwcaBrF9CoDdxZ5IUj2Tws (scan: Megapari) not on the page now; page now: other_gambling sloterman-br.com, title 'Melhores Cassinos Online no Brasil em 2026, Plataformas de C'
+  -- attempt link3: link_not_found
+      17.4s open https://sloterman-br.com/ → HTTP 200, https://sloterman-br.com/
+      28.2s link https://sloterman-br.com/many-game/C+aBrF9CoDPcF+hnkEOxGII5Gr4mVaBrF9CoDMJzGrAuuRW376Kw02Zip5B0zqHVQ (scan: A360.bet) not on the page now; page now: other_gambling sloterman-br.com, title 'Melhores Cassinos Online no Brasil em 2026, Plataformas de C'
+  -- attempt link4: link_not_found
+      25.7s open https://sloterman-br.com/ → HTTP 200, https://sloterman-br.com/
+      36.6s link https://sloterman-br.com/many-game/C+aBrF9CoDPcF+hnkEOxGII5GbtgFjaJ3K0FqvBGDbvOhYDdzB9PRqpT1Zu2pDHaB (scan: Melbet) not on the page now; page now: other_gambling sloterman-br.com, title 'Melhores Cassinos Online no Brasil em 2026, Plataformas de C'
+== slots786p0.com [mb_page_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      50.3s open https://slots786p0.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.0s open http://slots786p0.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.

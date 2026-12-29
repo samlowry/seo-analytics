@@ -1,0 +1,18 @@
+14 to record, 6 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 188.241.177.236
+[0] OK  4x mb_page_other   acredite.co                    
+[1] REJ 5x mono_other      achajogobarato.com.br          clicked_stayed
+[0] REJ 4x mono_other      brindecommoderacao.com         link_not_found: no call to action #3
+[0] REJ 4x mono_other      demodayopeninnovation.com      clicked_stayed
+[1] REJ 6x mono_other      confeitariacuritibana.com      landed on non_gambling Geo block
+[0] REJ 4x mono_other      encontrosaude2019.com          landed on non_gambling Geo block
+[1] OK  3x mono_mixed      guidehighnomad2026.top         
+[1] REJ 4x mono_other      most-bet-brasil.com            link_not_found: no call to action #3
+[0] REJ 4x mono_other      livedocelive.com.br            landed on non_gambling Geo block
+[1] REJ 4x mono_other      mostbet2br.com                 clicked_stayed
+[0] OK  3x mono_mixed      offer-pot-braza3.top           
+[1] OK  2x mb_page_other   plinkoapostas.com              
+[0] REJ 5x mb_page_other   sloterman-br.com               link_not_found: no element with https://sloterman-br.com/many-game/C+a
+[1] REJ 2x mb_page_other   slots786p0.com                 open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.

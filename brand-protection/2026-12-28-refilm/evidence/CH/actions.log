@@ -1,0 +1,19 @@
+== mostbetcasino.io [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      11.5s open https://mostbetcasino.io/ → HTTP 200, https://mostbetcasino.io/
+      22.2s link https://mostbetcasino.io/log_in (scan: TuffPuff Casino) not on the page now; page now: mostbet Mostbet, title 'Mostbet | Anmelden, 125% Bis Zu 400 CHF + 250 Freispiele'
+  -- attempt cta0: landed
+      16.6s open https://mostbetcasino.io/ → HTTP 200, https://mostbetcasino.io/
+      19.2s call to action #1: 'REGISTRIEREN'
+      23.3s click at 1172,34
+      35.4s left the site → https://moneymoon15.casino/en/register?ref=vp_w264241c411833l27829p3913_&affdata%5Bsubdata%5D=08b5ab4ab96e8d1f1d00da16f5
+      35.5s landing: other_gambling ? (gambling_words_unrecognized)
+== mostbetlive.org [bait] → ACCEPTED
+  -- attempt page0: open_failed
+      56.7s open https://mostbetlive.org/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt page0: shown
+      13.6s open http://mostbetlive.org/ → HTTP 200, https://super-olympus-gates.com/
+      16.3s page brand by content: other_gambling Gates of Olympus Super Scatter - Gates of Olympus Super Scat
+      17.6s cursor to brand mark <H1> 'Gates Of Olympus\n\t\t\t\t\t\t\t\t\t\t\tSuper Scatter Slot'
+      22.8s call to action 'Jetzt spielen': click at 1119,111
+      35.8s stayed on the site: https://super-olympus-gates.com/

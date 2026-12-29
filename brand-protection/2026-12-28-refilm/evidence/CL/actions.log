@@ -1,0 +1,146 @@
+== clmostbetchile.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      35.6s open https://clmostbetchile.com/ → HTTP 200, https://clmostbetchile.com/
+      47.8s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=24984 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'CLMOSTBETCHILE - PLATAFORMA OFICIAL - clmostbetchile.com'
+  -- attempt cta0: landed
+      16.1s open https://clmostbetchile.com/ → HTTP 200, https://clmostbetchile.com/
+      34.2s call to action #1: 'Registrar'
+      38.5s click at 803,32
+      40.7s new tab https://eluckwin.com/?ch=110001 → opened in the recorded page
+      72.4s left the site → https://eluckwin.com/?ch=110001
+      72.6s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt cta1: landed
+      24.4s open https://clmostbetchile.com/ → HTTP 200, https://clmostbetchile.com/
+      28.1s call to action #2: 'Jugar Ahora'
+      36.9s click at 801,417
+      39.1s new tab https://eluckwin.com/?ch=110001 → opened in the recorded page
+      71.1s left the site → https://eluckwin.com/?ch=110001
+      71.1s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt cta2: link_not_found
+       9.7s open https://clmostbetchile.com/ → HTTP 200, https://clmostbetchile.com/
+      13.2s no call to action #3 on the page; page now: mostbet Mostbet, title 'CLMOSTBETCHILE - PLATAFORMA OFICIAL - clmostbetchile.com'
+== clmostbet.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: open_failed
+      58.6s open https://clmostbet.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      29.9s open http://clmostbet.com/ → HTTP 200, https://clmostbet.com/
+      41.8s link https://c4.maxcloudlink.com/?ch=4CVQH&wid=22565 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'CLMOSTBET - mejores slots y bonos | clmostbet.com'
+  -- attempt cta0: landed
+      17.3s open http://clmostbet.com/ → HTTP 200, https://clmostbet.com/
+      20.9s call to action #1: 'Play Now'
+      29.6s click at 640,252
+      46.9s new tab https://eluckwin.com/?ch=110001 → opened in the recorded page
+      78.4s left the site → https://eluckwin.com/?ch=110001
+      78.4s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt cta1: link_not_found
+      12.3s open http://clmostbet.com/ → HTTP 200, https://clmostbet.com/
+      15.8s no call to action #2 on the page; page now: mostbet Mostbet, title 'CLMOSTBET - mejores slots y bonos | clmostbet.com'
+  -- attempt cta2: link_not_found
+       9.8s open http://clmostbet.com/ → HTTP 200, https://clmostbet.com/
+      13.5s no call to action #3 on the page; page now: mostbet Mostbet, title 'CLMOSTBET - mejores slots y bonos | clmostbet.com'
+== mostbetcasinochile.net [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      26.6s open https://mostbetcasinochile.net/ → HTTP 200, https://mostbetcasinochile.net/
+      38.3s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=24921 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'mostbetcasinochile - mostbet chile y bonos y slots online'
+  -- attempt cta0: clicked_stayed
+      15.6s open https://mostbetcasinochile.net/ → HTTP 200, https://mostbetcasinochile.net/
+      19.3s call to action #1: 'Registrarse Ahora'
+      22.9s click at 524,383
+      62.2s stayed on the site: https://mostbetcasinochile.net/index.html
+  -- attempt cta1: clicked_stayed
+      19.8s open https://mostbetcasinochile.net/ → HTTP 200, https://mostbetcasinochile.net/
+      23.4s call to action #2: 'Registrarse Ahora'
+      33.2s click at 640,382
+      72.5s stayed on the site: https://mostbetcasinochile.net/
+  -- attempt cta2: clicked_stayed
+      13.3s open https://mostbetcasinochile.net/ → HTTP 200, https://mostbetcasinochile.net/
+      17.1s call to action #3: 'Descargar App'
+      21.7s click at 754,383
+      61.4s stayed on the site: https://mostbetcasinochile.net/
+== rmostbetcasino.com [mono_other] → REJECTED: landed on non_gambling Attention Required!
+  -- attempt link0: link_not_found
+      25.8s open https://rmostbetcasino.com/ → HTTP 200, https://rmostbetcasino.com/
+      37.4s link https://c4.maxcloudlink.com/?ch=4CVQH&wid=22567 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'RMOSTBETCASINO | mostbet 2026/27'
+  -- attempt cta0: clicked_stayed
+      15.6s open https://rmostbetcasino.com/ → HTTP 200, https://rmostbetcasino.com/
+      19.2s call to action #1: 'Registrarse Ahora'
+      22.6s click at 526,354
+      61.9s stayed on the site: https://rmostbetcasino.com/index.html
+  -- attempt cta1: landed
+      20.3s open https://rmostbetcasino.com/ → HTTP 200, https://rmostbetcasino.com/
+      24.0s call to action #2: '¡JUGAR AHORA!'
+      31.3s click at 640,259
+      33.1s new tab https://eluckwin.com/?ch=110001 → opened in the recorded page
+      64.5s left the site → https://eluckwin.com/?ch=110001
+      64.5s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt cta2: landed
+      20.2s open https://rmostbetcasino.com/ → HTTP 200, https://rmostbetcasino.com/
+      23.8s call to action #3: 'Jugar Ahora'
+      34.2s click at 640,216
+      50.6s new tab https://eluckwin.com/?ch=110001 → opened in the recorded page
+      82.6s left the site → https://eluckwin.com/?ch=110001
+      82.7s landing: non_gambling Attention Required! (no_gambling_words)
+== rmostbetchile.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      16.6s open https://rmostbetchile.com/ → HTTP 200, https://rmostbetchile.com/
+      28.6s link https://c4.maxcloudlink.com/?ch=4CVQH&wid=22566 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'rmostbetchile - mostbet y mejores slots y bonos'
+  -- attempt cta0: clicked_stayed
+      12.6s open https://rmostbetchile.com/ → HTTP 200, https://rmostbetchile.com/
+      16.3s call to action #1: 'Registrarse Ahora'
+      21.1s click at 488,320
+      60.3s stayed on the site: https://rmostbetchile.com/
+  -- attempt cta1: clicked_stayed
+      21.7s open https://rmostbetchile.com/ → HTTP 200, https://rmostbetchile.com/
+      25.4s call to action #2: 'Jugar Ahora'
+      35.8s click at 640,-22
+      75.0s stayed on the site: https://rmostbetchile.com/
+  -- attempt cta2: link_not_found
+      13.8s open https://rmostbetchile.com/ → HTTP 200, https://rmostbetchile.com/
+      17.3s no call to action #3 on the page; page now: mostbet Mostbet, title 'rmostbetchile - mostbet y mejores slots y bonos'
+== adkintun.cl [mono_other] → ACCEPTED
+  -- attempt link0: error
+      23.3s open https://adkintun.cl/ → HTTP 200, https://mostbetcl.com/
+      25.9s link https://mostbetcl.com/go.php (scan: Top Bookmaker and Casino Online) found: ''
+      30.0s click at 34,23
+      79.7s left the site → https://sb34285.com/es/registration?type=email&bonus=casino&tag=d_5860277m_72477c_147&pb=ba36aa3b3d80472ba315e8381597fbd
+      87.7s landing: other_gambling SapphireBet (gambling_words_unrecognized)
+     105.7s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt link0: clicked_stayed
+       9.6s open https://adkintun.cl/ → HTTP 200, https://mostbetcl.com/
+      12.2s link https://mostbetcl.com/go.php (scan: Top Bookmaker and Casino Online) found: ''
+      16.3s click at 34,23
+      55.5s stayed on the site: https://mostbetcl.com/
+  -- attempt link1: link_not_found
+      18.9s open https://adkintun.cl/ → HTTP 200, https://mostbetcl.com/
+      29.8s link https://yourlinknow.xyz/6N7tfN (scan: via yourlinknow.xyz) not on the page now; page now: mostbet Mostbet, title 'Mostbet casino sitio oficial de Chile'
+  -- attempt cta0: landed
+      25.4s open https://adkintun.cl/ → HTTP 200, https://mostbetcl.com/
+      27.9s call to action #1: 'REGISTRARSE'
+      32.1s click at 1120,360
+      46.2s left the site → https://ivi-betgo.com/cl/registration/pop?bonusType=casino&btag=655134_559220ddc6994d4694b14ff13e504fd3&subid=51632391
+      46.2s landing: other_gambling Top Bookmaker and Casino Online (gambling_words_unrecognized)
+== temucoalimentos.cl [mb_page_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      15.1s open https://temucoalimentos.cl/ → HTTP 200, https://www.casasohiggins.cl/
+      25.8s link https://cl-globallink.com/jHk5y8x3 (scan: via cl-globallink.com) not on the page now; page now: other_gambling www.casasohiggins.cl, title 'Mejores casinos online Chile 2026: retiros reales en CLP'
+  -- attempt link1: link_not_found
+      21.1s open https://temucoalimentos.cl/ → HTTP 200, https://www.casasohiggins.cl/
+      31.8s link https://partnerscore-global.com/trXV74fP (scan: via partnerscore-global.com) not on the page now; page now: other_gambling www.casasohiggins.cl, title 'Mejores casinos online Chile 2026: retiros reales en CLP'
+  -- attempt link2: link_not_found
+      18.9s open https://temucoalimentos.cl/ → HTTP 200, https://www.casasohiggins.cl/
+      29.6s link https://partners-official.com/D34WvqR1 (scan: via partners-official.com) not on the page now; page now: other_gambling www.casasohiggins.cl, title 'Mejores casinos online Chile 2026: retiros reales en CLP'
+  -- attempt cta0: clicked_stayed
+      20.0s open https://temucoalimentos.cl/ → HTTP 200, https://www.casasohiggins.cl/
+      22.6s call to action #1: 'Admin\nExperto en casinos y apuestas online'
+      25.9s click at 336,268
+      65.1s stayed on the site: https://www.casasohiggins.cl/author/admin/
+  -- attempt cta1: clicked_stayed
+      16.9s open https://temucoalimentos.cl/ → HTTP 200, https://www.casasohiggins.cl/
+      19.5s call to action #2: '¿Cuáles son los mejores casinos online en Chile?'
+      27.1s click at 640,143
+      66.3s stayed on the site: https://www.casasohiggins.cl/
+  -- attempt cta2: clicked_stayed
+       8.6s open https://temucoalimentos.cl/ → HTTP 200, https://www.casasohiggins.cl/
+      11.1s call to action #3: '¿Cuáles son los mejores casinos online de Chile en 2026?'
+      18.6s click at 640,198
+      57.8s stayed on the site: https://www.casasohiggins.cl/

@@ -1,0 +1,29 @@
+25 to record, 10 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 79.135.105.207
+[0] REJ 4x mono_other      mostbet-uz.org                 open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] OK  3x bait            mostbet-uz-com.ru              
+[0] OK  1x mono_other      polistastrips.ru               
+[1] REJ 4x mb_page_other   apk-ios-bonus.com              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x mb_page_other   aviator-uz.bet                 open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 4x mb_page_other   aviator-uz.reviews             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 5x mb_page_other   aviator-uz.site                open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 5x mb_page_other   aviator-uz.xyz                 open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 5x mb_page_other   aviator-uzbekistan.pro         open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 5x mb_page_other   aviatorgame-uz.com             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 5x mb_page_other   aviatorgame-uz.online          open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 5x mb_page_other   aviatorgameuz.games            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 5x mb_page_other   aviatoronline-uz.com           open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 5x mb_page_other   aviatorspribe-uz.com           open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x mb_page_other   casino-bonuses-uz.com          open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 4x mono_other      freshincfestival.com           open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 1x mono_other      mostbet-gamble.net             bot_check: bot check did not clear by itself; not clicked
+[0] REJ 4x mono_other      galabavaqti.online             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] OK  1x mono_other      mostbet-uzbksn.com             
+[0] REJ 4x mono_other      mostbet2no.com                 open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 1x mono_mixed      mostbetuz2025.com              error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+[0] OK  1x mono_mixed      mostbetuzbek.com               
+[0] REJ 1x mb_page_other   uzbek-casinos.com              bot_check: bot check did not clear by itself; not clicked
+[1] REJ 5x mono_other      mostbetdanske.com              clicked_stayed
+[0] REJ 1x mb_page_other   uzreyting.com                  bot_check: bot check did not clear by itself; not clicked

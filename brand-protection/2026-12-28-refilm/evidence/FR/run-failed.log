@@ -1,0 +1,13 @@
+9 to record, 0 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 159.26.112.12
+[1] OK  5x mono_other      casinosmostbet.com             
+[0] OK  4x mono_other      casinosmostbet.net             
+[1] OK  4x mono_other      mostbet-casino.net             
+[0] OK  4x mono_other      mostbet-casino3.com            
+[1] OK  4x mono_other      mostbet-casino55.com           
+[0] OK  2x mono_other      mostbetcasinovip.com           
+[0] OK  1x mono_other      mostbet-france.org             
+[1] REJ 4x mono_other      mostbet-casino.fr              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] OK  3x mono_other      mostbetcasino-fr.eu.com        

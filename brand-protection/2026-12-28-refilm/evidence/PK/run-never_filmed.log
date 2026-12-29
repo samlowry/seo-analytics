@@ -1,0 +1,29 @@
+25 to record, 6 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.113.171.12
+[1] REJ 1x mono_other      mostbetpkguide.com             no other brand recognised on the page (mostbet Mostbet)
+[0] REJ 5x mb_page_other   aviatorpk.com                  link_not_found: no call to action #1
+[0] OK  1x mb_page_other   jetbluegives.org               
+[1] REJ 6x mb_page_other   chicken-road2.pk               link_not_found: no element with https://chicken-road2.pk/go/linebet/
+[0] REJ 5x mb_page_other   mightytips.guru                link_not_found: no element with https://grwptraq.com/?serial=61349212&
+[1] REJ 1x mono_other      mostbet-khelo.net              no other brand recognised on the page (mostbet Mostbet)
+[0] REJ 1x mono_other      mostbet-vip.net                no other brand recognised on the page (mostbet Mostbet)
+[1] OK  2x mono_other      mostbetcom.org                 
+[0] OK  2x mono_other      mostbetdownload.bet            
+[1] OK  2x mono_other      mostbetgame.app                
+[1] OK  2x mono_other      mostbetgames.net               
+[0] OK  2x mono_other      mostbetgame.net                
+[1] OK  2x mono_other      mostbetlogin.app               
+[0] OK  3x mono_other      mostbetonline.app              
+[0] OK  2x mono_other      mostbetpakistan.pro            
+[1] OK  2x mono_other      mostbetpakistan.app            
+[0] OK  2x mono_other      mostbetpk.bet                  
+[1] OK  3x mono_other      mostbetpky.net                 
+[0] OK  2x mono_other      mostbetrules.com               
+[1] REJ 5x mono_other      mostbett.com.pk                link_not_found: no call to action #3
+[0] OK  1x mb_page_other   online-betting.pk              
+[1] OK  1x mb_page_other   pakbetguide.com                
+[1] REJ 1x mono_other      pk-mostbet.com                 no other brand recognised on the page (mostbet Mostbet)
+[1] OK  1x mb_page_other   ranabrothers.pk                
+[0] REJ 6x mb_page_other   pakistan-betting-apps.com      clicked_stayed

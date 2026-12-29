@@ -1,0 +1,91 @@
+== arabic-casino.best [mb_page_other] → ACCEPTED
+  -- attempt link0: landed
+      19.3s open https://arabic-casino.best/review/mostbet/ → HTTP 200, https://arabic-casino.best/review/mostbet/
+      22.4s link https://arabic-casino.best/go/Melbet (scan: Melbet) found: 'انضم الآن'
+      27.4s click at 490,430
+      37.2s left the site → https://melbetegypt.com/ar?tag=d_4799696m_53523c_
+      37.2s landing: other_gambling Melbet (fields:MelBet)
+== alrouletteonline.com [mb_page_other] → ACCEPTED
+  -- attempt link0: landed
+      33.5s open https://alrouletteonline.com/reviews/mostbet-casino/ → HTTP 200, https://alrouletteonline.com/reviews/mostbet-casino/
+      36.7s link https://alrouletteonline.com/go/Melbet (scan: Melbet) found: 'العب الان'
+      41.9s click at 490,138
+      64.4s left the site → https://melbetegypt.com/en?tag=d_4799696m_53523c_
+      64.5s landing: other_gambling Melbet (fields:MelBet)
+== bettingegypt.com [mb_page_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.0s open https://bettingegypt.com/mostbet-promo-code → HTTP 200, https://bettingegypt.com/mostbet-promo-code
+      17.4s link https://refpa39407.com/L?tag=d_4443962m_59685c_BETEGP&site=4443962&ad=59685&r=registration (scan: Melbet) not on the page now; page now: mostbet Mostbet, title 'برومو كود Mostbet رهان مجاني هو EGPMAX - ديسمبر 2026'
+  -- attempt link1: landed
+       9.0s open https://bettingegypt.com/mostbet-promo-code → HTTP 200, https://bettingegypt.com/mostbet-promo-code
+      11.8s link https://bettingegypt.com/visit/winwin (scan: WinWinBet) found: 'احصل على مكافأة Winwin'
+      17.6s click at 370,146
+      27.5s left the site → https://winwin.bet/ar/arz/registration?type=fast&bonus=SPORT&tag=d_4468490m_126158c_EGYMAX
+      35.5s landing: other_gambling WinWinBet (gambling_words_unrecognized)
+== aviator-eg.com [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: error
+      14.3s open https://aviator-eg.com/platform/mostbet/ → HTTP 200, https://aviator-eg.com/platform/mostbet/
+      17.3s link https://aviator-eg.com/go/Melbet (scan: Melbet) found: 'العب الان'
+      21.7s click at 790,333
+      45.2s left the site → https://melbetegypt.com/ar?tag=d_4799696m_53523c_
+      45.3s landing: other_gambling Melbet (fields:MelBet)
+      63.3s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt link0: open_failed
+       9.6s open https://aviator-eg.com/platform/mostbet/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: error
+       4.2s open http://aviator-eg.com/platform/mostbet/ → HTTP 200, https://aviator-eg.com/platform/mostbet/
+       7.3s link https://aviator-eg.com/go/Melbet (scan: Melbet) found: 'العب الان'
+      11.7s click at 790,333
+      34.2s left the site → https://melbetegypt.com/ar?tag=d_4799696m_53523c_
+      34.3s landing: other_gambling Melbet (fields:MelBet)
+      52.3s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt link1: open_failed
+      10.4s open http://aviator-eg.com/platform/mostbet/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mightytips.tv [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       7.5s open https://mightytips.tv/ → HTTP 200, https://mightytips.tv/
+      19.4s link https://refpa96317.com/L?tag=d_3843862m_64485c_&site=3843862&ad=64485 (scan: WinWinBet) not on the page now; page now: other_gambling MightyTips, title 'أفضل مواقع مراهنات عالمية وبرنامج المراهنات 2026'
+  -- attempt link1: open_failed
+      15.1s open https://mightytips.tv/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       7.9s open http://mightytips.tv/ → HTTP 200, https://mightytips.tv/
+      19.7s link https://coldb2.com/HrKrDX5G (scan: coldbet1f.com) not on the page now; page now: other_gambling MightyTips, title 'أفضل مواقع مراهنات عالمية وبرنامج المراهنات 2026'
+  -- attempt link2: open_failed
+      11.9s open http://mightytips.tv/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== topcasinoegypt.com [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       3.9s open https://topcasinoegypt.com/ → HTTP 200, https://topcasinoegypt.com/
+      15.2s link https://betandwin.best/kFFwBm (scan: Vavada) not on the page now; page now: other_gambling كازينو مصر أونلاين, title 'كازينو مصر أونلاين | التراخيص ومراجعة المدفوعات'
+  -- attempt cta0: open_failed
+      17.2s open https://topcasinoegypt.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       3.4s open http://topcasinoegypt.com/ → HTTP 200, https://topcasinoegypt.com/
+       6.2s call to action #1: 'TopCasinoEgypt 🇪🇬'
+      10.3s click at 1150,34
+      49.5s stayed on the site: https://topcasinoegypt.com/
+  -- attempt cta1: open_failed
+      14.2s open http://topcasinoegypt.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== xn--igbhb6b1ejmbcpbuh.com [mb_page_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: clicked_stayed
+       6.2s open https://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/ → HTTP 200, https://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/
+       9.3s link https://xn--igbhb6b1ejmbcpbuh.com/go/Melbet (scan: Melbet) found: 'إلعب هنا'
+      13.7s click at 1090,333
+      52.8s stayed on the site: https://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/
+  -- attempt link0: open_failed
+       8.5s open https://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: error
+       6.2s open http://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/ → HTTP 200, https://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/
+       9.4s link https://xn--igbhb6b1ejmbcpbuh.com/go/Melbet (scan: Melbet) found: 'إلعب هنا'
+      13.8s click at 1090,333
+      36.3s left the site → https://melbetegypt.com/en?tag=d_4799696m_53523c_
+      36.3s landing: other_gambling Melbet (fields:MelBet)
+      54.3s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt cta0: link_not_found
+       6.0s open http://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/ → HTTP 200, https://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/
+       9.1s no call to action #1 on the page; page now: mostbet Mostbet, title 'Mostbet الاردن - Mostbet العاب ربح المال في الأردن'
+  -- attempt cta1: link_not_found
+       6.2s open http://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/ → HTTP 200, https://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/
+      23.9s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet الاردن - Mostbet العاب ربح المال في الأردن'
+  -- attempt cta2: link_not_found
+       6.0s open http://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/ → HTTP 200, https://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/
+       9.1s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet الاردن - Mostbet العاب ربح المال في الأردن'

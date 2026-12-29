@@ -1,0 +1,110 @@
+106 to record, 57 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.231.12
+[0] REJ 2x mb_page_other   bookmakerstavki.com            open_failed: Error: Page.goto: SSL_ERROR_UNKNOWN
+[0] REJ 3x bait            melbet-qo1.top                 open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[1] REJ 4x mb_page_other   1000bookmakers.com             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x mono_other      mostbet-20lz.buzz              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x mono_other      mostbet-6saz.buzz              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 4x mono_other      mostbet-42mf.buzz              error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+[0] REJ 5x mono_other      mostbet-7ba1.buzz              landed on mostbet Mostbet
+[0] REJ 1x mono_hidden     mostbet-casino-go1nr.top       hidden_not_found: no hidden external links on the page now
+[0] REJ 1x mono_hidden     mostbet-casino-goqji.top       hidden_not_found: no hidden external links on the page now
+[1] REJ 5x mono_other      mostbet-9dvj.top               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 1x mono_hidden     mostbet-casino-gouo7.top       hidden_not_found: no hidden external links on the page now
+[1] REJ 1x mono_hidden     mostbet-casino-playlrg.top     hidden_not_found: no hidden external links on the page now
+[0] REJ 1x mono_hidden     mostbet-casino-playnyg.top     hidden_not_found: no hidden external links on the page now
+[1] REJ 1x mono_hidden     mostbet-casino-playrah.top     hidden_not_found: no hidden external links on the page now
+[0] REJ 1x mono_hidden     mostbet-casino-playrz4.top     hidden_not_found: no hidden external links on the page now
+[0] REJ 1x mono_hidden     mostbet-casino-playzhp.top     hidden_not_found: no hidden external links on the page now
+[1] REJ 1x mono_hidden     mostbet-casino-playxhs.top     hidden_not_found: no hidden external links on the page now
+[1] REJ 5x mono_other      mostbetzerkalo.com             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 5x mono_other      mostbetpoker.com               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] OK  4x mono_other      1-support.ru                   
+[0] REJ 5x mb_page_other   academypoker.ru                open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] OK  1x mono_other      amp-evadesignn.ru              
+[0] OK  1x mono_other      amp-skarier.ru                 
+[0] OK  1x mono_other      amp-sklogos.ru                 
+[1] REJ 7x mb_page_other   ostavkakh.com                  link_not_found: no call to action #3
+[0] OK  5x mono_other      amp-tkd-gepard.ru              
+[1] REJ 5x mb_page_other   aviatorgame1.com               clicked_stayed
+[0] REJ 2x mono_other      bbmc.ru                        open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] OK  2x mono_other      betting-mostbet.com            
+[1] OK  3x mono_other      best-mostbet.com               
+[0] OK  1x mb_page_other   borovsk-tract.ru               
+[0] OK  1x mono_hidden     download-app-mostbet.ru        
+[0] OK  2x mono_other      eisk-sea.ru                    
+[1] OK  5x mono_other      boukle.ru                      
+[1] OK  2x mono_other      gr-polik6.ru                   
+[0] OK  4x mono_other      elena-54.ru                    
+[1] OK  3x mono_other      joker-krasnodar.ru             
+[0] OK  3x mono_other      kik-sssr.ru                    
+[1] REJ 4x mono_other      kspk-kolpashevo.ru             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] OK  4x mono_other      mkalamuseum.ru                 
+[1] REJ 6x mono_other      mostbet-1g8v.top               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 6x mono_other      mostbet-1giv.top               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 5x mono_other      mostbet-1oul.top               landed on mostbet Mostbet
+[1] REJ 5x mono_other      mostbet-1mvb.top               landed on mostbet Mostbet
+[0] REJ 3x mono_other      mostbet-1xas.top               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 4x mono_other      mostbet-2gn5.top               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 6x mono_other      mostbet-3iv6.buzz              landed on mostbet Mostbet
+[0] REJ 6x mono_other      mostbet-2tuk.buzz              landed on mostbet Mostbet
+[1] REJ 5x mono_other      mostbet-3s1e.buzz              link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbet-4gz4.top               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 5x mono_other      mostbet-4u35.top               landed on mostbet Mostbet
+[0] REJ 6x mono_other      mostbet-5msb.buzz              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x mono_other      mostbet-60m7.top               landed on mostbet Mostbet
+[1] REJ 6x mono_other      mostbet-5n66.buzz              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 5x mono_other      mostbet-6531.buzz              error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+[1] REJ 5x mono_other      mostbet-6a8o.buzz              clicked_stayed
+[0] REJ 4x mono_other      mostbet-6lb7.buzz              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 4x mono_other      mostbet-6sja.buzz              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 6x mono_other      mostbet-74sf.top               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 5x mono_other      mostbet-75fz.top               landed on mostbet Mostbet
+[1] OK  2x mono_other      mostbet-bet-official.com       
+[1] REJ 2x mono_other      mostbet-bett1ng.com            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 1x mono_hidden     mostbet-casino-playe9p.top     hidden_not_found: no hidden external links on the page now
+[0] REJ 6x mono_other      mostbet-7k5p.buzz              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] OK  1x mono_other      mostbet-casino-qg9.ru          
+[0] OK  1x mono_other      mostbet-casino-tr4.ru          
+[1] OK  1x mono_other      mostbet-casino-tz9.ru          
+[0] OK  1x mono_other      mostbet-casino-wa2.ru          
+[1] OK  1x mono_other      mostbet-casino-wn1.ru          
+[1] OK  1x mono_hidden     mostbet-download-app.ru        
+[0] OK  2x mono_other      mostbet-casinobk.com           
+[1] OK  2x mono_other      mostbet-mobile3-amp.ru         
+[1] OK  3x mono_other      mostbet-mobile66-amp.ru        
+[0] OK  3x mono_other      mostbet-mobile55-amp.ru        
+[0] OK  3x mono_other      mostbet-official-bet.com       
+[1] OK  2x mono_other      mostbet-mobile86-amp.ru        
+[0] OK  2x mono_other      mostbet-official-zerkalo.com   
+[1] REJ 1x mono_mixed      mostbet-ru.net                 no other brand recognised on the page (mostbet Mostbet)
+[1] OK  3x mono_other      mostbet-zerkalo-one.com        
+[0] OK  3x mono_other      mostbet-win.com                
+[0] REJ 1x mono_mixed      mostbetcasinodaet.ru           link_not_found: no element with https://mostbetcasinodaet.ru/goto/
+[0] REJ 1x mono_mixed      mostbetcasinogo.ru             link_not_found: no element with https://mostbetcasinogo.ru/goto/
+[0] REJ 1x mono_mixed      mostbetgo.ru                   link_not_found: no element with https://mostbetgo.ru/goto/
+[0] REJ 1x mono_mixed      mostbetspin.ru                 link_not_found: no element with https://mostbetspin.ru/goto/
+[1] REJ 5x bait            mostbet6033.ru                 clicked_stayed
+[0] OK  3x mono_other      ngsp89.ru                      
+[0] REJ 2x mono_other      official-mostbet.ae.org        open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[1] OK  4x mono_mixed      offerplayrf2026.top            
+[0] OK  2x mono_other      polschint.ru                   
+[0] OK  1x mono_other      regchem.ru                     
+[1] OK  1x mono_other      rebatt.ru                      
+[0] REJ 1x mono_other      rostovdosug.ru                 bot_check: bot check did not clear by itself; not clicked
+[1] REJ 2x mono_other      sam-ek.ru                      open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] OK  2x mono_other      societeclement.com             
+[0] OK  4x mono_other      sch05ukhta.ru                  
+[0] REJ 1x mb_page_other   stavkinasport.com              bot_check: bot check did not clear by itself; not clicked
+[1] OK  4x mono_other      spo-lab.ru                     
+[0] OK  4x mono_mixed      trialcoreross1.top             
+[1] OK  3x mono_other      volnacasinoru.ru               
+[0] OK  1x mb_page_other   wsesam.ru                      
+[1] OK  3x mono_other      xn-----8kcgdcem6bm0aadbbbqhx4a1p.xn--p1ai 
+[1] OK  3x mono_other      xn---131-43db3ei0a0cl4c.xn--p1ai 
+[0] OK  5x mono_other      xn----8sbanfg6afcfqb9prb.xn--p1ai 
+[1] REJ 4x mono_other      xn--80aael0aesd4a9b0d.xn--p1ai open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] OK  3x mono_other      xn--80abbijju5a2a.xn--p1ai     
+[1] OK  3x mono_other      xn--h1acdfggncfk.xn--p1ai      

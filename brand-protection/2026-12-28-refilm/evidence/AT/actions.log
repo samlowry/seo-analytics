@@ -1,0 +1,27 @@
+== most-bet.at [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      10.1s open https://most-bet.at/ → HTTP 200, https://most-bet.at/
+      21.5s link https://signup-page.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmost-bet.at%2F&element=header (scan: Vulkan) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Österreich – Spiele & Boni'
+  -- attempt link1: open_failed
+       9.9s open https://most-bet.at/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       5.8s open http://most-bet.at/ → HTTP 200, https://most-bet.at/
+      16.5s link https://hitnspinpromo.com/l/6aa3ee292d2304862a0ae6e2?click_id=2t20l9f.a.9hdn (scan: Hitnspin) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Österreich – Spiele & Boni'
+  -- attempt cta0: open_failed
+      10.3s open http://most-bet.at/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbets.at [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      18.8s open https://mostbets.at/ → HTTP 200, https://mostbets.at/
+      29.7s link https://signup-page.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbets.at%2F&element=header (scan: Vulkan) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Österreich – Bonus & Spiele'
+  -- attempt link1: open_failed
+      15.2s open https://mostbets.at/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       3.3s open http://mostbets.at/ → HTTP 200, https://mostbets.at/
+      14.0s link https://click-game.com/l/6aa3ee79907ccf99d50d5322?click_id=2t20l9f.a.9heg (scan: starwindirect.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Österreich – Bonus & Spiele'
+  -- attempt cta0: landed
+       3.0s open http://mostbets.at/ → HTTP 200, https://mostbets.at/
+       5.5s call to action #1: 'Registrieren'
+       9.7s click at 1190,36
+      26.3s new tab https://www.goldenring.io/de-AT?stag=54926_6b32ebbe602f8100d42cdd89&cmp=84802&http_referrer=https%3A%2F%2Fmostbets.at%2F → opened in the recorded page
+      48.3s left the site → https://www.goldenring.io/de-AT?sign-up=modal
+      48.6s landing: other_gambling Golden Ring Club (gambling_words_unrecognized)

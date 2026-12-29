@@ -1,0 +1,18 @@
+== mostbet-kasino.com [discredit] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      20.2s open https://mostbet-kasino.com/ → HTTP 200, https://mostbet-kasino.com/
+      28.1s page brand by content: mostbet Mostbet
+      30.2s cursor to brand mark <BODY> 'コンテンツへスキップmostbet-kasino.com\nHomeContactUnlock Japanese Cont'
+      36.3s scrolled down two screens and back
+== casino-en-mostbet.site [discredit] → ACCEPTED
+  -- attempt page0: shown
+      32.4s open https://casino-en-mostbet.site/ → HTTP 200, https://casino-en-mostbet.site/
+      35.9s page brand by content: non_gambling 悪質な出会い系サイトとは？サクラ・高額請求を避けるための見分け方
+      37.9s cursor to brand mark <H1> '悪質な出会い系サイトとは？サクラ・高額請求を避けるための見分け方'
+      44.1s scrolled down two screens and back
+== mostbet-apostas.com [discredit] → ACCEPTED
+  -- attempt page0: shown
+      35.5s open https://mostbet-apostas.com/ → HTTP 200, https://www.mostbet-apostas.com/
+      53.2s page brand by content: non_gambling 古本出張買取で失敗しないためのポイントとは？仕組みとともにわかりやすく解説2026年12月更新｜古本出張買取で失敗しない
+      55.2s cursor to brand mark <H1> '古本出張買取で失敗しないためのポイントとは？'
+      61.3s scrolled down two screens and back

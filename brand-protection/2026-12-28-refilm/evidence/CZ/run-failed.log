@@ -1,0 +1,81 @@
+72 to record, 3 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.129.28
+[0] REJ 4x mono_other      autobaterie-vyhodne.cz         open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x mono_other      casinosmostbet.org             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] OK  6x mono_other      biocech.cz                     
+[1] REJ 5x mono_other      cesana.cz                      open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 5x mono_other      centrumzdraviaregenerace.cz    clicked_stayed
+[1] REJ 5x mono_other      cezsolarni.cz                  open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 5x mono_other      chcidomrazaku.cz               clicked_stayed
+[1] REJ 4x mono_other      chorvatsko-ubytovani-apartman.cz clicked_stayed
+[1] OK  2x mono_other      craft-her.com                  
+[1] OK  4x mono_other      dianalab.cz                    
+[0] REJ 5x mono_other      chutnej-sejr.cz                clicked_stayed
+[1] REJ 4x mono_other      dietaexante.cz                 landed on non_gambling Okamžik…
+[0] REJ 4x mono_other      dolarky.cz                     clicked_stayed
+[0] OK  3x mono_other      dvere-polivka.cz               
+[1] REJ 4x mono_other      drstastna.cz                   clicked_stayed
+[1] REJ 5x mono_other      elektronika-levne.cz           clicked_stayed
+[0] REJ 5x mono_other      ebmedi.cz                      clicked_stayed
+[1] OK  2x mono_other      fklitvinov.cz                  
+[1] OK  3x mono_other      gynea-praha.cz                 
+[0] REJ 3x mono_other      gpstrenink.cz                  open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] OK  3x mono_other      koberceadam.cz                 
+[0] OK  3x mono_other      komixarna.cz                   
+[1] OK  4x mono_other      krabicka-s-pribehy.cz          
+[1] OK  3x mono_other      lekarnamohelnice.cz            
+[0] OK  4x mono_other      kubovyvylety.cz                
+[1] OK  4x mono_other      lenkakrupova.cz                
+[0] REJ 4x mono_other      letemkrajem.cz                 clicked_stayed
+[1] REJ 4x mono_other      localdog.cz                    clicked_stayed
+[1] OK  2x mono_other      morskyobchod.cz                
+[1] REJ 3x mono_other      most-betczech.com              open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[0] REJ 4x mono_other      lunababy.cz                    clicked_stayed
+[1] REJ 2x mono_other      mostbest.cz                    open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] OK  2x mono_other      mostbet-casino-online-cz.com   
+[1] OK  2x mono_other      mostbet-casinoo.app            
+[0] OK  2x mono_other      mostbet-casinoo.best           
+[0] OK  3x mono_other      mostbet-casinos.com            
+[0] REJ 4x mono_other      mostbet-online-login.cz        link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbet-casinoo.info           clicked_stayed
+[1] REJ 1x mono_other      mostbet1casino.com             bot_check: bot check did not clear by itself; not clicked
+[0] OK  5x mono_other      mostbet-onlinebet.com          
+[1] OK  3x mono_other      mostbet67.lol                  
+[1] OK  3x mono_other      mostbetcasinoonline-cz.com     
+[0] OK  5x mono_other      mostbetcasinoguidecz.com       
+[0] OK  2x mono_other      mostbetcasinoonline-cz.eu.com  
+[1] OK  3x mono_other      mostbetcasinoonline-cz.cz      
+[0] REJ 3x mono_other      mostbets-czech.cz              open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 5x mono_other      mostbetscasino.cz              link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbetcz-casino.com           clicked_stayed
+[0] REJ 2x mono_other      mostbett-cz.com                open_failed: Error: Page.goto: NS_ERROR_REDIRECT_LOOP
+23 to record, 52 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.129.28
+[1] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[0] REJ 3x mono_other      mostbetz-czech.cz              open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 6x mono_other      mpestate.cz                    link_not_found: no call to action #3
+[1] OK  1x mono_other      mshs.cz                        
+[0] REJ 4x mono_other      mrsmoletovice.cz               clicked_stayed
+[0] REJ 3x mono_other      ordinace-hladikova.cz          open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 5x mono_other      mudrjaskova.cz                 clicked_stayed
+[0] OK  4x mono_other      pedereide.com                  
+[1] OK  2x mono_other      privatloket.cz                 
+[1] REJ 4x mono_other      reforemo.com                   link_not_found: no call to action #3
+[1] OK  2x mono_other      rehabilitace-dolak.cz          
+[0] REJ 6x mono_other      reflexmedia.cz                 link_not_found: no call to action #3
+[1] OK  3x mono_other      reva-fitness.cz                
+[0] REJ 5x mono_other      schneider-group.cz             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 5x mono_other      sibirskachaga.cz               clicked_stayed
+[1] REJ 4x mono_other      soudkydubove.cz                open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 6x mono_other      skoupa-notar.cz                open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] OK  3x mono_other      viktoriatigr.cz                
+[1] OK  4x mono_other      uvlcaka.cz                     
+[1] OK  2x mono_other      vykup-zlata-cena.cz            
+[1] OK  2x mono_other      yes-yes.cz                     
+[0] REJ 4x mono_other      vsupliku.cz                    clicked_stayed
+[1] REJ 2x mono_other      zaridakci.cz                   open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 4x mono_other      zatravnovacishop.cz            open_failed: Error: Page.goto: NS_ERROR_NET_RESET

@@ -1,0 +1,91 @@
+== lincoln-casino-us.com [bait] → ACCEPTED
+  -- attempt link0: landed
+      18.3s open https://lincoln-casino-us.com/ → HTTP 200, https://lincoln-casino-us.com/
+      21.3s link http://lincoln-casino-us.com/go-to (scan: r1wemeq.life) found: 'Claim Bonus & Play'
+      25.7s click at 163,400
+      59.7s left the site → https://www.1red44.com/en-GH
+      60.5s landing: other_gambling Online Casino & Real Money Games (gambling_words_unrecognized)
+== mostbetcasino.one [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      14.4s open https://mostbetcasino.one/ → HTTP 200, https://mostbetcasino.one/
+      25.2s link https://mostbetcasino.one/to/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino United Kingdom 2026 | Games, Bonuses and Paym'
+  -- attempt cta0: open_failed
+       9.2s open https://mostbetcasino.one/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       6.8s open http://mostbetcasino.one/ → HTTP 200, https://mostbetcasino.one/
+       9.7s call to action #1: 'Registration'
+      15.3s click at 1207,33
+      17.0s new tab https://betjet-play.com/?stag=44590_6b32e487face2f29bca12d15&cmp=69575&http_referrer=https%3A%2F%2Fmostbetcasino.one%2F& → opened in the recorded page
+      38.6s left the site → https://betjet-play.com/?stag=44590_6b32e487face2f29bca12d15&cmp=69575&http_referrer=https%3A%2F%2Fmostbetcasino.one%2F&
+      46.6s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta1: clicked_stayed
+       5.7s open http://mostbetcasino.one/ → HTTP 200, https://mostbetcasino.one/
+       8.3s call to action #2: 'Login'
+      12.5s click at 1111,33
+      51.8s stayed on the site: https://mostbetcasino.one/
+  -- attempt cta2: open_failed
+      16.2s open http://mostbetcasino.one/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetcasinouk.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      18.5s open https://mostbetcasinouk.com/ → HTTP 200, https://mostbetcasinouk.com/
+      29.7s link https://bonuses777b.com/fvVxhb (scan: Званични сајт казина SpingrannySpingrannySpingranny) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino UK 2026 | Explore a World of Online Casino Ga'
+  -- attempt cta0: open_failed
+      21.8s open https://mostbetcasinouk.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+      11.2s open http://mostbetcasinouk.com/ → HTTP 200, https://mostbetcasinouk.com/
+      14.3s call to action #1: 'Sign up'
+      19.0s click at 1203,31
+      58.3s stayed on the site: https://mostbetcasinouk.com/#
+  -- attempt cta1: open_failed
+      15.6s open http://mostbetcasinouk.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== yukon-casino1-nz.com [bait] → ACCEPTED
+  -- attempt link0: landed
+       9.0s open https://yukon-casino1-nz.com/ → HTTP 200, https://yukon-casino1-nz.com/
+      11.8s link http://yukon-casino1-nz.com/go-to (scan: 1win) found: 'Claim Bonus & Play'
+      15.9s click at 163,400
+      24.0s left the site → https://www.lokicasino37.com/?stag=253864_6b32e52324598ca20d82117f&http_referrer=https%3A%2F%2Fyukon-casino1-nz.com%2F
+      32.2s landing: other_gambling Loki Casino (gambling_words_unrecognized)
+== mostbets.eu.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       9.5s open https://mostbets.eu.com/ → HTTP 403, https://mostbets.eu.com/
+      20.5s link https://1wfafs.life/casino/list?open=register&p=oa30&sub1=3rv99s0674rp (scan: 1win) not on the page now; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+  -- attempt link1: link_not_found
+      11.5s open https://mostbets.eu.com/ → HTTP 403, https://mostbets.eu.com/
+      22.4s link https://new-promos.com/l/67ef8c794c31bda68205c53f?click_id=2t20l9f66oqg (scan: redirect-verde.com) not on the page now; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+  -- attempt cta0: open_failed
+      23.7s open https://mostbets.eu.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: link_not_found
+       7.1s open http://mostbets.eu.com/ → HTTP 403, https://mostbets.eu.com/
+       9.8s no call to action #1 on the page; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+  -- attempt cta1: link_not_found
+       5.9s open http://mostbets.eu.com/ → HTTP 403, https://mostbets.eu.com/
+       8.6s no call to action #2 on the page; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+  -- attempt cta2: open_failed
+      14.2s open http://mostbets.eu.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-casino.org.uk [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      32.8s open https://mostbet-casino.org.uk/ → HTTP 200, https://mostbet-casino.org.uk/
+      35.7s page brand by content: mostbet Mostbet
+      37.7s cursor to brand mark <IMG> 'mostbet-logo'
+      43.8s scrolled down two screens and back
+== mostbetcasino-uk.com [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      12.9s open https://mostbetcasino-uk.com/ → HTTP 403, https://mostbetcasino-uk.com/?__cf_chl_rt_tk=CoYipg5tYM8ec644BWojBCZwIXwVj8sNRnIh8RXW0GnQGveFlTcVwXy
+      38.2s bot check did not clear; stop
+== betandskill.com [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      43.2s open https://www.betandskill.com/casino/mostbet/ → HTTP 200, https://www.betandskill.com/casino/mostbet/
+      54.4s link https://www.betandskill.com/links/betting/bet365.html (scan: bet365.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Review | Casino & Sportsbook | An In-Depth Look At A'
+  -- attempt link1: link_not_found
+      32.7s open https://www.betandskill.com/casino/mostbet/ → HTTP 200, https://www.betandskill.com/casino/mostbet/
+      58.4s link https://www.betandskill.com/links/horse-racing-betting/williamhill.html (scan: William Hill) not on the page now; page now: mostbet Mostbet, title 'Mostbet Review | Casino & Sportsbook | An In-Depth Look At A'
+  -- attempt link2: link_not_found
+       7.5s open https://www.betandskill.com/casino/mostbet/ → HTTP 200, https://www.betandskill.com/casino/mostbet/
+      18.8s link https://www.betandskill.com/links/betting/888sports.html (scan: Important Notice) not on the page now; page now: mostbet Mostbet, title 'Mostbet Review | Casino & Sportsbook | An In-Depth Look At A'
+  -- attempt link3: open_failed
+      22.6s open https://www.betandskill.com/casino/mostbet/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link3: link_not_found
+       8.8s open http://www.betandskill.com/casino/mostbet/ → HTTP 200, https://www.betandskill.com/casino/mostbet/
+      20.1s link https://www.betandskill.com/links/horse-racing-betting/racebets.html (scan: media.racebets.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Review | Casino & Sportsbook | An In-Depth Look At A'
+  -- attempt link4: open_failed
+       9.4s open http://www.betandskill.com/casino/mostbet/ → failed: Error: Page.goto: NS_ERROR_NET_RESET

@@ -1,0 +1,51 @@
+== greek-mostbet.com [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      32.8s open https://greek-mostbet.com/ → HTTP 403, https://greek-mostbet.com/
+      58.2s bot check did not clear; stop
+== mostbet-apk-gr.com [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      26.7s open https://mostbet-apk-gr.com/ → HTTP 403, https://mostbet-apk-gr.com/
+      51.9s bot check did not clear; stop
+== mostbet-gr-casino.com [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      20.9s open https://mostbet-gr-casino.com/ → HTTP 403, https://mostbet-gr-casino.com/
+      46.0s bot check did not clear; stop
+== mostbet-casino-greece.com [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      26.1s open https://mostbet-casino-greece.com/ → HTTP 403, https://mostbet-casino-greece.com/
+      51.2s bot check did not clear; stop
+== mostbet-grc.com [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      20.9s open https://mostbet-grc.com/ → HTTP 403, https://mostbet-grc.com/
+      46.5s bot check did not clear; stop
+== mostbetcasino.net.gr [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      15.5s open https://mostbetcasino.net.gr/ → HTTP 403, https://mostbetcasino.net.gr/
+      26.5s link https://1wfafs.life/casino/list?open=register&p=oa30&sub1=3k5hhgn6899n (scan: 1win) not on the page now; page now: non_gambling Η πρόσβαση σε αυτή την ιστοσελίδα είναι περιορισμένη, title 'Η πρόσβαση σε αυτή την ιστοσελίδα είναι περιορισμένη'
+  -- attempt cta0: link_not_found
+      22.3s open https://mostbetcasino.net.gr/ → HTTP 403, https://mostbetcasino.net.gr/
+      25.0s no call to action #1 on the page; page now: non_gambling Η πρόσβαση σε αυτή την ιστοσελίδα είναι περιορισμένη, title 'Η πρόσβαση σε αυτή την ιστοσελίδα είναι περιορισμένη'
+  -- attempt cta1: link_not_found
+       5.9s open https://mostbetcasino.net.gr/ → HTTP 403, https://mostbetcasino.net.gr/
+       8.8s no call to action #2 on the page; page now: non_gambling Η πρόσβαση σε αυτή την ιστοσελίδα είναι περιορισμένη, title 'Η πρόσβαση σε αυτή την ιστοσελίδα είναι περιορισμένη'
+  -- attempt cta2: open_failed
+      29.6s open https://mostbetcasino.net.gr/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta2: link_not_found
+       6.3s open http://mostbetcasino.net.gr/ → HTTP 403, https://mostbetcasino.net.gr/
+       9.0s no call to action #3 on the page; page now: non_gambling Η πρόσβαση σε αυτή την ιστοσελίδα είναι περιορισμένη, title 'Η πρόσβαση σε αυτή την ιστοσελίδα είναι περιορισμένη'
+== mostbet-greek.com [mono_mixed] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      32.7s open https://mostbet-greek.com/ → HTTP 403, https://mostbet-greek.com/
+      57.8s bot check did not clear; stop
+== mostbetcasino-greece.com [mono_mixed] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      28.4s open https://mostbetcasino-greece.com/ → HTTP 403, https://mostbetcasino-greece.com/
+      53.5s bot check did not clear; stop
+== mostbets-greece.com [mono_mixed] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+       6.2s open https://mostbets-greece.com/ → HTTP 403, https://mostbets-greece.com/
+      31.3s bot check did not clear; stop
+== mostbets-gr.com [mono_mixed] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      11.1s open https://mostbets-gr.com/ → HTTP 403, https://mostbets-gr.com/
+      36.2s bot check did not clear; stop

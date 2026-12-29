@@ -1,0 +1,43 @@
+39 to record, 34 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 195.158.248.228
+[1] REJ 3x mono_other      c-a-s-u-l-o.com                open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 4x mono_other      freddy-miller.eu               link_not_found: no call to action #3
+[0] REJ 5x mono_other      cidadeimaginaria.org           link_not_found: no call to action #3
+[1] REJ 4x mono_other      pessoaseprocessos.com          open_failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT_EXTERNAL
+[0] REJ 5x mono_other      tripensation.com               link_not_found: no element with https://one-vv1469.com/casino/list?ope
+[1] REJ 4x mono_other      crcquintadoslombos.pt          link_not_found: no call to action #3
+[0] REJ 4x mono_other      detailsquad.pt                 link_not_found: no call to action #3
+[1] REJ 6x mono_other      forajournal.com                link_not_found: no call to action #3
+[1] REJ 1x mono_other      most-bet-casino.app            no other brand recognised on the page (mostbet Mostbet)
+[0] REJ 4x mono_other      hersenbloeding.eu              link_not_found: no call to action #3
+[1] OK  2x mono_other      mostbet-casino.com.pt          
+[0] OK  4x mono_other      mostbet-casinos-pt.com         
+[0] OK  2x bait            mostbet-portu.net              
+[1] REJ 5x mono_other      mostbet-official-pt.com        clicked_stayed
+[0] OK  2x bait            mostbet-portugal.monster       
+[1] OK  2x mono_other      mostbet-pt-login.com           
+[0] OK  2x mono_other      mostbet-pt.casino              
+[1] OK  2x bait            mostbet-pt.lat                 
+[0] REJ 4x mono_other      mostbet-review-pt.bet          clicked_stayed
+[1] REJ 5x mono_other      mostbet-review-pt.net          clicked_stayed
+[1] REJ 5x mono_other      mostbetcasino-pt.bet           clicked_stayed
+[0] REJ 4x mono_other      mostbet2pt.com                 clicked_stayed
+[1] OK  2x bait            mostbetcasino-pt.cyou          
+[0] OK  2x bait            mostbetcasino-pt.sbs           
+[1] OK  2x mono_other      mostbetlusitania.com           
+[0] OK  2x bait            mostbetoficial-pt.cfd          
+[0] OK  2x bait            mostbetoficial-pt.cyou         
+[1] OK  2x bait            mostbetoficial-pt.click        
+[1] OK  2x bait            mostbetoficial.click           
+[0] OK  4x bait            mostbetoficial-pt.rest         
+[1] OK  3x mono_other      mostbetonline.pt               
+[1] OK  2x bait            mostbetportugal.sbs            
+[0] OK  2x bait            mostbetportugal.co             
+[1] OK  3x bait            mostbets-pt.com                
+[0] REJ 5x mono_other      orgavalue.com                  link_not_found: no call to action #3
+[1] REJ 2x mono_other      papershootportugal.com         open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 5x mono_other      ufprazinscorvite.pt            link_not_found: no call to action #3
+[0] REJ 5x mono_other      rainhadapaz.pt                 open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 4x mono_other      usfsjuliao.pt                  open_failed: Error: Page.goto: NS_ERROR_NET_RESET

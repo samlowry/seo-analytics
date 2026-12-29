@@ -1,0 +1,349 @@
+== mostbet-bestpk.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: open_failed
+      55.9s open https://mostbet-bestpk.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      12.1s open http://mostbet-bestpk.com/ → HTTP 200, https://mostbet-bestpk.com/
+      28.5s link https://mostbet-bestpk.com/play (scan: 1xBet) not on the page now; page now: mostbet Mostbet, title 'mostbet-bestpk.com'
+  -- attempt cta0: link_not_found
+       9.6s open http://mostbet-bestpk.com/ → HTTP 200, https://mostbet-bestpk.com/
+      18.0s no call to action #1 on the page; page now: mostbet Mostbet, title 'mostbet-bestpk.com'
+  -- attempt cta1: link_not_found
+       8.2s open http://mostbet-bestpk.com/ → HTTP 200, https://mostbet-bestpk.com/
+      25.8s no call to action #2 on the page; page now: mostbet Mostbet, title 'mostbet-bestpk.com'
+  -- attempt cta2: link_not_found
+       8.1s open http://mostbet-bestpk.com/ → HTTP 200, https://mostbet-bestpk.com/
+      16.1s no call to action #3 on the page; page now: mostbet Mostbet, title 'mostbet-bestpk.com'
+== mostbet-pakistan.tech [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      29.0s open https://mostbet-pakistan.tech/ → HTTP 200, https://mostbet-pakistan.tech/
+      54.8s link https://mostbet-pakistan.tech/play (scan: 1xBet) not on the page now; page now: mostbet Mostbet, title 'mostbet-pakistan.tech'
+  -- attempt cta0: link_not_found
+      11.9s open https://mostbet-pakistan.tech/ → HTTP 200, https://mostbet-pakistan.tech/
+      29.5s no call to action #1 on the page; page now: mostbet Mostbet, title 'mostbet-pakistan.tech'
+  -- attempt cta1: link_not_found
+       7.9s open https://mostbet-pakistan.tech/ → HTTP 200, https://mostbet-pakistan.tech/
+      15.9s no call to action #2 on the page; page now: mostbet Mostbet, title 'mostbet-pakistan.tech'
+  -- attempt cta2: open_failed
+      50.4s open https://mostbet-pakistan.tech/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta2: link_not_found
+      16.3s open http://mostbet-pakistan.tech/ → HTTP 200, https://mostbet-pakistan.tech/
+      24.3s no call to action #3 on the page; page now: mostbet Mostbet, title 'mostbet-pakistan.tech'
+== mostbetpkr.org [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      22.9s open https://mostbetpkr.org/ → HTTP 200, https://mostbetpkr.org/
+      35.7s link https://k9winpkr2.com/?aff=kny (scan: k9winpkr2.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet: ہر میچ میں جیتنے کا موقع'
+  -- attempt cta0: link_not_found
+      12.9s open https://mostbetpkr.org/ → HTTP 200, https://mostbetpkr.org/
+      30.5s no call to action #1 on the page; page now: mostbet Mostbet, title 'Mostbet: ہر میچ میں جیتنے کا موقع'
+  -- attempt cta1: link_not_found
+       8.5s open https://mostbetpkr.org/ → HTTP 200, https://mostbetpkr.org/
+      12.4s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet: ہر میچ میں جیتنے کا موقع'
+  -- attempt cta2: link_not_found
+      21.3s open https://mostbetpkr.org/ → HTTP 200, https://mostbetpkr.org/
+      25.1s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet: ہر میچ میں جیتنے کا موقع'
+== mostbetpkr.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      33.6s open https://mostbetpkr.com/ → HTTP 200, https://mostbetpkr.com/
+      46.4s link https://k9winpkr2.com/?aff=kny (scan: k9winpkr2.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet: تیز رفتار بیٹنگ اور شاندار بونس'
+  -- attempt cta0: link_not_found
+      12.6s open https://mostbetpkr.com/ → HTTP 200, https://mostbetpkr.com/
+      17.1s no call to action #1 on the page; page now: mostbet Mostbet, title 'Mostbet: تیز رفتار بیٹنگ اور شاندار بونس'
+  -- attempt cta1: open_failed
+      54.8s open https://mostbetpkr.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta1: link_not_found
+      22.1s open http://mostbetpkr.com/ → HTTP 200, https://mostbetpkr.com/
+      26.2s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet: تیز رفتار بیٹنگ اور شاندار بونس'
+  -- attempt cta2: link_not_found
+      30.5s open http://mostbetpkr.com/ → HTTP 200, https://mostbetpkr.com/
+      35.1s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet: تیز رفتار بیٹنگ اور شاندار بونس'
+== pakistantribe.com [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      30.7s open https://pakistantribe.com/ (referer Google) → HTTP 200, https://pakistantribe.com/
+      34.4s page brand by content: mostbet Mostbet
+      36.2s cursor to brand mark <BODY> 'Mostbet Pakistan \n                    \n                \n\n   '
+      42.4s scrolled down two screens and back
+== pkmostbet.net [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      46.5s open https://pkmostbet.net/ → HTTP 200, https://pkmostbet.net/
+      58.4s link https://c4.maxcloudlink.com/?ch=4CVQH (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'PKMOSTBET - PLATAFORMA OFICIAL - 🎁 - PKMOSTBET.COM'
+  -- attempt cta0: clicked_stayed
+      15.3s open https://pkmostbet.net/ → HTTP 200, https://pkmostbet.net/
+      18.2s call to action #1: 'Spins O’ Gold Fortune Play\n\nبلیو پرنٹ گیمنگ'
+      24.5s click at 814,-312
+      63.7s stayed on the site: https://pkmostbet.net/
+  -- attempt cta1: open_failed
+      52.7s open https://pkmostbet.net/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta1: link_not_found
+       8.4s open http://pkmostbet.net/ → HTTP 200, https://pkmostbet.net/
+      11.3s no call to action #2 on the page; page now: mostbet Mostbet, title 'PKMOSTBET - PLATAFORMA OFICIAL - 🎁 - PKMOSTBET.COM'
+  -- attempt cta2: link_not_found
+       9.3s open http://pkmostbet.net/ → HTTP 200, https://pkmostbet.net/
+      12.1s no call to action #3 on the page; page now: mostbet Mostbet, title 'PKMOSTBET - PLATAFORMA OFICIAL - 🎁 - PKMOSTBET.COM'
+== mostbetpkguide.com [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      35.8s open https://mostbetpkguide.com/ → HTTP 200, https://mostbetpkguide.com/
+      38.4s page brand by content: mostbet Mostbet
+      40.3s cursor to brand mark <IMG> 'Mostbet PK Guide target logo'
+      46.4s scrolled down two screens and back
+== aviatorpk.com [mb_page_other] → REJECTED: link_not_found: no call to action #1
+  -- attempt link0: link_not_found
+      28.6s open https://aviatorpk.com/mostbet-aviator → HTTP 402, https://aviatorpk.com/mostbet-aviator
+      39.2s link https://royalx666.com/?refer_id=101210078830&link_from=promoter (scan: Royal x Casino) not on the page now; page now: non_gambling Deployment Paused, title 'Deployment Paused'
+  -- attempt link1: link_not_found
+       7.3s open https://aviatorpk.com/mostbet-aviator → HTTP 402, https://aviatorpk.com/mostbet-aviator
+      17.9s link https://www.2888bet00.com/?r=ewj3769 (scan: via 2888bet00.com) not on the page now; page now: non_gambling Deployment Paused, title 'Deployment Paused'
+  -- attempt link2: link_not_found
+      25.8s open https://aviatorpk.com/mostbet-aviator → HTTP 402, https://aviatorpk.com/mostbet-aviator
+      36.3s link https://www.dk222app.net/?r=gyn2214 (scan: via dk222app.net) not on the page now; page now: non_gambling Deployment Paused, title 'Deployment Paused'
+  -- attempt link3: link_not_found
+       7.1s open https://aviatorpk.com/mostbet-aviator → HTTP 402, https://aviatorpk.com/mostbet-aviator
+      17.8s link https://royalx666.com/p0013/index.html?refer_id=101210078830 (scan: via royalx666.com) not on the page now; page now: non_gambling Deployment Paused, title 'Deployment Paused'
+  -- attempt cta0: link_not_found
+      40.3s open https://aviatorpk.com/mostbet-aviator → HTTP 402, https://aviatorpk.com/mostbet-aviator
+      42.9s no call to action #1 on the page; page now: non_gambling Deployment Paused, title 'Deployment Paused'
+== jetbluegives.org [mb_page_other] → ACCEPTED
+  -- attempt page0: shown
+      10.4s open https://jetbluegives.org/ → HTTP 200, https://jetbluegives.org/
+      16.1s page brand by content: other_gambling Aviator Pakistan
+      19.5s cursor to brand mark <IMG> 'aviator pakistan'
+      25.6s scrolled down two screens and back
+== chicken-road2.pk [mb_page_other] → REJECTED: link_not_found: no element with https://chicken-road2.pk/go/linebet/
+  -- attempt link0: clicked_stayed
+       9.2s open https://chicken-road2.pk/mostbet/ (referer Google) phone → HTTP 200, https://chicken-road2.pk/mostbet/
+      15.0s link https://chicken-road2.pk/go/ (scan: Betwinner) found: 'LOGIN'
+      18.6s click at 305,377
+      57.8s stayed on the site: https://chicken-road2.pk/mostbet/
+  -- attempt link0: clicked_stayed
+      10.0s open https://chicken-road2.pk/mostbet/ (referer Google) phone → HTTP 200, https://chicken-road2.pk/mostbet/
+      27.6s link https://chicken-road2.pk/go/ (scan: Betwinner) found: 'LOGIN'
+      31.3s click at 305,377
+      85.4s stayed on the site: https://chicken-road2.pk/mostbet/
+  -- attempt link1: link_not_found
+      10.0s open https://chicken-road2.pk/mostbet/ (referer Google) phone → HTTP 200, https://chicken-road2.pk/mostbet/
+      23.0s link https://chicken-road2.pk/go/melbet/ (scan: Melbet) not on the page now; page now: mostbet Mostbet, title 'Play at Mostbet Casino – Slots, Table Games & VIP Rewards'
+  -- attempt link2: link_not_found
+      26.2s open https://chicken-road2.pk/mostbet/ (referer Google) phone → HTTP 200, https://chicken-road2.pk/mostbet/
+      39.3s link https://chicken-road2.pk/go/1xbet/ (scan: 1xBet) not on the page now; page now: mostbet Mostbet, title 'Play at Mostbet Casino – Slots, Table Games & VIP Rewards'
+  -- attempt link3: link_not_found
+       9.2s open https://chicken-road2.pk/mostbet/ (referer Google) phone → HTTP 200, https://chicken-road2.pk/mostbet/
+      22.1s link https://chicken-road2.pk/go/betwinner/ (scan: Fieryplay) not on the page now; page now: mostbet Mostbet, title 'Play at Mostbet Casino – Slots, Table Games & VIP Rewards'
+  -- attempt link4: link_not_found
+      28.4s open https://chicken-road2.pk/mostbet/ (referer Google) phone → HTTP 200, https://chicken-road2.pk/mostbet/
+      41.4s link https://chicken-road2.pk/go/linebet/ (scan: Sportbet.one) not on the page now; page now: mostbet Mostbet, title 'Play at Mostbet Casino – Slots, Table Games & VIP Rewards'
+== mightytips.guru [mb_page_other] → REJECTED: link_not_found: no element with https://grwptraq.com/?serial=61349212&creative_id=7566
+  -- attempt link0: link_not_found
+       8.2s open https://mightytips.guru/ → HTTP 200, https://mightytips.guru/
+      20.6s link https://mightytipsguru.megapari-591709.in (scan: Megapari) not on the page now; page now: other_gambling MightyTips, title 'پاکستان 2026 میں سر فہرست آن لائن بیٹنگ سائٹس | درجہ بندی می'
+  -- attempt link1: link_not_found
+      29.1s open https://mightytips.guru/ → HTTP 200, https://mightytips.guru/
+      41.5s link https://refpa3665.com/L?tag=d_4159164m_2170c_&site=4159164&ad=2170 (scan: Melbet) not on the page now; page now: other_gambling MightyTips, title 'پاکستان 2026 میں سر فہرست آن لائن بیٹنگ سائٹس | درجہ بندی می'
+  -- attempt link2: link_not_found
+       8.2s open https://mightytips.guru/ → HTTP 200, https://mightytips.guru/
+      20.6s link https://redirspinner.com/2lzR?p=%2Fregistration%2F (scan: Spinbetter) not on the page now; page now: other_gambling MightyTips, title 'پاکستان 2026 میں سر فہرست آن لائن بیٹنگ سائٹس | درجہ بندی می'
+  -- attempt link3: link_not_found
+      25.4s open https://mightytips.guru/ → HTTP 200, https://mightytips.guru/
+      37.8s link https://reffpa.com/L?tag=d_4159070m_1599c_&site=4159070&ad=1599 (scan: 1xBet) not on the page now; page now: other_gambling MightyTips, title 'پاکستان 2026 میں سر فہرست آن لائن بیٹنگ سائٹس | درجہ بندی می'
+  -- attempt link4: link_not_found
+      25.9s open https://mightytips.guru/ → HTTP 200, https://mightytips.guru/
+      38.3s link https://grwptraq.com/?serial=61349212&creative_id=7566 (scan: grwptraq.com) not on the page now; page now: other_gambling MightyTips, title 'پاکستان 2026 میں سر فہرست آن لائن بیٹنگ سائٹس | درجہ بندی می'
+== mostbet-khelo.net [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      22.8s open https://mostbet-khelo.net/ → HTTP 200, https://mostbet-khelo.net/
+      26.4s page brand by content: mostbet Mostbet
+      28.0s cursor to brand mark <H1> 'Welcome to Mostbet Pakistan —\n          Your Ultimate Cricke'
+      34.1s scrolled down two screens and back
+== mostbet-vip.net [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      18.6s open https://mostbet-vip.net/ → HTTP 200, https://mostbet-vip.net/
+      22.4s page brand by content: mostbet Mostbet
+      23.7s cursor to brand mark <H1> "Play Smart, Win Big — Mostbet Pakistan's Premier Online Casi"
+      29.9s scrolled down two screens and back
+== mostbetcom.org [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      18.8s open https://mostbetcom.org/ → HTTP 200, https://mostbetcom.org/
+      30.7s link https://77mvp.win/?cid=4291909 (scan: 77MVP) not on the page now; page now: mostbet Mostbet, title 'mostbet com | JazzCash Easypaisa tayyar ke sath Slot Online '
+  -- attempt cta0: landed
+       9.2s open https://mostbetcom.org/ → HTTP 200, https://mostbetcom.org/
+      12.8s call to action #1: 'Abhi Register Karein'
+      22.8s click at 692,671
+      46.1s left the site → https://666jj77.com/?cid=9084618
+      46.1s landing: other_gambling JJ77.com - Online Slots (gambling_words_unrecognized)
+== mostbetdownload.bet [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      13.4s open https://mostbetdownload.bet/ → HTTP 200, https://mostbetdownload.bet/
+      25.3s link https://77mvp.top/?cid=3730651 (scan: 77MVP) not on the page now; page now: mostbet Mostbet, title 'mostbet download - Pakistan Online ke liye Casino Online & S'
+  -- attempt cta0: landed
+      10.0s open https://mostbetdownload.bet/ → HTTP 200, https://mostbetdownload.bet/
+      13.7s call to action #1: 'Register\n🎁 100% BONUS'
+      21.7s click at 539,682
+      74.2s left the site → https://hh98.game/?qd=4iwxi
+      74.3s landing: other_gambling HH98 Game Slot Machine Casino (gambling_words_unrecognized)
+== mostbetgame.app [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      17.6s open https://mostbetgame.app/ → HTTP 200, https://mostbetgame.app/
+      29.3s link https://77mvp.win/?cid=4291909 (scan: 77MVP) not on the page now; page now: mostbet Mostbet, title 'mostbet game | Casino Online & Sportsbook with JazzCash Easy'
+  -- attempt cta0: landed
+      18.1s open https://mostbetgame.app/ → HTTP 200, https://mostbetgame.app/
+      21.7s call to action #1: 'Abhi Register Karein'
+      32.6s click at 692,671
+      59.8s left the site → https://666jj77.com/?cid=9084618
+      59.8s landing: other_gambling JJ77.com - Online Slots (gambling_words_unrecognized)
+== mostbetgames.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      24.0s open https://mostbetgames.net/ → HTTP 200, https://mostbetgames.net/
+      35.8s link https://77mvp.win/?cid=4291909 (scan: 77MVP) not on the page now; page now: mostbet Mostbet, title 'mostbet games Pakistan: Casino Gambling & Sportsbook'
+  -- attempt cta0: landed
+      18.2s open https://mostbetgames.net/ → HTTP 200, https://mostbetgames.net/
+      21.9s call to action #1: 'Abhi Register Karein'
+      32.1s click at 692,671
+      45.8s left the site → https://666jj77.com/?cid=9084618
+      45.8s landing: other_gambling JJ77.com - Online Slots (gambling_words_unrecognized)
+== mostbetgame.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      23.8s open https://mostbetgame.net/ → HTTP 200, https://mostbetgame.net/
+      35.7s link https://77mvp.top/?cid=3730651 (scan: 77MVP) not on the page now; page now: mostbet Mostbet, title 'mostbet game | JazzCash Easypaisa ke sath Slot Online Pakist'
+  -- attempt cta0: landed
+      26.2s open https://mostbetgame.net/ → HTTP 200, https://mostbetgame.net/
+      29.7s call to action #1: 'Register\n🎁 100% BONUS'
+      38.1s click at 539,682
+      87.2s left the site → https://hh98.game/?qd=4iwxi
+      87.2s landing: other_gambling HH98 Game Slot Machine Casino (gambling_words_unrecognized)
+== mostbetlogin.app [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      12.7s open https://mostbetlogin.app/ → HTTP 200, https://mostbetlogin.app/
+      24.4s link https://77mvp.top/?cid=3730651 (scan: 77MVP) not on the page now; page now: mostbet Mostbet, title 'mostbet login Pakistan players: Online Slot & Sportsbook'
+  -- attempt cta0: landed
+      24.2s open https://mostbetlogin.app/ → HTTP 200, https://mostbetlogin.app/
+      27.7s call to action #1: 'Register\n🎁 100% BONUS'
+      36.3s click at 539,682
+      85.4s left the site → https://hh98.game/?qd=4iwxi
+      85.4s landing: other_gambling HH98 Game Slot Machine Casino (gambling_words_unrecognized)
+== mostbetonline.app [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.5s open https://mostbetonline.app/ → HTTP 200, https://mostbetonline.app/
+      19.3s link https://77mvp.top/?cid=3730651 (scan: 77MVP) not on the page now; page now: mostbet Mostbet, title 'mostbet online Pakistan Online: Online Slot & Sportsbook'
+  -- attempt cta0: open_failed
+      50.2s open https://mostbetonline.app/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta0: landed
+       7.9s open http://mostbetonline.app/ → HTTP 200, https://mostbetonline.app/
+      11.7s call to action #1: 'Register\n🎁 100% BONUS'
+      20.5s click at 539,682
+      52.9s left the site → https://hh98.game/?qd=4iwxi
+      52.9s landing: other_gambling HH98 Game Slot Machine Casino (gambling_words_unrecognized)
+== mostbetpakistan.pro [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.5s open https://mostbetpakistan.pro/ → HTTP 200, https://mostbetpakistan.pro/
+      19.4s link https://77mvp.win/?cid=4291909 (scan: 77MVP) not on the page now; page now: mostbet Mostbet, title 'mostbet pakistan | Online Casino & Slot Games with JazzCash '
+  -- attempt cta0: landed
+       9.4s open https://mostbetpakistan.pro/ → HTTP 200, https://mostbetpakistan.pro/
+      12.9s call to action #1: 'Abhi Register Karein'
+      23.2s click at 692,671
+      52.4s left the site → https://666jj77.com/?cid=9084618
+      52.5s landing: other_gambling JJ77.com - Online Slots (gambling_words_unrecognized)
+== mostbetpakistan.app [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       9.8s open https://mostbetpakistan.app/ → HTTP 200, https://mostbetpakistan.app/
+      21.6s link https://77mvp.top/?cid=3730651 (scan: 77MVP) not on the page now; page now: mostbet Mostbet, title 'mostbet pakistan - Pakistan players ke liye Casino Online & '
+  -- attempt cta0: landed
+      23.9s open https://mostbetpakistan.app/ → HTTP 200, https://mostbetpakistan.app/
+      27.6s call to action #1: 'Register\n🎁 100% BONUS'
+      35.8s click at 539,682
+      84.8s left the site → https://hh98.game/?qd=4iwxi
+      84.8s landing: other_gambling HH98 Game Slot Machine Casino (gambling_words_unrecognized)
+== mostbetpk.bet [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      18.0s open https://mostbetpk.bet/ → HTTP 200, https://mostbetpk.bet/
+      29.9s link https://77mvp.win/?cid=4291909 (scan: 77MVP) not on the page now; page now: mostbet Mostbet, title 'mostbet pk Pakistan players: Real Money Casino & Slots'
+  -- attempt cta0: landed
+       8.0s open https://mostbetpk.bet/ → HTTP 200, https://mostbetpk.bet/
+      11.8s call to action #1: 'Abhi Register Karein'
+      21.9s click at 692,671
+      45.6s left the site → https://666jj77.com/?cid=9084618
+      45.6s landing: other_gambling JJ77.com - Online Slots (gambling_words_unrecognized)
+== mostbetpky.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       8.0s open https://mostbetpky.net/ → HTTP 200, https://mostbetpky.net/
+      19.7s link https://77mvp.top/?cid=3730651 (scan: 77MVP) not on the page now; page now: mostbet Mostbet, title 'mostbetpky - Pakistan 2026 ke liye Casino Gambling & Sportsb'
+  -- attempt cta0: open_failed
+      50.2s open https://mostbetpky.net/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta0: landed
+      16.0s open http://mostbetpky.net/ → HTTP 200, https://mostbetpky.net/
+      19.8s call to action #1: 'Register\n🎁 100% BONUS'
+      28.2s click at 539,682
+      60.6s left the site → https://hh98.game/?qd=4iwxi
+      60.6s landing: other_gambling HH98 Game Slot Machine Casino (gambling_words_unrecognized)
+== mostbetrules.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      28.1s open https://mostbetrules.com/ → HTTP 200, https://mostbetrules.com/
+      39.9s link https://77mvp.top/?cid=3730651 (scan: 77MVP) not on the page now; page now: mostbet Mostbet, title 'mostbet rules - Pakistan ke liye Casino Gambling & Sportsboo'
+  -- attempt cta0: landed
+      24.8s open https://mostbetrules.com/ → HTTP 200, https://mostbetrules.com/
+      28.5s call to action #1: 'Register\n🎁 100% BONUS'
+      36.8s click at 539,682
+      69.2s left the site → https://hh98.game/?qd=4iwxi
+      69.2s landing: other_gambling HH98 Game Slot Machine Casino (gambling_words_unrecognized)
+== mostbett.com.pk [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      10.1s open https://mostbett.com.pk/ → HTTP 200, https://mostbett.com.pk/
+      20.7s link https://Lucky-100.com/apk-pk.html (scan: via lucky-100.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet سرکاری پاکستان | آن لائن کیسینو، APK ڈاؤن لوڈ اور سل'
+  -- attempt cta0: open_failed
+      50.3s open https://mostbett.com.pk/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta0: link_not_found
+       9.4s open http://mostbett.com.pk/ → HTTP 200, https://mostbett.com.pk/
+      13.6s no call to action #1 on the page; page now: mostbet Mostbet, title 'Mostbet سرکاری پاکستان | آن لائن کیسینو، APK ڈاؤن لوڈ اور سل'
+  -- attempt cta1: link_not_found
+       8.1s open http://mostbett.com.pk/ → HTTP 200, https://mostbett.com.pk/
+      12.1s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet سرکاری پاکستان | آن لائن کیسینو، APK ڈاؤن لوڈ اور سل'
+  -- attempt cta2: link_not_found
+       7.2s open http://mostbett.com.pk/ → HTTP 200, https://mostbett.com.pk/
+      11.2s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet سرکاری پاکستان | آن لائن کیسینو، APK ڈاؤن لوڈ اور سل'
+== online-betting.pk [mb_page_other] → ACCEPTED
+  -- attempt link0: landed
+      10.9s open https://online-betting.pk/mostbet/ → HTTP 200, https://online-betting.pk/mostbet/
+      14.3s link https://online-betting.pk/go/melbet (scan: Melbet) found: 'Visit'
+      24.3s click at 1090,295
+      69.2s left the site → https://1xlite-77115.top/en?tag=d_5126370m_97c_&site=5126370&ad=97&pb=b8622bef506d4daf8c8b46fa6b204a5c&click_id=wb5nofqt
+      69.3s landing: other_gambling 1xBet (fields:1xBet)
+== pakbetguide.com [mb_page_other] → ACCEPTED
+  -- attempt page0: shown
+      22.6s open https://pakbetguide.com/ → HTTP 200, https://pakbetguide.com/
+      25.2s page brand by content: other_gambling Best Betting Apps in Pakistan 2026
+      26.4s cursor to brand mark <H1> 'PakBetGuide Official Website: Best Betting Apps in Pakistan'
+      32.5s scrolled down two screens and back
+== pk-mostbet.com [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      27.1s open https://pk-mostbet.com/ → HTTP 200, https://pk-mostbet.com/
+      29.7s page brand by content: mostbet Mostbet
+      31.8s cursor to brand mark <IMG> 'Mostbet'
+      38.0s scrolled down two screens and back
+== ranabrothers.pk [mb_page_other] → ACCEPTED
+  -- attempt page0: shown
+      11.2s open https://ranabrothers.pk/ → HTTP 200, https://ranabrothers.pk/
+      17.0s page brand by content: other_gambling Aviator Pakistan
+      20.4s cursor to brand mark <IMG> 'aviator pakistan'
+      26.5s scrolled down two screens and back
+== pakistan-betting-apps.com [mb_page_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      22.6s open https://pakistan-betting-apps.com/mostbet/ → HTTP 200, https://pakistan-betting-apps.com/mostbet/
+      33.4s link https://reffpa.com/L?tag=d_4860316m_1599c_ (scan: 1xBet) not on the page now; page now: mostbet Mostbet, title 'Mostbet APP Pakistan | Claim Your 125% Welcome Bonus (Up to '
+  -- attempt link1: link_not_found
+      47.1s open https://pakistan-betting-apps.com/mostbet/ → HTTP 200, https://pakistan-betting-apps.com/mostbet/
+      57.8s link https://4721030.megapari-632509.net (scan: Megapari) not on the page now; page now: mostbet Mostbet, title 'Mostbet APP Pakistan | Claim Your 125% Welcome Bonus (Up to '
+  -- attempt link2: link_not_found
+      18.5s open https://pakistan-betting-apps.com/mostbet/ → HTTP 200, https://pakistan-betting-apps.com/mostbet/
+      29.3s link https://refpa3665.com/L?tag=d_4721084m_2170c_ (scan: Melbet) not on the page now; page now: mostbet Mostbet, title 'Mostbet APP Pakistan | Claim Your 125% Welcome Bonus (Up to '
+  -- attempt cta0: clicked_stayed
+       7.6s open https://pakistan-betting-apps.com/mostbet/ → HTTP 200, https://pakistan-betting-apps.com/mostbet/
+      10.4s call to action #1: 'Betting Apps'
+      14.5s click at 389,65
+      53.7s stayed on the site: https://pakistan-betting-apps.com/mostbet/#
+  -- attempt cta1: clicked_stayed
+      23.0s open https://pakistan-betting-apps.com/mostbet/ → HTTP 200, https://pakistan-betting-apps.com/mostbet/
+      25.8s call to action #2: 'PariPulse Pakistan | APK Download, 40,000 PKR Bonus & greatw'
+      31.5s click at 380,252
+      70.7s stayed on the site: https://pakistan-betting-apps.com/mostbet/
+  -- attempt cta2: clicked_stayed
+      19.5s open https://pakistan-betting-apps.com/mostbet/ → HTTP 200, https://pakistan-betting-apps.com/mostbet/
+      22.3s call to action #3: '1xBet App Download in Pakistan | Official APK & +100% Bonus'
+      27.8s click at 652,252
+      67.0s stayed on the site: https://pakistan-betting-apps.com/mostbet/

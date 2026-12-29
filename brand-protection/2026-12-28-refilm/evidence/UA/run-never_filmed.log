@@ -1,0 +1,14 @@
+10 to record, 2 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 149.88.110.43
+[0] REJ 5x mono_other      freeprogs.kiev.ua              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] OK  1x mono_other      igrushka-service.com.ua        
+[1] REJ 4x mb_page_other   kasino128.com                  open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] OK  3x mono_other      mostbet.if.ua                  
+[1] OK  4x mono_other      mostbet.uz.ua                  
+[0] REJ 4x mono_other      multiplaz.com.ua               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 4x mono_other      oknatop.com.ua                 open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x mono_other      porohobot.net                  open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 4x mono_other      stilnaya-svadba.com.ua         open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x mono_other      webtelegram.net                open_failed: Error: Page.goto: NS_ERROR_NET_RESET

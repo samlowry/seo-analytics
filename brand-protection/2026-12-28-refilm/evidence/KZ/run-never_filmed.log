@@ -1,0 +1,24 @@
+20 to record, 26 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.138.11.12
+[1] REJ 2x mono_mixed      game-online-top951.site        open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 6x mono_other      311streamsystem.com            landed on mostbet Mostbet
+[1] REJ 5x mono_other      gnyda.org                      landed on mostbet Mostbet
+[1] REJ 4x mono_other      most-betcasino.bar             landed on mostbet Mostbet
+[1] REJ 2x mono_mixed      mostbet-casino-kz.ru           clicked_stayed
+[1] REJ 1x mono_other      mostbet-casinospinn.pro        no other brand recognised on the page (mostbet Mostbet)
+[0] REJ 6x mono_other      math-res-pub.org               landed on mostbet Mostbet
+[0] OK  2x mono_mixed      asiavent1.kz                   
+[1] OK  2x mono_mixed      alma-med.kz                    
+[1] OK  1x mono_mixed      azmar.kz                       
+[0] OK  2x mono_other      aviator-mosbet.kz              
+[0] OK  1x mono_mixed      casinomostbetkz.com            
+[1] REJ 2x mono_mixed      bk-mostbet-kz-1.top            open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 1x mono_mixed      most-casino-amp.kz             link_not_found: no element with https://most-casino-amp.kz/go-play-ccz
+[0] OK  3x mono_mixed      deal-play-kaz3.top             
+[0] REJ 1x mono_other      mostbetcasinokz.com.kz         no other brand recognised on the page (non_gambling 404 Not Found)
+[0] REJ 1x mono_other      mostbetkz-online.com           no other brand recognised on the page (mostbet Mostbet)
+[1] REJ 4x mono_other      mostbet2kz.com                 landed on non_gambling
+[0] REJ 1x mono_other      omegasports.kz                 no other brand recognised on the page (non_gambling 403 Forbidden)
+[1] OK  3x mono_mixed      rewardslotsteppe1.top          

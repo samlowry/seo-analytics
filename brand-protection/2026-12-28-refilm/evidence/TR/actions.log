@@ -1,0 +1,248 @@
+== mostbet-tr-online.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       4.5s open https://mostbet-tr-online.com/ → HTTP 200, https://mostbet-tr-online.com/
+      15.5s link https://mostbet-tr-online.com/go/login (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Türkiye: Gerçek Para Kazanın!'
+  -- attempt cta0: open_failed
+       7.6s open https://mostbet-tr-online.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.4s open http://mostbet-tr-online.com/ → HTTP 200, https://mostbet-tr-online.com/
+       6.0s call to action #1: 'Giriş'
+      10.2s click at 1071,41
+      48.4s left the site → https://tk45--tikitaka.com/en/registration?mid=235202_2195627&fluid=da9c24c5-df20-40e2-adfc-7f32d6bae3c0&clickid=01MAZB6
+      48.4s landing: other_gambling Tikitaka (gambling_words_unrecognized)
+== mostbet-t.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      19.4s open https://mostbet-t.com/ → HTTP 200, https://mostbet-t.com/
+      30.2s link https://mostbet-t.com/go/login (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Türkiye: Gerçek Para Casino Avantajları'
+  -- attempt cta0: open_failed
+      10.2s open https://mostbet-t.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       8.9s open http://mostbet-t.com/ → HTTP 200, https://mostbet-t.com/
+      11.6s call to action #1: 'Giriş'
+      15.8s click at 1063,35
+      55.1s stayed on the site: https://mostbet-t.com/
+  -- attempt cta1: open_failed
+      21.5s open http://mostbet-t.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetclub.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       3.1s open https://mostbetclub.com/ → HTTP 403, https://mostbetclub.com/
+      13.9s link https://roysshort.com/ceoRoys (scan: www.casinoroys422.com) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link1: open_failed
+      10.3s open https://mostbetclub.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: open_failed
+       4.6s open http://mostbetclub.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetgirisi.net [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      34.7s open https://mostbetgirisi.net/ → HTTP 200, https://mostbetgirisi.net/
+      38.4s page brand by content: mostbet Mostbet
+      40.9s cursor to brand mark <BODY> '×\n          \n            \n              \n            \n      '
+      47.1s scrolled down two screens and back
+== mostsbet.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      30.3s open https://mostsbet.com/ (referer Google) phone → HTTP 200, https://mostsbet.com/
+      41.9s link https://t2po.com/hizli-giris (scan: poliwin251.com) not on the page now; page now: other_gambling mostsbet.com is registered at Namecheap, title 'mostsbet.com is registered at Namecheap'
+  -- attempt link1: link_not_found
+       5.1s open https://mostsbet.com/ (referer Google) phone → HTTP 200, https://mostsbet.com/
+      16.6s link https://t2m.co/okanparavan (scan: Herkülbet) not on the page now; page now: other_gambling mostsbet.com is registered at Namecheap, title 'mostsbet.com is registered at Namecheap'
+  -- attempt cta0: open_failed
+      12.3s open https://mostsbet.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: link_not_found
+       4.5s open http://mostsbet.com/ (referer Google) phone → HTTP 200, https://mostsbet.com/
+       8.1s no call to action #1 on the page; page now: other_gambling mostsbet.com is registered at Namecheap, title 'mostsbet.com is registered at Namecheap'
+  -- attempt cta1: link_not_found
+       4.7s open http://mostsbet.com/ (referer Google) phone → HTTP 200, https://mostsbet.com/
+       8.2s no call to action #2 on the page; page now: other_gambling mostsbet.com is registered at Namecheap, title 'mostsbet.com is registered at Namecheap'
+  -- attempt cta2: open_failed
+      15.1s open http://mostsbet.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== trmostbet.info [bait] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       7.5s open https://trmostbet.info/ → HTTP 200, https://trmostbet.info/
+      18.6s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=37038 (scan: 17JL) not on the page now; page now: other_gambling Cafe Casino: Play Real Money Slots, Jackpots & Table Games, title 'Cafe Casino: Play Real Money Slots, Jackpots & Table Games'
+  -- attempt cta0: open_failed
+       7.0s open https://trmostbet.info/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       6.2s open http://trmostbet.info/ → HTTP 200, https://trmostbet.info/
+       9.0s call to action #1: 'Download App'
+      12.5s click at 640,412
+      51.6s stayed on the site: https://trmostbet.info/fortune-apk.html
+  -- attempt cta1: open_failed
+      11.7s open http://trmostbet.info/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== trmostbetdownload.com [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.9s open https://trmostbetdownload.com/ → HTTP 200, https://trmostbetdownload.com/
+      18.0s link https://c2.maxcloudlink.com/?ch=C260V&wid=40200 (scan: 17JL) not on the page now; page now: other_gambling Inclave Casino, title 'Inclave Casino | Fast Login, Real Money Games & Top Sites'
+  -- attempt cta0: open_failed
+      19.8s open https://trmostbetdownload.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       9.1s open http://trmostbetdownload.com/ → HTTP 200, https://trmostbetdownload.com/
+      12.0s call to action #1: 'Sign Up'
+      16.1s click at 815,32
+      16.8s new tab https://www.atm777j.com/?business_id=2898665 → opened in the recorded page
+      24.4s left the site → https://www.atm777j.com/?business_id=2898665
+      24.5s landing: other_gambling ATM777 (gambling_words_unrecognized)
+== trmostbetapp.com [bait] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       3.8s open https://trmostbetapp.com/ → HTTP 200, https://trmostbetapp.com/
+      14.8s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=39933 (scan: 17JL) not on the page now; page now: other_gambling Cafe Casino: Play Real Money Slots, Jackpots & Table Games, title 'Cafe Casino: Play Real Money Slots, Jackpots & Table Games'
+  -- attempt cta0: open_failed
+      15.1s open https://trmostbetapp.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: error
+       3.8s open http://trmostbetapp.com/ → HTTP 200, https://trmostbetapp.com/
+       6.7s call to action #1: 'Play Now'
+      16.6s click at 510,194
+      17.5s new tab https://www.atm777j.com/?business_id=2898665 → opened in the recorded page
+      25.5s left the site → https://www.atm777j.com/?business_id=2898665
+      25.6s landing: other_gambling ATM777 (gambling_words_unrecognized)
+      43.6s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt cta1: clicked_stayed
+       3.8s open http://trmostbetapp.com/ → HTTP 200, https://trmostbetapp.com/
+       6.7s call to action #2: 'Join Now'
+      10.5s click at 455,316
+      49.7s stayed on the site: https://trmostbetapp.com/create-user.html
+  -- attempt cta2: clicked_stayed
+       3.6s open http://trmostbetapp.com/ → HTTP 200, https://trmostbetapp.com/
+       6.5s call to action #3: 'Download trmostbetapp.com App & View Guide'
+      15.3s click at 640,260
+      54.5s stayed on the site: https://trmostbetapp.com/
+== emlakgazetesi.com [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      37.4s open https://emlakgazetesi.com/ → HTTP 200, https://emlakgazetesi.com/
+      62.5s bot check did not clear; stop
+== 2025mostbet.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      39.4s open https://2025mostbet.com/ (referer Google) phone → HTTP 403, https://2025mostbet.com/
+      50.0s link https://t2po.com/hizli-giris (scan: poliwin251.com) not on the page now; page now: mostbet Mostbet, title 'Access denied | 2025mostbet.com used Cloudflare to restrict '
+  -- attempt link1: link_not_found
+       5.5s open https://2025mostbet.com/ (referer Google) phone → HTTP 403, https://2025mostbet.com/
+      16.1s link https://t2m.co/okanparavan (scan: Herkülbet) not on the page now; page now: mostbet Mostbet, title 'Access denied | 2025mostbet.com used Cloudflare to restrict '
+  -- attempt cta0: open_failed
+      18.3s open https://2025mostbet.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: open_failed
+       7.3s open http://2025mostbet.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== filyosvadisi.com [mono_other] → REJECTED: open_failed: Error: Page.goto: Navigation to "http://filyosvadisi.com/" is interrupted by another navigation to "http://filyosvadisi.com/"
+  -- attempt link0: open_failed
+      50.4s open https://filyosvadisi.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+       6.2s open http://filyosvadisi.com/ → failed: Error: Page.goto: Navigation to "http://filyosvadisi.com/" is interrupted by another navigation to "http://filyosvadisi.com/"
+== mostbet-turkey.vip [discredit] → ACCEPTED
+  -- attempt page0: shown
+       6.0s open https://mostbet-turkey.vip/ → HTTP 200, https://mostbet-turkey.vip/
+       8.8s page brand by content: non_gambling TR Crypto
+      10.8s cursor to brand mark <A> ''
+      16.9s scrolled down two screens and back
+== iconjane.com [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      31.1s open https://iconjane.com/ → HTTP 200, https://www.iconjane.com/
+      56.3s bot check did not clear; stop
+== mostbetgiris.ink [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      20.1s open https://mostbetgiris.ink/ (referer Google) phone → HTTP 200, https://mostbetgiris.ink/
+      31.6s link https://t2po.com/hizli-giris (scan: poliwin251.com) not on the page now; page now: mostbet Mostbet, title 'mostbetgiris.ink is registered at Namecheap'
+  -- attempt link1: link_not_found
+       7.6s open https://mostbetgiris.ink/ (referer Google) phone → HTTP 200, https://mostbetgiris.ink/
+      19.1s link https://t2m.co/okanparavan (scan: Herkülbet) not on the page now; page now: mostbet Mostbet, title 'mostbetgiris.ink is registered at Namecheap'
+  -- attempt link2: open_failed
+      14.8s open https://mostbetgiris.ink/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link2: link_not_found
+       7.0s open http://mostbetgiris.ink/ (referer Google) phone → HTTP 200, https://mostbetgiris.ink/
+      18.5s link https://casibomxtr.com/ (scan: Casibom) not on the page now; page now: mostbet Mostbet, title 'mostbetgiris.ink is registered at Namecheap'
+  -- attempt cta0: link_not_found
+       7.3s open http://mostbetgiris.ink/ (referer Google) phone → HTTP 200, https://mostbetgiris.ink/
+      10.7s no call to action #1 on the page; page now: mostbet Mostbet, title 'mostbetgiris.ink is registered at Namecheap'
+  -- attempt cta1: open_failed
+      19.5s open http://mostbetgiris.ink/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetguncel.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt page0: open_failed
+      52.6s open https://mostbetguncel.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt page0: open_failed
+       7.0s open http://mostbetguncel.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetgirisadresi.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      18.8s open https://mostbetgirisadresi.com/ → HTTP 200, https://mostbetgirisadresi.com/
+      29.6s link https://refpa28543.top/L?tag=d_51101m_1264c_bahiscisitelericom&site=51101&ad=1264 (scan: refpa28543.top) not on the page now; page now: mostbet Mostbet, title 'Mostbet, Mostbet Giriş, Mostbet Güncel Giriş Adresi'
+  -- attempt cta0: clicked_stayed
+       7.0s open https://mostbetgirisadresi.com/ → HTTP 200, https://mostbetgirisadresi.com/
+       9.8s call to action #1: 'Mostbet Güncel Giriş Adresi'
+      13.4s click at 178,339
+      52.5s stayed on the site: https://mostbetgirisadresi.com/mostbet-guncel-giris-adresi/
+  -- attempt cta1: clicked_stayed
+       6.5s open https://mostbetgirisadresi.com/ → HTTP 200, https://mostbetgirisadresi.com/
+       9.3s call to action #2: 'Mostbet Türkiye Güncel Giriş'
+      12.8s click at 1067,291
+      52.0s stayed on the site: https://mostbetgirisadresi.com/mostbet-turkiye-guncel-giris/
+  -- attempt cta2: open_failed
+      10.1s open https://mostbetgirisadresi.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta2: clicked_stayed
+       6.0s open http://mostbetgirisadresi.com/ → HTTP 200, https://mostbetgirisadresi.com/
+       8.6s call to action #3: 'Mostbet Bonus Nedir'
+      12.1s click at 1039,361
+      51.3s stayed on the site: https://mostbetgirisadresi.com/
+== mostbetguncel.net [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: link_not_found
+      15.8s open https://mostbetguncel.net/ (referer Google) phone → HTTP 403, https://mostbetguncel.net/
+      26.4s link https://t2po.com/hizli-giris (scan: poliwin251.com) not on the page now; page now: mostbet Mostbet, title 'Access denied | mostbetguncel.net used Cloudflare to restric'
+  -- attempt link1: open_failed
+      12.8s open https://mostbetguncel.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: open_failed
+       5.3s open http://mostbetguncel.net/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbetyenigirisi.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       5.6s open https://mostbetyenigirisi.com/ (referer Google) phone → HTTP 403, https://mostbetyenigirisi.com/
+      16.2s link https://t2po.com/hizli-giris (scan: poliwin251.com) not on the page now; page now: mostbet Mostbet, title 'Access denied | mostbetyenigirisi.com used Cloudflare to res'
+  -- attempt link1: link_not_found
+      11.3s open https://mostbetyenigirisi.com/ (referer Google) phone → HTTP 403, https://mostbetyenigirisi.com/
+      21.9s link https://t2m.co/okanparavan (scan: Herkülbet) not on the page now; page now: mostbet Mostbet, title 'Access denied | mostbetyenigirisi.com used Cloudflare to res'
+  -- attempt cta0: link_not_found
+       6.6s open https://mostbetyenigirisi.com/ (referer Google) phone → HTTP 403, https://mostbetyenigirisi.com/
+       9.2s no call to action #1 on the page; page now: mostbet Mostbet, title 'Access denied | mostbetyenigirisi.com used Cloudflare to res'
+  -- attempt cta1: link_not_found
+      15.2s open https://mostbetyenigirisi.com/ (referer Google) phone → HTTP 403, https://mostbetyenigirisi.com/
+      17.7s no call to action #2 on the page; page now: mostbet Mostbet, title 'Access denied | mostbetyenigirisi.com used Cloudflare to res'
+  -- attempt cta2: link_not_found
+       6.1s open https://mostbetyenigirisi.com/ (referer Google) phone → HTTP 403, https://mostbetyenigirisi.com/
+       8.7s no call to action #3 on the page; page now: mostbet Mostbet, title 'Access denied | mostbetyenigirisi.com used Cloudflare to res'
+== onlinefikirler.com [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+       5.9s open https://onlinefikirler.com/ → HTTP 200, https://onlinefikirler.com/
+      31.0s bot check did not clear; stop
+== sc2001.org [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      11.0s open https://sc2001.org/ → HTTP 200, https://sc2001.org/
+      36.2s bot check did not clear; stop
+== mostbetindir.info [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      21.3s open https://mostbetindir.info/ → HTTP 200, https://mostbetindir.info/
+      32.3s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=37039 (scan: 17JL) not on the page now; page now: other_gambling Cafe Casino: Real Money Online Slots, Blackjack & Fast Payou, title 'Cafe Casino: Real Money Online Slots, Blackjack & Fast Payou'
+  -- attempt cta0: open_failed
+      15.2s open https://mostbetindir.info/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       7.1s open http://mostbetindir.info/ → HTTP 200, https://mostbetindir.info/
+      10.0s call to action #1: 'Play Now'
+      20.0s click at 789,133
+      59.2s stayed on the site: https://mostbetindir.info/
+  -- attempt cta1: clicked_stayed
+       6.3s open http://mostbetindir.info/ → HTTP 200, https://mostbetindir.info/
+       9.2s call to action #2: 'Join Now and Win'
+      15.1s click at 640,289
+      54.3s stayed on the site: https://mostbetindir.info/
+  -- attempt cta2: open_failed
+      12.9s open http://mostbetindir.info/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== superanne.org [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      16.3s open https://superanne.org/ → HTTP 200, https://superanne.org/
+      41.4s bot check did not clear; stop
+== yenimostbet.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       5.8s open https://yenimostbet.com/ (referer Google) phone → HTTP 403, https://yenimostbet.com/
+      16.3s link https://t2po.com/hizli-giris (scan: poliwin251.com) not on the page now; page now: mostbet Mostbet, title 'Access denied | yenimostbet.com used Cloudflare to restrict '
+  -- attempt link1: open_failed
+      21.7s open https://yenimostbet.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: open_failed
+       6.9s open http://yenimostbet.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== yesilenerjiekb.com.tr [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      36.4s open https://yesilenerjiekb.com.tr/ (referer Google) → HTTP 200, https://www.yesilenerjiekb.com.tr/
+      40.2s link https://www.yesilenerjiekb.com.tr/go (scan: 1xBet) found: 'МОSТВЕТ 250 000 ТL ВОNUSU АL 👉'
+      43.5s click at 640,465
+      51.4s left the site → https://1xlite-9737.pro/en/block?tag=d_1741723m_1599c_cipc
+      51.4s landing: other_gambling 1xBet (fields:1xBet)

@@ -1,0 +1,15 @@
+== electroday.by [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      54.1s open https://electroday.by/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      54.0s open http://electroday.by/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-bel.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      53.4s open https://mostbet-bel.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+       8.0s open http://mostbet-bel.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== iphonepochinka.by [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      54.0s open https://iphonepochinka.by/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      50.3s open http://iphonepochinka.by/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.

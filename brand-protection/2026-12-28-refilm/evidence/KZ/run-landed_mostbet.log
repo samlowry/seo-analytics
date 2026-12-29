@@ -1,0 +1,11 @@
+7 to record, 0 done before
+/Users/samlowry/.cache/uv/archive-v0/DxKbDAnrkWW_cYJ5wWIEb/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.138.11.12
+[1] REJ 2x mono_mixed      8-mektep.kz                    clicked_stayed
+[0] REJ 2x mono_mixed      glang.kz                       clicked_stayed
+[1] OK  1x mono_mixed      kiggroup.kz                    
+[1] OK  2x mono_mixed      nkservice.kz                   
+[1] OK  1x mono_mixed      sulunur.kz                     
+[0] OK  4x mono_other      mostbet-k.com                  
+[1] OK  1x mono_mixed      vormac-edler.kz                

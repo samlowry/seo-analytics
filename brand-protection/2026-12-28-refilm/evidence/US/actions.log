@@ -1,0 +1,15 @@
+== gatewayaccount38.beauty [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      14.1s open https://gatewayaccount38.beauty/ → HTTP 200, https://gatewayaccount38.beauty/
+      25.6s link https://betoholictrack.name/zogxmUNO?sub1=7bc6ba60&sub2=XX (scan: 1xBet) not on the page now; page now: mostbet Mostbet, title 'Mostbet Bonus: 125% Up to $300 + 250 Free Spins'
+  -- attempt cta0: clicked_stayed
+      11.5s open https://gatewayaccount38.beauty/ → HTTP 200, https://gatewayaccount38.beauty/
+      14.9s call to action #1: 'Registration'
+      19.1s click at 924,32
+      58.2s stayed on the site: https://gatewayaccount38.beauty/registration/
+  -- attempt cta1: landed
+      19.4s open https://gatewayaccount38.beauty/ → HTTP 200, https://gatewayaccount38.beauty/
+      22.5s call to action #2: 'CLAIM YOUR MOSTBET BONUS'
+      26.3s click at 245,306
+      33.9s left the site → https://one-vv5895.com/en/?p=9psk&sub1=7bc6ba60&sub2=US&sub3=aefy74fmfbscetks
+      33.9s landing: other_gambling 1win (fields:1win)

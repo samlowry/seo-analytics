@@ -1,0 +1,51 @@
+== pemostbet.com [mono_other] → REJECTED: landed on non_gambling Attention Required!
+  -- attempt link0: link_not_found
+      18.7s open https://pemostbet.com/ → HTTP 200, https://pemostbet.com/
+      30.4s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=21067 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'mostbet en Peru | pemostbet'
+  -- attempt cta0: landed
+      15.8s open https://pemostbet.com/ → HTTP 200, https://pemostbet.com/
+      19.4s call to action #1: 'Registrarse'
+      23.5s click at 715,32
+      25.4s new tab https://eluckpe.vip/?ch=360001 → opened in the recorded page
+      57.1s left the site → https://eluckpe.vip/?ch=360001
+      57.1s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+      17.6s open https://pemostbet.com/ → HTTP 200, https://pemostbet.com/
+      21.1s call to action #2: 'Registrarse Ahora'
+      24.6s click at 542,336
+      63.8s stayed on the site: https://pemostbet.com/create-account.html
+  -- attempt cta2: landed
+       8.9s open https://pemostbet.com/ → HTTP 200, https://pemostbet.com/
+      12.5s call to action #3: 'Casino'
+      26.1s click at 603,682
+      43.6s new tab https://eluckpe.vip/?ch=360001 → opened in the recorded page
+      75.2s left the site → https://eluckpe.vip/?ch=360001
+      75.2s landing: non_gambling Attention Required! (no_gambling_words)
+== mostbett.pe [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      34.5s open https://mostbett.pe/ → HTTP 200, https://mostbett.pe/
+      37.1s link https://1win-mx.mx/ (scan: 1win) found: '1win'
+      44.7s click at 35,246
+      52.8s left the site → https://1win-mx.mx/
+      52.8s landing: other_gambling 1win (fields:1Win)
+== mostbet2pe.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      36.4s open https://mostbet2pe.com/ → HTTP 200, https://mostbet2pe.com/
+      49.4s link https://gotraf.com/zpzTm6 (scan: via gotraf.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Perú | Página Oficial - Apuestas Deportivas y Casino'
+  -- attempt cta0: landed
+      19.3s open https://mostbet2pe.com/ → HTTP 200, https://mostbet2pe.com/
+      23.9s call to action #1: 'SIGN UP'
+      28.2s click at 1111,30
+      30.5s new tab https://gotraf.com/zpzTm6 → opened in the recorded page
+      37.2s left the site → https://gotraf.com/zpzTm6
+      45.2s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       7.6s open https://mostbet2pe.com/ → HTTP 200, https://mostbet2pe.com/
+      12.0s call to action #2: 'REGISTRATION'
+      16.3s click at 633,89
+      55.5s stayed on the site: https://mostbet2pe.com/registration/
+  -- attempt cta2: clicked_stayed
+      10.3s open https://mostbet2pe.com/ → HTTP 200, https://mostbet2pe.com/
+      14.7s call to action #3: 'CLAIM'
+      18.1s click at 130,286
+      57.3s stayed on the site: https://mostbet2pe.com/

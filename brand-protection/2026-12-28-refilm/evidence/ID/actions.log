@@ -1,0 +1,163 @@
+== mostbet-azeri.net [bait] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      20.5s open https://mostbet-azeri.net/ → HTTP 200, https://mostbet-azeri.net/
+      31.1s link https://nalnk.cc/D138/ (scan: via nalnk.cc) not on the page now; page now: non_gambling Success!, title 'Success!'
+  -- attempt cta0: link_not_found
+      12.8s open https://mostbet-azeri.net/ → HTTP 200, https://mostbet-azeri.net/
+      15.4s no call to action #1 on the page; page now: non_gambling Success!, title 'Success!'
+  -- attempt cta1: link_not_found
+       4.5s open https://mostbet-azeri.net/ → HTTP 200, https://mostbet-azeri.net/
+       7.1s no call to action #2 on the page; page now: non_gambling Success!, title 'Success!'
+  -- attempt cta2: link_not_found
+      17.8s open https://mostbet-azeri.net/ → HTTP 200, https://mostbet-azeri.net/
+      20.4s no call to action #3 on the page; page now: non_gambling Success!, title 'Success!'
+== mostbetteklif.com [bait] → ACCEPTED
+  -- attempt link0: open_failed
+      34.4s open https://mostbetteklif.com/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+  -- attempt link0: link_not_found
+       5.7s open http://mostbetteklif.com/ → HTTP 200, https://bigclash-canada.com/
+      31.7s link https://pui68cenil.com/new/ (scan: via pui68cenil.com) not on the page now; page now: other_gambling PUI68, title 'PUI68: Jalan Menuju Kemenangan Dimulai di Sini!'
+  -- attempt cta0: landed
+       5.9s open http://mostbetteklif.com/ → HTTP 200, https://bigclash-canada.com/
+      10.5s call to action #1: 'DAFTAR SEKARANG'
+      13.9s click at 493,331
+      28.1s left the site → https://pui68cenil.com/?content=register&ref=seo03pui68
+      28.2s landing: other_gambling PUI68 (gambling_words_unrecognized)
+== mostbet-app-pl.com [bait] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      38.6s open https://mostbet-app-pl.com/ → HTTP 200, https://www.allit-abgastechnik.com/
+      42.1s link https://teepublic.zendesk.com/hc/en-us (scan: via teepublic.zendesk.com) found: 'Product Safety'
+      47.7s click at 57,-9
+      86.8s stayed on the site: https://www.allit-abgastechnik.com/
+  -- attempt link0: open_failed
+      52.1s open https://mostbet-app-pl.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: clicked_stayed
+      15.1s open http://mostbet-app-pl.com/ → HTTP 200, https://www.allit-abgastechnik.com/
+      19.1s link https://teepublic.zendesk.com/hc/en-us (scan: via teepublic.zendesk.com) found: 'Product Safety'
+      24.5s click at 57,409
+      64.1s stayed on the site: https://www.allit-abgastechnik.com/
+  -- attempt cta0: clicked_stayed
+      35.4s open http://mostbet-app-pl.com/ → HTTP 200, https://www.allit-abgastechnik.com/
+      39.7s call to action #1: 'Account\nLOGIN\nDAFTAR'
+      43.2s click at 640,338
+      82.4s stayed on the site: https://www.allit-abgastechnik.com/
+  -- attempt cta1: clicked_stayed
+       9.3s open http://mostbet-app-pl.com/ → HTTP 200, https://www.allit-abgastechnik.com/
+      12.9s call to action #2: 'DAFTAR'
+      16.5s click at 692,361
+      55.8s stayed on the site: https://www.allit-abgastechnik.com/
+  -- attempt cta2: clicked_stayed
+      16.7s open http://mostbet-app-pl.com/ → HTTP 200, https://www.allit-abgastechnik.com/
+      20.7s call to action #3: 'Artist Sign Up'
+      27.9s click at 109,912
+      41.0s the click did not move the page; the button's own address (data-href) https://www.allit-abgastechnik.com/designer-signup opened as its script does
+      67.2s stayed on the site: https://www.allit-abgastechnik.com/
+== apk-mostbet-az.com [discredit] → ACCEPTED
+  -- attempt page0: shown
+      31.0s open https://apk-mostbet-az.com/ → HTTP 200, https://apk-mostbet-az.com/
+      37.0s page brand by content: other_gambling APK
+      38.2s cursor to brand mark <IMG> 'P2MI Ungkap Modus Calon Pekerja Migran Ilegal Berangkat ke L'
+      44.4s scrolled down two screens and back
+== casino-mostbet-uz.com [bait] → ACCEPTED
+  -- attempt link0: clicked_stayed
+      37.6s open https://casino-mostbet-uz.com/ → HTTP 200, https://casino-mostbet-uz.com/
+      40.6s link https://app-1win-kr.com/ (scan: 1win) found: '', not visible
+      46.5s click at 48,710
+      85.6s stayed on the site: https://casino-mostbet-uz.com/
+  -- attempt link0: clicked_stayed
+      24.0s open https://casino-mostbet-uz.com/ → HTTP 200, https://casino-mostbet-uz.com/
+      26.8s link https://app-1win-kr.com/ (scan: 1win) found: '', not visible
+      32.6s click at 48,710
+      71.8s stayed on the site: https://casino-mostbet-uz.com/
+  -- attempt cta0: landed
+      17.1s open https://casino-mostbet-uz.com/ → HTTP 200, https://casino-mostbet-uz.com/
+      19.8s call to action #1: 'DAFTAR'
+      25.6s click at 725,677
+      63.2s left the site → https://hokiwinsamp.website/
+      63.2s landing: other_gambling hokiwin (gambling_words_unrecognized)
+== mostbet-casino-ar.site [bait] → ACCEPTED
+  -- attempt page0: shown
+      19.1s open https://mostbet-casino-ar.site/ → HTTP 200, https://mostbet-casino-ar.site/
+      23.1s page brand by content: mostbet Mostbet
+      23.1s Mostbet only in title/meta, logo says 'Namecheap Logo': another brand
+      25.0s cursor to brand mark <IMG> 'Namecheap Logo'
+      27.5s no call to action to click
+== entermostbet.com [bait] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT_EXTERNAL
+  -- attempt link0: link_not_found
+      19.5s open https://entermostbet.com/ → HTTP 200, https://entermostbet.com/
+      35.4s link https://app.kompas.com/download?source=Twitter&medium=Social&campaign=TwitterShare (scan: via app.kompas.com) not on the page now; page now: other_gambling KOMPAS.com, title 'TOTO4D Official – Pilihan Platform Hiburan Online Paling Sta'
+  -- attempt cta0: landed
+      20.6s open https://entermostbet.com/ → HTTP 200, https://entermostbet.com/
+      27.5s call to action #1: 'DAFTAR'
+      31.2s click at 660,137
+      56.1s left the site → https://entermostbet.furiosa791.workers.dev/
+      56.1s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta1: open_failed
+      50.2s open https://entermostbet.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta1: landed
+       9.0s open http://entermostbet.com/ → HTTP 200, https://entermostbet.com/
+      15.8s call to action #2: 'LOGIN'
+      19.6s click at 290,137
+      41.6s left the site → https://entermostbet.furiosa791.workers.dev/
+      41.6s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta2: open_failed
+      26.4s open http://entermostbet.com/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT_EXTERNAL
+== mostbet-casino-az.site [bait] → ACCEPTED
+  -- attempt page0: shown
+      13.8s open https://mostbet-casino-az.site/ → HTTP 200, https://mostbet-casino-az.site/
+      18.0s page brand by content: mostbet Mostbet
+      18.0s Mostbet only in title/meta, logo says 'Namecheap Logo': another brand
+      20.0s cursor to brand mark <IMG> 'Namecheap Logo'
+      22.5s no call to action to click
+== mostbet-casino-es.site [bait] → ACCEPTED
+  -- attempt page0: shown
+       9.7s open https://mostbet-casino-es.site/ → HTTP 200, https://mostbet-casino-es.site/
+      13.6s page brand by content: mostbet Mostbet
+      13.7s Mostbet only in title/meta, logo says 'Namecheap Logo': another brand
+      15.6s cursor to brand mark <IMG> 'Namecheap Logo'
+      18.1s no call to action to click
+== mostbet-casino-no.site [bait] → ACCEPTED
+  -- attempt page0: shown
+      25.0s open https://mostbet-casino-no.site/ → HTTP 200, https://mostbet-casino-no.site/
+      29.0s page brand by content: mostbet Mostbet
+      29.0s Mostbet only in title/meta, logo says 'Namecheap Logo': another brand
+      31.1s cursor to brand mark <IMG> 'Namecheap Logo'
+      33.6s no call to action to click
+== mostbet-mirror.space [bait] → ACCEPTED
+  -- attempt page0: shown
+      24.8s open https://mostbet-mirror.space/ → HTTP 200, https://shopentheogen5.space/about/
+      29.5s page brand by content: other_gambling Slot Gacor
+      31.9s cursor to brand mark <SPAN> 'SLOT GACOR HARI INI'
+      37.4s call to action 'Login/Sign-Up': click at 1247,63
+      50.5s stayed on the site: https://shopentheogen5.space/about/
+== mostbetaze.com [bait] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt page0: error_page
+      12.0s open https://mostbetaze.com/ → HTTP 403, https://mostbetaze.com/
+      12.2s browser error page: about:neterror httpErrorPage
+  -- attempt page0: open_failed
+      22.6s open http://mostbetaze.com/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbetcasino-pt.click [bait] → ACCEPTED
+  -- attempt page0: shown
+       9.0s open https://mostbetcasino-pt.click/ → HTTP 200, https://mostbetcasino-pt.click/
+      13.2s page brand by content: mostbet Mostbet
+      13.2s Mostbet only in title/meta, logo says 'Namecheap Logo': another brand
+      15.2s cursor to brand mark <IMG> 'Namecheap Logo'
+      17.7s no call to action to click
+== mostbetfrlogin.com [bait] → REJECTED: no other brand recognised on the page (non_gambling TeePublic)
+  -- attempt page0: shown
+      20.8s open https://mostbetfrlogin.com/ → HTTP 200, https://glassshowerdoor.net/
+      24.8s page brand by content: non_gambling TeePublic
+      26.9s cursor to brand mark <DIV> ''
+      31.8s call to action 'DAFTAR DISINI': click at 912,296
+      44.8s stayed on the site: https://glassshowerdoor.net/
+== mostbet-star.com [bait] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      51.4s open https://mostbet-star.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      14.4s open http://mostbet-star.com/ → HTTP 200, https://alaskahub.org/
+      27.5s link https://account.samsung.com/iam/oauth2/authorize?null (scan: via account.samsung.com) not on the page now; page now: other_gambling MABAR88 x ALASKA-HUB 々 Strategi Jitu, Kemenangan Telak, Real, title 'MABAR88 x ALASKA-HUB 々 Strategi Jitu, Kemenangan Telak, Real'
+  -- attempt link1: link_not_found
+      23.0s open http://mostbet-star.com/ → HTTP 200, https://alaskahub.org/
+      49.2s link https://www.samsung.com/lv/ (scan: via samsung.com) not on the page now; page now: other_gambling MABAR88 x ALASKA-HUB 々 Strategi Jitu, Kemenangan Telak, Real, title 'MABAR88 x ALASKA-HUB 々 Strategi Jitu, Kemenangan Telak, Real'
+  -- attempt cta0: open_failed
+      51.3s open http://mostbet-star.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.

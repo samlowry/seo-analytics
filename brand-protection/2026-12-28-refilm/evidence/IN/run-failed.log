@@ -1,0 +1,14 @@
+10 to record, 0 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.142.131
+[0] OK  3x mono_other      inmostbet.net                  
+[1] REJ 4x mono_other      ind-mostbet.com                clicked_stayed
+[0] OK  2x mono_other      inmostbetaviator.com           
+[1] OK  4x mono_other      inmostbetcasino.com            
+[0] REJ 4x mono_other      mostbet-india.ink              clicked_stayed
+[0] REJ 1x mono_other      mostbetaviator-in.com          bot_check: bot check did not clear by itself; not clicked
+[0] OK  2x mono_other      mostbetaviatorgame.info        
+[1] OK  3x mono_other      mostbet-indus.com              
+[0] OK  2x mono_other      mostbetaviatorlogin.com        
+[1] OK  2x mono_other      mostbetcasinoapp.net           

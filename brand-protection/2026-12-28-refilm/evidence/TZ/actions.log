@@ -1,0 +1,34 @@
+== mostbettanzania.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      20.1s open https://mostbettanzania.com/ → HTTP 200, https://mostbettanzania.com/
+      31.0s link https://mostbettanzania.com/go/login (scan: Bine ați venit în Lobby-ul Cazinoului Online de la Winairlin) not on the page now; page now: mostbet Mostbet, title 'Mostbet Tanzania: Top Casino Games 2026'
+  -- attempt cta0: open_failed
+      16.3s open https://mostbettanzania.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+      13.2s open http://mostbettanzania.com/ → HTTP 200, https://mostbettanzania.com/
+      15.9s call to action #1: 'SIGN UP'
+      20.1s click at 1167,35
+      45.4s left the site → https://tot-bet24.com/?stag=189171_6b32e9a7602f8100d42cb2c0&cmp=516992&prm=583371&tr_src=seo&tracking_link=http://totbet
+      45.4s landing: other_gambling THOTH BET (gambling_words_unrecognized)
+== mostbettz.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      11.7s open https://mostbettz.com/ → HTTP 200, https://mostbettz.com/
+      22.7s link https://mostbettz.com/go/login (scan: Bine ați venit în Lobby-ul Cazinoului Online de la Winairlin) not on the page now; page now: mostbet Mostbet, title 'Mostbet Tanzania Casino: Real Money Games 2026'
+  -- attempt cta0: open_failed
+      19.2s open https://mostbettz.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+      12.7s open http://mostbettz.com/ → HTTP 200, https://mostbettz.com/
+      15.6s call to action #1: 'SIGN UP'
+      19.7s click at 1183,41
+      45.1s left the site → https://tot-bet24.com/?stag=189171_6b32e9a7322b17502c2fa90d&cmp=516992&prm=583371&tr_src=seo&tracking_link=http://totbet
+      45.2s landing: other_gambling THOTH BET (gambling_words_unrecognized)
+== onlinesportsbooksguide.com [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+       3.6s open https://onlinesportsbooksguide.com/ → failed: Error: Page.goto: SSL_ERROR_UNKNOWN
+  -- attempt link0: open_failed
+      16.8s open http://onlinesportsbooksguide.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet.lifestyle [bait] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt page0: open_failed
+      54.4s open https://mostbet.lifestyle/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt page0: open_failed
+      10.0s open http://mostbet.lifestyle/ → failed: Error: Page.goto: NS_ERROR_NET_RESET

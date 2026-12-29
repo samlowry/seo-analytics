@@ -1,0 +1,12 @@
+8 to record, 0 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 188.214.152.236
+[0] REJ 1x bait            mostbet-2025.cc                bot_check: bot check did not clear by itself; not clicked
+[1] REJ 4x bait            mostbet-kazino2025.mobi        link_not_found: no call to action #3
+[1] REJ 2x bait            mostbet40.buzz                 open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 2x bait            mostbet41.buzz                 open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x bait            mostbet-telegram.com           clicked_stayed
+[0] REJ 4x bait            mostbetkasyno.buzz             link_not_found: no call to action #3
+[1] REJ 6x bait            mostbetbet.co                  clicked_stayed
+[0] REJ 6x bait            mostbetslots.top               clicked_stayed

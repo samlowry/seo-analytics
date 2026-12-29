@@ -1,0 +1,12 @@
+8 to record, 1 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 45.83.124.10
+[0] REJ 1x mono_other      asomiforg832.top               bot_check: bot check did not clear by itself; not clicked
+[1] REJ 4x mono_other      asomiforg595.top               open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[0] REJ 4x mono_other      aze-mostbetgiris.com           open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 5x mono_other      mostbet-a.com                  open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x mono_other      mostbet-az-bet.com             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 2x mono_other      mostbet-bonusy.pro             open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 6x mono_other      mostbet-casino7.com            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 6x mono_other      primacinema.com                clicked_stayed

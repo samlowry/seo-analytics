@@ -1,0 +1,1787 @@
+== most-bet-cz-casino.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: link_not_found
+      33.4s open https://most-bet-cz-casino.com/ → HTTP 410, https://most-bet-cz-casino.com/
+      44.1s link https://most-bet-cz-casino.com/go/mostbet/ (scan: 1win) not on the page now; page now: non_gambling , title ''
+  -- attempt link1: link_not_found
+       6.9s open https://most-bet-cz-casino.com/ → HTTP 410, https://most-bet-cz-casino.com/
+      17.6s link https://r1wtvmb.life/casino/list?open=register&p=77pf (scan: r1wtvmb.life) not on the page now; page now: non_gambling , title ''
+  -- attempt cta0: open_failed
+      17.9s open https://most-bet-cz-casino.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: open_failed
+       6.2s open http://most-bet-cz-casino.com/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbet-czesko.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.5s open https://mostbet-czesko.com/ → HTTP 200, https://mostbet-czesko.com/
+      17.9s link https://mostbet-czesko.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Česká republika 🌟 Online Casino 2026'
+  -- attempt cta0: open_failed
+      20.5s open https://mostbet-czesko.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       6.9s open http://mostbet-czesko.com/ → HTTP 200, https://mostbet-czesko.com/
+       9.8s call to action #1: 'Registrace'
+      13.9s click at 1183,43
+      32.7s left the site → https://playquestwinner.com/en/register?ref=vp_w264436c371983l25825p1884_&affdata%5Bsubdata%5D=4573121e0d98084b91c7209e5
+      32.7s landing: other_gambling ? (gambling_words_unrecognized)
+== mostbet-czechia.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      24.2s open https://mostbet-czechia.com/ → HTTP 200, https://mostbet-czechia.com/
+      35.2s link https://mostbet-czechia.com/go/register (scan: Bine ați venit în Lobby-ul Cazinoului Online de la Winairlin) not on the page now; page now: mostbet Mostbet, title 'Mostbet Česká republika: Nejlepší online casino'
+  -- attempt cta0: landed
+       3.7s open https://mostbet-czechia.com/ → HTTP 200, https://mostbet-czechia.com/
+       6.5s call to action #1: 'Registrace'
+      10.6s click at 1175,41
+      36.2s left the site → https://spinredirect.com/?s=134&ref=vp_w264436c371985l17172p2075_&encoded_url=IyEvYXV0aC9yZWdpc3Rlcg==&click_id=3l81m52.
+      44.2s landing: non_gambling Loading https://hitnspin5.win/en?ref=vp_w264436c371985l17172 (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       3.3s open https://mostbet-czechia.com/ → HTTP 200, https://mostbet-czechia.com/
+       6.1s call to action #2: 'Bonusy'
+      10.2s click at 369,41
+      49.3s stayed on the site: https://mostbet-czechia.com/bonus
+  -- attempt cta2: landed
+       3.4s open https://mostbet-czechia.com/ → HTTP 200, https://mostbet-czechia.com/
+       6.9s call to action #3: 'Získejte bonus 2026!'
+      12.2s click at 640,254
+      35.3s left the site → https://hitnspin9.win/en?ref=vp_w264436c371985l17172p2075_&affdata%5Bsubdata%5D=f8a1054b3b29a4c65b9347a209acf33a&affdata
+      35.3s landing: other_gambling Hitnspin (fields:hitnspin)
+== autobaterie-vyhodne.cz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: clicked_stayed
+      19.1s open https://autobaterie-vyhodne.cz/ → HTTP 200, https://autobaterie-vyhodne.cz/
+      23.7s link https://czech-dogrun.cz/go (scan: Wintino Casino) found: 'Přihlásit'
+      29.3s click at 1068,32
+      68.5s stayed on the site: https://autobaterie-vyhodne.cz/
+  -- attempt link0: open_failed
+      13.5s open https://autobaterie-vyhodne.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: clicked_stayed
+       6.5s open http://autobaterie-vyhodne.cz/ → HTTP 200, https://autobaterie-vyhodne.cz/
+       9.2s link https://czech-dogrun.cz/go (scan: Wintino Casino) found: 'Přihlásit'
+      13.4s click at 1068,32
+      52.6s stayed on the site: https://autobaterie-vyhodne.cz/
+  -- attempt link1: open_failed
+      17.6s open http://autobaterie-vyhodne.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== casinosmostbet.org [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       7.4s open https://casinosmostbet.org/ → HTTP 200, https://casinosmostbet.org/
+      18.3s link https://gotogame1.com/dtKsr1?sub_id_1=7307&sub_id_10=Mostbet+Casino (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Online Mobilní Verze – Hrajte Slots s Bonusem'
+  -- attempt link1: open_failed
+      19.4s open https://casinosmostbet.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       5.7s open http://casinosmostbet.org/ → HTTP 200, https://casinosmostbet.org/
+      17.5s link https://gotogame1.com/dtKsr1?sub_id_1=7307&amp;sub_id_10=Mostbet+Casino (scan: via gotogame1.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Online Mobilní Verze – Hrajte Slots s Bonusem'
+  -- attempt cta0: open_failed
+      12.3s open http://casinosmostbet.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== biocech.cz [mono_other] → ACCEPTED
+  -- attempt link0: clicked_stayed
+      14.3s open https://biocech.cz/ → HTTP 200, https://biocech.cz/
+      17.1s link https://czech-dogrun.cz/go (scan: Wintino Casino) found: 'Přihlásit'
+      21.4s click at 1068,32
+      60.6s stayed on the site: https://biocech.cz/
+  -- attempt link0: clicked_stayed
+       3.5s open https://biocech.cz/ → HTTP 200, https://biocech.cz/
+       6.3s link https://czech-dogrun.cz/go (scan: Wintino Casino) found: 'Přihlásit'
+      10.5s click at 1068,32
+      49.7s stayed on the site: https://biocech.cz/
+  -- attempt link1: open_failed
+      20.3s open https://biocech.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       3.5s open http://biocech.cz/ → HTTP 200, https://biocech.cz/
+      14.3s link https://seo-sky.org/click?key=e87546a14d7a42d39d359ebb444b113d (scan: wintino-1311.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Česká republika: online casino a sázky 2026'
+  -- attempt cta0: clicked_stayed
+       3.5s open http://biocech.cz/ → HTTP 200, https://biocech.cz/
+       7.3s call to action #1: 'Registrace'
+      10.7s click at 84,426
+      49.8s stayed on the site: https://biocech.cz/
+  -- attempt cta1: landed
+       4.3s open http://biocech.cz/ → HTTP 200, https://biocech.cz/
+       8.0s call to action #2: 'Získat bonus'
+      11.5s click at 640,386
+      18.1s left the site → https://wintino-5088.com/cs/registration
+      20.7s landing: other_gambling Wintino Casino (gambling_words_unrecognized)
+== cesana.cz [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      18.8s open https://cesana.cz/ → HTTP 200, https://cesana.cz/
+      29.9s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026: Špičkové sázky a kasinové hry pro Čechy'
+  -- attempt link1: open_failed
+      17.2s open https://cesana.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       3.6s open http://cesana.cz/ → HTTP 200, https://cesana.cz/
+      14.4s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap0la&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026: Špičkové sázky a kasinové hry pro Čechy'
+  -- attempt cta0: clicked_stayed
+       3.7s open http://cesana.cz/ → HTTP 200, https://cesana.cz/
+       6.6s call to action #1: 'Registrovat se'
+      15.0s click at 640,377
+      54.2s stayed on the site: https://cesana.cz/go/
+  -- attempt cta1: open_failed
+      47.7s open http://cesana.cz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== centrumzdraviaregenerace.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       6.3s open https://centrumzdraviaregenerace.cz/ → HTTP 200, https://www.centrumzdraviaregenerace.cz/
+      17.1s link https://centrumzdraviaregenerace.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      17.3s open https://centrumzdraviaregenerace.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       7.0s open http://centrumzdraviaregenerace.cz/ → HTTP 200, https://www.centrumzdraviaregenerace.cz/
+      10.0s call to action #1: 'Registrace'
+      14.2s click at 1208,36
+      43.8s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pib6i → opened in the recorded page
+      77.9s left the site → https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pib6i
+      86.0s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta1: landed
+       6.1s open http://centrumzdraviaregenerace.cz/ → HTTP 200, https://www.centrumzdraviaregenerace.cz/
+       8.7s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      12.7s click at 640,287
+      16.1s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1dblb5npib7m → opened in the recorded page
+      50.8s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1dblb5npib7m
+      58.9s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       8.7s open http://centrumzdraviaregenerace.cz/ → HTTP 200, https://www.centrumzdraviaregenerace.cz/
+      11.6s call to action #3: 'Mostbet login a registrace'
+      18.2s click at 983,930
+      57.4s stayed on the site: https://www.centrumzdraviaregenerace.cz/
+== cezsolarni.cz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       4.1s open https://cezsolarni.cz/ → HTTP 200, https://cezsolarni.cz/
+      14.8s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: mostbet Mostbet, title 'Mostbet Česko 2026: Špičkové herní zážitky a sázky online'
+  -- attempt link1: link_not_found
+       3.8s open https://cezsolarni.cz/ → HTTP 200, https://cezsolarni.cz/
+      14.4s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap0lc&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Česko 2026: Špičkové herní zážitky a sázky online'
+  -- attempt cta0: open_failed
+      19.6s open https://cezsolarni.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       3.7s open http://cezsolarni.cz/ → HTTP 200, https://cezsolarni.cz/
+       6.3s call to action #1: 'Získat bonus'
+      13.7s click at 650,73
+      52.9s stayed on the site: https://cezsolarni.cz/go/
+  -- attempt cta1: open_failed
+      15.5s open http://cezsolarni.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== chcidomrazaku.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       6.9s open https://chcidomrazaku.cz/ → HTTP 200, https://www.chcidomrazaku.cz/
+      17.6s link https://chcidomrazaku.cz/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      18.0s open https://chcidomrazaku.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       9.3s open http://chcidomrazaku.cz/ → HTTP 200, https://www.chcidomrazaku.cz/
+      11.9s call to action #1: 'Registrace'
+      16.2s click at 1208,36
+      33.2s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibav → opened in the recorded page
+      67.6s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibav
+      75.7s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta1: landed
+       6.2s open http://chcidomrazaku.cz/ → HTTP 200, https://www.chcidomrazaku.cz/
+       8.8s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      12.9s click at 640,287
+      16.1s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibc0 → opened in the recorded page
+      50.7s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibc0
+      58.8s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       6.6s open http://chcidomrazaku.cz/ → HTTP 200, https://www.chcidomrazaku.cz/
+       9.2s call to action #3: 'Mostbet login a registrace'
+      14.6s click at 983,-44
+      53.8s stayed on the site: https://www.chcidomrazaku.cz/
+== chorvatsko-ubytovani-apartman.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       4.2s open https://chorvatsko-ubytovani-apartman.cz/ → HTTP 200, https://www.chorvatsko-ubytovani-apartman.cz/
+      15.1s link https://chorvatsko-ubytovani-apartman.cz/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: error
+       3.4s open https://chorvatsko-ubytovani-apartman.cz/ → HTTP 200, https://www.chorvatsko-ubytovani-apartman.cz/
+       6.1s call to action #1: 'Registrace'
+      10.4s click at 1205,36
+      11.3s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibba → opened in the recorded page
+      32.9s left the site → https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibba
+      41.0s landing: other_gambling Sankra: Official Website (gambling_words_unrecognized)
+      59.0s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt cta1: landed
+       3.5s open https://chorvatsko-ubytovani-apartman.cz/ → HTTP 200, https://www.chorvatsko-ubytovani-apartman.cz/
+       6.1s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      10.6s click at 640,383
+      11.3s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibce → opened in the recorded page
+      47.9s left the site → https://r32snk7b2e9.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibce&__cf_chl_rt_tk=CtnE2WODFMxf2ZDF-
+      56.0s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+      23.0s open https://chorvatsko-ubytovani-apartman.cz/ → HTTP 200, https://www.chorvatsko-ubytovani-apartman.cz/
+      25.6s call to action #3: 'Mostbet login a registrace'
+      32.8s click at 267,259
+      72.0s stayed on the site: https://www.chorvatsko-ubytovani-apartman.cz/login/
+== craft-her.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.8s open https://craft-her.com/ → HTTP 200, https://mostbet-casino-cz.app/cs-cz/
+      14.6s link https://holy-duck.top/click?key=6623e2f9a6f4497786e5e8beaf1409c6&element=reg (scan: Dudespin) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026 🎰 Online kasino a sportovní sázky | Bonus 75'
+  -- attempt cta0: landed
+       3.4s open https://craft-her.com/ → HTTP 200, https://mostbet-casino-cz.app/cs-cz/
+       6.3s call to action #1: 'Přejít k registraci'
+      11.6s click at 640,158
+      33.2s left the site → https://casea-6659.com/cs/registration?mid=209985_2276649&fluid=66de0627-6af7-47e1-978a-2a3e08b4a4d8&clickid=7f1417f76b3
+      33.3s landing: other_gambling Casea (gambling_words_unrecognized)
+== dianalab.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.4s open https://dianalab.cz/ → HTTP 200, https://dianalab.cz/
+      14.1s link https://dianalab.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino – Oficiální Stránka | Registrace, Přihlášení,'
+  -- attempt cta0: open_failed
+      13.8s open https://dianalab.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.4s open http://dianalab.cz/ → HTTP 200, https://dianalab.cz/
+       6.3s call to action #1: 'Zaregistrujte se a získejte bonus'
+      11.2s click at 640,111
+      12.1s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibei → opened in the recorded page
+      44.0s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibei
+      52.0s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+      14.2s open http://dianalab.cz/ → HTTP 200, https://dianalab.cz/
+      17.6s call to action #2: 'Registrace'
+      22.7s click at 1205,36
+      24.6s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:ct913dpibev → opened in the recorded page
+      31.4s left the site → https://sankra-i.com/cs/registration/rpb2yxpp
+      31.4s landing: other_gambling Sankra (gambling_words_unrecognized)
+== chutnej-sejr.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      28.0s open https://chutnej-sejr.cz/ → HTTP 200, https://www.chutnej-sejr.cz/
+      38.7s link https://chutnej-sejr.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       6.3s open https://chutnej-sejr.cz/ → HTTP 200, https://www.chutnej-sejr.cz/
+       9.5s call to action #1: 'Registrace'
+      13.8s click at 1208,36
+      18.3s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibdp → opened in the recorded page
+      52.5s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibdp
+      60.7s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta1: open_failed
+      22.3s open https://chutnej-sejr.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: landed
+       6.6s open http://chutnej-sejr.cz/ → HTTP 200, https://www.chutnej-sejr.cz/
+       9.2s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      13.5s click at 640,189
+      19.1s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibej → opened in the recorded page
+      54.4s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibej
+      62.4s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       6.2s open http://chutnej-sejr.cz/ → HTTP 200, https://www.chutnej-sejr.cz/
+       8.8s call to action #3: 'Mostbet login a registrace'
+      18.2s click at 983,-236
+      57.3s stayed on the site: https://www.chutnej-sejr.cz/
+== dietaexante.cz [mono_other] → REJECTED: landed on non_gambling Okamžik…
+  -- attempt link0: link_not_found
+       3.4s open https://dietaexante.cz/ → HTTP 200, https://dietaexante.cz/
+      14.1s link https://dietaexante.cz/to/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino oficiální web ᐉ Přihlášení'
+  -- attempt cta0: landed
+      18.3s open https://dietaexante.cz/ → HTTP 200, https://dietaexante.cz/
+      21.0s call to action #1: 'Registrace'
+      25.3s click at 1205,36
+      26.3s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1qjs4mpibfj → opened in the recorded page
+      58.1s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1qjs4mpibfj
+      66.2s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+       3.9s open https://dietaexante.cz/ → HTTP 200, https://dietaexante.cz/
+       6.6s call to action #2: 'Bonusy'
+      11.1s click at 651,36
+      11.9s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1qjs4mpibgh → opened in the recorded page
+      43.9s left the site → https://r32snk7b2e9.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:1qjs4mpibgh
+      51.9s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta2: landed
+       3.2s open https://dietaexante.cz/ → HTTP 200, https://dietaexante.cz/
+       5.8s call to action #3: 'Big Bass Crash\nPragmatic Play'
+      10.7s click at 499,447
+      11.6s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1k3allkpibhd → opened in the recorded page
+      43.3s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1k3allkpibhd
+      51.3s landing: non_gambling Okamžik… (no_gambling_words)
+== dolarky.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       6.2s open https://dolarky.cz/ → HTTP 200, https://www.dolarky.cz/
+      16.9s link https://dolarky.cz/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       7.1s open https://dolarky.cz/ → HTTP 200, https://www.dolarky.cz/
+       9.8s call to action #1: 'Registrace'
+      14.1s click at 1208,36
+      17.9s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1dblb5npibg1 → opened in the recorded page
+      52.2s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1dblb5npibg1
+      60.2s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta1: landed
+       5.9s open https://dolarky.cz/ → HTTP 200, https://www.dolarky.cz/
+       8.5s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      12.8s click at 640,479
+      16.8s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:lirurlpibh6 → opened in the recorded page
+      51.1s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:lirurlpibh6
+      59.2s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       8.7s open https://dolarky.cz/ → HTTP 200, https://www.dolarky.cz/
+      11.3s call to action #3: 'Mostbet login a registrace'
+      19.5s click at 983,244
+      58.7s stayed on the site: https://www.dolarky.cz/login/
+== dvere-polivka.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.1s open https://dvere-polivka.cz/ → HTTP 200, https://www.dvere-polivka.cz/
+      17.8s link https://dvere-polivka.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       6.2s open https://dvere-polivka.cz/ → HTTP 200, https://www.dvere-polivka.cz/
+       8.8s call to action #1: 'Registrace'
+      13.0s click at 1208,36
+      16.2s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibj4 → opened in the recorded page
+      51.7s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibj4
+      59.8s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta1: landed
+      17.1s open https://dvere-polivka.cz/ → HTTP 200, https://www.dvere-polivka.cz/
+      19.8s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      24.0s click at 640,95
+      25.2s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibk0 → opened in the recorded page
+      31.7s left the site → https://sankra-i.com/cs/registration/2uksnenu
+      31.8s landing: other_gambling Sankra (gambling_words_unrecognized)
+== drstastna.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       3.8s open https://drstastna.cz/ → HTTP 200, https://www.drstastna.cz/
+      14.6s link https://drstastna.cz/click/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       3.4s open https://drstastna.cz/ → HTTP 200, https://www.drstastna.cz/
+       6.1s call to action #1: 'Registrace'
+      10.6s click at 1205,36
+      11.5s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibik → opened in the recorded page
+      43.4s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibik
+      51.4s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+       3.4s open https://drstastna.cz/ → HTTP 200, https://www.drstastna.cz/
+       6.1s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      10.1s click at 640,127
+      10.8s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibj6 → opened in the recorded page
+      42.2s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibj6
+      50.4s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       4.6s open https://drstastna.cz/ → HTTP 200, https://www.drstastna.cz/
+       7.6s call to action #3: 'Mostbet login a registrace'
+      14.0s click at 909,-104
+      53.3s stayed on the site: https://www.drstastna.cz/
+== elektronika-levne.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       3.8s open https://elektronika-levne.cz/ → HTTP 200, https://www.elektronika-levne.cz/
+      14.8s link https://elektronika-levne.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      11.9s open https://elektronika-levne.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.8s open http://elektronika-levne.cz/ → HTTP 200, https://www.elektronika-levne.cz/
+       6.9s call to action #1: 'Registrace'
+      15.9s click at 1205,36
+      17.8s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibl8 → opened in the recorded page
+      50.1s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibl8
+      58.1s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+       4.1s open http://elektronika-levne.cz/ → HTTP 200, https://www.elektronika-levne.cz/
+       6.8s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      10.8s click at 640,319
+      11.8s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibma → opened in the recorded page
+      43.6s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibma
+      51.7s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       3.5s open http://elektronika-levne.cz/ → HTTP 200, https://www.elektronika-levne.cz/
+       6.2s call to action #3: 'Mostbet login a registrace'
+      12.5s click at 909,-104
+      51.9s stayed on the site: https://www.elektronika-levne.cz/
+== ebmedi.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       6.9s open https://ebmedi.cz/ → HTTP 200, https://www.ebmedi.cz/
+      17.8s link https://ebmedi.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      20.4s open https://ebmedi.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       8.0s open http://ebmedi.cz/ → HTTP 200, https://www.ebmedi.cz/
+      12.0s call to action #1: 'Registrace'
+      18.0s click at 1208,36
+      24.4s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9piblc → opened in the recorded page
+      61.2s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9piblc
+      69.2s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta1: landed
+       8.5s open http://ebmedi.cz/ → HTTP 200, https://www.ebmedi.cz/
+      11.1s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      15.2s click at 640,95
+      18.5s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibmk → opened in the recorded page
+      56.9s left the site → https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibmk
+      64.9s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       8.0s open http://ebmedi.cz/ → HTTP 200, https://www.ebmedi.cz/
+      10.6s call to action #3: 'Mostbet login a registrace'
+      18.9s click at 983,362
+      58.3s stayed on the site: https://www.ebmedi.cz/login/
+== fklitvinov.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       4.7s open https://fklitvinov.cz/ → HTTP 200, https://www.fklitvinov.cz/
+      15.4s link https://so-corny.cfd/click?key=4de6f4813da841cebd18b287a6366862&element=reg (scan: Dudespin) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 🎰 Webové stránky, kasino a registrace'
+  -- attempt cta0: landed
+       3.8s open https://fklitvinov.cz/ → HTTP 200, https://www.fklitvinov.cz/
+       6.5s call to action #1: 'Zaregistrovat se'
+      10.8s click at 1074,40
+      17.3s left the site → https://casea-6659.com/cs/registration?mid=209985_2276649&fluid=f1287e28-f003-4f4f-86b5-a945ddce1fb8&clickid=7f1417f76b3
+      17.3s landing: other_gambling Casea (gambling_words_unrecognized)
+== gynea-praha.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      19.6s open https://gynea-praha.cz/ → HTTP 200, https://www.gynea-praha.cz/
+      30.5s link https://gynea-praha.cz/to/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       3.8s open https://gynea-praha.cz/ → HTTP 200, https://www.gynea-praha.cz/
+       6.5s call to action #1: 'Registrace'
+      11.1s click at 1205,36
+      12.0s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibnp → opened in the recorded page
+      43.7s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibnp
+      52.7s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+       3.5s open https://gynea-praha.cz/ → HTTP 200, https://www.gynea-praha.cz/
+       6.2s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      10.6s click at 640,511
+      11.8s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibo0 → opened in the recorded page
+      18.3s left the site → https://sankra-i.com/cs/registration/rkejy765
+      18.3s landing: other_gambling Sankra (gambling_words_unrecognized)
+== gpstrenink.cz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      48.4s open https://gpstrenink.cz/ → HTTP 522, https://gpstrenink.cz/
+      59.0s link https://gpstrenink.cz/play/ (scan: 1win) not on the page now; page now: non_gambling gpstrenink.cz, title 'gpstrenink.cz | 522: Connection timed out'
+  -- attempt cta0: open_failed
+      50.6s open https://gpstrenink.cz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta0: open_failed
+      19.9s open http://gpstrenink.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== koberceadam.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      14.9s open https://koberceadam.cz/ → HTTP 200, https://www.koberceadam.cz/
+      25.7s link https://koberceadam.cz/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       3.5s open https://koberceadam.cz/ → HTTP 200, https://www.koberceadam.cz/
+       6.3s call to action #1: 'Registrace'
+      11.0s click at 1205,36
+      11.9s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibok → opened in the recorded page
+      43.7s left the site → https://r32snk7b2e9.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibok
+      51.8s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+       3.6s open https://koberceadam.cz/ → HTTP 200, https://www.koberceadam.cz/
+       6.4s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      10.8s click at 640,111
+      12.2s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibpk → opened in the recorded page
+      18.9s left the site → https://sankra-i.com/cs/registration/vvuwc5r2
+      18.9s landing: other_gambling Sankra (gambling_words_unrecognized)
+== komixarna.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       9.9s open https://komixarna.cz/ → HTTP 200, https://www.komixarna.cz/
+      20.8s link https://komixarna.cz/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       6.6s open https://komixarna.cz/ → HTTP 200, https://www.komixarna.cz/
+       9.2s call to action #1: 'Registrace'
+      13.4s click at 1208,36
+      16.9s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibon → opened in the recorded page
+      52.1s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibon
+      60.1s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta1: landed
+       8.7s open https://komixarna.cz/ → HTTP 200, https://www.komixarna.cz/
+      11.5s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      15.6s click at 640,189
+      44.5s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibqo → opened in the recorded page
+      51.3s left the site → https://sankra-i.com/cs/registration/6xyci2x5
+      51.3s landing: other_gambling Sankra (gambling_words_unrecognized)
+== krabicka-s-pribehy.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.9s open https://krabicka-s-pribehy.cz/ → HTTP 200, https://www.krabicka-s-pribehy.cz/
+      14.8s link https://krabicka-s-pribehy.cz/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      11.8s open https://krabicka-s-pribehy.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.4s open http://krabicka-s-pribehy.cz/ → HTTP 200, https://www.krabicka-s-pribehy.cz/
+       6.0s call to action #1: 'Registrace'
+      10.3s click at 1205,36
+      11.2s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibqq → opened in the recorded page
+      42.9s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibqq
+      51.0s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+       3.4s open http://krabicka-s-pribehy.cz/ → HTTP 200, https://www.krabicka-s-pribehy.cz/
+       6.0s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      10.4s click at 640,111
+      11.1s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibso → opened in the recorded page
+      18.0s left the site → https://sankra-i.com/cs/registration/fggoedal
+      18.2s landing: other_gambling Sankra (gambling_words_unrecognized)
+== lekarnamohelnice.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.7s open https://lekarnamohelnice.cz/ → HTTP 200, https://www.lekarnamohelnice.cz/
+      14.7s link https://lekarnamohelnice.cz/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+       9.5s open https://lekarnamohelnice.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       4.1s open http://lekarnamohelnice.cz/ → HTTP 200, https://www.lekarnamohelnice.cz/
+       6.7s call to action #1: 'Registrace'
+      11.1s click at 1205,36
+      12.3s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibtn → opened in the recorded page
+      19.1s left the site → https://sankra-i.com/cs/registration/jqirjq2j
+      19.2s landing: other_gambling Sankra (gambling_words_unrecognized)
+== kubovyvylety.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.3s open https://kubovyvylety.cz/ → HTTP 200, https://www.kubovyvylety.cz/
+      18.2s link https://kubovyvylety.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      10.1s open https://kubovyvylety.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       7.0s open http://kubovyvylety.cz/ → HTTP 200, https://www.kubovyvylety.cz/
+       9.7s call to action #1: 'Registrace'
+      14.0s click at 1208,36
+      19.4s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibsq → opened in the recorded page
+      54.5s left the site → https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibsq
+      62.6s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta1: landed
+       6.9s open http://kubovyvylety.cz/ → HTTP 200, https://www.kubovyvylety.cz/
+       9.6s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      13.6s click at 640,95
+      17.5s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibtr → opened in the recorded page
+      24.1s left the site → https://sankra-i.com/cs/registration/qhqd56ta
+      24.1s landing: other_gambling Sankra (gambling_words_unrecognized)
+== lenkakrupova.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.9s open https://lenkakrupova.cz/ → HTTP 200, https://www.lenkakrupova.cz/
+      14.7s link https://lenkakrupova.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      13.8s open https://lenkakrupova.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.5s open http://lenkakrupova.cz/ → HTTP 200, https://www.lenkakrupova.cz/
+       6.2s call to action #1: 'Registrace'
+      10.5s click at 1205,36
+      11.4s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibui → opened in the recorded page
+      43.1s left the site → https://r32snk7b2e9.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibui
+      51.1s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+       3.3s open http://lenkakrupova.cz/ → HTTP 200, https://www.lenkakrupova.cz/
+       6.0s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      10.5s click at 640,127
+      11.7s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibv0 → opened in the recorded page
+      18.1s left the site → https://sankra-i.com/cs/registration/pnljfzua
+      18.2s landing: other_gambling Sankra (gambling_words_unrecognized)
+== letemkrajem.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      11.8s open https://letemkrajem.cz/ → HTTP 200, https://www.letemkrajem.cz/
+      22.6s link https://letemkrajem.cz/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       5.7s open https://letemkrajem.cz/ → HTTP 200, https://www.letemkrajem.cz/
+       8.3s call to action #1: 'Registrace'
+      12.5s click at 1208,36
+      16.2s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibuo → opened in the recorded page
+      55.8s left the site → https://r32snk7b2e9.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibuo
+      63.8s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta1: landed
+       7.5s open https://letemkrajem.cz/ → HTTP 200, https://www.letemkrajem.cz/
+      10.2s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      14.0s click at 640,189
+      17.9s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibvh → opened in the recorded page
+      52.4s left the site → https://r32snk7b2e9.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pibvh
+      60.4s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       6.1s open https://letemkrajem.cz/ → HTTP 200, https://www.letemkrajem.cz/
+       8.9s call to action #3: 'Mostbet login a registrace'
+      15.7s click at 983,148
+      54.9s stayed on the site: https://www.letemkrajem.cz/login/
+== localdog.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       3.9s open https://localdog.cz/ → HTTP 200, https://www.localdog.cz/
+      14.7s link https://localdog.cz/visit/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       3.5s open https://localdog.cz/ → HTTP 200, https://www.localdog.cz/
+       6.1s call to action #1: 'Registrace'
+      10.4s click at 1205,36
+      11.3s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibvj → opened in the recorded page
+      43.3s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpibvj
+      51.3s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+       3.4s open https://localdog.cz/ → HTTP 200, https://www.localdog.cz/
+       6.1s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      10.5s click at 640,415
+      11.4s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpic0f → opened in the recorded page
+      42.6s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpic0f
+      50.7s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       3.4s open https://localdog.cz/ → HTTP 200, https://www.localdog.cz/
+       6.1s call to action #3: 'Mostbet login a registrace'
+      12.1s click at 909,362
+      51.3s stayed on the site: https://www.localdog.cz/login/
+== morskyobchod.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.7s open https://morskyobchod.cz/ → HTTP 200, https://www.morskyobchod.cz/
+      14.5s link https://morskyobchod.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       3.5s open https://morskyobchod.cz/ → HTTP 200, https://www.morskyobchod.cz/
+       6.2s call to action #1: 'Registrace'
+      10.6s click at 1205,36
+      11.9s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpic20 → opened in the recorded page
+      18.4s left the site → https://sankra-i.com/cs/registration/uiifsmyh
+      18.4s landing: other_gambling Sankra (gambling_words_unrecognized)
+== most-betczech.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: link_not_found
+      32.7s open https://most-betczech.com/ → HTTP 522, https://most-betczech.com/
+      43.4s link https://most-betczech.com/play/ (scan: 1win) not on the page now; page now: non_gambling most-betczech.com, title 'most-betczech.com | 522: Connection timed out'
+  -- attempt cta0: open_failed
+      20.6s open https://most-betczech.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: open_failed
+      22.6s open http://most-betczech.com/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== lunababy.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       7.9s open https://lunababy.cz/ → HTTP 200, https://www.lunababy.cz/
+      18.6s link https://lunababy.cz/to/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: clicked_stayed
+       6.7s open https://lunababy.cz/ → HTTP 200, https://www.lunababy.cz/
+       9.3s call to action #1: 'Registrace'
+      13.5s click at 1208,36
+      52.6s stayed on the site: https://www.lunababy.cz/
+  -- attempt cta1: landed
+       5.7s open https://lunababy.cz/ → HTTP 200, https://www.lunababy.cz/
+       8.4s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      12.6s click at 640,383
+      29.6s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:13k5h4apic26 → opened in the recorded page
+      64.8s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:13k5h4apic26
+      72.8s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       7.0s open https://lunababy.cz/ → HTTP 200, https://www.lunababy.cz/
+       9.6s call to action #3: 'Mostbet login a registrace'
+      14.9s click at 983,-44
+      54.0s stayed on the site: https://www.lunababy.cz/
+== mostbest.cz [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.7s open https://mostbest.cz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.7s open http://mostbest.cz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-casino-online-cz.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      11.2s open https://mostbet-casino-online-cz.com/ → HTTP 200, https://mostbet-casino-online-cz.com/
+      23.2s link https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=nav-bonus&brand (scan: Casea) not on the page now; page now: mostbet Mostbet, title 'Mostbet Online Česko: Kasinové hry, bonusy, mobilní aplikace'
+  -- attempt cta0: landed
+       6.0s open https://mostbet-casino-online-cz.com/ → HTTP 200, https://mostbet-casino-online-cz.com/
+       9.8s call to action #1: 'Registrovat'
+      26.4s click at 1102,660
+      43.0s left the site → https://westio-a.com/cs/registration/mbvi6i3b
+      43.0s landing: other_gambling Westio (gambling_words_unrecognized)
+== mostbet-casinoo.app [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       4.2s open https://mostbet-casinoo.app/ → HTTP 200, https://mostbet-casinoo.app/
+      14.9s link https://mostbet-casinoo.app/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino ᐉ Oficiální web a přihlášení'
+  -- attempt cta0: landed
+       3.8s open https://mostbet-casinoo.app/ → HTTP 200, https://mostbet-casinoo.app/
+       6.4s call to action #1: 'Registrovat'
+      10.5s click at 1210,33
+      11.6s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpic4r → opened in the recorded page
+      18.2s left the site → https://sankra-i.com/cs/registration/jviuzdq2
+      18.3s landing: other_gambling Sankra (gambling_words_unrecognized)
+== mostbet-casinoo.best [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.7s open https://mostbet-casinoo.best/ → HTTP 200, https://mostbet-casinoo.best/
+      17.4s link https://mostbet-casinoo.best/visit/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino ᐉ Mostbet přihlášení'
+  -- attempt cta0: landed
+       6.5s open https://mostbet-casinoo.best/ → HTTP 200, https://mostbet-casinoo.best/
+       9.1s call to action #1: 'Registrovat'
+      13.2s click at 1204,36
+      40.1s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pic54 → opened in the recorded page
+      46.7s left the site → https://sankra-i.com/cs/registration/e4bxh7d2
+      46.7s landing: other_gambling Sankra (gambling_words_unrecognized)
+== mostbet-casinos.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.4s open https://mostbet-casinos.com/ → HTTP 200, https://www.mostbet-casinos.com/
+      17.1s link https://redirector-keitaro.site/Vn7MvR?url=%2F&block=header&buttonText=Registrace (scan: Retro Casino) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino: Nejlepší místo pro sázení a automaty v Česku'
+  -- attempt link1: link_not_found
+      12.2s open https://mostbet-casinos.com/ → HTTP 200, https://www.mostbet-casinos.com/
+      23.0s link https://casino-retro.online/?show_popup_reg=1&pid=ghg2&affid=622&r=affise&site=&clickid=2t20l9fn32e1 (scan: via casino-retro.online) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino: Nejlepší místo pro sázení a automaty v Česku'
+  -- attempt cta0: landed
+       6.9s open https://mostbet-casinos.com/ → HTTP 200, https://www.mostbet-casinos.com/
+       9.6s call to action #1: 'SIGN UP'
+      13.8s click at 1218,36
+      15.5s new tab https://casino-retro.online/en-cz?show_popup_reg=1&pid=ghg2&affid=622&r=affise&site=www.mostbet-casinos.com&clickid=14ls → opened in the recorded page
+      23.0s left the site → https://casino-retro.online/en-cz?show_popup_reg=1&pid=ghg2&affid=622&r=affise&site=www.mostbet-casinos.com&clickid=14ls
+      23.1s landing: other_gambling Retro Casino (gambling_words_unrecognized)
+== mostbet-online-login.cz [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      25.6s open https://mostbet-online-login.cz/ → HTTP 200, https://mostbet-online-login.cz/
+      36.5s link https://holy-duck.top/click?key=6623e2f9a6f4497786e5e8beaf1409c6&element=reg (scan: Dudespin) not on the page now; page now: non_gambling Big things will be here soon, title 'Big things will be here soon'
+  -- attempt cta0: link_not_found
+       6.3s open https://mostbet-online-login.cz/ → HTTP 200, https://mostbet-online-login.cz/
+       9.1s no call to action #1 on the page; page now: non_gambling Big things will be here soon, title 'Big things will be here soon'
+  -- attempt cta1: link_not_found
+       6.9s open https://mostbet-online-login.cz/ → HTTP 200, https://mostbet-online-login.cz/
+       9.6s no call to action #2 on the page; page now: non_gambling Big things will be here soon, title 'Big things will be here soon'
+  -- attempt cta2: link_not_found
+       5.7s open https://mostbet-online-login.cz/ → HTTP 200, https://mostbet-online-login.cz/
+       8.4s no call to action #3 on the page; page now: non_gambling Big things will be here soon, title 'Big things will be here soon'
+== mostbet-casinoo.info [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      12.7s open https://mostbet-casinoo.info/ → HTTP 200, https://mostbet-casinoo.info/
+      23.5s link https://mostbet-casinoo.info/click/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet oficiální web ᐉ Mostbet přihlášení'
+  -- attempt cta0: clicked_stayed
+       6.3s open https://mostbet-casinoo.info/ → HTTP 200, https://mostbet-casinoo.info/
+       8.9s call to action #1: 'Registrovat'
+      13.1s click at 1204,36
+      16.4s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pic5c → opened in the recorded page
+      52.3s stayed on the site: https://mostbet-casinoo.info/
+  -- attempt cta1: clicked_stayed
+       5.9s open https://mostbet-casinoo.info/ → HTTP 200, https://mostbet-casinoo.info/
+       8.5s call to action #2: 'Book of Dead\nPlay’n GO'
+      12.4s click at 781,-186
+      51.7s stayed on the site: https://mostbet-casinoo.info/
+  -- attempt cta2: clicked_stayed
+       6.6s open https://mostbet-casinoo.info/ → HTTP 200, https://mostbet-casinoo.info/
+       9.3s call to action #3: 'Legacy of Dead\nPlay’n GO'
+      13.2s click at 1064,-186
+      52.3s stayed on the site: https://mostbet-casinoo.info/
+== mostbet1casino.com [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      13.6s open https://mostbet1casino.com/ → HTTP 403, https://mostbet1casino.com/?__cf_chl_rt_tk=Cv6LwucErH68BL_jG_VGUjM3l-zmQjh2dB4U9PRCc5_PMvCVqHpNXHGlU
+      38.8s bot check did not clear; stop
+== mostbet-onlinebet.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.2s open https://mostbet-onlinebet.com/ → HTTP 200, https://mostbet-onlinebet.com/
+      16.9s link https://redirector-keitaro.site/Vn7MvR?url=%2F&block=header&buttonText=Registrace (scan: Retro Casino) not on the page now; page now: mostbet Mostbet, title 'MostBet - Nejlepší kasinové hry, automaty zdarma a exkluzivn'
+  -- attempt link1: open_failed
+      10.2s open https://mostbet-onlinebet.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       5.8s open http://mostbet-onlinebet.com/ → HTTP 200, https://mostbet-onlinebet.com/
+      16.5s link https://casino-retro.online/?show_popup_reg=1&pid=ghg2&affid=622&r=affise&site=&clickid=2t20l9fn32e6 (scan: via casino-retro.online) not on the page now; page now: mostbet Mostbet, title 'MostBet - Nejlepší kasinové hry, automaty zdarma a exkluzivn'
+  -- attempt cta0: clicked_stayed
+       6.4s open http://mostbet-onlinebet.com/ → HTTP 200, https://mostbet-onlinebet.com/
+       9.0s call to action #1: 'Jak se mohu zaregistrovat na MostBet?'
+      14.3s click at 355,390
+      53.5s stayed on the site: https://mostbet-onlinebet.com/
+  -- attempt cta1: landed
+       9.6s open http://mostbet-onlinebet.com/ → HTTP 200, https://mostbet-onlinebet.com/
+      12.4s call to action #2: 'SIGN UP'
+      16.7s click at 1218,36
+      18.2s new tab https://casino-retro.online/en-cz?show_popup_reg=1&pid=ghg2&affid=622&r=affise&site=mostbet-onlinebet.com&clickid=14lsj5 → opened in the recorded page
+      25.8s left the site → https://casino-retro.online/en-cz?show_popup_reg=1&pid=ghg2&affid=622&r=affise&site=mostbet-onlinebet.com&clickid=14lsj5
+      25.9s landing: other_gambling Retro Casino (gambling_words_unrecognized)
+== mostbet67.lol [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.3s open https://mostbet67.lol/ → HTTP 200, https://mostbet67.lol/
+      17.1s link https://mostbet67.lol/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Oficiální web ᐉ Mostbet Přihlášení'
+  -- attempt cta0: open_failed
+      17.7s open https://mostbet67.lol/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+      10.2s open http://mostbet67.lol/ → HTTP 200, https://mostbet67.lol/
+      13.0s call to action #1: 'Registrovat'
+      17.4s click at 1204,36
+      22.1s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pic94 → opened in the recorded page
+      29.7s left the site → https://sankra-i.com/cs/registration/ampt3jby
+      29.7s landing: other_gambling Sankra (gambling_words_unrecognized)
+== mostbetcasinoonline-cz.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.5s open https://mostbetcasinoonline-cz.com/ → HTTP 200, https://mostbetcasinoonline-cz.com/
+      17.5s link https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=nav-app&brand=M (scan: Casea) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Online Česko: Bonusy, automaty, mobilní aplik'
+  -- attempt cta0: landed
+       7.1s open https://mostbetcasinoonline-cz.com/ → HTTP 200, https://mostbetcasinoonline-cz.com/
+       9.9s call to action #1: 'Registrovat'
+      25.1s click at 1102,660
+      47.7s left the site → https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=popup-register&brand=Mostbet&source
+      47.7s landing: other_gambling Stránku se nepodařilo načíst (gambling_words_unrecognized)
+  -- attempt cta1: landed
+      17.4s open https://mostbetcasinoonline-cz.com/ → HTTP 200, https://mostbetcasinoonline-cz.com/
+      20.1s call to action #2: 'Bonus bez vkladu'
+      24.5s click at 622,44
+      31.0s left the site → https://westio-a.com/cs/registration/bq3wi32i
+      31.1s landing: other_gambling Westio (gambling_words_unrecognized)
+== mostbetcasinoguidecz.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       9.8s open https://mostbetcasinoguidecz.com/ → HTTP 200, https://mostbetcasinoguidecz.com/
+      20.8s link https://top-monitoring.com/cz-live?sub_id_1=stream4gambling&sub_id_2=https%3A%2F%2Fmostbetcasinoguid (scan: Kinbet Online Casino and Sport Betting) not on the page now; page now: mostbet Mostbet, title 'Mostbet recenze pro Česko: hry, platby, bonusy a licence'
+  -- attempt link1: link_not_found
+       7.5s open https://mostbetcasinoguidecz.com/ → HTTP 200, https://mostbetcasinoguidecz.com/
+      18.4s link https://top-monitoring.com/cz-live?sub_id_1=stream4gambling&sub_id_2=https%3A%2F%2Fmostbetcasinoguid (scan: Atefia) not on the page now; page now: mostbet Mostbet, title 'Mostbet recenze pro Česko: hry, platby, bonusy a licence'
+  -- attempt cta0: open_failed
+       6.7s open https://mostbetcasinoguidecz.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       6.0s open http://mostbetcasinoguidecz.com/ → HTTP 200, https://mostbetcasinoguidecz.com/
+       8.8s call to action #1: 'Registrace'
+      12.9s click at 878,86
+      52.1s stayed on the site: https://mostbetcasinoguidecz.com/registrace/
+  -- attempt cta1: landed
+       6.7s open http://mostbetcasinoguidecz.com/ → HTTP 200, https://mostbetcasinoguidecz.com/
+       9.6s call to action #2: 'SPECIÁLNÍ NABÍDKA\n500% až 250000Kč\nZískat bonus\nNabídka 500 '
+      19.9s click at 640,150
+      22.1s new tab https://westio-a.com/cs/registration?cxd=36259_933570_13k5h4a.18.2phf&utm_campaign=CZ_31226 → opened in the recorded page
+      28.6s left the site → https://westio-a.com/cs/registration/pb6dmt2a
+      28.7s landing: other_gambling Westio (gambling_words_unrecognized)
+== mostbetcasinoonline-cz.eu.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      22.4s open https://mostbetcasinoonline-cz.eu.com/ → HTTP 200, https://mostbetcasinoonline-cz.eu.com/
+      33.4s link https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=nav-app&brand=M (scan: Casea) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Online Česko: Bonusy, hry, aplikace, přihláše'
+  -- attempt cta0: landed
+       6.6s open https://mostbetcasinoonline-cz.eu.com/ → HTTP 200, https://mostbetcasinoonline-cz.eu.com/
+       9.5s call to action #1: 'Registrovat'
+      14.1s click at 1102,660
+      20.7s left the site → https://westio-a.com/cs/registration/elwd6tin
+      20.7s landing: other_gambling Westio (gambling_words_unrecognized)
+== mostbetcasinoonline-cz.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.7s open https://mostbetcasinoonline-cz.cz/ → HTTP 200, https://mostbetcasinoonline-cz.cz/
+      18.9s link https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=nav-app&brand=M (scan: Casea) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Online Česko: Bonusy, mobilní aplikace, volná'
+  -- attempt cta0: landed
+       6.1s open https://mostbetcasinoonline-cz.cz/ → HTTP 200, https://mostbetcasinoonline-cz.cz/
+       8.9s call to action #1: 'Registrovat'
+      26.2s click at 1102,660
+      48.7s left the site → https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=popup-register&brand=Mostbet&source
+      48.7s landing: other_gambling Stránku se nepodařilo načíst (gambling_words_unrecognized)
+  -- attempt cta1: landed
+       7.0s open https://mostbetcasinoonline-cz.cz/ → HTTP 200, https://mostbetcasinoonline-cz.cz/
+       9.8s call to action #2: 'Bonus bez vkladu'
+      14.6s click at 623,44
+      21.1s left the site → https://westio-a.com/cs/registration/3nrcmqjs
+      21.1s landing: other_gambling Westio (gambling_words_unrecognized)
+== mostbets-czech.cz [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      33.1s open https://mostbets-czech.cz/ → HTTP 522, https://mostbets-czech.cz/
+      43.8s link https://mostbets-czech.cz/play/ (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'mostbets-czech.cz | 522: Connection timed out'
+  -- attempt cta0: open_failed
+      47.7s open https://mostbets-czech.cz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta0: open_failed
+      47.7s open http://mostbets-czech.cz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbetscasino.cz [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       3.6s open https://mostbetscasino.cz/ → HTTP 403, https://mostbetscasino.cz/
+      14.4s link https://1wfafs.life/casino/list?open=register&p=oa30&sub1=3k5hhgn689kd (scan: 1win) not on the page now; page now: non_gambling Přístup na tuto webovou stránku je omezen, title 'Přístup na tuto webovou stránku je omezen'
+  -- attempt cta0: open_failed
+      12.2s open https://mostbetscasino.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: link_not_found
+       3.1s open http://mostbetscasino.cz/ → HTTP 403, https://mostbetscasino.cz/
+       5.8s no call to action #1 on the page; page now: non_gambling Přístup na tuto webovou stránku je omezen, title 'Přístup na tuto webovou stránku je omezen'
+  -- attempt cta1: link_not_found
+       3.1s open http://mostbetscasino.cz/ → HTTP 403, https://mostbetscasino.cz/
+       5.7s no call to action #2 on the page; page now: non_gambling Přístup na tuto webovou stránku je omezen, title 'Přístup na tuto webovou stránku je omezen'
+  -- attempt cta2: link_not_found
+       3.1s open http://mostbetscasino.cz/ → HTTP 403, https://mostbetscasino.cz/
+       5.8s no call to action #3 on the page; page now: non_gambling Přístup na tuto webovou stránku je omezen, title 'Přístup na tuto webovou stránku je omezen'
+== mostbetcz-casino.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      21.6s open https://mostbetcz-casino.com/ → HTTP 200, https://mostbetcz-casino.com/
+      33.1s link https://liberaldom.com/qsNtTwCB?sub_id_1=nojs&#38;sub_id_2=nojs&#38;sub_id_3=mostbet&#38;utm_source= (scan: golisimo-1278.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino CZ — Automaty, Ruleta a Živé Kasino'
+  -- attempt cta0: clicked_stayed
+       5.5s open https://mostbetcz-casino.com/ → HTTP 200, https://mostbetcz-casino.com/
+       8.6s call to action #1: 'PROMO KÓD\nMOSTBETGLOBAL24\n\nfree spiny při registraci navíc\n\n'
+      12.2s click at 455,358
+      51.4s stayed on the site: https://mostbetcz-casino.com/
+  -- attempt cta1: clicked_stayed
+       5.5s open https://mostbetcz-casino.com/ → HTTP 200, https://mostbetcz-casino.com/
+       8.1s call to action #2: 'Zobrazit bonusy'
+      11.7s click at 509,448
+      53.5s stayed on the site: https://mostbetcz-casino.com/bonus/
+  -- attempt cta2: clicked_stayed
+       7.3s open https://mostbetcz-casino.com/ → HTTP 200, https://mostbetcz-casino.com/
+       9.9s call to action #3: 'Jaký bonus Mostbet nabízí novým hráčům?'
+      15.9s click at 482,134
+      55.2s stayed on the site: https://mostbetcz-casino.com/
+== mostbett-cz.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_REDIRECT_LOOP
+  -- attempt link0: open_failed
+       5.0s open https://mostbett-cz.com/ → failed: Error: Page.goto: NS_ERROR_REDIRECT_LOOP
+  -- attempt link0: open_failed
+       4.6s open http://mostbett-cz.com/ → failed: Error: Page.goto: NS_ERROR_REDIRECT_LOOP
+== mostbetz-czech.cz [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      46.0s open https://mostbetz-czech.cz/ → HTTP 522, https://mostbetz-czech.cz/
+      56.8s link https://mostbetz-czech.cz/play/ (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'mostbetz-czech.cz | 522: Connection timed out'
+  -- attempt cta0: open_failed
+      54.0s open https://mostbetz-czech.cz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta0: open_failed
+      50.1s open http://mostbetz-czech.cz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mpestate.cz [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      19.1s open https://mpestate.cz/ → HTTP 200, https://mpestate.cz/
+      44.8s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026: Špičkové sázky a kasinové hry online v ČR'
+  -- attempt link1: link_not_found
+       7.9s open https://mpestate.cz/ → HTTP 200, https://mpestate.cz/
+      19.4s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap4ok&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026: Špičkové sázky a kasinové hry online v ČR'
+  -- attempt cta0: open_failed
+      20.2s open https://mpestate.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       7.0s open http://mpestate.cz/ → HTTP 200, https://mpestate.cz/
+      10.5s call to action #1: 'Registrovat se ⚡️'
+      18.1s click at 640,151
+      57.2s stayed on the site: https://mpestate.cz/go/
+  -- attempt cta1: clicked_stayed
+       7.5s open http://mpestate.cz/ → HTTP 200, https://mpestate.cz/
+      10.0s call to action #2: '💰 Získat bonus'
+      18.0s click at 640,143
+      57.1s stayed on the site: https://mpestate.cz/go/
+  -- attempt cta2: link_not_found
+       6.7s open http://mpestate.cz/ → HTTP 200, https://mpestate.cz/
+       9.2s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet CZ 2026: Špičkové sázky a kasinové hry online v ČR'
+== mshs.cz [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      34.0s open https://mshs.cz/ → HTTP 200, https://mshs.cz/
+      36.9s link https://mshs.cz/play (scan: 1win) found: 'Přihlásit se'
+      41.2s click at 1018,34
+      43.3s new tab https://tw54--crazytower.com/cs/registration?mid=254602_2280274&fluid=b82343d2-def2-46f3-8562-91574e41a199&clickid=6b32c → opened in the recorded page
+      51.7s left the site → https://tw54--crazytower.com/cs/registration?mid=254602_2280274&fluid=b82343d2-def2-46f3-8562-91574e41a199&clickid=6b32c
+      51.7s landing: other_gambling CrazyTower (gambling_words_unrecognized)
+== mrsmoletovice.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       8.7s open https://mrsmoletovice.cz/ → HTTP 200, https://www.mrsmoletovice.cz/
+      19.5s link https://mrsmoletovice.cz/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       6.6s open https://mrsmoletovice.cz/ → HTTP 200, https://www.mrsmoletovice.cz/
+       9.3s call to action #1: 'Registrace'
+      13.6s click at 1208,36
+      30.9s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9picjg → opened in the recorded page
+      66.3s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9picjg
+      74.3s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+       7.3s open https://mrsmoletovice.cz/ → HTTP 200, https://www.mrsmoletovice.cz/
+       9.9s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      13.9s click at 640,189
+      18.0s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pick1 → opened in the recorded page
+      54.9s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9pick1
+      63.0s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       6.1s open https://mrsmoletovice.cz/ → HTTP 200, https://www.mrsmoletovice.cz/
+       9.7s call to action #3: 'Mostbet login a registrace'
+      15.5s click at 983,-44
+      54.7s stayed on the site: https://www.mrsmoletovice.cz/
+== ordinace-hladikova.cz [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      25.8s open https://ordinace-hladikova.cz/ → HTTP 522, https://www.ordinace-hladikova.cz/
+      36.4s link https://www.ordinace-hladikova.cz/play/ (scan: 1win) not on the page now; page now: non_gambling ordinace-hladikova.cz, title 'ordinace-hladikova.cz | 522: Connection timed out'
+  -- attempt cta0: open_failed
+      15.3s open https://ordinace-hladikova.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: open_failed
+      50.2s open http://ordinace-hladikova.cz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mudrjaskova.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      25.1s open https://mudrjaskova.cz/ → HTTP 200, https://www.mudrjaskova.cz/
+      36.1s link https://mudrjaskova.cz/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      14.4s open https://mudrjaskova.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       6.5s open http://mudrjaskova.cz/ → HTTP 200, https://www.mudrjaskova.cz/
+       9.2s call to action #1: 'Registrace'
+      13.7s click at 1207,36
+      18.5s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5picl4 → opened in the recorded page
+      53.5s left the site → https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5picl4
+      61.8s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+       6.7s open http://mudrjaskova.cz/ → HTTP 200, https://www.mudrjaskova.cz/
+       9.3s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      13.2s click at 640,95
+      30.1s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5picm5 → opened in the recorded page
+      65.0s left the site → https://r32snk7b2e9.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5picm5
+      73.1s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       7.8s open http://mudrjaskova.cz/ → HTTP 200, https://www.mudrjaskova.cz/
+      10.5s call to action #3: 'Mostbet login a registrace'
+      17.7s click at 993,-725
+      57.0s stayed on the site: https://www.mudrjaskova.cz/
+== pedereide.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.6s open https://pedereide.com/ → HTTP 200, https://pedereide.com/
+      18.5s link https://redirector-keitaro.site/Vn7MvR?url=%2F&block=header&buttonText=Registrace (scan: Retro Casino) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino CZ – ruleta, automaty, live casino'
+  -- attempt link1: open_failed
+      20.1s open https://pedereide.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       6.1s open http://pedereide.com/ → HTTP 200, https://pedereide.com/
+      17.0s link https://casino-retro.online/?show_popup_reg=1&pid=ghg2&affid=622&r=affise&site=&clickid=2t20l9fn32fb (scan: via casino-retro.online) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino CZ – ruleta, automaty, live casino'
+  -- attempt cta0: landed
+       6.9s open http://pedereide.com/ → HTTP 200, https://pedereide.com/
+       9.6s call to action #1: 'SIGN UP'
+      13.9s click at 1218,36
+      14.7s new tab https://casino-retro.online/?show_popup_reg=1&pid=ghg2&affid=622&r=affise&site=pedereide.com&clickid=14lsj58n86kf → opened in the recorded page
+      36.4s left the site → https://casino-retro.online/?show_popup_reg=1&pid=ghg2&affid=622&r=affise&site=pedereide.com&clickid=14lsj58n86kf
+      36.5s landing: other_gambling Retro Casino (gambling_words_unrecognized)
+== privatloket.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       9.7s open https://privatloket.cz/ → HTTP 200, https://www.privatloket.cz/
+      20.8s link https://privatloket.cz/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       9.3s open https://privatloket.cz/ → HTTP 200, https://www.privatloket.cz/
+      12.0s call to action #1: 'Registrace'
+      17.7s click at 1207,36
+      19.4s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5picoi → opened in the recorded page
+      26.6s left the site → https://sankra-i.com/cs/registration/45j47oge
+      26.6s landing: other_gambling Sankra (gambling_words_unrecognized)
+== reforemo.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      28.1s open https://reforemo.com/ → HTTP 200, https://kvalitnipodlahovka.cz/
+      39.9s link https://so-corny.cfd/click?key=4de6f4813da841cebd18b287a6366862&element=reg (scan: Dudespin) not on the page now; page now: non_gambling KvalitniPodlahovka.cz, title 'Úvodní stránka - KvalitniPodlahovka.cz'
+  -- attempt cta0: link_not_found
+      10.8s open https://reforemo.com/ → HTTP 200, https://kvalitnipodlahovka.cz/
+      14.4s no call to action #1 on the page; page now: non_gambling KvalitniPodlahovka.cz, title 'Úvodní stránka - KvalitniPodlahovka.cz'
+  -- attempt cta1: link_not_found
+      16.2s open https://reforemo.com/ → HTTP 200, https://kvalitnipodlahovka.cz/
+      19.7s no call to action #2 on the page; page now: non_gambling KvalitniPodlahovka.cz, title 'Úvodní stránka - KvalitniPodlahovka.cz'
+  -- attempt cta2: link_not_found
+       6.4s open https://reforemo.com/ → HTTP 200, https://kvalitnipodlahovka.cz/
+       9.9s no call to action #3 on the page; page now: non_gambling KvalitniPodlahovka.cz, title 'Úvodní stránka - KvalitniPodlahovka.cz'
+== rehabilitace-dolak.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.4s open https://rehabilitace-dolak.cz/ → HTTP 200, https://www.rehabilitace-dolak.cz/
+      17.1s link https://rehabilitace-dolak.cz/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       9.6s open https://rehabilitace-dolak.cz/ → HTTP 200, https://www.rehabilitace-dolak.cz/
+      12.2s call to action #1: 'Registrace'
+      16.5s click at 1207,36
+      17.7s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5picqa → opened in the recorded page
+      26.0s left the site → https://sankra-i.com/cs/registration/au5abmae
+      26.0s landing: other_gambling Sankra (gambling_words_unrecognized)
+== reflexmedia.cz [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       7.7s open https://reflexmedia.cz/ → HTTP 200, https://reflexmedia.cz/
+      19.7s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: mostbet Mostbet, title 'Mostbet Česko 2026: Špičkové herní prostředí a online sázky'
+  -- attempt link1: link_not_found
+       8.4s open https://reflexmedia.cz/ → HTTP 200, https://reflexmedia.cz/
+      21.0s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap52e&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Česko 2026: Špičkové herní prostředí a online sázky'
+  -- attempt cta0: clicked_stayed
+      10.9s open https://reflexmedia.cz/ → HTTP 200, https://reflexmedia.cz/
+      14.6s call to action #1: 'Registrace'
+      18.4s click at 750,316
+      57.6s stayed on the site: https://reflexmedia.cz/
+  -- attempt cta1: open_failed
+      20.0s open https://reflexmedia.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: clicked_stayed
+       5.8s open http://reflexmedia.cz/ → HTTP 200, https://reflexmedia.cz/
+       8.4s call to action #2: 'Nárok bonusu'
+      16.8s click at 640,137
+      55.9s stayed on the site: https://reflexmedia.cz/go/
+  -- attempt cta2: link_not_found
+       6.6s open http://reflexmedia.cz/ → HTTP 200, https://reflexmedia.cz/
+      24.2s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Česko 2026: Špičkové herní prostředí a online sázky'
+== reva-fitness.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      27.8s open https://reva-fitness.cz/ → HTTP 200, https://www.reva-fitness.cz/
+      38.8s link https://reva-fitness.cz/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      19.1s open https://reva-fitness.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       9.0s open http://reva-fitness.cz/ → HTTP 200, https://www.reva-fitness.cz/
+      11.6s call to action #1: 'Registrace'
+      16.4s click at 1207,36
+      17.6s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5picrl → opened in the recorded page
+      24.2s left the site → https://sankra-i.com/cs/registration/evbzqm55
+      24.2s landing: other_gambling Sankra (gambling_words_unrecognized)
+== schneider-group.cz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       7.8s open https://schneider-group.cz/ → HTTP 200, https://mostbet-casino-cz.app/cs-cz/
+      18.8s link https://holy-duck.top/click?key=6623e2f9a6f4497786e5e8beaf1409c6&element=reg (scan: Dudespin) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026 🎰 Online kasino a sportovní sázky | Bonus 75'
+  -- attempt cta0: open_failed
+      20.9s open https://schneider-group.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       9.4s open http://schneider-group.cz/ → HTTP 200, https://mostbet-casino-cz.app/cs-cz/
+      12.2s call to action #1: 'Přejít k registraci'
+      17.5s click at 640,217
+      24.0s left the site → https://c64sea.com/cs/registration?mid=209985_2276649&fluid=e6446622-275d-4049-875e-cad4dadc7064&clickid=7f1417f76b32c98
+      28.1s landing: non_gambling Loading https://c64sea.com/cs/registration?mid=209985_227664 (no_gambling_words)
+  -- attempt cta1: landed
+       7.5s open http://schneider-group.cz/ → HTTP 200, https://mostbet-casino-cz.app/cs-cz/
+      10.4s call to action #2: 'Zobrazit bonus'
+      13.9s click at 190,304
+      61.0s left the site → https://holy-duck.top/click?key=6623e2f9a6f4497786e5e8beaf1409c6&element=reg
+      61.0s landing: non_gambling Stránku se nepodařilo načíst (no_gambling_words)
+  -- attempt cta2: open_failed
+      17.5s open http://schneider-group.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== sibirskachaga.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       7.6s open https://sibirskachaga.cz/ → HTTP 200, https://www.sibirskachaga.cz/
+      18.3s link https://sibirskachaga.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      13.9s open https://sibirskachaga.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       7.0s open http://sibirskachaga.cz/ → HTTP 200, https://www.sibirskachaga.cz/
+       9.6s call to action #1: 'Registrace'
+      14.1s click at 1207,36
+      18.4s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5pics0 → opened in the recorded page
+      52.9s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5pics0
+      60.9s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       6.4s open http://sibirskachaga.cz/ → HTTP 200, https://www.sibirskachaga.cz/
+       9.0s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      13.0s click at 640,95
+      44.3s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5pictf → opened in the recorded page
+      52.2s stayed on the site: https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5pictf
+  -- attempt cta2: clicked_stayed
+       6.5s open http://sibirskachaga.cz/ → HTTP 200, https://www.sibirskachaga.cz/
+       9.4s call to action #3: 'Mostbet login a registrace'
+      15.5s click at 993,-135
+      54.7s stayed on the site: https://www.sibirskachaga.cz/
+== soudkydubove.cz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       6.3s open https://soudkydubove.cz/ → HTTP 200, https://soudkydubove.cz/
+      16.9s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026: Špičkové sázky a kasinové hry online'
+  -- attempt link1: open_failed
+      13.1s open https://soudkydubove.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       6.7s open http://soudkydubove.cz/ → HTTP 200, https://soudkydubove.cz/
+      17.3s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap5b8&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026: Špičkové sázky a kasinové hry online'
+  -- attempt cta0: open_failed
+      19.9s open http://soudkydubove.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== skoupa-notar.cz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       6.8s open https://skoupa-notar.cz/ → HTTP 200, https://skoupa-notar.cz/
+      18.7s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: mostbet Mostbet, title 'Mostbet Nový Hráč — Začněte s uvítací nabídkou — CZ 2026'
+  -- attempt link1: open_failed
+      23.6s open https://skoupa-notar.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       8.8s open http://skoupa-notar.cz/ → HTTP 200, https://skoupa-notar.cz/
+      19.7s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap590&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Nový Hráč — Začněte s uvítací nabídkou — CZ 2026'
+  -- attempt cta0: clicked_stayed
+       6.9s open http://skoupa-notar.cz/ → HTTP 200, https://skoupa-notar.cz/
+      10.6s call to action #1: 'Dokončit registraci'
+      14.9s click at 640,360
+      54.0s stayed on the site: https://skoupa-notar.cz/
+  -- attempt cta1: clicked_stayed
+       6.0s open http://skoupa-notar.cz/ → HTTP 200, https://skoupa-notar.cz/
+       8.7s call to action #2: 'Zaregistrujte se v Mostbet'
+      14.2s click at 968,149
+      53.3s stayed on the site: https://skoupa-notar.cz/
+  -- attempt cta2: open_failed
+      17.5s open http://skoupa-notar.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== viktoriatigr.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      18.6s open https://viktoriatigr.cz/ → HTTP 200, https://www.viktoriatigr.cz/
+      29.4s link https://viktoriatigr.cz/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino CZ 🎰 Web, mobil, účet a registrace'
+  -- attempt cta0: open_failed
+      22.6s open https://viktoriatigr.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+      10.2s open http://viktoriatigr.cz/ → HTTP 200, https://www.viktoriatigr.cz/
+      12.9s call to action #1: 'Registrace'
+      17.1s click at 1208,36
+      31.2s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2v580u9picvm → opened in the recorded page
+      37.7s left the site → https://sankra-i.com/cs/registration/p6g4ikc5
+      37.8s landing: other_gambling Sankra (gambling_words_unrecognized)
+== uvlcaka.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      19.0s open https://uvlcaka.cz/ → HTTP 200, https://www.uvlcaka.cz/
+      29.9s link https://uvlcaka.cz/to/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      22.0s open https://uvlcaka.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+      10.6s open http://uvlcaka.cz/ → HTTP 200, https://www.uvlcaka.cz/
+      13.2s call to action #1: 'Registrace'
+      17.5s click at 1207,36
+      36.1s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5picvn → opened in the recorded page
+      70.7s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5picvn
+      78.8s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+       6.9s open http://uvlcaka.cz/ → HTTP 200, https://www.uvlcaka.cz/
+       9.6s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      13.9s click at 640,95
+      40.4s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5pid0n → opened in the recorded page
+      47.0s left the site → https://sankra-i.com/cs/registration/s5rj33ed
+      47.0s landing: other_gambling Sankra (gambling_words_unrecognized)
+== vykup-zlata-cena.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      19.0s open https://vykup-zlata-cena.cz/ → HTTP 200, https://www.vykup-zlata-cena.cz/
+      29.9s link https://vykup-zlata-cena.cz/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       7.1s open https://vykup-zlata-cena.cz/ → HTTP 200, https://www.vykup-zlata-cena.cz/
+       9.8s call to action #1: 'Registrace'
+      14.2s click at 1207,36
+      41.0s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:1vimng5pid1o → opened in the recorded page
+      47.5s left the site → https://sankra-i.com/cs/registration/nmcyxjkb
+      47.5s landing: other_gambling Sankra (gambling_words_unrecognized)
+== yes-yes.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.3s open https://yes-yes.cz/ → HTTP 200, https://www.yes-yes.cz/
+      17.1s link https://yes-yes.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+      12.7s open https://yes-yes.cz/ → HTTP 200, https://www.yes-yes.cz/
+      15.3s call to action #1: 'Registrace'
+      19.6s click at 1207,36
+      20.8s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:158o70qpid2l → opened in the recorded page
+      27.4s left the site → https://sankra-i.com/cs/registration/7hb7jptn
+      27.4s landing: other_gambling Sankra (gambling_words_unrecognized)
+== vsupliku.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      18.5s open https://vsupliku.cz/ → HTTP 200, https://www.vsupliku.cz/
+      29.3s link https://vsupliku.cz/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+       7.7s open https://vsupliku.cz/ → HTTP 200, https://www.vsupliku.cz/
+      10.4s call to action #1: 'Registrace'
+      14.7s click at 1208,36
+      20.7s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1kr8tnppid0c → opened in the recorded page
+      70.4s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1kr8tnppid0c&__cf_chl_rt_tk=Cpnt6JF_Q3zY5rcOENbO
+      78.5s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+       8.3s open https://vsupliku.cz/ → HTTP 200, https://www.vsupliku.cz/
+      11.3s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      15.6s click at 640,95
+      21.4s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1kr8tnppid13 → opened in the recorded page
+      63.6s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:1kr8tnppid13
+      71.6s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+      20.5s open https://vsupliku.cz/ → HTTP 200, https://www.vsupliku.cz/
+      23.3s call to action #3: 'Mostbet login a registrace'
+      30.0s click at 983,362
+      69.2s stayed on the site: https://www.vsupliku.cz/login/
+== zaridakci.cz [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.6s open https://zaridakci.cz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      51.2s open http://zaridakci.cz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== zatravnovacishop.cz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      25.6s open https://zatravnovacishop.cz/ → HTTP 522, https://www.zatravnovacishop.cz/
+      36.3s link https://www.zatravnovacishop.cz/play/ (scan: 1win) not on the page now; page now: non_gambling zatravnovacishop.cz, title 'zatravnovacishop.cz | 522: Connection timed out'
+  -- attempt cta0: open_failed
+      12.5s open https://zatravnovacishop.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: link_not_found
+      25.3s open http://zatravnovacishop.cz/ → HTTP 522, https://www.zatravnovacishop.cz/
+      27.8s no call to action #1 on the page; page now: non_gambling zatravnovacishop.cz, title 'zatravnovacishop.cz | 522: Connection timed out'
+  -- attempt cta1: open_failed
+      14.3s open http://zatravnovacishop.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== most-bet-on-line.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      11.6s open https://most-bet-on-line.com/ → HTTP 200, https://most-bet-on-line.com/
+      22.4s link https://most-bet-on-line.com/go/auth (scan: Retro Casino) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino - sloty, hazardní hry a crash hry'
+  -- attempt cta0: open_failed
+       8.2s open https://most-bet-on-line.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       9.2s open http://most-bet-on-line.com/ → HTTP 200, https://most-bet-on-line.com/
+      11.8s call to action #1: 'REGISTRACE'
+      15.9s click at 992,35
+      16.9s new tab https://casino-retro.online/?show_popup_reg=1&pid=ghg2&affid=622&r=affise&site=most-bet-on-line.com&clickid=2uqei0un86rg → opened in the recorded page
+      24.9s left the site → https://casino-retro.online/?show_popup_reg=1&pid=ghg2&affid=622&r=affise&site=most-bet-on-line.com&clickid=2uqei0un86rg
+      24.9s landing: other_gambling Retro Casino (gambling_words_unrecognized)
+== cz-mostbet.cz [mono_other] → REJECTED: no other brand recognised on the page (non_gambling Přístup na tuto webovou stránku je omezen)
+  -- attempt page0: shown
+      32.4s open https://cz-mostbet.cz/ (referer Google) → HTTP 403, https://mostbet-cz.eu/
+      35.2s page brand by content: non_gambling Přístup na tuto webovou stránku je omezen
+      36.4s cursor to brand mark <H1> 'Přístup na tuto webovou stránku je omezen'
+      42.6s scrolled down two screens and back
+== botkymanie.cz [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+      10.2s open https://botkymanie.cz/reviews/mostbet-casino/ → HTTP 200, https://botkymanie.cz/reviews/mostbet-casino/
+      13.2s link https://botkymanie.cz/play/iwild (scan: Mozzart) found: ''
+      16.6s click at 173,282
+      38.0s left the site → https://iwildcasino.com/403/
+      46.0s landing: non_gambling iWild (no_gambling_words)
+  -- attempt link0: landed
+       4.2s open https://botkymanie.cz/reviews/mostbet-casino/ → HTTP 200, https://botkymanie.cz/reviews/mostbet-casino/
+       7.2s link https://botkymanie.cz/play/iwild (scan: Mozzart) found: ''
+      10.7s click at 173,282
+      18.9s left the site → https://iwildcasino.com/403/
+      26.9s landing: non_gambling iWild (no_gambling_words)
+  -- attempt link1: open_failed
+       5.0s open https://botkymanie.cz/reviews/mostbet-casino/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       4.2s open http://botkymanie.cz/reviews/mostbet-casino/ → HTTP 200, https://botkymanie.cz/reviews/mostbet-casino/
+      15.3s link https://playlink.ink/iwild?utm_source=botkymanie.cz&utm_campaign=iwild&utm_content=direct_access&utm (scan: Slottica) not on the page now; page now: mostbet Mostbet, title 'Mostbet Registration & Bonus 🎰 Hrát v online kasinu'
+  -- attempt link2: open_failed
+      13.8s open http://botkymanie.cz/reviews/mostbet-casino/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== cz-mostbet.org [mono_other] → REJECTED: no other brand recognised on the page (non_gambling Přístup na tuto webovou stránku je omezen)
+  -- attempt page0: shown
+      11.4s open https://cz-mostbet.org/ (referer Google) → HTTP 403, https://cz-mostbet.org/
+      14.2s page brand by content: non_gambling Přístup na tuto webovou stránku je omezen
+      15.4s cursor to brand mark <H1> 'Přístup na tuto webovou stránku je omezen'
+      21.5s scrolled down two screens and back
+== divadloustolu.cz [mono_other] → REJECTED: no other brand recognised on the page (non_gambling divadloustolu.cz)
+  -- attempt page0: shown
+      22.1s open https://divadloustolu.cz/ (referer Google) → HTTP 502, https://www.divadloustolu.cz/
+      24.7s page brand by content: non_gambling divadloustolu.cz
+      26.7s cursor to brand mark <H1> 'Bad gateway\n                Error code 502'
+      32.9s scrolled down two screens and back
+== cz-mostbett.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.6s open https://cz-mostbett.com/ → HTTP 200, https://cz-mostbett.com/
+      15.5s link https://cz-mostbett.com/go/ (scan: Baxterbet) not on the page now; page now: mostbet Mostbet, title 'Mostbet — ⚡ výplata do 24 hodin | casino s licencí Curaçao'
+  -- attempt cta0: open_failed
+      16.7s open https://cz-mostbett.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.3s open http://cz-mostbett.com/ → HTTP 200, https://cz-mostbett.com/
+       6.1s call to action #1: 'Registrace'
+      10.3s click at 1038,40
+      11.4s new tab https://tw54--crazytower.com/cs/registration?mid=378493_2219736&fluid=e4631357-b180-4014-9ff1-ff160bdff65b&var1=175&clic → opened in the recorded page
+      17.3s left the site → https://tw54--crazytower.com/cs/registration?mid=378493_2219736&fluid=e4631357-b180-4014-9ff1-ff160bdff65b&var1=175&clic
+      17.4s landing: other_gambling CrazyTower (gambling_words_unrecognized)
+== guacamole.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.6s open https://guacamole.cz/ → HTTP 200, https://mostbet-casino-cz.app/cs-cz/
+      14.5s link https://holy-duck.top/click?key=6623e2f9a6f4497786e5e8beaf1409c6&element=reg (scan: Dudespin) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026 🎰 Online kasino a sportovní sázky | Bonus 75'
+  -- attempt cta0: open_failed
+      11.9s open https://guacamole.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.7s open http://guacamole.cz/ → HTTP 200, https://mostbet-casino-cz.app/cs-cz/
+       6.4s call to action #1: 'Přejít k registraci'
+      11.7s click at 640,110
+      18.2s left the site → https://casea-6659.com/cs/registration
+      26.3s landing: non_gambling Casea (no_gambling_words)
+  -- attempt cta1: landed
+       5.1s open http://guacamole.cz/ → HTTP 200, https://mostbet-casino-cz.app/cs-cz/
+       7.9s call to action #2: 'Zobrazit bonus'
+      11.5s click at 192,328
+      18.0s left the site → https://casea-6659.com/cs/registration?mid=209985_2276649&fluid=03faaeed-b426-4d29-8c84-20f2e97e831d&clickid=7f1417f76b3
+      18.0s landing: other_gambling Casea (gambling_words_unrecognized)
+== foundbubbly.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       6.2s open https://foundbubbly.com/ → HTTP 200, https://mostbet-casino-cz.app/cs-cz/
+      16.9s link https://holy-duck.top/click?key=6623e2f9a6f4497786e5e8beaf1409c6&element=reg (scan: Dudespin) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026 🎰 Online kasino a sportovní sázky | Bonus 75'
+  -- attempt cta0: open_failed
+      14.7s open https://foundbubbly.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       6.9s open http://foundbubbly.com/ → HTTP 200, https://mostbet-casino-cz.app/cs-cz/
+       9.8s call to action #1: 'Přejít k registraci'
+      15.0s click at 640,179
+      62.2s left the site → https://holy-duck.top/click?key=6623e2f9a6f4497786e5e8beaf1409c6&element=reg
+      62.2s landing: non_gambling Stránku se nepodařilo načíst (no_gambling_words)
+  -- attempt cta1: open_failed
+      17.6s open http://foundbubbly.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== hribecek.cz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       4.2s open https://hribecek.cz/ → HTTP 200, https://hribecek.cz/
+      16.1s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: mostbet Mostbet, title 'Mostbet Hra — Výběr her, jackpoty a živý kasino obsah'
+  -- attempt link1: open_failed
+      14.7s open https://hribecek.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       3.2s open http://hribecek.cz/ → HTTP 200, https://hribecek.cz/
+      14.2s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap15a&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Hra — Výběr her, jackpoty a živý kasino obsah'
+  -- attempt cta0: clicked_stayed
+       3.2s open http://hribecek.cz/ → HTTP 200, https://hribecek.cz/
+       7.0s call to action #1: 'Zaregistrovat se a získat bonus'
+      11.7s click at 308,315
+      50.9s stayed on the site: https://hribecek.cz/
+  -- attempt cta1: open_failed
+      13.9s open http://hribecek.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== moost-bet.com [mono_mixed] → REJECTED: link_not_found: no element with https://refpilot.top/LS2SW486
+  -- attempt link0: link_not_found
+       3.6s open https://moost-bet.com/ → HTTP 200, https://most-bet-cz.com/
+      15.5s link https://refpilot.top/LS2SW486 (scan: redirect-verde.com) not on the page now; page now: mostbet Mostbet, title 'MostBet – Online Automaty a Sportovní Sázky | Registrace'
+== kameny-pardubice.cz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       6.1s open https://kameny-pardubice.cz/ → HTTP 200, https://kameny-pardubice.cz/
+      16.7s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026: Špičkové herní prostředí pro české hráče'
+  -- attempt link1: link_not_found
+       5.6s open https://kameny-pardubice.cz/ → HTTP 200, https://kameny-pardubice.cz/
+      17.1s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap1cm&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026: Špičkové herní prostředí pro české hráče'
+  -- attempt cta0: open_failed
+      15.3s open https://kameny-pardubice.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       5.7s open http://kameny-pardubice.cz/ → HTTP 200, https://kameny-pardubice.cz/
+       9.0s call to action #1: 'Registrace'
+      12.6s click at 745,329
+      51.7s stayed on the site: https://kameny-pardubice.cz/go/
+  -- attempt cta1: open_failed
+      12.2s open http://kameny-pardubice.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mos-t-bet.com [mono_mixed] → REJECTED: link_not_found: no element with https://routezen.online/pXjcs94j
+  -- attempt link0: link_not_found
+      23.8s open https://mos-t-bet.com/ → HTTP 200, https://mosstbet.cz/
+      34.7s link https://routezen.online/pXjcs94j (scan: bigclash-9829.com) not on the page now; page now: mostbet Mostbet, title 'MostBet – Kasino Online, Účet a Přihlášení | Registrace'
+== mosstbeet.cz [mono_mixed] → REJECTED: link_not_found: no element with https://routezen.online/wSNSVCMP
+  -- attempt link0: link_not_found
+       6.6s open https://mosstbeet.cz/ → HTTP 200, https://mosstbeet.cz/
+      18.5s link https://routezen.online/wSNSVCMP (scan: bigclash-9829.com) not on the page now; page now: mostbet Mostbet, title 'MostBet Česko – Sportovní Sázky, Automaty a Přihlášení'
+== mosstbet.cz [mono_mixed] → REJECTED: link_not_found: no element with https://routezen.online/pXjcs94j
+  -- attempt link0: open_failed
+      19.6s open https://mosstbet.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       3.5s open http://mosstbet.cz/ → HTTP 200, https://mosstbet.cz/
+      14.2s link https://routezen.online/pXjcs94j (scan: bigclash-9829.com) not on the page now; page now: mostbet Mostbet, title 'MostBet – Kasino Online, Účet a Přihlášení | Registrace'
+== most-bet-aplikace.cz [mono_mixed] → REJECTED: link_not_found: no element with https://refpilot.top/2mBx9vvz
+  -- attempt link0: link_not_found
+      21.6s open https://most-bet-aplikace.cz/ → HTTP 200, https://most-bet-cz.com/
+      33.5s link https://refpilot.top/2mBx9vvz (scan: redirect-verde.com) not on the page now; page now: mostbet Mostbet, title 'MostBet – Online Automaty a Sportovní Sázky | Registrace'
+== most-bet-cz.cz [mono_mixed] → REJECTED: link_not_found: no element with https://refpilot.top/YPFYVtzy
+  -- attempt link0: link_not_found
+      15.8s open https://most-bet-cz.cz/ → HTTP 200, https://most-bet-cz.cz/
+      26.8s link https://refpilot.top/YPFYVtzy (scan: redirect-verde.com) not on the page now; page now: mostbet Mostbet, title 'MostBet\xa0Casino\xa0Přihlášení\xa0–\xa0Login,\xa0Bonusy\xa0a\xa0Kasino'
+== most-bet-cz.com [mono_mixed] → REJECTED: link_not_found: no element with https://refpilot.top/LS2SW486
+  -- attempt link0: open_failed
+      14.7s open https://most-bet-cz.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       3.7s open http://most-bet-cz.com/ → HTTP 200, https://most-bet-cz.com/
+      14.6s link https://refpilot.top/LS2SW486 (scan: redirect-verde.com) not on the page now; page now: mostbet Mostbet, title 'MostBet – Online Automaty a Sportovní Sázky | Registrace'
+== most-bet-login.cz [mono_mixed] → REJECTED: link_not_found: no element with https://refpilot.top/8cTQth95
+  -- attempt link0: link_not_found
+       3.6s open https://most-bet-login.cz/ → HTTP 200, https://most-bet-cz.com/
+      14.5s link https://refpilot.top/8cTQth95 (scan: redirect-verde.com) not on the page now; page now: mostbet Mostbet, title 'MostBet – Online Automaty a Sportovní Sázky | Registrace'
+== most-bet-cz.net [mono_mixed] → REJECTED: link_not_found: no element with https://routezen.online/rQrxCm1H
+  -- attempt link0: link_not_found
+       5.9s open https://most-bet-cz.net/ → HTTP 200, https://most-bet-cz.net/
+      17.8s link https://routezen.online/rQrxCm1H (scan: redirect-verde.com) not on the page now; page now: mostbet Mostbet, title 'MostBet – Sportovní Sázky, Automaty a Přihlášení (Česko)'
+== most-bets.cz [mono_mixed] → REJECTED: link_not_found: no element with https://refpilot.top/djSZVvGQ
+  -- attempt link0: link_not_found
+       3.3s open https://most-bets.cz/ → HTTP 200, https://most-bets.cz/
+      14.2s link https://refpilot.top/djSZVvGQ (scan: redirect-verde.com) not on the page now; page now: mostbet Mostbet, title 'MostBet – Online Kasino, Přihlášení a Bonusy | Registrace'
+== most-bett.cz [mono_mixed] → REJECTED: link_not_found: no element with https://refpilot.top/BNSFHnPQ
+  -- attempt link0: link_not_found
+      21.1s open https://most-bett.cz/ → HTTP 200, https://most-bett.cz/
+      32.2s link https://refpilot.top/BNSFHnPQ (scan: bigclash-9829.com) not on the page now; page now: mostbet Mostbet, title 'MostBet CZ: Kasino Online, Účet a Přihlášení · Registrace'
+== mostbet-bonus-cesko.cz [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      21.1s open https://mostbet-bonus-cesko.cz/ (referer Google) → HTTP 200, https://mostbet-bonus-cesko.cz/
+      24.8s page brand by content: mostbet Mostbet
+      27.1s cursor to brand mark <DIV> ''
+      33.2s scrolled down two screens and back
+== mostbet-casino-app.cz [mono_other] → REJECTED: no other brand recognised on the page (non_gambling Big things will be here soon)
+  -- attempt page0: shown
+       5.4s open https://mostbet-casino-app.cz/ (referer Google) → HTTP 200, https://mostbet-casino-app.cz/
+       8.2s page brand by content: non_gambling Big things will be here soon
+      11.8s scrolled down two screens and back
+== mostbet-casino-bonus.cz [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+       9.4s open https://mostbet-casino-bonus.cz/ (referer Google) → HTTP 200, https://mostbet-casino-cz.app/cs-cz/
+      12.3s page brand by content: mostbet Mostbet
+      14.4s cursor to brand mark <BUTTON> ''
+      20.5s scrolled down two screens and back
+== mostbet-best1.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       8.7s open https://mostbet-best1.com/ → HTTP 200, https://www.mostbet-best1.com/
+      11.5s link https://www.mostbet-best1.com/go/ (scan: 1xBet) found: ''
+      15.6s click at 122,31
+      22.6s left the site → https://slramhmb.com/en/casino/registration?type=one-click&bonus=casino
+      22.7s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: open_failed
+      13.8s open https://mostbet-best1.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       3.6s open http://mostbet-best1.com/ → HTTP 200, https://www.mostbet-best1.com/
+       6.4s link https://www.mostbet-best1.com/go/ (scan: 1xBet) found: ''
+      10.6s click at 122,31
+      17.6s left the site → https://slramhmb.com/casino/registration?cid=8581567377&pid=9278&sip=0
+      25.6s landing: non_gambling  (no_gambling_words)
+  -- attempt cta0: landed
+       3.9s open http://mostbet-best1.com/ → HTTP 200, https://www.mostbet-best1.com/
+       6.7s call to action #1: 'ZAREGISTROVAT SE'
+      10.3s click at 1110,332
+      16.9s left the site → https://slramhmb.com/en/casino/registration?type=one-click&bonus=casino
+      16.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: open_failed
+      16.8s open http://mostbet-best1.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-casinooo.cz [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      11.9s open https://mostbet-casinooo.cz/ (referer Google) → HTTP 200, https://mostbet-casinooo.cz/
+      14.5s page brand by content: mostbet Mostbet
+      16.5s cursor to brand mark <DIV> ''
+      22.6s scrolled down two screens and back
+== mostbet-cesko-login.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.5s open https://mostbet-cesko-login.cz/ → HTTP 200, https://mostbet-cesko-login.cz/
+      14.4s link https://holy-duck.top/click?key=6623e2f9a6f4497786e5e8beaf1409c6&element=reg (scan: Dudespin) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – 30 free spinů zdarma a bonus až 15 000 Kč'
+  -- attempt cta0: landed
+       3.4s open https://mostbet-cesko-login.cz/ → HTTP 200, https://mostbet-cesko-login.cz/
+       6.2s call to action #1: 'REGISTRACE'
+      10.3s click at 1007,35
+      16.8s left the site → https://casea-6659.com/cs/registration?mid=209985_2276649&fluid=b4a1ce1d-1cd8-4567-856c-2fd1fd54c945&clickid=7f1417f76b3
+      16.8s landing: other_gambling Casea (gambling_words_unrecognized)
+== mostbet-cz.eu [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt page0: open_failed
+      13.7s open https://mostbet-cz.eu/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt page0: open_failed
+       3.1s open http://mostbet-cz.eu/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbet-czechia.org [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.5s open https://mostbet-czechia.org/ → HTTP 200, https://mostbet-czechia.org/
+      14.5s link https://mostbet-czechia.org/go/bonus (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino | casino o skutečné peníze a zábava v Česku'
+  -- attempt cta0: open_failed
+      11.8s open https://mostbet-czechia.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.5s open http://mostbet-czechia.org/ → HTTP 200, https://mostbet-czechia.org/
+       6.3s call to action #1: 'Registrovat'
+       9.9s click at 139,330
+      16.4s left the site → https://spinempire1.com/en?stag=182464_6b330414322b17502c31e681&cmp=499326&prm=562937&tracking_link=http:%2F%2Fspinempir
+      16.5s landing: other_gambling SpinEmpire Casino (gambling_words_unrecognized)
+== mostbet-review-cz.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      13.4s open https://mostbet-review-cz.com/ → HTTP 200, https://mostbet-review-cz.com/
+      24.2s link https://netpartners.trk2afse.com/click?pid=28&offer_id=56&sub1=mostbet-review-cz.com&sub2=header (scan: via netpartners.trk2afse.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino online pro hráče z Česka'
+  -- attempt cta0: landed
+       3.0s open https://mostbet-review-cz.com/ → HTTP 200, https://mostbet-review-cz.com/
+       5.7s call to action #1: 'Registrovat se'
+       9.9s click at 1147,78
+      20.3s left the site → https://wintino-5088.com/cs/registration?mid=394614_2270387&fluid=9aa9bd05-8cc6-4279-b100-94bb2d64ded0&clickid=6b3304426
+      20.4s landing: other_gambling Wintino Casino (gambling_words_unrecognized)
+== mostbet-cesko.net [mono_other] → REJECTED: landed on non_gambling Millioner
+  -- attempt link0: link_not_found
+       6.8s open https://mostbet-cesko.net/ → HTTP 200, https://mostbet-cesko.net/
+      17.5s link https://netpartners.trk2afse.com/click?pid=28&offer_id=56&sub1=mostbet-cesko.net&sub2=header (scan: via netpartners.trk2afse.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino online v Česku'
+  -- attempt cta0: landed
+      14.8s open https://mostbet-cesko.net/ → HTTP 200, https://mostbet-cesko.net/
+      17.4s call to action #1: 'Registrovat se'
+      21.6s click at 1167,78
+      45.1s left the site → https://mr95--millioner.com/cs/registration
+      53.3s landing: non_gambling Millioner (no_gambling_words)
+  -- attempt cta1: open_failed
+      20.4s open https://mostbet-cesko.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: clicked_stayed
+       6.5s open http://mostbet-cesko.net/ → HTTP 200, https://mostbet-cesko.net/
+       9.3s call to action #2: 'Registration & Account'
+      13.5s click at 667,102
+      52.7s stayed on the site: https://play.mostbet-cesko.net/cs-cz/registration/
+  -- attempt cta2: landed
+       5.6s open http://mostbet-cesko.net/ → HTTP 200, https://mostbet-cesko.net/
+       8.3s call to action #3: 'Získat bonus: 75 000 Kč + 250 FS'
+      16.4s click at 640,683
+      18.2s new tab https://mr95--millioner.com/registration?mid=392677_2268249&fluid=1932c931-52f1-4d4f-b440-2ff1fc4f021c&clickid=6b3304700 → opened in the recorded page
+      39.9s left the site → https://mr95--millioner.com/registration
+      48.3s landing: non_gambling Millioner (no_gambling_words)
+== mostbetkasino.cz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       7.6s open https://mostbetkasino.cz/ → HTTP 200, https://mostbetkasino.cz/
+      19.5s link https://gotogame1.com/dtKsr1?sub_id_1=7306&sub_id_10=Mostbet+Casino (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Official CZ ▷ Uvítací Bonus 4000 $ a 300 Free'
+  -- attempt link1: open_failed
+       6.7s open https://mostbetkasino.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       6.5s open http://mostbetkasino.cz/ → HTTP 200, https://mostbetkasino.cz/
+      17.4s link https://gotogame1.com/dtKsr1?sub_id_1=7306&amp;sub_id_10=Mostbet+Casino (scan: via gotogame1.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Official CZ ▷ Uvítací Bonus 4000 $ a 300 Free'
+  -- attempt cta0: open_failed
+      11.3s open http://mostbetkasino.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet2cz.com [mono_other] → REJECTED: landed on non_gambling
+  -- attempt link0: link_not_found
+      13.7s open https://mostbet2cz.com/ → HTTP 200, https://mostbet2cz.com/
+      25.0s link https://gotraf.com/zpzTm6 (scan: via gotraf.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet - Oficiální webové stránky v České republice | 2024'
+  -- attempt cta0: landed
+       3.7s open https://mostbet2cz.com/ → HTTP 200, https://mostbet2cz.com/
+       6.8s call to action #1: 'SIGN UP'
+      11.0s click at 1108,30
+      37.7s new tab https://gotraf.com/zpzTm6 → opened in the recorded page
+      44.1s left the site → https://gotraf.com/zpzTm6
+      52.2s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: open_failed
+      13.9s open https://mostbet2cz.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: clicked_stayed
+       3.5s open http://mostbet2cz.com/ → HTTP 200, https://mostbet2cz.com/
+       6.6s call to action #2: 'REGISTRATION'
+      10.8s click at 633,89
+      49.9s stayed on the site: https://mostbet2cz.com/registration/
+  -- attempt cta2: landed
+       3.7s open http://mostbet2cz.com/ → HTTP 200, https://mostbet2cz.com/
+       6.8s call to action #3: 'CLAIM'
+      10.5s click at 130,286
+      18.0s left the site → https://gotraf.com/zpzTm6
+      26.0s landing: non_gambling  (no_gambling_words)
+== mostbetonlinecasino-cz.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.0s open https://mostbetonlinecasino-cz.com/ → HTTP 200, https://mostbetonlinecasino-cz.com/
+      18.1s link https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=nav-app&brand=M (scan: Casea) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Online Česko: Bonusy, hry, aplikace, přihláše'
+  -- attempt cta0: landed
+       6.9s open https://mostbetonlinecasino-cz.com/ → HTTP 200, https://mostbetonlinecasino-cz.com/
+      10.6s call to action #1: 'Registrovat'
+      16.1s click at 1102,660
+      52.9s left the site → https://westio-a.com/cs/registration?cxd=36569_875257_dcpga30o0vrc73bjosgg&utm_campaign=SEO-CZ
+      60.9s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: open_failed
+      19.5s open https://mostbetonlinecasino-cz.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: landed
+       7.0s open http://mostbetonlinecasino-cz.com/ → HTTP 200, https://mostbetonlinecasino-cz.com/
+       9.9s call to action #2: 'Získat bonus'
+      13.6s click at 707,433
+      20.1s left the site → https://westio-a.com/cs/registration/x5y4yxfc
+      20.1s landing: other_gambling Westio (gambling_words_unrecognized)
+== mostbetonlinecasino-cz.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.4s open https://mostbetonlinecasino-cz.cz/ → HTTP 200, https://mostbetonlinecasino-cz.cz/
+      14.5s link https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=nav-app&brand=M (scan: Casea) not on the page now; page now: mostbet Mostbet, title 'Mostbet Online kasino Česko: Bonusy, mobilní aplikace, rychl'
+  -- attempt cta0: landed
+       3.5s open https://mostbetonlinecasino-cz.cz/ → HTTP 200, https://mostbetonlinecasino-cz.cz/
+       6.3s call to action #1: 'Registrovat'
+      21.7s click at 1102,660
+      57.3s left the site → https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=popup-register&brand=Mostbet&source
+      57.3s landing: other_gambling Problém pri načítaní stránky (gambling_words_unrecognized)
+  -- attempt cta1: landed
+       3.3s open https://mostbetonlinecasino-cz.cz/ → HTTP 200, https://mostbetonlinecasino-cz.cz/
+       6.1s call to action #2: 'Bonus bez vkladu'
+      10.9s click at 622,44
+      41.5s left the site → https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=nav-no-deposit-bonus&brand=Mostbet&
+      41.5s landing: other_gambling Problém pri načítaní stránky (gambling_words_unrecognized)
+  -- attempt cta2: open_failed
+      16.8s open https://mostbetonlinecasino-cz.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta2: landed
+       3.3s open http://mostbetonlinecasino-cz.cz/ → HTTP 200, https://mostbetonlinecasino-cz.cz/
+       6.1s call to action #3: 'Bonus'
+      10.6s click at 407,44
+      17.1s left the site → https://westio-a.com/cs/registration/n2h35kev
+      17.1s landing: other_gambling Westio (gambling_words_unrecognized)
+== mostbetonlinecasino-cz.eu.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      20.8s open https://mostbetonlinecasino-cz.eu.com/ → HTTP 200, https://mostbetonlinecasino-cz.eu.com/
+      31.8s link https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=nav-app&brand=M (scan: Casea) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Online Česko: Bonusy, volná zatočení, aplikac'
+  -- attempt cta0: landed
+       6.0s open https://mostbetonlinecasino-cz.eu.com/ → HTTP 200, https://mostbetonlinecasino-cz.eu.com/
+       8.8s call to action #1: 'Registrovat'
+      13.8s click at 1102,660
+      44.4s left the site → https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=popup-register&brand=Mostbet&source
+      44.5s landing: other_gambling Stránku se nepodařilo načíst (gambling_words_unrecognized)
+  -- attempt cta1: open_failed
+      20.9s open https://mostbetonlinecasino-cz.eu.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: landed
+       7.3s open http://mostbetonlinecasino-cz.eu.com/ → HTTP 200, https://mostbetonlinecasino-cz.eu.com/
+      10.2s call to action #2: 'Získat bonus'
+      13.8s click at 276,337
+      20.3s left the site → https://westio-a.com/cs/registration/2enfcxfr
+      20.4s landing: other_gambling Westio (gambling_words_unrecognized)
+== mostbetscasino-cz.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_ERROR_RESPONSE
+  -- attempt link0: open_failed
+      23.8s open https://mostbetscasino-cz.com/ → failed: Error: Page.goto: NS_ERROR_NET_ERROR_RESPONSE
+  -- attempt link0: open_failed
+       6.6s open http://mostbetscasino-cz.com/ → failed: Error: Page.goto: NS_ERROR_NET_ERROR_RESPONSE
+== mostbetregistration.cz [mono_other] → ACCEPTED
+  -- attempt link0: error
+      34.1s open https://mostbetregistration.cz/ → HTTP 200, https://mostbetregistration.cz/
+      36.9s link https://mostbetregistration.cz/visit (scan: 1xBet) found: 'Přihlásit se'
+      41.0s click at 1079,85
+      48.1s left the site → https://tc81--westace.com/cs/registration?mid=355889_2248358&fluid=f94e6d2d-0c97-4705-b0bf-2cc33fa76b5d&clickid=dcpgbfo7
+      48.1s landing: other_gambling Westace (gambling_words_unrecognized)
+      66.1s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt link0: landed
+       4.5s open https://mostbetregistration.cz/ → HTTP 200, https://mostbetregistration.cz/
+       7.2s link https://mostbetregistration.cz/visit (scan: 1xBet) found: 'Přihlásit se'
+      11.6s click at 1079,85
+      18.6s left the site → https://tc81--westace.com/cs/registration?mid=355889_2248358&fluid=d45c281c-9a05-4c7c-8974-688ef479b620&clickid=dcpgbpg7
+      18.6s landing: other_gambling Westace (gambling_words_unrecognized)
+== mosttbett.cz [mono_mixed] → REJECTED: link_not_found: no element with https://routezen.online/kwvnFn6B
+  -- attempt link0: link_not_found
+       4.1s open https://mosttbett.cz/ → HTTP 200, https://mosttbett.cz/
+      15.1s link https://routezen.online/kwvnFn6B (scan: bigclash-9829.com) not on the page now; page now: mostbet Mostbet, title 'MostBet\xa0Casino\xa0Česko\xa0–\xa0Online\xa0Hraní\xa0a\xa0Sportovní\xa0Sázky'
+== onocosi.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.6s open https://onocosi.cz/ → HTTP 200, https://www.onocosi.cz/
+      14.5s link https://onocosi.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      16.8s open https://onocosi.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.4s open http://onocosi.cz/ → HTTP 200, https://www.onocosi.cz/
+       6.1s call to action #1: 'Registrace'
+      10.4s click at 1205,36
+      41.7s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpijbt → opened in the recorded page
+      48.2s left the site → https://sankra-i.com/cs/registration/l2lllnbo
+      48.2s landing: other_gambling Sankra (gambling_words_unrecognized)
+== odchazimonline.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       3.9s open https://odchazimonline.cz/ → HTTP 200, https://www.odchazimonline.cz/
+      14.7s link https://odchazimonline.cz/visit/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      19.7s open https://odchazimonline.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.4s open http://odchazimonline.cz/ → HTTP 200, https://www.odchazimonline.cz/
+       6.0s call to action #1: 'Registrace'
+      10.5s click at 1205,36
+      37.0s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpijbd → opened in the recorded page
+      68.7s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpijbd
+      76.8s landing: non_gambling Len chvíľu... (no_gambling_words)
+  -- attempt cta1: landed
+       3.5s open http://odchazimonline.cz/ → HTTP 200, https://www.odchazimonline.cz/
+       6.2s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      10.6s click at 640,527
+      11.4s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:3cgh3mpijcp → opened in the recorded page
+      42.7s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:3cgh3mpijcp
+      50.8s landing: non_gambling Len chvíľu... (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       3.4s open http://odchazimonline.cz/ → HTTP 200, https://www.odchazimonline.cz/
+       6.1s call to action #3: 'Mostbet login a registrace'
+      13.8s click at 909,904
+      53.0s stayed on the site: https://www.odchazimonline.cz/
+== oxyd.cz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       3.6s open https://oxyd.cz/ → HTTP 200, https://www.oxyd.cz/
+      14.5s link https://oxyd.cz/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: landed
+      11.5s open https://oxyd.cz/ → HTTP 200, https://www.oxyd.cz/
+      14.2s call to action #1: 'Registrace'
+      18.7s click at 1205,36
+      19.6s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:3cgh3mpijcn → opened in the recorded page
+      51.4s left the site → https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:3cgh3mpijcn
+      59.4s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       3.4s open https://oxyd.cz/ → HTTP 200, https://www.oxyd.cz/
+       6.1s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      10.1s click at 640,63
+      49.3s stayed on the site: https://www.oxyd.cz/
+  -- attempt cta2: clicked_stayed
+       3.5s open https://oxyd.cz/ → HTTP 200, https://www.oxyd.cz/
+       6.1s call to action #3: 'Mostbet login a registrace'
+      11.7s click at 909,-74
+      51.0s stayed on the site: https://www.oxyd.cz/
+== pivnicenamarjance.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      24.3s open https://pivnicenamarjance.cz/ → HTTP 200, https://www.pivnicenamarjance.cz/
+      35.1s link https://pivnicenamarjance.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: open_failed
+      19.7s open https://pivnicenamarjance.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.5s open http://pivnicenamarjance.cz/ → HTTP 200, https://www.pivnicenamarjance.cz/
+       6.1s call to action #1: 'Registrace'
+      10.6s click at 1205,36
+      11.5s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpijgr → opened in the recorded page
+      43.4s left the site → https://r32snk7b2e9.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpijgr
+      51.5s landing: non_gambling Okamžik… (no_gambling_words)
+  -- attempt cta1: landed
+       4.9s open http://pivnicenamarjance.cz/ → HTTP 200, https://www.pivnicenamarjance.cz/
+       7.6s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      11.9s click at 640,127
+      12.8s new tab https://r32snk7b2e9.com/registration?cxd=75223_391224_|afp2:rezerv|afp1:2qqq5htpijhn → opened in the recorded page
+      19.8s left the site → https://sankra-i.com/cs/registration/yhlwzju3
+      19.9s landing: other_gambling Sankra (gambling_words_unrecognized)
+== piercing-factory.cz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: clicked_stayed
+      18.9s open https://piercing-factory.cz/ → HTTP 200, https://www.piercing-factory.cz/
+      21.6s link https://www.piercing-factory.cz/play (scan: Casea) found: 'STÁHNOUT'
+      25.9s click at 102,40
+      80.0s stayed on the site: https://sy264yzn4omp.com/Z7cF?sub1=2qqq5ht.f76.9p2461&_subid=2qqq5ht.f76.9p2461&_token=30cseol1fenmcc.1798592615.1.f8553
+  -- attempt link0: open_failed
+      19.7s open https://piercing-factory.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: clicked_stayed
+       3.5s open http://piercing-factory.cz/ → HTTP 200, https://www.piercing-factory.cz/
+       6.1s link https://www.piercing-factory.cz/play (scan: Casea) found: 'STÁHNOUT'
+      10.2s click at 102,40
+      64.4s stayed on the site: https://sy264yzn4omp.com/Z7cF?sub1=2qqq5ht.f76.9p24g0&_subid=2qqq5ht.f76.9p24g0&_token=30cseol1fenmcc.1798592615.2.123b1
+  -- attempt cta0: clicked_stayed
+       3.7s open http://piercing-factory.cz/ → HTTP 200, https://www.piercing-factory.cz/
+       6.4s call to action #1: 'REGISTROVAT SE'
+      11.6s click at 1182,40
+      65.8s stayed on the site: https://sy264yzn4omp.com/Z7cF?sub1=2qqq5ht.f76.9p24jk&_subid=2qqq5ht.f76.9p24jk&_token=30cseol1fenmcc.1798592615.3.ce2a2
+  -- attempt cta1: open_failed
+       4.0s open http://piercing-factory.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== rok1938.cz [mono_mixed] → REJECTED: link_not_found: no element with https://routezen.online/HBPRfmMs
+  -- attempt link0: link_not_found
+      11.0s open https://rok1938.cz/ → HTTP 200, https://most--bet.radio.fm/
+      22.8s link https://routezen.online/HBPRfmMs (scan: redirect-verde.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Casino a Sázky, Bonus až 5 000 Kč'
+== porodniasistentkaolomouc.cz [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      24.0s open https://porodniasistentkaolomouc.cz/ → HTTP 200, https://www.porodniasistentkaolomouc.cz/
+      34.8s link https://porodniasistentkaolomouc.cz/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ – Online Kasino a Kurzové Sázky | Bonus 10 000 Kč'
+  -- attempt cta0: clicked_stayed
+       4.1s open https://porodniasistentkaolomouc.cz/ → HTTP 200, https://www.porodniasistentkaolomouc.cz/
+       6.7s call to action #1: 'Registrace'
+      11.1s click at 1205,36
+      50.4s stayed on the site: https://www.porodniasistentkaolomouc.cz/
+  -- attempt cta1: landed
+       4.3s open https://porodniasistentkaolomouc.cz/ → HTTP 200, https://www.porodniasistentkaolomouc.cz/
+       7.0s call to action #2: 'Získat Mostbet bonus 10 000 Kč'
+      11.0s click at 640,319
+      11.9s new tab https://sankra-i.com/cs/registration?cxd=75223_391224_|afp2:rezerv|afp1:ct913dpijjv → opened in the recorded page
+      18.5s left the site → https://sankra-i.com/cs/registration/pmltlqnq
+      18.5s landing: other_gambling Sankra (gambling_words_unrecognized)
+== unicity-living.cz [mono_other] → ACCEPTED
+  -- attempt link0: landed
+       3.5s open https://unicity-living.cz/ → HTTP 200, https://www.unicity-living.cz/
+       7.2s link https://partners-official.com/m9x1JCPS (scan: Spinanga) found: 'FAQ →'
+      11.6s click at 1151,32
+      26.2s left the site → https://alawin-2824.com/cs/registration?mid=315074_2107203&fluid=50a95696-2bfc-4ec6-a14e-66a4a5147f63&clickid=ct913d.121
+      26.2s landing: other_gambling Alawin (gambling_words_unrecognized)
+== schandara.cz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       8.6s open https://schandara.cz/ → HTTP 200, https://mostbet-casino-czechia.com/
+      11.4s link https://www.cernohorskytuning.cz/go/ (scan: 1xBet) found: ''
+      15.5s click at 122,31
+      22.0s left the site → https://slramhmb.com/cs/casino/registration?type=one-click&bonus=casino
+      22.1s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: landed
+       6.2s open https://schandara.cz/ → HTTP 200, https://mostbet-casino-czechia.com/
+       9.0s link https://www.cernohorskytuning.cz/go/ (scan: 1xBet) found: ''
+      13.3s click at 122,31
+      19.8s left the site → https://slramhmb.com/casino/registration?cid=8581609703&pid=9278&sip=0&registration=1
+      19.8s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: open_failed
+      19.3s open https://schandara.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       5.9s open http://schandara.cz/ → HTTP 200, https://mostbet-casino-czechia.com/
+       8.7s call to action #1: 'ZAREGISTROVAT SE'
+      12.2s click at 1110,316
+      44.9s left the site → https://slramhmb.com/casino/registration?cid=8581612427&pid=9278&sip=0&registration=1
+      44.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: landed
+       6.9s open http://schandara.cz/ → HTTP 200, https://mostbet-casino-czechia.com/
+       9.6s call to action #2: 'REGISTRACE'
+      13.8s click at 1012,31
+      20.8s left the site → https://slramhmb.com/cs/casino/registration?type=one-click&bonus=casino
+      20.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: open_failed
+      13.5s open http://schandara.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== zvonyprosumavu.cz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      13.8s open https://zvonyprosumavu.cz/ → HTTP 200, https://zvonyprosumavu.cz/
+      25.8s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026: Špičkový hazardní portál pro náročné hráče'
+  -- attempt link1: open_failed
+      13.6s open https://zvonyprosumavu.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       3.7s open http://zvonyprosumavu.cz/ → HTTP 200, https://zvonyprosumavu.cz/
+      14.4s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap5kk&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet CZ 2026: Špičkový hazardní portál pro náročné hráče'
+  -- attempt cta0: clicked_stayed
+       3.9s open http://zvonyprosumavu.cz/ → HTTP 200, https://zvonyprosumavu.cz/
+       6.4s call to action #1: 'Registrovat se'
+      14.1s click at 640,191
+      53.3s stayed on the site: https://zvonyprosumavu.cz/go/
+  -- attempt cta1: clicked_stayed
+       3.6s open http://zvonyprosumavu.cz/ → HTTP 200, https://zvonyprosumavu.cz/
+       6.2s call to action #2: 'MOSTBET CASINO'
+      10.3s click at 640,55
+      64.4s stayed on the site: https://zvonyprosumavu.cz/
+  -- attempt cta2: open_failed
+      11.9s open http://zvonyprosumavu.cz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET

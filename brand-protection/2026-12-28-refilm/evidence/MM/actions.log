@@ -1,0 +1,26 @@
+== mostbet3.click [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      40.0s open https://mostbet3.click/ → HTTP 200, https://mostbet3.click/
+      44.9s page brand by content: mostbet Mostbet
+      46.6s cursor to brand mark <H1> 'Mostbet3 — မြန်မာနိုင်ငံ၏ အယုံကြည်ဆုံး အွန်လိုင်းဘောလုံး၊ ကာ'
+      52.8s scrolled down two screens and back
+== mostbet3.im [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: open_failed
+      40.6s open https://mostbet3.im/ → failed: Error: Page.goto: NS_ERROR_NET_PARTIAL_TRANSFER
+  -- attempt page0: shown
+      22.0s open http://mostbet3.im/ → HTTP 200, https://mostbet3.im/
+      27.0s page brand by content: mostbet Mostbet
+      28.5s cursor to brand mark <H1> 'Mostbet3 နှင့်အတူ\n          မြန်မာ့ အကောင်းဆုံး\n          အွ'
+      34.7s scrolled down two screens and back
+== mostbetpl.best [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      17.2s open https://mostbetpl.best/ → HTTP 200, https://mostbetpl.best/
+      22.0s page brand by content: mostbet Mostbet
+      23.5s cursor to brand mark <H1> 'Mostbetpl — မြန်မာ့အကောင်းဆုံး\n          အွန်လိုင်းကာစီနို န'
+      29.7s scrolled down two screens and back
+== mostbetpl.xyz [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+       7.5s open https://mostbetpl.xyz/ → HTTP 200, https://mostbetpl.xyz/
+      25.1s page brand by content: mostbet Mostbet
+      26.4s cursor to brand mark <H1> 'Mostbetpl — မြန်မာပြည်မှ ချစ်ခင်ရသော နံပါတ်တစ် အွန်လိုင်းကာစ'
+      32.5s scrolled down two screens and back

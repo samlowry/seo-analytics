@@ -1,0 +1,351 @@
+== mostbet-h.com [mono_other] → REJECTED: landed on non_gambling
+  -- attempt link0: link_not_found
+      17.9s open https://mostbet-h.com/ → HTTP 200, https://mostbet-h.com/
+      29.4s link https://mostbet-h.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet - Valódi pénzes nyeremények 🎰'
+  -- attempt cta0: landed
+      18.7s open https://mostbet-h.com/ → HTTP 200, https://mostbet-h.com/
+      21.5s call to action #1: 'Regisztrálj most!'
+      24.8s click at 640,397
+      34.0s left the site → https://slotoro256.casino/hu-hu/register?ref=vp_w264436c405421l24908p3115_&affdata%5Bsubdata%5D=98e4adbf794a002fb81e3212
+      34.0s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       6.2s open https://mostbet-h.com/ → HTTP 200, https://mostbet-h.com/
+       9.0s call to action #2: 'Regisztráció'
+      13.1s click at 1152,35
+      52.3s stayed on the site: https://mostbet-h.com/
+  -- attempt cta2: open_failed
+       7.6s open https://mostbet-h.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta2: landed
+       5.6s open http://mostbet-h.com/ → HTTP 200, https://mostbet-h.com/
+       8.2s call to action #3: 'Regisztrálj Most'
+      14.3s click at 133,149
+      36.8s left the site → https://acebestdirect.com/?s=136&ref=vp_w264436c405421l24908p3115_&encoded_url=cmVnaXN0ZXI=&click_id=2odd408.5.d72o
+      43.9s landing: non_gambling  (no_gambling_words)
+== mostbet-hu-online.com [mono_other] → REJECTED: landed on non_gambling
+  -- attempt link0: link_not_found
+      22.5s open https://mostbet-hu-online.com/ → HTTP 200, https://mostbet-hu-online.com/
+      33.3s link https://mostbet-hu-online.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Magyarország: Online Kaszinó Élménye'
+  -- attempt cta0: landed
+       6.4s open https://mostbet-hu-online.com/ → HTTP 200, https://mostbet-hu-online.com/
+       9.2s call to action #1: 'Regisztrálj Most!'
+      12.7s click at 937,285
+      21.5s left the site → https://slotoro19.casino/hu-hu/register?ref=vp_w264436c405421l24908p3115_&affdata%5Bsubdata%5D=e3b237e668bb46104546ede03
+      21.6s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       6.1s open https://mostbet-hu-online.com/ → HTTP 200, https://mostbet-hu-online.com/
+      23.8s call to action #2: 'Regisztráció'
+      27.9s click at 1168,41
+      67.1s stayed on the site: https://mostbet-hu-online.com/
+  -- attempt cta2: landed
+       5.5s open https://mostbet-hu-online.com/ → HTTP 200, https://mostbet-hu-online.com/
+       8.3s call to action #3: 'Regisztrálj Most és Játssz!'
+      13.7s click at 640,144
+      43.9s left the site → https://hiddenchancejourney.net/hu/register?ref=vp_w264436c371983l25825p1884_&affdata%5Bsubdata%5D=2e9ac057f2458c745e80e
+      44.0s landing: non_gambling  (no_gambling_words)
+== casinomostbet1.com [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+       3.6s open https://casinomostbet1.com/ → HTTP 403, https://casinomostbet1.com/?__cf_chl_rt_tk=Ci_Q8Rh-gaPxwbaERX-wbWm1qsQ4v7daEZ4oNieHjsB42c5Tm-VFH5BRo
+      28.8s bot check did not clear; stop
+== hungary-mostbet.org [mono_other] → ACCEPTED
+  -- attempt link0: landed
+       3.9s open https://hungary-mostbet.org/ → HTTP 200, https://hungary-mostbet.org/
+       6.5s link https://hungary-mostbet.org/play (scan: 1win) found: 'Wolf Gold'
+      10.6s click at 401,293
+      11.2s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      17.6s left the site → https://crowngreen7.com/en-hu?modal=sign-up&rtr_src=paid&tracking_link=http%3A%2F%2Fclickcrowngreen.com%2Fapnsjxhox
+      17.7s landing: other_gambling Crowngreen Casino (gambling_words_unrecognized)
+== 1mostbet.net [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+      37.1s open https://1mostbet.net/ → HTTP 200, https://1mostbet.net/
+      39.9s link https://gotobonus.link/ (scan: Casea) found: 'Mostbet bookmaker players club'
+      44.1s click at 164,52
+      65.7s left the site → https://grwptraq.com/?serial=61381173&creative_id=1222&anid=2odd408.11e1.1p1q3b_BH30
+      73.8s landing: non_gambling Error 403 (no_gambling_words)
+  -- attempt link0: landed
+       6.1s open https://1mostbet.net/ → HTTP 200, https://1mostbet.net/
+       8.8s link https://gotobonus.link/ (scan: Casea) found: 'Mostbet bookmaker players club'
+      12.9s click at 164,52
+      45.0s left the site → https://gotobonus.link/
+      45.0s landing: other_gambling Probléma az oldal betöltése közben (gambling_words_unrecognized)
+  -- attempt cta0: open_failed
+      16.3s open https://1mostbet.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       5.6s open http://1mostbet.net/ → HTTP 200, https://1mostbet.net/
+       8.2s call to action #1: 'REGISZTRÁLJON MOST'
+      11.5s click at 503,468
+      18.1s left the site → https://grwptraq.com/?serial=61381173&creative_id=1222&anid=2odd408.11e1.1p1q77_BH30
+      26.1s landing: non_gambling Error 403 (no_gambling_words)
+  -- attempt cta1: open_failed
+      17.8s open http://1mostbet.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-hungary-casino.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: link_not_found
+      23.6s open https://mostbet-hungary-casino.com/ → HTTP 403, https://mostbet-hungary-casino.com/
+      34.2s link https://mostbet-hungary-casino.com/?kitgo=D1waOLv0dvab (scan: Sačekajte trenutak...) not on the page now; page now: non_gambling 403 Forbidden, title '403 Forbidden'
+  -- attempt link1: link_not_found
+       3.3s open https://mostbet-hungary-casino.com/ → HTTP 403, https://mostbet-hungary-casino.com/
+      14.0s link https://mostbet-hungary-casino.com/?kitgo=73wHnBiFUfZh (scan: gg257.bet) not on the page now; page now: non_gambling 403 Forbidden, title '403 Forbidden'
+  -- attempt cta0: open_failed
+      13.8s open https://mostbet-hungary-casino.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: open_failed
+       3.4s open http://mostbet-hungary-casino.com/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbet-hungary.jp.net [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+       7.0s open https://mostbet-hungary.jp.net/ → HTTP 200, https://mostbet-hungary.jp.net/
+      32.2s bot check did not clear; stop
+== mostbetcasino247.net [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       7.5s open https://mostbetcasino247.net/ → HTTP 200, https://mostbetcasino247.net/
+      19.1s link https://mostbetcasino247.net/go/register (scan: RocketPlay Casino) not on the page now; page now: mostbet Mostbet, title 'Legjobb élmény a Mostbet online kaszinóban'
+  -- attempt cta0: open_failed
+       6.4s open https://mostbetcasino247.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       6.7s open http://mostbetcasino247.net/ → HTTP 200, https://mostbetcasino247.net/
+       9.4s call to action #1: 'PLAY NOW'
+      13.0s click at 100,292
+      52.1s stayed on the site: https://mostbetcasino247.net/
+  -- attempt cta1: open_failed
+      21.6s open http://mostbetcasino247.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetcasino24.net [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       3.7s open https://mostbetcasino24.net/ → HTTP 200, https://mostbetcasino24.net/
+      14.4s link https://mostbetcasino24.net/go/register (scan: RocketPlay Casino) not on the page now; page now: mostbet Mostbet, title 'Mostbet: A legjobb online kaszinó élmény'
+  -- attempt cta0: clicked_stayed
+       3.2s open https://mostbetcasino24.net/ → HTTP 200, https://mostbetcasino24.net/
+       6.1s call to action #1: 'PLAY NOW'
+       9.6s click at 100,324
+      48.9s stayed on the site: https://mostbetcasino24.net/
+  -- attempt cta1: clicked_stayed
+       3.7s open https://mostbetcasino24.net/ → HTTP 200, https://mostbetcasino24.net/
+       7.4s call to action #2: 'Regisztráció'
+      11.6s click at 660,41
+      50.7s stayed on the site: https://mostbetcasino24.net/
+  -- attempt cta2: open_failed
+      11.9s open https://mostbetcasino24.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta2: clicked_stayed
+       3.5s open http://mostbetcasino24.net/ → HTTP 200, https://mostbetcasino24.net/
+       7.1s call to action #3: 'Register'
+      11.8s click at 311,136
+      51.0s stayed on the site: https://mostbetcasino24.net/login
+== mostbetcasino365.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       7.7s open https://mostbetcasino365.com/ → HTTP 200, https://mostbetcasino365.com/
+      19.4s link https://mostbetcasino365.com/go/register (scan: RocketPlay Casino) not on the page now; page now: mostbet Mostbet, title 'Mostbet – Bejelentkezés az Online Kaszinóba'
+  -- attempt cta0: clicked_stayed
+       7.2s open https://mostbetcasino365.com/ → HTTP 200, https://mostbetcasino365.com/
+      10.9s call to action #1: 'PLAY NOW'
+      14.4s click at 100,292
+      53.6s stayed on the site: https://mostbetcasino365.com/
+  -- attempt cta1: open_failed
+      13.1s open https://mostbetcasino365.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: link_not_found
+       6.1s open http://mostbetcasino365.com/ → HTTP 200, https://mostbetcasino365.com/
+       8.6s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet – Bejelentkezés az Online Kaszinóba'
+  -- attempt cta2: link_not_found
+       5.7s open http://mostbetcasino365.com/ → HTTP 200, https://mostbetcasino365.com/
+       8.4s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet – Bejelentkezés az Online Kaszinóba'
+== mostbetcasino365.net [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       3.4s open https://mostbetcasino365.net/ → HTTP 200, https://mostbetcasino365.net/
+      14.1s link https://mostbetcasino365.net/go/register (scan: RocketPlay Casino) not on the page now; page now: mostbet Mostbet, title 'Mostbet: Különleges Játékélmény a Casino Világában'
+  -- attempt cta0: clicked_stayed
+       3.3s open https://mostbetcasino365.net/ → HTTP 200, https://mostbetcasino365.net/
+       6.0s call to action #1: 'PLAY NOW'
+       9.6s click at 100,324
+      48.7s stayed on the site: https://mostbetcasino365.net/
+  -- attempt cta1: open_failed
+       8.7s open https://mostbetcasino365.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: clicked_stayed
+       3.4s open http://mostbetcasino365.net/ → HTTP 200, https://mostbetcasino365.net/
+       6.2s call to action #2: 'Bonuses'
+      10.8s click at 729,41
+      50.0s stayed on the site: https://mostbetcasino365.net/promokod
+  -- attempt cta2: link_not_found
+       3.9s open http://mostbetcasino365.net/ → HTTP 200, https://mostbetcasino365.net/
+       6.6s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet: Különleges Játékélmény a Casino Világában'
+== mostbetcasino4.org [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      26.8s open https://mostbetcasino4.org/ → HTTP 200, https://mostbetcasino4.org/
+      38.5s link https://mostbetcasino4.org/go/register (scan: RocketPlay Casino) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino – Izgalmas játékok és bónuszok'
+  -- attempt cta0: open_failed
+      20.1s open https://mostbetcasino4.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       8.5s open http://mostbetcasino4.org/ → HTTP 200, https://mostbetcasino4.org/
+      11.1s call to action #1: 'PLAY NOW'
+      14.7s click at 100,292
+      53.9s stayed on the site: https://mostbetcasino4.org/
+  -- attempt cta1: open_failed
+      12.7s open http://mostbetcasino4.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetcasinoy.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      47.7s open https://mostbetcasinoy.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+       3.9s open http://mostbetcasinoy.com/ → HTTP 200, https://www.mostbetcasinoy.com/
+      14.5s link https://mostbetcasinoy.com/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Hivatalos Oldal ᐉ Mostbet Belépés'
+  -- attempt cta0: open_failed
+       8.8s open http://mostbetcasinoy.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbets-hun.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      51.0s open https://mostbets-hun.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      17.3s open http://mostbets-hun.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== scholagraphidis.hu [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       4.4s open https://scholagraphidis.hu/ → HTTP 200, https://www.scholagraphidis.hu/
+      15.1s link https://redirecting-to-play.com/6Jsh8k (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'Mostbet felülvizsgálat | Teljes útmutató a bónuszokhoz és já'
+  -- attempt cta0: landed
+       3.5s open https://scholagraphidis.hu/ → HTTP 200, https://www.scholagraphidis.hu/
+       6.1s call to action #1: 'REGISZTRÁCIÓ'
+      17.7s click at 640,662
+      33.9s new tab https://nvredirect.pro/?s=164&ref=nv_w258446c348799l25200p3276_{sub_id_1}&encoded_url=IyEvYXV0aC9yZWdpc3Rlcg==&click_id= → opened in the recorded page
+      40.9s left the site → https://yep-casino126.bet/hu-hu?sub_id=%7Bsub_id_1%7D&ref=nv_w258446c348799l25200p3276_%7Bsub_id_1%7D&affdata%5Bsubdata%
+      41.0s landing: other_gambling ? (gambling_words_unrecognized)
+== betlehemfigurak.hu [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      38.5s open https://betlehemfigurak.hu/ → HTTP 522, https://www.betlehemfigurak.hu/
+      49.2s link https://www.betlehemfigurak.hu/play/ (scan: 1win) not on the page now; page now: non_gambling betlehemfigurak.hu, title 'betlehemfigurak.hu | 522: Connection timed out'
+  -- attempt cta0: open_failed
+       6.7s open https://betlehemfigurak.hu/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: open_failed
+      47.7s open http://betlehemfigurak.hu/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== befitt.net [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      13.0s open https://befitt.net/ → HTTP 200, https://befitt.net/
+      39.0s link https://lolwaytyu.com/ccv9cSJT?utm_source=seo_sat&utm_campaign=seo_befitt.net&utm_content=seo_button (scan: royalsea1.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet kaszinó bejelentkezés'
+  -- attempt link1: link_not_found
+       5.6s open https://befitt.net/ → HTTP 200, https://befitt.net/
+      16.4s link https://lolwaytyu.com/ccv9cSJT?utm_source=seo_sat&utm_campaign=seo_befitt.net&utm_content=seo_banner (scan: 1bet-match.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet kaszinó bejelentkezés'
+  -- attempt cta0: open_failed
+      12.1s open https://befitt.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       5.6s open http://befitt.net/ → HTTP 200, https://befitt.net/
+       8.3s call to action #1: 'Regisztráció'
+      12.5s click at 1206,38
+      45.3s left the site → https://start.6btmatch.online/sk1/c_seo_regform1_hu_o_1/?utm_source=seo_sat&utm_content=seo_button_header&utm_term=seo_h
+      53.3s landing: non_gambling Betmatch. Bónuszok. Sportfogadás. Online kaszinó (no_gambling_words)
+  -- attempt cta1: open_failed
+      16.2s open http://befitt.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== diablicospanama.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      47.8s open https://diablicospanama.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+       9.7s open http://diablicospanama.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== magyarvistasocialclub.hu [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+       3.2s open https://magyarvistasocialclub.hu/ → HTTP 200, https://magyarvistasocialclub.hu/
+       6.9s page brand by content: mostbet Mostbet
+       9.5s cursor to brand mark <A> 'MostbetHU'
+      15.6s scrolled down two screens and back
+== familiacsaladkutatas.hu [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       6.6s open https://familiacsaladkutatas.hu/ → HTTP 200, https://www.familiacsaladkutatas.hu/
+      17.3s link https://partners-official.com/VfPrdZ1d (scan: via partners-official.com) not on the page now; page now: mostbet Mostbet, title 'mostbet Magyarország 2026 – Sportfogadás, Kaszinó & Bónusz'
+  -- attempt cta0: open_failed
+      20.9s open https://familiacsaladkutatas.hu/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       5.6s open http://familiacsaladkutatas.hu/ → HTTP 200, https://www.familiacsaladkutatas.hu/
+       8.2s call to action #1: 'Bónusz megszerzése'
+      13.8s click at 738,423
+      48.4s left the site → https://billybet5c.com/registration?mid=290825_2251201&fluid=93d00d70-3d6d-4cbf-b410-e3fb8d593110&visit_id=2jsmvov.13fc.
+      48.5s landing: non_gambling Egy pillanat... (no_gambling_words)
+  -- attempt cta1: link_not_found
+       7.3s open http://familiacsaladkutatas.hu/ → HTTP 200, https://www.familiacsaladkutatas.hu/
+      10.0s no call to action #2 on the page; page now: mostbet Mostbet, title 'mostbet Magyarország 2026 – Sportfogadás, Kaszinó & Bónusz'
+  -- attempt cta2: link_not_found
+       5.9s open http://familiacsaladkutatas.hu/ → HTTP 200, https://www.familiacsaladkutatas.hu/
+       8.5s no call to action #3 on the page; page now: mostbet Mostbet, title 'mostbet Magyarország 2026 – Sportfogadás, Kaszinó & Bónusz'
+== mostbet-hungary.tech [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      50.2s open https://mostbet-hungary.tech/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      50.0s open http://mostbet-hungary.tech/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-casino-go.click [mono_other] → ACCEPTED
+  -- attempt link0: clicked_stayed
+       3.5s open https://mostbet-casino-go.click/ → HTTP 200, https://mostbet-casino-go.click/
+      21.1s link https://bochc.best-online-casinos-hu.click/uS9pGG9 (scan: A legjobb online kaszinók Magyarországon 2026-ban) found: '🎯\nMOSTBET\nCASINO'
+      25.2s click at 114,34
+      77.1s stayed on the site: https://mostbet-casino-go.click/
+  -- attempt link0: clicked_stayed
+       3.4s open https://mostbet-casino-go.click/ → HTTP 200, https://mostbet-casino-go.click/
+       7.3s link https://bochc.best-online-casinos-hu.click/uS9pGG9 (scan: A legjobb online kaszinók Magyarországon 2026-ban) found: '🎯\nMOSTBET\nCASINO'
+      11.7s click at 114,34
+      50.9s stayed on the site: https://mostbet-casino-go.click/
+  -- attempt cta0: open_failed
+      19.3s open https://mostbet-casino-go.click/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.5s open http://mostbet-casino-go.click/ → HTTP 200, https://mostbet-casino-go.click/
+       7.4s call to action #1: '🎯 REGISZTRÁLOK MOST'
+      11.3s click at 177,319
+      19.3s left the site → https://best-online-casinos-hu.click/
+      19.3s landing: other_gambling A legjobb online kaszinók Magyarországon 2026-ban (gambling_words_unrecognized)
+== mostbet-onlywin.xyz [bait] → ACCEPTED
+  -- attempt page0: shown
+       6.7s open https://mostbet-onlywin.xyz/ → HTTP 200, https://mostbet-onlywin.xyz/
+       9.5s page brand by content: other_gambling Ice Casino
+      12.5s cursor to brand mark <A> 'IceCasino'
+      19.2s call to action 'Regisztráció': click at 1069,33
+      32.3s stayed on the site: https://mostbet-onlywin.xyz/
+== mostbetcasino-hungary.org [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.7s open https://mostbetcasino-hungary.org/ → HTTP 200, https://mostbetcasino-hungary.org/
+      17.8s link https://mostbetcasino-hungary.org/go/signup (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino | valódi pénzes játék Magyarországon'
+  -- attempt cta0: open_failed
+      11.4s open https://mostbetcasino-hungary.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       5.7s open http://mostbetcasino-hungary.org/ → HTTP 200, https://mostbetcasino-hungary.org/
+       8.4s call to action #1: 'Regisztrálj'
+      12.2s click at 139,330
+      18.7s left the site → https://spinempire1.com/en?stag=182464_6b331686602f8100d430a329&cmp=499326&prm=562937&tracking_link=http:%2F%2Fspinempir
+      18.8s landing: other_gambling SpinEmpire Casino (gambling_words_unrecognized)
+== mostbet2hu.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      23.8s open https://mostbet2hu.com/ → HTTP 200, https://mostbet2hu.com/
+      35.0s link https://gotraf.com/zpzTm6 (scan: via gotraf.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Magyarország - Hivatalos Honlap 2024 | Sportfogadás '
+  -- attempt cta0: open_failed
+      11.6s open https://mostbet2hu.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.5s open http://mostbet2hu.com/ → HTTP 200, https://mostbet2hu.com/
+       6.6s call to action #1: 'SIGN UP'
+      10.8s click at 1108,30
+      11.4s new tab https://gotraf.com/zpzTm6 → opened in the recorded page
+      17.8s left the site → https://gotraf.com/zpzTm6
+      25.8s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: open_failed
+       9.8s open http://mostbet2hu.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== numizmatikaclassica.hu [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       3.2s open https://numizmatikaclassica.hu/ → HTTP 200, https://numizmatikaclassica.hu/
+      14.2s link https://lolwaytyu.com/ccv9cSJT?utm_source=seo_sat&utm_campaign=seo_numizmatikaclassica.hu&utm_conten (scan: royalsea1.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet ᐈ Hivatalos weboldal: bejelentkezés és regisztráció'
+  -- attempt link1: open_failed
+      13.9s open https://numizmatikaclassica.hu/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       3.1s open http://numizmatikaclassica.hu/ → HTTP 200, https://numizmatikaclassica.hu/
+      14.0s link https://lolwaytyu.com/ccv9cSJT?utm_source=seo_sat&utm_campaign=seo_numizmatikaclassica.hu&utm_conten (scan: 1bet-match.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet ᐈ Hivatalos weboldal: bejelentkezés és regisztráció'
+  -- attempt cta0: open_failed
+      14.5s open http://numizmatikaclassica.hu/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetmagyar.org [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.4s open https://mostbetmagyar.org/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+  -- attempt link0: open_failed
+      50.7s open http://mostbetmagyar.org/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== thecopperacorn.net [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      50.2s open https://thecopperacorn.net/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      14.1s open http://thecopperacorn.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== satelites-medicina.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       3.3s open https://satelites-medicina.com/ → HTTP 200, https://satelites-medicina.com/
+       7.1s link https://satelites-medicina.com/go/ (scan: Kingmaker) found: 'Bejelentkezés'
+      11.2s click at 122,95
+      43.0s left the site → https://hu.stat-umlead.com/
+      43.0s landing: non_gambling Security Check Required (no_gambling_words)
+  -- attempt link0: open_failed
+      19.5s open https://satelites-medicina.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       3.2s open http://satelites-medicina.com/ → HTTP 200, https://satelites-medicina.com/
+       6.0s link https://satelites-medicina.com/go/ (scan: Kingmaker) found: 'Bejelentkezés'
+      10.1s click at 122,95
+      67.5s left the site → https://hu.stat-umlead.com/
+      67.5s landing: non_gambling Security Check Required (no_gambling_words)
+  -- attempt cta0: open_failed
+      19.6s open http://satelites-medicina.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET

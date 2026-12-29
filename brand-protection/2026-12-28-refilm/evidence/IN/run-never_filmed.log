@@ -1,0 +1,34 @@
+30 to record, 10 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.142.131
+[0] OK  4x mono_other      appifly.org                    
+[1] REJ 4x mono_other      mostbetwagering.com            clicked_stayed
+[0] OK  1x mb_page_other   online-aviator-game.ink        
+[1] OK  1x mb_page_other   onlinemarriageregistration.com 
+[1] REJ 3x mono_other      angolaembassyindia.com         open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] OK  1x mb_page_other   aviatorgamecrash.com           
+[0] REJ 6x mb_page_other   aaagca.com                     link_not_found: no call to action #3
+[0] OK  3x mono_mixed      deal-roll-ind1.top             
+[0] OK  1x mb_page_other   dmagri.in                      
+[1] REJ 5x mono_other      bengalistories.in              clicked_stayed
+[0] REJ 5x mb_page_other   dreamattire.in                 link_not_found: no element with https://rpw.aviators.game/?luckystar=7
+[1] REJ 5x mb_page_other   dreamaura.in                   link_not_found: no element with https://rpw.aviators.game/?luckystar=7
+[1] OK  1x mb_page_other   indianjetx.com                 
+[1] REJ 5x mb_page_other   isirc.org                      link_not_found: no element with https://rpw.aviators.game/?luckystar=7
+[0] REJ 5x mono_other      heystack.is                    landed on non_gambling Loading https://vo03b3f07lnxk8emst.com/EdiF?sub
+[1] OK  2x mono_other      most-bet-casinoin.com          
+[1] OK  1x bait            mostbet-app-in.net             
+[0] OK  3x mono_other      most-bet-india.org             
+[1] REJ 1x bait            mostbet-et.com                 error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+[1] OK  2x mono_other      mostbetcasino-india.com        
+[1] OK  1x mono_other      mostbetcasinos-india.com       
+[0] REJ 4x mono_other      mostbet2in.com                 landed on non_gambling
+[0] OK  2x mono_other      mostbetonlinecasino.info       
+[1] REJ 5x mono_other      mostbetindia.info              clicked_stayed
+[0] REJ 5x mb_page_other   nareshortho.com                link_not_found: no element with https://rpw.aviators.game/?luckystar=7
+[1] REJ 5x mb_page_other   ninjamandinews.com             link_not_found: no element with https://rpw.aviators.game/?luckystar=7
+[0] REJ 5x mb_page_other   nmkmaha.co.in                  link_not_found: no element with https://rpw.aviators.game/?luckystar=7
+[1] REJ 2x mono_mixed      nukkadwala.co.in               open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] OK  1x mb_page_other   online-aviator-game-india.ink  
+[1] REJ 5x mono_other      opiomgallery.com               clicked_stayed

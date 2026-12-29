@@ -1,0 +1,35 @@
+== mostbet-tajik.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      19.9s open https://mostbet-tajik.com/ → HTTP 200, https://mostbet-tajik.com/
+      30.8s link https://mostbet-tajik.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Точикистон: Казино & Бонус 2026'
+  -- attempt cta0: open_failed
+      19.3s open https://mostbet-tajik.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       7.6s open http://mostbet-tajik.com/ → HTTP 200, https://mostbet-tajik.com/
+      10.4s call to action #1: 'Казинои Онлайн'
+      14.6s click at 570,35
+      53.8s stayed on the site: https://mostbet-tajik.com/casino
+  -- attempt cta1: open_failed
+      12.0s open http://mostbet-tajik.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== tjmostbet.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      12.1s open https://tjmostbet.com/ → HTTP 200, https://tjmostbet.com/
+      23.1s link https://tjmostbet.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Точикистон - Казино ва Бонусҳо 2026'
+  -- attempt cta0: open_failed
+      50.2s open https://tjmostbet.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta0: clicked_stayed
+       7.6s open http://tjmostbet.com/ → HTTP 200, https://tjmostbet.com/
+      10.4s call to action #1: 'Казинои Онлайн'
+      14.5s click at 612,41
+      53.7s stayed on the site: https://tjmostbet.com/casino
+  -- attempt cta1: clicked_stayed
+       6.0s open http://tjmostbet.com/ → HTTP 200, https://tjmostbet.com/
+       8.8s call to action #2: 'Бонусҳои'
+      12.9s click at 336,41
+      52.1s stayed on the site: https://tjmostbet.com/bonus
+  -- attempt cta2: landed
+       5.6s open http://tjmostbet.com/ → HTTP 200, https://tjmostbet.com/
+       8.4s call to action #3: 'Гирифтани Бонуси Mostbet'
+      13.4s click at 640,179
+      51.0s left the site → https://tot-bet24.com/?stag=189171_6b32b711face2f29bc9c64a8&cmp=516992&prm=583371&tr_src=seo&tracking_link=http://totbet
+      51.1s landing: other_gambling THOTH BET (gambling_words_unrecognized)

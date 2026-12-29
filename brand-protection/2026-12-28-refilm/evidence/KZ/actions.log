@@ -1,0 +1,502 @@
+== 8-mektep.kz [mono_mixed] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      17.7s open https://8-mektep.kz/ → HTTP 200, https://8-mektep.kz/
+      22.6s link https://8-mektep.kz/mostbet.php (scan: pd-play-l9v5n.com) found: ''
+      26.8s click at 121,30
+      65.9s stayed on the site: https://lil-6228.pro/ru/registration?tag=d_6501749m_105299c_
+  -- attempt link0: clicked_stayed
+       9.8s open https://8-mektep.kz/ → HTTP 200, https://8-mektep.kz/
+      14.2s link https://8-mektep.kz/mostbet.php (scan: pd-play-l9v5n.com) found: ''
+      18.4s click at 121,30
+      57.5s stayed on the site: https://8-mektep.kz/
+== glang.kz [mono_mixed] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      16.7s open https://glang.kz/ → HTTP 200, https://glang.kz/
+      20.9s link https://glang.kz/mostbet.php (scan: pd-play-l9v5n.com) found: ''
+      25.1s click at 121,30
+      64.3s stayed on the site: https://glang.kz/
+  -- attempt link0: clicked_stayed
+       9.5s open https://glang.kz/ → HTTP 200, https://glang.kz/
+      14.1s link https://glang.kz/mostbet.php (scan: pd-play-l9v5n.com) found: ''
+      18.3s click at 121,30
+      57.5s stayed on the site: https://glang.kz/
+== kiggroup.kz [mono_mixed] → ACCEPTED
+  -- attempt link0: landed
+      24.1s open https://kiggroup.kz/ → HTTP 200, https://kiggroup.kz/
+      28.1s link https://kiggroup.kz/mostbet.php (scan: pd-play-l9v5n.com) found: ''
+      32.2s click at 121,30
+      47.5s left the site → https://lil-6228.pro/ru/registration?tag=d_6501749m_105299c_
+      49.9s landing: other_gambling lilbet (gambling_words_unrecognized)
+== nkservice.kz [mono_mixed] → ACCEPTED
+  -- attempt link0: error
+      29.2s open https://nkservice.kz/ → HTTP 200, https://nkservice.kz/
+      33.6s link https://nkservice.kz/mostbet.php (scan: pd-play-l9v5n.com) found: ''
+      37.8s click at 121,30
+      63.4s left the site → https://lil-6228.pro/ru/registration?tag=d_6501749m_105299c_
+      71.4s landing: other_gambling lilbet (gambling_words_unrecognized)
+      89.4s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt link0: landed
+       9.0s open https://nkservice.kz/ → HTTP 200, https://nkservice.kz/
+      13.6s link https://nkservice.kz/mostbet.php (scan: pd-play-l9v5n.com) found: ''
+      17.8s click at 121,30
+      32.7s left the site → https://lil-6228.pro/ru/registration?tag=d_6501749m_105299c_
+      40.7s landing: other_gambling lilbet (gambling_words_unrecognized)
+== sulunur.kz [mono_mixed] → ACCEPTED
+  -- attempt link0: landed
+       7.7s open https://sulunur.kz/ → HTTP 200, https://sulunur.kz/
+      11.8s link https://sulunur.kz/mostbet.php (scan: pd-play-l9v5n.com) found: ''
+      15.9s click at 121,30
+      31.0s left the site → https://lil-6228.pro/ru/registration?tag=d_6501749m_105299c_
+      39.0s landing: other_gambling lilbet (gambling_words_unrecognized)
+== mostbet-k.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      23.4s open https://mostbet-k.com/ → HTTP 200, https://mostbet-k.com/
+      34.0s link https://mostbet-k.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Қазақстанда: Казино & Ойындар'
+  -- attempt cta0: clicked_stayed
+       7.3s open https://mostbet-k.com/ → HTTP 200, https://mostbet-k.com/
+       9.9s call to action #1: 'Онлайн Казино'
+      14.0s click at 564,35
+      53.2s stayed on the site: https://mostbet-k.com/casino
+  -- attempt cta1: clicked_stayed
+      39.5s open https://mostbet-k.com/ → HTTP 200, https://mostbet-k.com/
+      42.0s call to action #2: 'Бонустар'
+      46.1s click at 302,35
+      85.4s stayed on the site: https://mostbet-k.com/bonus
+  -- attempt cta2: landed
+      15.4s open https://mostbet-k.com/ → HTTP 200, https://mostbet-k.com/
+      18.0s call to action #3: 'Бонусты Алыңыз 2026'
+      23.0s click at 640,115
+      57.1s left the site → https://tot-bet24.com/?stag=189171_6b32b52e322b17502c2a34f2&cmp=516992&prm=583371&tr_src=seo&tracking_link=http://totbet
+      57.2s landing: other_gambling THOTH BET (gambling_words_unrecognized)
+== vormac-edler.kz [mono_mixed] → ACCEPTED
+  -- attempt link0: landed
+       7.6s open https://vormac-edler.kz/ → HTTP 200, https://vormac-edler.kz/
+      12.7s link https://vormac-edler.kz/mostbet.php (scan: pd-play-l9v5n.com) found: ''
+      16.8s click at 121,30
+      32.2s left the site → https://lil-6228.pro/ru/registration?tag=d_6501749m_105299c_
+      34.3s landing: other_gambling lilbet (gambling_words_unrecognized)
+== 1mostbet.cc [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: link_not_found
+      25.8s open https://1mostbet.cc/ → HTTP 404, https://1mostbet.cc/
+      37.3s link https://lunar-haze.com/?serial=61368665&creative_id=9330&anid=GENA2+1mostbet.cc (scan: 7lacasino-ea.win) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link1: open_failed
+      43.2s open https://1mostbet.cc/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+  -- attempt link1: open_failed
+       4.6s open http://1mostbet.cc/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== 1mostbet.buzz [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      57.6s open https://1mostbet.buzz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      51.0s open http://1mostbet.buzz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== casino-mostbet.cc [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      48.0s open https://casino-mostbet.cc/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.7s open http://casino-mostbet.cc/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-rus-casino.top [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      50.9s open https://mostbet-rus-casino.top/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      50.2s open http://mostbet-rus-casino.top/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-vip-01.online [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.7s open https://mostbet-vip-01.online/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      48.4s open http://mostbet-vip-01.online/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-vip.win [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      51.7s open https://mostbet-vip.win/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      50.7s open http://mostbet-vip.win/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet01.cc [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.7s open https://mostbet01.cc/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.7s open http://mostbet01.cc/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet01.online [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      36.0s open https://mostbet01.online/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+  -- attempt link0: open_failed
+      37.9s open http://mostbet01.online/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbet2309.online [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      48.2s open https://mostbet2309.online/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.7s open http://mostbet2309.online/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbetkasino.win [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      45.6s open https://mostbetkasino.win/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+  -- attempt link0: open_failed
+      50.6s open http://mostbetkasino.win/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbetonlinekz.ru [mono_mixed] → REJECTED: link_not_found: no element with https://mostbetonlinekz.ru/go-play-cczpl0k.php?key=a9mw0j66raur69rtvk7f&ClickID=cnv_id
+  -- attempt link0: link_not_found
+       4.2s open https://mostbetonlinekz.ru/ → HTTP 200, https://mostbetonlinekz.ru/
+      16.0s link https://mostbetonlinekz.ru/go-play-cczpl0k.php?key=a9mw0j66raur69rtvk7f&ClickID=cnv_id (scan: Pokerdom) not on the page now; page now: mostbet Mostbet, title 'Mostbet KZ: Официальный сайт Мостбет Казино в Казахстане'
+== mostbettcasino.top [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      38.0s open https://mostbettcasino.top/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+  -- attempt link0: open_failed
+      50.5s open http://mostbettcasino.top/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mosttbet.online [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+  -- attempt link0: open_failed
+      47.7s open https://mosttbet.online/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      34.0s open http://mosttbet.online/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+== mostbet-amp.kz [mono_mixed] → REJECTED: link_not_found: no element with https://mostbet-amp.kz/go-play-cczpl0k.php?key=a9mw0j66raur69rtvk7f&ClickID=cnv_id
+  -- attempt link0: link_not_found
+       4.1s open https://mostbet-amp.kz/ → HTTP 200, https://mostbet-amp.kz/
+      15.8s link https://mostbet-amp.kz/go-play-cczpl0k.php?key=a9mw0j66raur69rtvk7f&ClickID=cnv_id (scan: Pokerdom) not on the page now; page now: mostbet Mostbet, title 'Мостбет КЗ | Mostbet KZ регистрация и вход'
+== mostbet-kazakstan.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      16.4s open https://mostbet-kazakstan.com/ → HTTP 200, https://mostbet-kazakstan.com/
+      33.0s link https://mostbet-kazakstan.com/play (scan: 1xBet) not on the page now; page now: mostbet Mostbet, title 'mostbet-kazakstan.com'
+  -- attempt cta0: link_not_found
+      14.8s open https://mostbet-kazakstan.com/ → HTTP 200, https://mostbet-kazakstan.com/
+      23.2s no call to action #1 on the page; page now: mostbet Mostbet, title 'mostbet-kazakstan.com'
+  -- attempt cta1: link_not_found
+      20.1s open https://mostbet-kazakstan.com/ → HTTP 200, https://mostbet-kazakstan.com/
+      28.2s no call to action #2 on the page; page now: mostbet Mostbet, title 'mostbet-kazakstan.com'
+  -- attempt cta2: link_not_found
+      17.8s open https://mostbet-kazakstan.com/ → HTTP 200, https://mostbet-kazakstan.com/
+      25.9s no call to action #3 on the page; page now: mostbet Mostbet, title 'mostbet-kazakstan.com'
+== mostbetamp.kz [mono_mixed] → REJECTED: link_not_found: no element with https://mostbetamp.kz/go-play-cczpl0k.php?key=a9mw0j66raur69rtvk7f&ClickID=cnv_id
+  -- attempt link0: link_not_found
+       4.0s open https://mostbetamp.kz/ → HTTP 200, https://mostbetamp.kz/
+      15.7s link https://mostbetamp.kz/go-play-cczpl0k.php?key=a9mw0j66raur69rtvk7f&ClickID=cnv_id (scan: Pokerdom) not on the page now; page now: mostbet Mostbet, title 'Мостбет КЗ — казино и ставки на спорт с бонусом 2026'
+== bastau.kz [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+       9.7s open https://bastau.kz/ → HTTP 200, https://bastau.kz/
+      13.5s link https://bastau.kz/play (scan: 1xBet) found: 'Регистрация'
+      23.8s click at 90,670
+      63.0s stayed on the site: https://bastau.kz/
+  -- attempt link0: clicked_stayed
+      38.8s open https://bastau.kz/ → HTTP 200, https://bastau.kz/
+      42.8s link https://bastau.kz/play (scan: 1xBet) found: 'Регистрация'
+      51.9s click at 90,670
+      91.1s stayed on the site: https://bastau.kz/
+  -- attempt cta0: clicked_stayed
+      19.0s open https://bastau.kz/ → HTTP 200, https://bastau.kz/
+      23.2s call to action #1: 'Регистрация'
+      26.6s click at 149,279
+      65.8s stayed on the site: https://bastau.kz/mostbet-registration
+  -- attempt cta1: clicked_stayed
+       8.7s open https://bastau.kz/ → HTTP 200, https://bastau.kz/
+      13.1s call to action #2: 'Регистрация'
+      22.2s click at 90,670
+      61.4s stayed on the site: https://bastau.kz/
+  -- attempt cta2: clicked_stayed
+      20.3s open https://bastau.kz/ → HTTP 200, https://bastau.kz/
+      24.3s call to action #3: 'Скачать для Android'
+      34.9s click at 1144,600
+      74.1s stayed on the site: https://bastau.kz/
+== mostbetcasino-kz.org [mono_other] → REJECTED: landed on non_gambling 403
+  -- attempt link0: link_not_found
+      26.1s open https://mostbetcasino-kz.org/ (referer Google) phone → HTTP 200, https://mostbetcasino-kz.org/
+      37.0s link https://rdr.pathtocasino.com/r8h3MhNv?casino=mostbet&source_url=https%3A%2F%2Fmostbetcasino-kz.org%2 (scan: Slotuna online casino and sports betting) not on the page now; page now: mostbet Mostbet, title 'Играть в Mostbet Casino | 500+ игр + бонус 125%'
+  -- attempt link1: link_not_found
+       5.8s open https://mostbetcasino-kz.org/ (referer Google) phone → HTTP 200, https://mostbetcasino-kz.org/
+      16.6s link https://rdr.pathtocasino.com/r8h3MhNv (scan: Lanista) not on the page now; page now: mostbet Mostbet, title 'Играть в Mostbet Casino | 500+ игр + бонус 125%'
+  -- attempt link2: link_not_found
+      15.6s open https://mostbetcasino-kz.org/ (referer Google) phone → HTTP 200, https://mostbetcasino-kz.org/
+      26.5s link https://sprt.pclira.com/?mid=387487_2236105&clickid=2t20l9f.c7d.193isd (scan: sportuna-8131.com) not on the page now; page now: mostbet Mostbet, title 'Играть в Mostbet Casino | 500+ игр + бонус 125%'
+  -- attempt cta0: link_not_found
+      23.3s open https://mostbetcasino-kz.org/ (referer Google) phone → HTTP 200, https://mostbetcasino-kz.org/
+      40.9s no call to action #1 on the page; page now: mostbet Mostbet, title 'Играть в Mostbet Casino | 500+ игр + бонус 125%'
+  -- attempt cta1: clicked_stayed
+       6.0s open https://mostbetcasino-kz.org/ (referer Google) phone → HTTP 200, https://mostbetcasino-kz.org/
+       8.5s call to action #2: 'Зарегистрироваться'
+      17.1s click at 206,210
+      56.3s stayed on the site: https://mostbetcasino-kz.org/
+  -- attempt cta2: landed
+       5.9s open https://mostbetcasino-kz.org/ (referer Google) phone → HTTP 200, https://mostbetcasino-kz.org/
+       8.5s call to action #3: 'Войти'
+      12.6s click at 110,92
+      36.9s new tab https://r2tiffanyluck.com/en?cxd=35116_366502_1531l6r.c7d.1p1qer&modal=register&reg_tz=gmt_1 → opened in the recorded page
+      45.5s left the site → https://r2tiffanyluck.com/en?cxd=35116_366502_1531l6r.c7d.1p1qer&modal=register&reg_tz=gmt_1
+      53.6s landing: non_gambling 403 (no_gambling_words)
+== mostbetskz.com [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      16.0s open https://mostbetskz.com/ → HTTP 200, https://olimpbetcasino.com/
+      28.6s link https://thecasinoplayed.com/bGmtSytK?source=olimpbetcasino.com (scan: via thecasinoplayed.com) not on the page now; page now: other_gambling Olimpbet, title 'Олимп Казино: регистрация, игровой каталог и вывод средств д'
+  -- attempt cta0: landed
+      27.4s open https://mostbetskz.com/ → HTTP 200, https://olimpbetcasino.com/
+      30.9s call to action #1: 'РЕГИСТРАЦИЯ OLIMP CASINO'
+      35.0s click at 962,56
+      75.0s left the site → https://prodv2.crsdmnautologin438.com/crossdomain/v1/getTokenPage/empty/SG/empty/empty/empty/empty/false?uri=%2Fsign-up%
+      81.0s landing: other_gambling Pin-Up (fields:PIN-UP)
+== game-online-top951.site [mono_mixed] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      48.4s open https://game-online-top951.site/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.7s open http://game-online-top951.site/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== 311streamsystem.com [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+      21.4s open https://311streamsystem.com/ → HTTP 200, https://www.311streamsystem.com/
+      26.4s link https://www.311streamsystem.com/go (scan: 1xBet) found: 'СКАЧАТЬ:'
+      30.5s click at 93,40
+      39.5s left the site → https://bvsqmvmb.com/kk?cid=8581698051&pid=9278&sip=0
+      40.6s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: landed
+      25.5s open https://311streamsystem.com/ → HTTP 200, https://www.311streamsystem.com/
+      29.9s link https://www.311streamsystem.com/go (scan: 1xBet) found: 'СКАЧАТЬ:'
+      34.0s click at 93,40
+      43.1s left the site → https://bvsqmvmb.com/kk
+      43.1s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: open_failed
+      50.1s open https://311streamsystem.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta0: clicked_stayed
+      11.4s open http://311streamsystem.com/ → HTTP 200, https://www.311streamsystem.com/
+      28.9s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      32.5s click at 1112,342
+      77.1s stayed on the site: https://bvsqmvmb.com/?cid=8581704219&pid=9278&sip=0
+  -- attempt cta1: landed
+      23.4s open http://311streamsystem.com/ → HTTP 200, https://www.311streamsystem.com/
+      28.0s call to action #2: 'РЕГИСТРАЦИЯ'
+      32.1s click at 1079,40
+      40.6s left the site → https://axs5alnt.top/click?lp=1&bcid=dcph460790kg009qqeu0&myclickid=dcph460790kg009qqeu0
+      48.7s landing: non_gambling Loading https://bvsqmvmb.com/?cid=8581705697&pid=9278&sip=0 (no_gambling_words)
+  -- attempt cta2: landed
+      10.9s open http://311streamsystem.com/ → HTTP 200, https://www.311streamsystem.com/
+      15.3s call to action #3: 'СКАЧАТЬ:'
+      19.4s click at 93,40
+      28.0s left the site → https://bvsqmvmb.com/?cid=8581707065&pid=9278&sip=0
+      36.0s landing: mostbet Mostbet (mostbet_assets)
+== gnyda.org [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: clicked_stayed
+      26.7s open https://gnyda.org/ → HTTP 200, https://www.gnyda.org/
+      31.1s link https://www.gnyda.org/go (scan: 1xBet) found: 'СКАЧАТЬ:'
+      35.3s click at 93,40
+      74.4s stayed on the site: https://www.gnyda.org/
+  -- attempt link0: landed
+       9.7s open https://gnyda.org/ → HTTP 200, https://www.gnyda.org/
+      14.2s link https://www.gnyda.org/go (scan: 1xBet) found: 'СКАЧАТЬ:'
+      18.3s click at 93,40
+      26.9s left the site → https://axs5alnt.top/click?lp=1&bcid=dcph3sg790kg009qqd30&myclickid=dcph3sg790kg009qqd30
+      34.9s landing: non_gambling Loading https://bvsqmvmb.com/ru?cid=8581704363&pid=9278&sip= (no_gambling_words)
+  -- attempt cta0: error
+      11.4s open https://gnyda.org/ → HTTP 200, https://www.gnyda.org/
+      15.9s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      19.5s click at 1112,326
+      28.1s left the site → https://bvsqmvmb.com/ru?cid=8581705625&pid=9278&sip=0
+      36.1s landing: mostbet Mostbet (mostbet_assets)
+      51.1s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt cta1: landed
+       7.6s open https://gnyda.org/ → HTTP 200, https://www.gnyda.org/
+      12.0s call to action #2: 'РЕГИСТРАЦИЯ'
+      16.1s click at 1079,40
+      40.2s left the site → https://bvsqmvmb.com/?cid=8581707877&pid=9278&sip=0
+      41.7s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+      27.1s open https://gnyda.org/ → HTTP 200, https://www.gnyda.org/
+      31.5s call to action #3: 'СКАЧАТЬ:'
+      35.6s click at 93,40
+      44.2s left the site → https://bvsqmvmb.com/ru?cid=8581709551&pid=9278&sip=0
+      44.2s landing: mostbet Mostbet (mostbet_assets)
+== most-betcasino.bar [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: link_not_found
+      19.2s open https://most-betcasino.bar/ → HTTP 200, https://most-betcasino.bar/
+      30.9s link https://onepppgo.com/A53bNc9o/?subId2=pinco_kz_mind&subId1=dat9013sef0c739leh00 (scan: dzdsbn.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet KZ – ставки на спорт, казино и бонусы до 125%'
+  -- attempt cta0: clicked_stayed
+       4.0s open https://most-betcasino.bar/ → HTTP 200, https://most-betcasino.bar/
+       7.6s call to action #1: '🎁 Забрать бонус и зарегистрироваться'
+      11.1s click at 640,330
+      50.4s stayed on the site: https://beiuldmb.com/ru/casino/registration?cid=8581712501&pid=425783&sip=0
+  -- attempt cta1: clicked_stayed
+       4.0s open https://most-betcasino.bar/ → HTTP 200, https://most-betcasino.bar/
+       7.6s call to action #2: 'Регистрация'
+      11.8s click at 925,29
+      50.9s stayed on the site: https://most-betcasino.bar/
+  -- attempt cta2: landed
+       4.9s open https://most-betcasino.bar/ → HTTP 200, https://most-betcasino.bar/
+       8.5s call to action #3: 'Вход'
+      12.6s click at 823,29
+      25.4s left the site → https://beiuldmb.com/casino?registration=1&cid=8581715293&pid=425783&sip=0
+      25.4s landing: mostbet Mostbet (mostbet_assets)
+== mostbet-casino-kz.ru [mono_mixed] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+       5.4s open https://mostbet-casino-kz.ru/ → HTTP 200, https://mostbet-casino-kz.ru/
+       9.5s link https://mostbet-casino-kz.ru/mostbet.php (scan: pd-play-l9v5n.com) found: ''
+      13.6s click at 121,30
+      52.8s stayed on the site: https://mostbet-casino-kz.ru/
+  -- attempt link0: clicked_stayed
+      11.6s open https://mostbet-casino-kz.ru/ → HTTP 200, https://mostbet-casino-kz.ru/
+      16.1s link https://mostbet-casino-kz.ru/mostbet.php (scan: pd-play-l9v5n.com) found: ''
+      20.2s click at 121,30
+      59.4s stayed on the site: https://mostbet-casino-kz.ru/
+== mostbet-casinospinn.pro [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+       4.0s open https://mostbet-casinospinn.pro/ → HTTP 200, https://mostbet-casinospinn.pro/
+      21.6s page brand by content: mostbet Mostbet
+      23.6s cursor to brand mark <H1> 'Мостбет Казино Казахстан'
+      29.7s scrolled down two screens and back
+== math-res-pub.org [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: clicked_stayed
+      44.8s open https://math-res-pub.org/ → HTTP 200, https://math-res-pub.org/
+      48.4s link https://math-res-pub.org/play (scan: 1xBet) found: 'СКАЧАТЬ ДЛЯ\n\nIOS'
+      51.8s click at 120,438
+      90.9s stayed on the site: https://bvsqmvmb.com/?cid=8581710927&pid=9278&sip=0
+  -- attempt link0: landed
+       8.0s open https://math-res-pub.org/ → HTTP 200, https://math-res-pub.org/
+      25.5s link https://math-res-pub.org/play (scan: 1xBet) found: 'СКАЧАТЬ ДЛЯ\n\nIOS'
+      28.9s click at 120,426
+      46.0s left the site → https://bvsqmvmb.com/kk
+      46.0s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: clicked_stayed
+       7.9s open https://math-res-pub.org/ → HTTP 200, https://math-res-pub.org/
+      25.5s call to action #1: 'Регистрация'
+      30.6s click at 178,570
+      84.7s stayed on the site: https://bvsqmvmb.com/kk?cid=8581715803&pid=9278&sip=0
+  -- attempt cta1: open_failed
+      50.1s open https://math-res-pub.org/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta1: landed
+       7.9s open http://math-res-pub.org/ → HTTP 200, https://math-res-pub.org/
+      11.5s call to action #2: 'СКАЧАТЬ ДЛЯ\n\nIOS'
+      14.8s click at 120,438
+      38.9s left the site → https://bvsqmvmb.com/?cid=8581719181&pid=9278&sip=0
+      39.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       7.9s open http://math-res-pub.org/ → HTTP 200, https://math-res-pub.org/
+      11.5s call to action #3: 'СКАЧАТЬ ДЛЯ\n\nAndroid'
+      17.4s click at 120,432
+      53.0s left the site → https://bvsqmvmb.com/kk
+      53.0s landing: mostbet Mostbet (mostbet_assets)
+== asiavent1.kz [mono_mixed] → ACCEPTED
+  -- attempt link0: clicked_stayed
+      26.9s open https://asiavent1.kz/ → HTTP 200, https://asiavent1.kz/
+      31.4s link https://asiavent1.kz/mostbet.php (scan: asiavent1.kz) found: ''
+      35.5s click at 121,30
+      74.7s stayed on the site: https://lil-6228.pro/kz/registration?tag=d_6501749m_105299c_
+  -- attempt link0: landed
+       7.1s open https://asiavent1.kz/ → HTTP 200, https://asiavent1.kz/
+      24.6s link https://asiavent1.kz/mostbet.php (scan: asiavent1.kz) found: ''
+      28.7s click at 124,30
+      44.9s left the site → https://lil-6228.pro/kz/registration?tag=d_6501749m_105299c_
+      53.0s landing: other_gambling lilbet (gambling_words_unrecognized)
+== alma-med.kz [mono_mixed] → ACCEPTED
+  -- attempt link0: error
+       5.0s open https://alma-med.kz/ → HTTP 200, https://alma-med.kz/
+       9.3s link https://alma-med.kz/mostbet.php (scan: pd-play-l9v5n.com) found: ''
+      13.6s click at 121,30
+      65.7s left the site → https://lil-6228.pro/ru/registration?tag=d_6501749m_105299c_
+      73.8s landing: other_gambling lilbet (gambling_words_unrecognized)
+      91.8s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt link0: landed
+      21.8s open https://alma-med.kz/ → HTTP 200, https://alma-med.kz/
+      26.2s link https://alma-med.kz/mostbet.php (scan: pd-play-l9v5n.com) found: ''
+      30.3s click at 121,30
+      55.4s left the site → https://lil-6228.pro/ru/registration?tag=d_6501749m_105299c_
+      63.4s landing: other_gambling lilbet (gambling_words_unrecognized)
+== azmar.kz [mono_mixed] → ACCEPTED
+  -- attempt link0: landed
+       5.3s open https://azmar.kz/ → HTTP 200, https://azmar.kz/
+       9.5s link https://azmar.kz/mostbet.php (scan: Pokerdom) found: ''
+      13.6s click at 121,30
+      44.3s left the site → https://lil-6228.pro/ru/registration?tag=d_6501749m_105299c_
+      46.3s landing: other_gambling lilbet (gambling_words_unrecognized)
+== aviator-mosbet.kz [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      12.3s open https://aviator-mosbet.kz/ → HTTP 200, https://aviator-mosbet.kz/
+      17.9s link https://affgo.org/?serial=61345537&creative_id=2648&anid=sultankz-pbnmaster&pid=sultankz-pbnmaster (scan: affgo.org) found: 'ИГРАТЬ'
+      22.4s click at 836,102
+      46.9s left the site → https://eo-sngaeao-4000.xyz/ru/regtel/7/?x_pm_click=02832ec62b95069fff370c0bfa687d8f&qtag=a80839_t61345537_c2648_ssultan
+      54.9s landing: non_gambling ... (no_gambling_words)
+  -- attempt link0: landed
+       7.5s open https://aviator-mosbet.kz/ → HTTP 200, https://aviator-mosbet.kz/
+      12.9s link https://affgo.org/?serial=61345537&creative_id=2648&anid=sultankz-pbnmaster&pid=sultankz-pbnmaster (scan: affgo.org) found: 'ИГРАТЬ'
+      17.3s click at 836,102
+      27.2s left the site → https://eo-sngaeao-4000.xyz/ru/choose-reg/regmail/7?pid=sultankz-pbnmaster&qtag=a80839_t61345537_c2648_ssultankz-pbnmast
+      35.4s landing: other_gambling eo-sngaeao-4000.xyz (gambling_words_unrecognized)
+== casinomostbetkz.com [mono_mixed] → ACCEPTED
+  -- attempt link0: landed
+       8.6s open https://casinomostbetkz.com/ → HTTP 200, https://casinomostbetkz.com/
+      12.5s link https://casinomostbetkz.com/mostbet.php (scan: Pokerdom) found: ''
+      16.6s click at 121,30
+      31.9s left the site → https://lil-6228.pro/kz/registration?tag=d_6501749m_105299c_
+      33.9s landing: other_gambling lilbet (gambling_words_unrecognized)
+== bk-mostbet-kz-1.top [mono_mixed] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.7s open https://bk-mostbet-kz-1.top/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.7s open http://bk-mostbet-kz-1.top/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== most-casino-amp.kz [mono_mixed] → REJECTED: link_not_found: no element with https://most-casino-amp.kz/go-play-cczpl0k.php?key=a9mw0j66raur69rtvk7f&ClickID=cnv_id
+  -- attempt link0: link_not_found
+      23.9s open https://most-casino-amp.kz/ → HTTP 200, https://most-casino-amp.kz/
+      35.6s link https://most-casino-amp.kz/go-play-cczpl0k.php?key=a9mw0j66raur69rtvk7f&ClickID=cnv_id (scan: Pokerdom) not on the page now; page now: mostbet Mostbet, title 'Mostbet KZ: Официальный сайт Мостбет Казино в Казахстане'
+== deal-play-kaz3.top [mono_mixed] → ACCEPTED
+  -- attempt link0: landed
+      18.6s open https://deal-play-kaz3.top/ → HTTP 200, https://deal-play-kaz3.top/
+      24.9s link https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=deal-play-kaz3.top&utm_medium=organi (scan: w-one909485.life) found: 'ПОЛУЧИТЬ БОНУС'
+      28.8s click at 968,150
+      50.8s left the site → https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=deal-play-kaz3.top&utm_medium=organic&utm_campaign=KZ-bo
+      50.8s landing: non_gambling Парақты жүктегенде қате кетті (no_gambling_words)
+  -- attempt link0: landed
+       7.1s open https://deal-play-kaz3.top/ → HTTP 200, https://deal-play-kaz3.top/
+      13.1s link https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=deal-play-kaz3.top&utm_medium=organi (scan: w-one909485.life) found: 'ПОЛУЧИТЬ БОНУС'
+      17.3s click at 968,342
+      38.8s left the site → https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=deal-play-kaz3.top&utm_medium=organic&utm_campaign=KZ-bo
+      38.8s landing: non_gambling Парақты жүктегенде қате кетті (no_gambling_words)
+  -- attempt link1: landed
+       9.6s open https://deal-play-kaz3.top/ → HTTP 200, https://deal-play-kaz3.top/
+      15.6s link https://reffpa.com/L?tag=d_5333101m_97c_&site=5333101&ad=97&utm_source=deal-play-kaz3.top&utm_medium (scan: reffpa.com) found: 'ПОЛУЧИТЬ БОНУС'
+      19.6s click at 968,136
+      34.2s left the site → https://1xbet.kz/kz?tag=d_5333101m_97c_&utm_source=deal-play-kaz3.top&utm_medium=organic&utm_campaign=KZ-bonus
+      34.2s landing: other_gambling 1xBet (fields:1XBET)
+== mostbetcasinokz.com.kz [mono_other] → REJECTED: no other brand recognised on the page (non_gambling 404 Not Found)
+  -- attempt page0: shown
+      25.5s open https://mostbetcasinokz.com.kz/ (referer Google) → HTTP 404, https://www.mostbetcasinokz.com.kz/
+      28.0s page brand by content: non_gambling 404 Not Found
+      30.0s cursor to brand mark <H1> '404 Not Found'
+      36.1s scrolled down two screens and back
+== mostbetkz-online.com [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      42.2s open https://mostbetkz-online.com/ → HTTP 200, https://mostbetkz-online.com/
+      44.9s page brand by content: mostbet Mostbet
+      46.9s cursor to brand mark <IMG> 'Mostbet'
+      53.1s scrolled down two screens and back
+== mostbet2kz.com [mono_other] → REJECTED: landed on non_gambling
+  -- attempt link0: link_not_found
+       5.9s open https://mostbet2kz.com/ → HTTP 200, https://mostbet2kz.com/
+      19.0s link https://gotraf.com/zpzTm6 (scan: via gotraf.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Қазақстан: ресми сайттар мен ойындар – 2024 жаңартыл'
+  -- attempt cta0: landed
+      14.0s open https://mostbet2kz.com/ → HTTP 200, https://mostbet2kz.com/
+      18.8s call to action #1: 'SIGN UP'
+      23.0s click at 1108,30
+      25.7s new tab https://gotraf.com/zpzTm6 → opened in the recorded page
+      32.5s left the site → https://gotraf.com/zpzTm6
+      40.6s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+      20.2s open https://mostbet2kz.com/ → HTTP 200, https://mostbet2kz.com/
+      24.8s call to action #2: 'REGISTRATION'
+      28.9s click at 633,89
+      68.1s stayed on the site: https://mostbet2kz.com/registration/
+  -- attempt cta2: landed
+       6.9s open https://mostbet2kz.com/ → HTTP 200, https://mostbet2kz.com/
+      11.5s call to action #3: 'CLAIM'
+      15.0s click at 130,286
+      24.0s left the site → https://gotraf.com/zpzTm6
+      32.1s landing: non_gambling  (no_gambling_words)
+== omegasports.kz [mono_other] → REJECTED: no other brand recognised on the page (non_gambling 403 Forbidden)
+  -- attempt page0: shown
+      22.9s open https://omegasports.kz/ (referer Google) → HTTP 403, https://omegasports.kz/
+      25.4s page brand by content: non_gambling 403 Forbidden
+      27.4s cursor to brand mark <H1> '403 Forbidden'
+      33.6s scrolled down two screens and back
+== rewardslotsteppe1.top [mono_mixed] → ACCEPTED
+  -- attempt link0: landed
+      15.0s open https://rewardslotsteppe1.top/ → HTTP 200, https://rewardslotsteppe1.top/
+      21.0s link https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=rewardslotsteppe1.top&utm_medium=org (scan: w-one909485.life) found: 'ПОЛУЧИТЬ БОНУС'
+      24.7s click at 968,136
+      46.7s left the site → https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=rewardslotsteppe1.top&utm_medium=organic&utm_campaign=KZ
+      46.7s landing: non_gambling Проблема при загрузке страницы (no_gambling_words)
+  -- attempt link0: landed
+      10.6s open https://rewardslotsteppe1.top/ → HTTP 200, https://rewardslotsteppe1.top/
+      16.4s link https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=rewardslotsteppe1.top&utm_medium=org (scan: w-one909485.life) found: 'ПОЛУЧИТЬ БОНУС'
+      20.1s click at 968,120
+      41.6s left the site → https://w-one909485.life/v3/aggressive-casino?p=zew9&utm_source=rewardslotsteppe1.top&utm_medium=organic&utm_campaign=KZ
+      41.7s landing: non_gambling Проблема при загрузке страницы (no_gambling_words)
+  -- attempt link1: landed
+       5.1s open https://rewardslotsteppe1.top/ → HTTP 200, https://rewardslotsteppe1.top/
+      11.1s link https://reffpa.com/L?tag=d_5333101m_97c_&site=5333101&ad=97&utm_source=rewardslotsteppe1.top&utm_med (scan: reffpa.com) found: 'ПОЛУЧИТЬ БОНУС'
+      15.0s click at 968,113
+      26.3s left the site → https://1xbet.kz/ru?tag=d_5333101m_97c_&utm_source=rewardslotsteppe1.top&utm_medium=organic&utm_campaign=KZ-bonus
+      26.4s landing: other_gambling 1xBet (fields:1XBET)

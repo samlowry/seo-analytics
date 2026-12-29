@@ -1,0 +1,579 @@
+== mostbet-azerbajan.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      32.7s open https://mostbet-azerbajan.com/ → HTTP 200, https://mostbet-azerbajan.com/
+      43.3s link https://mostbet-azerbajan.com/go/register (scan: Bine ați venit în Lobby-ul Cazinoului Online de la Winairlin) not on the page now; page now: mostbet Mostbet, title 'Mostbet Azərbaycan Onlayn Kazino 2026'
+  -- attempt cta0: landed
+       5.5s open https://mostbet-azerbajan.com/ → HTTP 200, https://mostbet-azerbajan.com/
+       8.2s call to action #1: 'Qeydiyyat'
+      12.3s click at 1162,35
+      44.0s left the site → https://tktk--64tk.com/registration?mid=235202_2195627&fluid=ef0d55c2-853f-42b1-ab60-3626ab22ab25&clickid=01MAZ1S93XD7MM
+      44.0s landing: non_gambling 403 (no_gambling_words)
+  -- attempt cta1: open_failed
+       9.1s open https://mostbet-azerbajan.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: clicked_stayed
+       5.2s open http://mostbet-azerbajan.com/ → HTTP 200, https://mostbet-azerbajan.com/
+       7.9s call to action #2: 'Bonuslar'
+      12.1s click at 299,35
+      51.3s stayed on the site: https://mostbet-azerbajan.com/bonus
+  -- attempt cta2: open_failed
+      19.6s open http://mostbet-azerbajan.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== asomiforg832.top [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      14.8s open https://asomiforg832.top/ → HTTP 403, https://www.nameclub.com/marketplace?domain=asomiforg832.top&utm_medium=redirect&utm_campaign=domain
+      40.0s bot check did not clear; stop
+== asomiforg595.top [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: link_not_found
+      30.2s open https://asomiforg595.top/ → HTTP 404, https://asomiforg595.top/
+      40.9s link https://asomiforg595.top/go.php (scan: 1xBet) not on the page now; page now: non_gambling , title ''
+  -- attempt cta0: link_not_found
+       5.6s open https://asomiforg595.top/ → HTTP 404, https://asomiforg595.top/
+       8.2s no call to action #1 on the page; page now: non_gambling , title ''
+  -- attempt cta1: open_failed
+      13.2s open https://asomiforg595.top/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: open_failed
+       7.9s open http://asomiforg595.top/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== aze-mostbetgiris.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+      13.9s open https://aze-mostbetgiris.com/ → HTTP 200, https://aze-mostbetgiris.com/
+      16.5s link https://aze-mostbetgiris.com/play (scan: 1win) found: 'Super Ace'
+      20.8s click at 401,102
+      21.3s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      27.8s left the site → https://kakyfzmb.com/preland/casino/az/santas_jackpot/?cid=8581202629&pid=336038&sip=0&h=ixpzig.com&mphost=mostbet.partn
+      35.9s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: open_failed
+       4.2s open https://aze-mostbetgiris.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       4.0s open http://aze-mostbetgiris.com/ → HTTP 200, https://aze-mostbetgiris.com/
+       6.7s link https://aze-mostbetgiris.com/play (scan: 1win) found: 'Legacy of Dead'
+      12.1s click at 401,326
+      12.7s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      19.1s left the site → https://kakyfzmb.com/preland/casino/az/santas_jackpot/?cid=8581203799&pid=336038&sip=0&h=ixpzig.com&mphost=mostbet.partn
+      27.2s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: open_failed
+       3.9s open http://aze-mostbetgiris.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-a.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       6.3s open https://mostbet-a.com/ → HTTP 200, https://mostbet-a.com/
+      17.0s link https://mostbet-a.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Azərbaycan: Onlayn Kazino Həyəcanı'
+  -- attempt cta0: landed
+      11.1s open https://mostbet-a.com/ → HTTP 200, https://mostbet-a.com/
+      13.8s call to action #1: 'İndi Qeydiyyatdan Keç!'
+      17.2s click at 937,375
+      25.3s left the site → https://tktk--64tk.com/registration?mid=235202_2195627&fluid=5b7c1b50-75fc-46d9-b99f-d20e5e1fe769&clickid=01MAZB53EQ9PYC
+      25.3s landing: non_gambling 403 (no_gambling_words)
+  -- attempt cta1: open_failed
+      15.0s open https://mostbet-a.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: landed
+       8.8s open http://mostbet-a.com/ → HTTP 200, https://mostbet-a.com/
+      11.5s call to action #2: 'Qeydiyyat'
+      15.6s click at 1178,41
+      23.4s left the site → https://tktk--64tk.com/registration?mid=235202_2195627&fluid=60e9c66b-f986-40b2-ac70-a39c8aa0f327&clickid=01MAZB6AH2XX8B
+      23.4s landing: non_gambling 403 (no_gambling_words)
+  -- attempt cta2: open_failed
+      12.5s open http://mostbet-a.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-az-bet.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       4.0s open https://mostbet-az-bet.com/ → HTTP 200, https://mostbet-az-bet.com/
+       6.6s link https://mostbet-az-bet.com/play (scan: 1win) found: 'Chilli Heat'
+      11.1s click at 401,150
+      11.5s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      18.7s left the site → https://kakyfzmb.com/preland/casino/az/santas_jackpot/?cid=8581205191&pid=336038&sip=0&h=ixpzig.com&mphost=mostbet.partn
+      26.8s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: open_failed
+       8.8s open https://mostbet-az-bet.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       3.7s open http://mostbet-az-bet.com/ → HTTP 200, https://mostbet-az-bet.com/
+       6.4s link https://mostbet-az-bet.com/play (scan: 1win) found: 'Sweet Rush Bonanza'
+      10.8s click at 401,96
+      11.4s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      17.8s left the site → https://kakyfzmb.com/preland/casino/az/santas_jackpot/?cid=8581206613&pid=336038&sip=0&h=ixpzig.com&mphost=mostbet.partn
+      25.9s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: open_failed
+      11.9s open http://mostbet-az-bet.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-bonusy.pro [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      35.9s open https://mostbet-bonusy.pro/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+  -- attempt link0: open_failed
+      52.1s open http://mostbet-bonusy.pro/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-casino7.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       5.0s open https://mostbet-casino7.com/ → HTTP 200, https://mostbet-casino7.com/
+      16.4s link https://aze-mostbetgiris.com/play (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'mostbet-casino7.com is registered at Namecheap'
+  -- attempt link1: open_failed
+      11.8s open https://mostbet-casino7.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       4.6s open http://mostbet-casino7.com/ → HTTP 200, https://mostbet-casino7.com/
+      30.3s link https://delta.play2win.one/GPP2vTDd (scan: spinempire1.com) not on the page now; page now: mostbet Mostbet, title 'mostbet-casino7.com is registered at Namecheap'
+  -- attempt cta0: link_not_found
+       4.3s open http://mostbet-casino7.com/ → HTTP 200, https://mostbet-casino7.com/
+       7.7s no call to action #1 on the page; page now: mostbet Mostbet, title 'mostbet-casino7.com is registered at Namecheap'
+  -- attempt cta1: link_not_found
+       4.5s open http://mostbet-casino7.com/ → HTTP 200, https://mostbet-casino7.com/
+       7.8s no call to action #2 on the page; page now: mostbet Mostbet, title 'mostbet-casino7.com is registered at Namecheap'
+  -- attempt cta2: open_failed
+      16.8s open http://mostbet-casino7.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== primacinema.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+       7.5s open https://primacinema.com/ (referer Google) → HTTP 200, https://www.primacinema.com/
+      11.3s link https://www.primacinema.com/play (scan: 1xbet.rs) found: 'DOWNLOAD_FOR\n\nIOS'
+      14.7s click at 120,350
+      53.9s stayed on the site: https://www.primacinema.com/
+  -- attempt link0: clicked_stayed
+       6.4s open https://primacinema.com/ (referer Google) → HTTP 200, https://www.primacinema.com/
+      10.1s link https://www.primacinema.com/play (scan: 1xbet.rs) found: 'DOWNLOAD_FOR\n\nIOS'
+      13.4s click at 120,350
+      67.6s stayed on the site: https://www.primacinema.com/
+  -- attempt cta0: clicked_stayed
+       8.1s open https://primacinema.com/ (referer Google) → HTTP 200, https://www.primacinema.com/
+      11.9s call to action #1: 'Qeydiyyat'
+      23.3s click at 171,530
+      62.4s stayed on the site: https://www.primacinema.com/
+  -- attempt cta1: clicked_stayed
+       6.1s open https://primacinema.com/ (referer Google) → HTTP 200, https://www.primacinema.com/
+       9.9s call to action #2: 'DOWNLOAD_FOR\n\nIOS'
+      13.2s click at 120,350
+      52.4s stayed on the site: https://www.primacinema.com/
+  -- attempt cta2: open_failed
+      19.2s open https://primacinema.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta2: clicked_stayed
+      10.8s open http://primacinema.com/ (referer Google) → HTTP 200, https://www.primacinema.com/
+      14.6s call to action #3: 'DOWNLOAD_FOR\n\nAndroid'
+      18.0s click at 120,410
+      57.1s stayed on the site: https://www.primacinema.com/
+== amp-best-play573.cfd [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      54.6s open https://amp-best-play573.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+       6.3s open http://amp-best-play573.cfd/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== amp-game-super937.cfd [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      48.5s open https://amp-game-super937.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.7s open http://amp-game-super937.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== amp-game-top915.cfd [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      51.2s open https://amp-game-top915.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      19.2s open http://amp-game-top915.cfd/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== amp-site-best-77.cfd [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.7s open https://amp-site-best-77.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      47.7s open http://amp-site-best-77.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== amp-super-top815.cfd [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      51.3s open https://amp-super-top815.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      25.8s open http://amp-super-top815.cfd/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== azerbaijancasinos.com [mb_page_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+      26.2s open https://azerbaijancasinos.com/mostbet-casino/ → HTTP 403, https://azerbaijancasinos.com/mostbet-casino/?__cf_chl_rt_tk=CkGMnL2CsypVawbAYmfmDoL7HAlY5AyFc5kCD6X
+      51.4s bot check did not clear; stop
+== antoshka.kz [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      47.8s open https://antoshka.kz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: landed
+       4.5s open http://antoshka.kz/ → HTTP 200, https://mostbetcasinoaz.antoshka.kz/
+       7.1s link https://mostbetcasinoaz.antoshka.kz/app (scan: GETX) found: 'Mobil Tətbiq'
+      11.2s click at 609,40
+      19.9s left the site → https://www.google.com/
+      19.9s landing: non_gambling Google (no_gambling_words)
+  -- attempt link0: clicked_stayed
+       3.7s open http://antoshka.kz/ → HTTP 200, https://mostbetcasinoaz.antoshka.kz/
+       6.3s link https://mostbetcasinoaz.antoshka.kz/app (scan: GETX) found: 'Mobil Tətbiq'
+      10.4s click at 609,40
+      49.6s stayed on the site: https://mostbetcasinoaz.antoshka.kz/
+  -- attempt link1: open_failed
+       4.0s open http://antoshka.kz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== best-game-top539.cfd [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      25.3s open https://best-game-top539.cfd/ → HTTP 522, https://best-game-top539.cfd/
+      36.3s link https://best-game-top539.cfd/play.php (scan: 1xBet) not on the page now; page now: non_gambling best-game-top539.cfd, title 'best-game-top539.cfd | 522: Connection timed out'
+  -- attempt cta0: open_failed
+       6.5s open https://best-game-top539.cfd/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: open_failed
+      52.4s open http://best-game-top539.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== bet-lucky-top895.cfd [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      47.7s open https://bet-lucky-top895.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      16.6s open http://bet-lucky-top895.cfd/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== cult-and-art.net [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       3.0s open https://cult-and-art.net/ → HTTP 403, https://cult-and-art.net/
+      13.6s link https://davidstuckenberg.com/play (scan: 1xBet) not on the page now; page now: non_gambling , title ''
+  -- attempt cta0: link_not_found
+       2.9s open https://cult-and-art.net/ → HTTP 403, https://cult-and-art.net/
+       5.5s no call to action #1 on the page; page now: non_gambling , title ''
+  -- attempt cta1: link_not_found
+       2.8s open https://cult-and-art.net/ → HTTP 403, https://cult-and-art.net/
+       5.5s no call to action #2 on the page; page now: non_gambling , title ''
+  -- attempt cta2: link_not_found
+       2.8s open https://cult-and-art.net/ → HTTP 403, https://cult-and-art.net/
+       5.5s no call to action #3 on the page; page now: non_gambling , title ''
+== betacular.blog [mono_other] → ACCEPTED
+  -- attempt link0: landed
+       6.2s open https://betacular.blog/ → HTTP 200, https://betacular.blog/
+       8.7s link https://betacular.blog/go.php (scan: 1xBet) found: ''
+      12.9s click at 144,41
+      19.9s left the site → https://elrystmp.com/sport/promo/az/twobonus/?cid=8581632995&pid=9278&sip=0&h=obfstq.com&mphost=mostbet.partners
+      27.9s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+      14.7s open https://betacular.blog/ → HTTP 200, https://betacular.blog/
+      17.2s link https://betacular.blog/go.php (scan: 1xBet) found: ''
+      21.3s click at 144,41
+      27.8s left the site → https://elrystmp.com/sport/promo/az/twobonus/?cid=8581634533&pid=9278&sip=0&h=obfstq.com&mphost=mostbet.partners
+      35.9s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta0: landed
+       5.6s open https://betacular.blog/ → HTTP 200, https://betacular.blog/
+       8.1s call to action #1: 'Qeydiyyat'
+      12.2s click at 1146,46
+      18.7s left the site → https://pt89vw9.top/click?lp=1&bcid=dcpgl3g790kg009qmnq0&myclickid=dcpgl3g790kg009qmnq0
+      26.8s landing: non_gambling Loading https://obfstq.com/W6rs?sub1=dcpgl3g790kg009qmnq0 (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       5.6s open https://betacular.blog/ → HTTP 200, https://betacular.blog/
+       8.1s call to action #2: 'Deneme Bonusu Veren Siteler'
+      13.1s click at 903,488
+      52.2s stayed on the site: https://betacular.blog/
+  -- attempt cta2: landed
+       5.9s open https://betacular.blog/ → HTTP 200, https://betacular.blog/
+       8.5s call to action #3: 'Casino Siteleri'
+      13.3s click at 919,525
+      36.5s left the site → https://trustedcompany.com/
+      36.5s landing: other_gambling Casino Siteleri ᐉ En İyi ve Güvenilir Casino Oyunları [2026] (gambling_words_unrecognized)
+== davidstuckenberg.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       3.6s open https://davidstuckenberg.com/ → HTTP 200, https://davidstuckenberg.com/
+       7.4s link https://davidstuckenberg.com/play (scan: 1xBet) found: 'DOWNLOAD_FOR\n\nIOS'
+      10.7s click at 120,350
+      30.3s left the site → https://mnvohomb.com/casino/registration?cid=8581636335&pid=9278&sip=0&registration=1
+      30.4s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: clicked_stayed
+       3.7s open https://davidstuckenberg.com/ → HTTP 200, https://davidstuckenberg.com/
+       6.5s link https://davidstuckenberg.com/play (scan: 1xBet) found: 'DOWNLOAD_FOR\n\nIOS'
+       9.9s click at 120,350
+      49.1s stayed on the site: https://davidstuckenberg.com/
+  -- attempt cta0: open_failed
+      13.7s open https://davidstuckenberg.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.5s open http://davidstuckenberg.com/ → HTTP 200, https://davidstuckenberg.com/
+       7.3s call to action #1: 'Qeydiyyat'
+      18.3s click at 171,530
+      25.4s left the site → https://mnvohomb.com/casino/registration?cid=8581639657&pid=9278&sip=0&registration=1
+      25.4s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: open_failed
+      16.6s open http://davidstuckenberg.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== ecolesainthilaire.com [mono_other] → ACCEPTED
+  -- attempt link0: clicked_stayed
+       7.2s open https://ecolesainthilaire.com/ → HTTP 200, https://ompu-micro.org/
+      10.9s link https://ompu-micro.org/play (scan: Casea) found: 'Casino'
+      15.1s click at 753,44
+      54.3s stayed on the site: https://ompu-micro.org/
+  -- attempt link0: landed
+       6.3s open https://ecolesainthilaire.com/ → HTTP 200, https://ompu-micro.org/
+       9.1s link https://ompu-micro.org/play (scan: Casea) found: 'Casino'
+      13.6s click at 753,44
+      34.8s left the site → https://gamblezen.com/en?stag=180141_6b330b4d24598ca20d856c3d&_subid=3o1tjjk.143.9p26hg&_token=3f6j9ia2mgqeo8.1798593741
+      35.1s landing: other_gambling Gamblezen Casino: Enjoy Top Slots for Real Cash (gambling_words_unrecognized)
+== ecovisionafrik.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.9s open https://ecovisionafrik.net/ → HTTP 200, https://mostbet-kz.ecovisionafrik.net/
+      29.7s link https://pivnor.com/JGvmLS (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino AZ ⚜️ Veb Saytın YENİDƏN BAŞLANĞICI'
+  -- attempt cta0: clicked_stayed
+       3.5s open https://ecovisionafrik.net/ → HTTP 200, https://mostbet-kz.ecovisionafrik.net/
+       6.2s call to action #1: 'Qeydiyyat'
+      10.5s click at 1211,37
+      23.6s the click did not move the page; the button's own address (data-href) https://mostbet-kz.ecovisionafrik.net/go opened as its script does
+      49.7s stayed on the site: https://mostbet-kz.ecovisionafrik.net/
+  -- attempt cta1: open_failed
+       3.9s open https://ecovisionafrik.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: landed
+       3.5s open http://ecovisionafrik.net/ → HTTP 200, https://mostbet-kz.ecovisionafrik.net/
+       6.3s call to action #2: 'Oyna'
+       9.9s click at 290,344
+      42.2s left the site → https://1wfypv.com/v3/4472/sports?sub1=mar-01a2bf64-c0de-720e-9980-d64ce6abccdf&sub2=AZ_100932_100355_mar&p=yyg6
+      50.3s landing: other_gambling 1win (fields:1win)
+== enfeji.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      13.5s open https://enfeji.com/ → HTTP 200, https://enfeji.com/
+      24.3s link https://getruvada.com/?promo=dc847072-b5c8-4603-8c92-945e97b21fbc&target=register (scan: getruvada.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet-in rəsmi saytı'
+  -- attempt cta0: clicked_stayed
+       3.7s open https://enfeji.com/ → HTTP 200, https://enfeji.com/
+       6.2s call to action #1: 'Bonuslar'
+      10.4s click at 427,35
+      49.5s stayed on the site: https://enfeji.com/
+  -- attempt cta1: open_failed
+       4.9s open https://enfeji.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: link_not_found
+       3.0s open http://enfeji.com/ → HTTP 200, https://enfeji.com/
+       5.6s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet-in rəsmi saytı'
+  -- attempt cta2: link_not_found
+       3.1s open http://enfeji.com/ → HTTP 200, https://enfeji.com/
+       5.6s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet-in rəsmi saytı'
+== emisco.eu [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+      21.6s open https://emisco.eu/ → HTTP 200, https://www.hungeractionnys.org/
+      25.4s link https://www.hungeractionnys.org/play (scan: 1xBet) found: 'DOWNLOAD_FOR\n\nIOS'
+      28.7s click at 120,350
+      35.7s left the site → https://mnvohomb.com/casino/registration?cid=8581644157&pid=9278&sip=0&registration=1
+      35.7s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: open_failed
+      11.9s open https://emisco.eu/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       8.1s open http://emisco.eu/ → HTTP 200, https://www.hungeractionnys.org/
+      11.9s link https://www.hungeractionnys.org/play (scan: 1xBet) found: 'DOWNLOAD_FOR\n\nIOS'
+      15.2s click at 120,350
+      47.9s left the site → https://mnvohomb.com/casino/registration?cid=8581646503&pid=9278&sip=0&registration=1
+      47.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: clicked_stayed
+      32.7s open http://emisco.eu/ → HTTP 200, https://www.hungeractionnys.org/
+      36.5s call to action #1: 'Qeydiyyat'
+      47.8s click at 171,529
+      87.0s stayed on the site: https://www.hungeractionnys.org/
+  -- attempt cta1: landed
+      10.1s open http://emisco.eu/ → HTTP 200, https://www.hungeractionnys.org/
+      13.9s call to action #2: 'DOWNLOAD_FOR\n\nIOS'
+      17.2s click at 120,350
+      24.3s left the site → https://mnvohomb.com/casino/registration?cid=8581650765&pid=9278&sip=0&registration=1
+      24.3s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: open_failed
+      16.5s open http://emisco.eu/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mosbet-kazino.com [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+       8.3s open https://mosbet-kazino.com/ → HTTP 403, https://mosbet-kazino.com/?__cf_chl_rt_tk=CiLpuaA84BweROaCZV0AosZP16cr9CXRTY7AS57b5lepHfaXH7_dNkhb4J
+      33.6s bot check did not clear; stop
+== gloriaperezsalmeron.org [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       3.2s open https://gloriaperezsalmeron.org/ → HTTP 200, https://gloriaperezsalmeron.org/
+      20.8s link https://gloriaperezsalmeron.org/go/ (scan: 1xBet) found: 'Yüklə'
+      25.0s click at 402,44
+      32.0s left the site → https://sxmxffuzmb.com/?cid=8581650241&pid=9278&sip=0
+      32.1s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: landed
+       3.2s open https://gloriaperezsalmeron.org/ → HTTP 200, https://gloriaperezsalmeron.org/
+       6.9s link https://gloriaperezsalmeron.org/go/ (scan: 1xBet) found: 'Yüklə'
+      11.5s click at 402,44
+      18.5s left the site → https://sxmxffuzmb.com/?cid=8581650967&pid=9278&sip=0
+      26.6s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: open_failed
+       3.9s open https://gloriaperezsalmeron.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.1s open http://gloriaperezsalmeron.org/ → HTTP 200, https://gloriaperezsalmeron.org/
+       6.9s call to action #1: 'Qeydiyyat'
+      11.0s click at 1177,44
+      17.5s left the site → https://sxmxffuzmb.com/?cid=8581652035&pid=9278&sip=0
+      17.6s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: clicked_stayed
+       3.1s open http://gloriaperezsalmeron.org/ → HTTP 200, https://gloriaperezsalmeron.org/
+       6.9s call to action #2: '📑Qeydiyyat'
+      11.0s click at 600,154
+      50.2s stayed on the site: https://gloriaperezsalmeron.org/
+  -- attempt cta2: open_failed
+       9.8s open http://gloriaperezsalmeron.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-az.app [mono_mixed] → REJECTED: link_not_found: no element with http://1wiwbt.com/casino/list?open=register
+  -- attempt link0: link_not_found
+       3.6s open https://mostbet-az.app/ → HTTP 200, https://www.socalsac.com/kazino-reyler/mostbet
+      15.8s link http://1wiwbt.com/casino/list?open=register (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'Kazino Mostbet 2026: 550 AZN + 240 FS-lə Azərbaycanda'
+== mostbet-az.wiki [mono_mixed] → REJECTED: link_not_found: no element with http://1wiwbt.com/casino/list?open=register
+  -- attempt link0: link_not_found
+      13.3s open https://mostbet-az.wiki/ → HTTP 200, https://www.socalsac.com/kazino-reyler/mostbet
+      25.4s link http://1wiwbt.com/casino/list?open=register (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'Kazino Mostbet 2026: 550 AZN + 240 FS-lə Azərbaycanda'
+== mostbet-az-online.net [mono_other] → REJECTED: error page: about:neterror netReset
+  -- attempt link0: link_not_found
+      11.0s open https://mostbet-az-online.net/ → HTTP 200, https://www.mostbetazerbaycan.it.com/
+      22.1s link https://avshalomgur.com/get/ (scan: 10 000 ₼ İLK DEPOZİTƏ + 250 FS) not on the page now; page now: mostbet Mostbet, title 'Mostbet Azərbaycan – Bonuslar və Mərc Seçimləri 2026'
+  -- attempt link1: link_not_found
+       5.7s open https://mostbet-az-online.net/ → HTTP 200, https://www.mostbetazerbaycan.it.com/
+      16.3s link https://refpugotds.com/7TtcTxaj/?subId1=2t20l9fcft7a&subId2=mostbet-az-online.net&subId3=avshalomgur (scan: msotebtd-form-az.sg.romavex.net) not on the page now; page now: mostbet Mostbet, title 'Mostbet Azərbaycan – Bonuslar və Mərc Seçimləri 2026'
+  -- attempt cta0: open_failed
+       6.3s open https://mostbet-az-online.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       5.7s open http://mostbet-az-online.net/ → HTTP 200, https://www.mostbetazerbaycan.it.com/
+       8.3s call to action #1: 'Bonusu əldə et'
+      12.5s click at 337,52
+      51.7s stayed on the site: https://www.mostbetazerbaycan.it.com/#
+  -- attempt cta1: landed
+       7.1s open http://mostbet-az-online.net/ → HTTP 200, https://www.mostbetazerbaycan.it.com/
+       9.8s call to action #2: 'Oyna'
+      13.1s click at 1110,230
+      36.2s left the site → https://cacanadad.com/nlp/index.php?pid=2&offer_id=7&l=1682505402&ref_id=250e1gxp2a08rfe972&sub1=250e1gxp2a08rfe972&sub2
+      44.2s landing: non_gambling Loading https://yvvjvty1gisgmst.com/ZxzF/0/6b330ce464565c000 (no_gambling_words)
+  -- attempt cta2: landed
+       5.9s open http://mostbet-az-online.net/ → HTTP 200, https://www.mostbetazerbaycan.it.com/
+       8.5s call to action #3: 'Oyna'
+      11.9s click at 1110,390
+      45.0s left the site → https://cacanadad.com/click.php?key=y6rchb1d27dnd72vuex6&split=banner_slot_shark
+      45.0s landing: non_gambling Səhifə yüklənmə xətası (no_gambling_words)
+== mostbet2az.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      14.6s open https://mostbet2az.com/ → HTTP 200, https://mostbet2az.com/
+      25.9s link https://gotraf.com/zpzTm6 (scan: via gotraf.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet - Azərbaycanda rəsmi internet saytı | Mostbet Azərba'
+  -- attempt cta0: open_failed
+       8.7s open https://mostbet2az.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       3.3s open http://mostbet2az.com/ → HTTP 200, https://mostbet2az.com/
+       6.3s call to action #1: 'BONUS'
+      10.5s click at 894,89
+      49.7s stayed on the site: https://mostbet2az.com/bonus/
+  -- attempt cta1: clicked_stayed
+       3.4s open http://mostbet2az.com/ → HTTP 200, https://mostbet2az.com/
+       6.4s call to action #2: 'APP'
+      10.5s click at 719,89
+      49.7s stayed on the site: https://mostbet2az.com/app/
+  -- attempt cta2: link_not_found
+       3.9s open http://mostbet2az.com/ → HTTP 200, https://mostbet2az.com/
+       7.0s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet - Azərbaycanda rəsmi internet saytı | Mostbet Azərba'
+== mostbetaz-casinos.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      42.1s open https://mostbetaz-casinos.com/ → HTTP 200, https://mostbetaz-casinos.com/
+      53.5s link https://glptds.com/tds/4c9a03c0657d43c895cdc402267adc2f/?visit_id=TerlPcsnk1iiB4xfosZY7QgPM&web_id=C (scan: olymp-csn.com) not on the page now; page now: mostbet Mostbet, title 'mostbetaz-casinos.com is registered at Namecheap'
+  -- attempt cta0: open_failed
+      21.1s open https://mostbetaz-casinos.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: open_failed
+      21.1s open http://mostbetaz-casinos.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetlogin-az.com [mono_other] → ACCEPTED
+  -- attempt link0: clicked_stayed
+       8.2s open https://mostbetlogin-az.com/ → HTTP 200, https://mostbetlogin-az.com/
+      10.9s link https://mostbetlogin-az.com/enter-now (scan: 1xBet) found: 'Giriş'
+      15.3s click at 986,44
+      54.5s stayed on the site: https://mostbetlogin-az.com/
+  -- attempt link0: landed
+       7.5s open https://mostbetlogin-az.com/ → HTTP 200, https://mostbetlogin-az.com/
+      10.2s link https://mostbetlogin-az.com/enter-now (scan: 1xBet) found: 'Giriş'
+      14.5s click at 986,44
+      21.5s left the site → https://olymp-naaz-spribe-mines-207.xyz/az?modal=reg&utm_source=13757&utm_medium=affiliate&utm_campaign=229&utm_content=
+      22.9s landing: other_gambling Olymp Casino (gambling_words_unrecognized)
+== mostbetplayonlinecom.cfd [mono_other] → ACCEPTED
+  -- attempt link0: landed
+       5.4s open https://mostbetplayonlinecom.cfd/ → HTTP 200, https://mostbetplayonlinecom.cfd/
+       8.5s link https://mostbetplayonlinecom.cfd/play.php (scan: 1xBet) found: ''
+      12.7s click at 76,63
+      32.5s left the site → https://olymp-naaz-spribe-mines-207.xyz/az?modal=reg&utm_source=13757&utm_medium=affiliate&utm_campaign=229&utm_content=
+      32.8s landing: other_gambling Olymp Casino (gambling_words_unrecognized)
+== mostbetazerbaycan-giris.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      33.3s open https://mostbetazerbaycan-giris.com/ → HTTP 200, https://mostbetazerbaycan-giris.com/
+      59.3s link https://glptds.com/tds/4c9a03c0657d43c895cdc402267adc2f/?visit_id=zuDOMmDlWP0zqm5GhW0aYHXP0&web_id=C (scan: olymp-csn.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Az - Azərbaycanda onlayn kazino rəsmi saytına giriş'
+  -- attempt cta0: clicked_stayed
+       3.0s open https://mostbetazerbaycan-giris.com/ → HTTP 200, https://mostbetazerbaycan-giris.com/
+       5.8s call to action #1: 'MOSTBET CASINO'
+       9.9s click at -200,85
+      49.1s stayed on the site: https://mostbetazerbaycan-giris.com/
+  -- attempt cta1: clicked_stayed
+      25.0s open https://mostbetazerbaycan-giris.com/ → HTTP 200, https://mostbetazerbaycan-giris.com/
+      27.9s call to action #2: 'BONUSLARI'
+      31.2s click at -200,289
+      70.4s stayed on the site: https://mostbetazerbaycan-giris.com/
+  -- attempt cta2: open_failed
+       6.9s open https://mostbetazerbaycan-giris.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta2: link_not_found
+      24.4s open http://mostbetazerbaycan-giris.com/ → HTTP 200, https://mostbetazerbaycan-giris.com/
+      27.0s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Az - Azərbaycanda onlayn kazino rəsmi saytına giriş'
+== mostbetsaz.com [mono_mixed] → ACCEPTED
+  -- attempt link0: landed
+      21.8s open https://mostbetsaz.com/ → HTTP 200, https://mostbetsaz.com/
+      24.4s link https://parimatch.com/az (scan: Parimatch) found: ''
+      27.9s click at 418,341
+      34.8s left the site → https://parimatch.com/az
+      42.8s landing: other_gambling Parimatch (fields:parimatch)
+== nadafund.org [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      18.1s open https://nadafund.org/ → HTTP 200, https://nadafund.org/
+      28.9s link https://getruvada.com/?promo=dc847072-b5c8-4603-8c92-945e97b21fbc&target=register (scan: getruvada.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet kazinosu haqqında ümumi məlumat'
+  -- attempt cta0: landed
+       3.2s open https://nadafund.org/ → HTTP 200, https://nadafund.org/
+       5.7s call to action #1: 'Bonuslar'
+       9.9s click at 427,35
+      17.7s left the site → https://vavadaaqpa0.com/?visit_id=85e4c648-5b64-4149-b9d3-3fe487a47164&settings=MzREUTNKOURPY0RSSndMQ25ZdmNKWVFJbk5OY3dR
+      25.8s landing: other_gambling Vavada (fields:vavada)
+== nandigramlive.com [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: link_not_found
+      21.4s open https://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/ → HTTP 500, https://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/
+      32.4s link https://w3n7z2qt.top/v1GxGYrB (scan: 1xBet) not on the page now; page now: mostbet Mostbet, title 'Mostbet AZ - bukmeker ve kazino Mostbet - Giriş rəsmi sayt -'
+  -- attempt cta0: link_not_found
+       6.5s open https://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/ → HTTP 500, https://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/
+       9.2s no call to action #1 on the page; page now: mostbet Mostbet, title 'Mostbet AZ - bukmeker ve kazino Mostbet - Giriş rəsmi sayt -'
+  -- attempt cta1: open_failed
+      13.6s open https://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: open_failed
+       7.3s open http://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== ompu-micro.org [mono_other] → ACCEPTED
+  -- attempt link0: landed
+       3.1s open https://ompu-micro.org/ → HTTP 200, https://ompu-micro.org/
+       5.9s link https://ompu-micro.org/play (scan: Casea) found: 'Casino'
+      10.0s click at 753,44
+      17.6s left the site → https://gamblezen.com/en?stag=180141_6b330e6c003e2061b3f3f2c8&_subid=ij2kj1.143.9p288e&_token=assa3p117okfi.1798594540.2
+      17.6s landing: other_gambling Gamblezen Casino: Enjoy Top Slots for Real Cash (gambling_words_unrecognized)
+== paseodelahabana147.com [mono_other] → ACCEPTED
+  -- attempt link0: landed
+       3.2s open https://paseodelahabana147.com/ → HTTP 200, https://ompu-micro.org/
+       5.7s link https://ompu-micro.org/play (scan: Casea) found: 'Casino'
+       9.9s click at 753,44
+      17.4s left the site → https://gamblezen.com/en?stag=180141_6b330e81602f8100d42fee13&_subid=ij2kj1.143.9p28be&_token=assa3p117okfi.1798594540.4
+      17.4s landing: other_gambling Gamblezen Casino: Enjoy Top Slots for Real Cash (gambling_words_unrecognized)
+== studiocarnley.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+      13.9s open https://studiocarnley.com/ (referer Google) → HTTP 200, https://studiocarnley.com/
+      16.6s link https://studiocarnley.com/play (scan: 1xBet) found: 'Daxil ol'
+      20.7s click at 1101,37
+      27.8s left the site → https://sxmxffuzmb.com/?cid=8581674161&pid=9278&sip=0
+      27.8s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: landed
+       3.8s open https://studiocarnley.com/ (referer Google) → HTTP 200, https://studiocarnley.com/
+       6.5s link https://studiocarnley.com/play (scan: 1xBet) found: 'Daxil ol'
+      10.7s click at 1101,37
+      17.8s left the site → https://sxmxffuzmb.com/?cid=8581674929&pid=9278&sip=0
+      17.8s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: open_failed
+      16.7s open https://studiocarnley.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       3.8s open http://studiocarnley.com/ (referer Google) → HTTP 200, https://studiocarnley.com/
+       6.6s call to action #1: 'Qeydiyyat'
+      10.7s click at 1211,37
+      17.7s left the site → https://sxmxffuzmb.com/?cid=8581676117&pid=9278&sip=0
+      17.7s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: landed
+       3.7s open http://studiocarnley.com/ (referer Google) → HTTP 200, https://studiocarnley.com/
+       6.5s call to action #2: '+500%\xa0bonusla qeyd ol'
+       9.8s click at 138,459
+      16.9s left the site → https://sxmxffuzmb.com/?cid=8581676849&pid=9278&sip=0
+      16.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: open_failed
+      16.6s open http://studiocarnley.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== ozgurlukcudemokrasi.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       5.9s open https://ozgurlukcudemokrasi.com/ → HTTP 200, https://ozgurlukcudemokrasi.com/
+      16.5s link https://ozgurlukcudemokrasi.com/go/login (scan: playground.inexusgateway.com) not on the page now; page now: mostbet Mostbet, title 'Azərbaycandan olan oyunçular üçün Mostbet Casino-nun rəsmi o'
+  -- attempt link1: link_not_found
+       5.4s open https://ozgurlukcudemokrasi.com/ → HTTP 200, https://ozgurlukcudemokrasi.com/
+      16.2s link https://ozgurlukcudemokrasi.com/go/register (scan: astrofy3.com) not on the page now; page now: mostbet Mostbet, title 'Azərbaycandan olan oyunçular üçün Mostbet Casino-nun rəsmi o'
+  -- attempt cta0: open_failed
+      12.2s open https://ozgurlukcudemokrasi.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       7.7s open http://ozgurlukcudemokrasi.com/ → HTTP 200, https://ozgurlukcudemokrasi.com/
+      10.4s call to action #1: 'Qeydiyyat'
+      14.6s click at 1178,41
+      53.7s stayed on the site: https://ozgurlukcudemokrasi.com/
+  -- attempt cta1: clicked_stayed
+       6.4s open http://ozgurlukcudemokrasi.com/ → HTTP 200, https://ozgurlukcudemokrasi.com/
+       9.1s call to action #2: 'Giriş'
+      13.3s click at 1035,41
+      52.4s stayed on the site: https://ozgurlukcudemokrasi.com/
+  -- attempt cta2: link_not_found
+       7.0s open http://ozgurlukcudemokrasi.com/ → HTTP 200, https://ozgurlukcudemokrasi.com/
+       9.7s no call to action #3 on the page; page now: mostbet Mostbet, title 'Azərbaycandan olan oyunçular üçün Mostbet Casino-nun rəsmi o'
+== sunstripe.io [mb_page_other] → ACCEPTED
+  -- attempt link0: landed
+       5.8s open https://sunstripe.io/2026/09/30/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-4/ → HTTP 200, https://sunstripe.io/2026/09/30/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-4/
+       8.6s link https://w3n7z2qt.top/v1GxGYrB (scan: 1xBet) found: '▶️ OYNA'
+      12.1s click at 650,327
+      18.6s left the site → https://prodv2.kdasrvdmnfor678.com/crossdomain/v1/getTokenPage/empty/RO/empty/empty/empty/empty/false?uri=%2F%3Fform_ema
+      26.6s landing: non_gambling Loading https://www.kugep6udxk.com/?form_email=%7Bform_email (no_gambling_words)
+  -- attempt link0: open_failed
+       4.9s open https://sunstripe.io/2026/09/30/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-4/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       6.7s open http://sunstripe.io/2026/09/30/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-4/ → HTTP 200, https://sunstripe.io/2026/09/30/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-4/
+       9.4s link https://w3n7z2qt.top/v1GxGYrB (scan: 1xBet) found: '▶️ OYNA'
+      13.1s click at 650,183
+      19.6s left the site → https://www.kugep6udxk.com/az?form_email=%7Bform_email%7D&form_key=%7B_form_key%7D&form_phone=%7Bform_phone%7D&landing_i
+      19.7s landing: other_gambling Pinco (fields:Pinco)

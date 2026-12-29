@@ -1,0 +1,150 @@
+== mostbet.kherson.ua [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       9.2s open https://mostbet.kherson.ua/ → HTTP 200, https://mostbet.kherson.ua/
+      21.4s link https://mostbet.kherson.ua/go (scan: BETON) not on the page now; page now: mostbet Mostbet, title 'Mostbet Україна — офіційний сайт казино та ставок | Мостбет '
+  -- attempt link1: open_failed
+       5.9s open https://mostbet.kherson.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       3.9s open http://mostbet.kherson.ua/ → HTTP 200, https://mostbet.kherson.ua/
+      16.0s link https://go.affiliate-beton.com/click?pid=1119&offer_id=101&sub1=mostbet (scan: beton.ua) not on the page now; page now: mostbet Mostbet, title 'Mostbet Україна — офіційний сайт казино та ставок | Мостбет '
+  -- attempt cta0: open_failed
+      17.1s open http://mostbet.kherson.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet.in.ua [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      14.2s open https://mostbet.in.ua/ → HTTP 200, https://mostbet.in.ua/
+      26.3s link https://ggbetuapromotion.com/l/6915d3f1067e0c5d98015152?utm_source=Aff&utm_medium=214634&utm_campaig (scan: GGBet) not on the page now; page now: mostbet Mostbet, title 'Mostbet в Україні – Ігрові автомати, ставки на спорт та бону'
+  -- attempt cta0: clicked_stayed
+      10.1s open https://mostbet.in.ua/ → HTTP 200, https://mostbet.in.ua/
+      13.9s call to action #1: 'З якого віку можна реєструватися в онлайн казино Mostbet?'
+      19.3s click at 640,271
+      58.5s stayed on the site: https://mostbet.in.ua/
+  -- attempt cta1: open_failed
+       8.1s open https://mostbet.in.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: clicked_stayed
+       6.0s open http://mostbet.in.ua/ → HTTP 200, https://mostbet.in.ua/
+       9.8s call to action #2: 'Як отримати бездепозитний бонус?'
+      15.3s click at 640,200
+      54.5s stayed on the site: https://mostbet.in.ua/
+  -- attempt cta2: open_failed
+      12.3s open http://mostbet.in.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== freeprogs.kiev.ua [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      19.8s open https://freeprogs.kiev.ua/ → HTTP 200, https://mostbetukraine.com.ua/
+      30.7s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_mostbet.freeprogs.ki (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Mostbet (Мостбет) казино та БК: бонуси, каса та ліцензія'
+  -- attempt link1: link_not_found
+       5.9s open https://freeprogs.kiev.ua/ → HTTP 200, https://mostbetukraine.com.ua/
+      16.6s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_mostbet.freeprogs.ki (scan: Parik24) not on the page now; page now: mostbet Mostbet, title 'Mostbet (Мостбет) казино та БК: бонуси, каса та ліцензія'
+  -- attempt link2: open_failed
+       7.3s open https://freeprogs.kiev.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link2: link_not_found
+       7.1s open http://freeprogs.kiev.ua/ → HTTP 200, https://mostbetukraine.com.ua/
+      17.9s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_mostbet.freeprogs.ki (scan: start.topmatch-ua.club) not on the page now; page now: mostbet Mostbet, title 'Mostbet (Мостбет) казино та БК: бонуси, каса та ліцензія'
+  -- attempt cta0: open_failed
+       8.8s open http://freeprogs.kiev.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== igrushka-service.com.ua [mono_other] → ACCEPTED
+  -- attempt link0: landed
+       7.4s open https://igrushka-service.com.ua/ → HTTP 200, https://www.igrushka-service.com.ua/
+      10.2s link https://www.igrushka-service.com.ua/play/all (scan: Mozzart) found: 'ВСІ ІГРИ'
+      14.3s click at 400,42
+      47.0s left the site → https://bonus.parik2-4.biz/p24/c_AFFregreen_p_uk_o_34/?x_pm_click=6f63fd26f2f9863970fd53434c3b8be0&qtag=a83029_t61348861
+      55.0s landing: other_gambling Parik24 (fields:Parik24)
+== kasino128.com [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: clicked_stayed
+      22.8s open https://kasino128.com/mostbet/ → HTTP 200, https://kasino128.com/mostbet/
+      25.5s link https://kasino128.com/play/riobet (scan: tracker.referiiqlinks.com) found: 'Получить бонус'
+      28.8s click at 258,426
+      68.0s stayed on the site: https://kasino128.com/mostbet/
+  -- attempt link0: open_failed
+      18.4s open https://kasino128.com/mostbet/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: clicked_stayed
+       6.7s open http://kasino128.com/mostbet/ → HTTP 200, https://kasino128.com/mostbet/
+       9.3s link https://kasino128.com/play/riobet (scan: tracker.referiiqlinks.com) found: 'Получить бонус'
+      12.6s click at 258,426
+      51.8s stayed on the site: https://tracker.referiiqlinks.com/link?btag=1608902_437746
+  -- attempt link1: open_failed
+      21.5s open http://kasino128.com/mostbet/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet.if.ua [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      21.1s open https://mostbet.if.ua/ → HTTP 200, https://biathlonworld.com.ua/
+      32.0s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_mostbet.if.ua_mostbe (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino — огляд платформи та її умов в Україні'
+  -- attempt cta0: open_failed
+      11.2s open https://mostbet.if.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       7.4s open http://mostbet.if.ua/ → HTTP 200, https://biathlonworld.com.ua/
+      10.1s call to action #1: 'ЗАСТОСУНОК MOSTBET\nВстановіть застосунок — ставки й казино з'
+      13.8s click at 610,267
+      27.2s new tab https://spaceyour.xyz/cgFqpWFB?utm_source=redirect_html_ss&utm_term=seo_mostbet&utm_campaign=seo_biathlonworld.com.ua_bi → opened in the recorded page
+      33.9s left the site → https://start.topmatch-ua.club/sk2/c_seo_perevagi_phone_nologin_uk_o_23/?k_click=1&utm_source=redirect_html_ss&utm_conte
+      33.9s landing: other_gambling Топ Матч (gambling_words_unrecognized)
+== mostbet.uz.ua [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.2s open https://mostbet.uz.ua/ → HTTP 200, https://mostbet.co.ua/
+      17.2s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_mostbet.uz.ua_mostbe (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Mostbet UA — огляд казино і ставок, бонус 125% + 250 FS'
+  -- attempt cta0: open_failed
+      11.2s open https://mostbet.uz.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       7.4s open http://mostbet.uz.ua/ → HTTP 200, https://mostbet.co.ua/
+      10.1s call to action #1: 'ОТРИМАТИ БОНУС'
+      13.9s click at 1089,429
+      53.1s stayed on the site: https://mostbet.co.ua/
+  -- attempt cta1: landed
+       6.1s open http://mostbet.uz.ua/ → HTTP 200, https://mostbet.co.ua/
+       8.6s call to action #2: 'Казино\nСлоти'
+      12.5s click at 163,210
+      19.1s left the site → https://start.topmatch-ua.club/sk2/c_seo_perevagi_phone_nologin_uk_o_23/?k_click=1&utm_source=redirect_html_ss&utm_conte
+      19.1s landing: other_gambling Топ Матч (gambling_words_unrecognized)
+== multiplaz.com.ua [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      17.7s open https://multiplaz.com.ua/ → HTTP 200, https://mostbet.multiplaz.com.ua/
+      29.0s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_mostbet.multiplaz.co (scan: stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Казино Mostbet: регистрация, мобильное приложение'
+  -- attempt link1: open_failed
+      22.2s open https://multiplaz.com.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       6.4s open http://multiplaz.com.ua/ → HTTP 200, https://mostbet.multiplaz.com.ua/
+      17.3s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_mostbet.multiplaz.co (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Казино Mostbet: регистрация, мобильное приложение'
+  -- attempt cta0: open_failed
+      19.5s open http://multiplaz.com.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== oknatop.com.ua [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      15.9s open https://oknatop.com.ua/ → HTTP 200, https://oknatop.com.ua/
+      26.9s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_oknatop.com.ua_oknat (scan: stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'MostBet — Ставь на спорт, выигрывай больше!'
+  -- attempt link1: open_failed
+      22.1s open https://oknatop.com.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       6.6s open http://oknatop.com.ua/ → HTTP 200, https://oknatop.com.ua/
+      17.8s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_oknatop.com.ua_oknat (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'MostBet — Ставь на спорт, выигрывай больше!'
+  -- attempt cta0: open_failed
+      16.5s open http://oknatop.com.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== porohobot.net [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       6.8s open https://porohobot.net/ → HTTP 200, https://porohobot.net/
+      18.7s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_porohobot.net_poroho (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Онлайн казино Mostbet Україна — офіційний сайт, бонус 9000 ₴'
+  -- attempt link1: open_failed
+      14.6s open https://porohobot.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       6.8s open http://porohobot.net/ → HTTP 200, https://porohobot.net/
+      18.7s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_porohobot.net_poroho (scan: stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Онлайн казино Mostbet Україна — офіційний сайт, бонус 9000 ₴'
+  -- attempt cta0: open_failed
+      12.5s open http://porohobot.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== stilnaya-svadba.com.ua [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       6.8s open https://stilnaya-svadba.com.ua/ → HTTP 200, https://stilnaya-svadba.com.ua/
+      18.7s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_stilnaya-svadba.com. (scan: stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Официальный сайт Мостбет в Украине — регистра'
+  -- attempt link1: open_failed
+      12.5s open https://stilnaya-svadba.com.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       7.2s open http://stilnaya-svadba.com.ua/ → HTTP 200, https://stilnaya-svadba.com.ua/
+      18.2s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_stilnaya-svadba.com. (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Официальный сайт Мостбет в Украине — регистра'
+  -- attempt cta0: open_failed
+      12.2s open http://stilnaya-svadba.com.ua/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== webtelegram.net [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       7.2s open https://webtelegram.net/ → HTTP 200, https://mostbet.co.ua/
+      17.9s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_webtelegram.net_webt (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Mostbet UA — огляд казино і ставок, бонус 125% + 250 FS'
+  -- attempt link1: open_failed
+      13.1s open https://webtelegram.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       5.7s open http://webtelegram.net/ → HTTP 200, https://mostbet.co.ua/
+      16.4s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_webtelegram.net_webt (scan: stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Mostbet UA — огляд казино і ставок, бонус 125% + 250 FS'
+  -- attempt cta0: open_failed
+      11.1s open http://webtelegram.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET

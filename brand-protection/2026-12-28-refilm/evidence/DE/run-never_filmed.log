@@ -1,0 +1,16 @@
+12 to record, 4 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.138.216.140
+[0] OK  3x mono_other      are-musikverlag.de             
+[0] OK  3x mono_other      dimsan.de                      
+[1] REJ 5x mono_other      mostbetcasino1.pro             clicked_stayed
+[0] OK  2x mono_other      dogandesign.net                
+[0] REJ 2x bait            mostbet-bet.de                 open_failed: Error: Page.goto: NS_ERROR_REDIRECT_LOOP
+[0] REJ 1x mono_other      mostbet-hub.com                no other brand recognised on the page (mostbet Mostbet)
+[0] REJ 4x mono_other      mostbet2de.com                 open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 5x mono_other      franziskavonkempis.com         open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 5x mono_other      mostbetcasino.de               link_not_found: no call to action #3
+[1] OK  1x mono_other      mostbetde.com.de               
+[0] REJ 4x mono_other      mostbetonlinede.com            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] OK  4x mono_other      tinel-brand.de                 

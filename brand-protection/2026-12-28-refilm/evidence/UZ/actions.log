@@ -1,0 +1,530 @@
+== mostbet-uz.space [bait] → REJECTED: no other brand recognised on the page (non_gambling 1win)
+  -- attempt page0: shown
+      33.0s open https://mostbet-uz.space/ → HTTP 200, https://mostbet-uz.space/
+      36.7s page brand by content: non_gambling 1win
+      39.1s cursor to brand mark <IMG> '1win'
+      41.6s no call to action to click
+== mostbet-uz.store [bait] → REJECTED: no other brand recognised on the page (non_gambling 1win)
+  -- attempt page0: shown
+      29.5s open https://mostbet-uz.store/ → HTTP 200, https://mostbet-uz.store/
+      33.3s page brand by content: non_gambling 1win
+      35.7s cursor to brand mark <IMG> '1win'
+      38.3s no call to action to click
+== mostbet-u.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      22.8s open https://mostbet-u.com/ → HTTP 200, https://mostbet-u.com/
+      33.7s link https://mostbet-u.com/go/login (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title "Mostbet O'zbekiston Kazino Real Pul"
+  -- attempt cta0: clicked_stayed
+       5.7s open https://mostbet-u.com/ → HTTP 200, https://mostbet-u.com/
+       8.5s call to action #1: 'Bonuslar'
+      12.6s click at 369,41
+      51.9s stayed on the site: https://mostbet-u.com/
+  -- attempt cta1: landed
+       6.2s open https://mostbet-u.com/ → HTTP 200, https://mostbet-u.com/
+       9.1s call to action #2: "Bonusni Qo'lga Kiriting!"
+      14.4s click at 640,262
+      52.5s left the site → https://tot-bet24.com/?stag=189171_6b32dab14f8d7bf2ec04d939&cmp=516992&prm=583371&tr_src=seo&tracking_link=http://totbet
+      52.6s landing: other_gambling THOTH BET (gambling_words_unrecognized)
+== mostbet-no.eu.com [mono_other] → REJECTED: landed on non_gambling
+  -- attempt link0: link_not_found
+      23.3s open https://mostbet-no.eu.com/ → HTTP 200, https://mostbet-no.eu.com/
+      34.2s link https://signup-page.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet-no.eu.com%2F&element= (scan: Vulkan) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: bonus, odds og innlogging'
+  -- attempt link1: link_not_found
+       6.2s open https://mostbet-no.eu.com/ → HTTP 200, https://mostbet-no.eu.com/
+      16.9s link https://click-game.com/l/6aa3ee79907ccf99d50d5322?click_id=2t20l9f.a.9hdt (scan: starwindirect.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: bonus, odds og innlogging'
+  -- attempt cta0: open_failed
+       8.7s open https://mostbet-no.eu.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       5.8s open http://mostbet-no.eu.com/ → HTTP 200, https://mostbet-no.eu.com/
+       8.5s call to action #1: 'Registrer deg'
+      11.9s click at 128,426
+      12.4s new tab https://narvelto.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet-no.eu.com%2F&element=main-bonus-banner&domai → opened in the recorded page
+      18.9s left the site → https://narvelto.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet-no.eu.com%2F&element=main-bonus-banner&domai
+      26.9s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: landed
+       6.5s open http://mostbet-no.eu.com/ → HTTP 200, https://mostbet-no.eu.com/
+       9.0s call to action #2: 'Registrer deg nå'
+      14.2s click at 640,259
+      14.7s new tab https://narvelto.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet-no.eu.com%2F&element=cta-paragraph-button&do → opened in the recorded page
+      21.2s left the site → https://narvelto.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet-no.eu.com%2F&element=cta-paragraph-button&do
+      29.3s landing: non_gambling  (no_gambling_words)
+  -- attempt cta2: landed
+       8.2s open http://mostbet-no.eu.com/ → HTTP 200, https://mostbet-no.eu.com/
+      10.7s call to action #3: 'Få bonus'
+      19.7s click at 854,446
+      20.1s new tab https://narvelto.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet-no.eu.com%2F&element=floating-bar-bonus&doma → opened in the recorded page
+      26.7s left the site → https://narvelto.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet-no.eu.com%2F&element=floating-bar-bonus&doma
+      34.8s landing: non_gambling  (no_gambling_words)
+== mostbet-uzbeki.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      11.2s open https://mostbet-uzbeki.com/ → HTTP 200, https://mostbet-uzbeki.com/
+      22.1s link https://mostbet-uzbeki.com/go/login (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title "Mostbet O'zbekiston: Top Kazino & Pul O'yinlar"
+  -- attempt cta0: open_failed
+      16.3s open https://mostbet-uzbeki.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       6.1s open http://mostbet-uzbeki.com/ → HTTP 200, https://mostbet-uzbeki.com/
+       8.8s call to action #1: 'Bonuslar'
+      13.0s click at 299,35
+      52.1s stayed on the site: https://mostbet-uzbeki.com/bonus
+  -- attempt cta1: open_failed
+      12.1s open http://mostbet-uzbeki.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-uz-uzb.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: clicked_stayed
+      17.6s open https://mostbet-uz-uzb.com/ → HTTP 200, https://mostbet-uz-uzb.com/
+      20.2s link https://mostbet-uz-uzb.com/mostbet/ (scan: DBbet) found: ''
+      24.8s click at 109,34
+      64.0s stayed on the site: https://mostbet-uz-uzb.com/
+  -- attempt link0: open_failed
+      19.2s open https://mostbet-uz-uzb.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: clicked_stayed
+       7.9s open http://mostbet-uz-uzb.com/ → HTTP 200, https://mostbet-uz-uzb.com/
+      10.5s link https://mostbet-uz-uzb.com/mostbet/ (scan: DBbet) found: ''
+      14.8s click at 109,34
+      53.9s stayed on the site: https://mostbet-uz-uzb.com/
+  -- attempt cta0: open_failed
+      18.2s open http://mostbet-uz-uzb.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet7.org [mono_other] → REJECTED: landed on non_gambling
+  -- attempt link0: link_not_found
+       8.1s open https://mostbet7.org/ → HTTP 200, https://mostbet7.org/
+      19.3s link https://signup-page.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet7.org%2F&element=heade (scan: Vulkan) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Norge – Spill og Bonuser'
+  -- attempt link1: open_failed
+      23.4s open https://mostbet7.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       6.3s open http://mostbet7.org/ → HTTP 200, https://mostbet7.org/
+      17.1s link https://hitnspinpromo.com/l/6aa3ee292d2304862a0ae6e2?click_id=2t20l9f.a.9he6 (scan: Hitnspin) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Norge – Spill og Bonuser'
+  -- attempt cta0: landed
+       5.6s open http://mostbet7.org/ → HTTP 200, https://mostbet7.org/
+       8.3s call to action #1: 'Registrer deg'
+      11.8s click at 640,340
+      12.1s new tab https://narvelto.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet7.org%2F&element=main-bonus-banner&domain=mos → opened in the recorded page
+      18.8s left the site → https://narvelto.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet7.org%2F&element=main-bonus-banner&domain=mos
+      26.8s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: landed
+       5.7s open http://mostbet7.org/ → HTTP 200, https://mostbet7.org/
+       8.4s call to action #2: 'Registrer deg nå'
+      14.8s click at 640,284
+      15.2s new tab https://narvelto.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet7.org%2F&element=cta-paragraph-button&domain= → opened in the recorded page
+      21.8s left the site → https://narvelto.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet7.org%2F&element=cta-paragraph-button&domain=
+      29.9s landing: non_gambling  (no_gambling_words)
+  -- attempt cta2: landed
+       8.2s open http://mostbet7.org/ → HTTP 200, https://mostbet7.org/
+      11.0s call to action #3: 'Få bonus'
+      21.8s click at 857,503
+      22.3s new tab https://narvelto.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet7.org%2F&element=floating-bar-bonus&domain=mo → opened in the recorded page
+      28.8s left the site → https://narvelto.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmostbet7.org%2F&element=floating-bar-bonus&domain=mo
+      36.9s landing: non_gambling  (no_gambling_words)
+== mostbetkirish.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: landed
+       7.0s open https://mostbetkirish.com/ → HTTP 200, https://uz-mostbetkirish.com/
+       9.6s link https://uz-mostbetkirish.com/play (scan: 1win) found: 'Legacy of Dead'
+      14.1s click at 401,270
+      14.6s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      21.1s left the site → https://kakyfzmb.com/preland/casino/uz/gold_of_east/?cid=8581178893&pid=336038&sip=0&h=mixxad.com&mphost=mostbet.partner
+      21.1s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+       6.7s open https://mostbetkirish.com/ → HTTP 200, https://uz-mostbetkirish.com/
+       9.3s link https://uz-mostbetkirish.com/play (scan: 1win) found: 'Big Bass Splash'
+      13.7s click at 401,270
+      34.8s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      41.3s left the site → https://kakyfzmb.com/preland/casino/uz/santas_jackpot/?cid=8581180735&pid=336038&sip=0&h=mixxad.com&mphost=mostbet.partn
+      49.5s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: link_not_found
+       9.2s open https://mostbetkirish.com/ → HTTP 200, https://uz-mostbetkirish.com/
+      19.9s link https://delta.play2win.one/GPP2vTDd (scan: spinempire1.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Kazino - 125% bonus va 100 free spin oling'
+  -- attempt cta0: landed
+      33.1s open https://mostbetkirish.com/ → HTTP 200, https://uz-mostbetkirish.com/
+      35.6s call to action #1: 'Bonus bilan oʻynash'
+      39.8s click at 496,66
+      40.3s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      46.8s left the site → https://kakyfzmb.com/preland/casino/uz/gold_of_east/?cid=8581183997&pid=336038&sip=0&h=mixxad.com&mphost=mostbet.partner
+      46.8s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta1: open_failed
+      16.3s open https://mostbetkirish.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: clicked_stayed
+       6.6s open http://mostbetkirish.com/ → HTTP 200, https://uz-mostbetkirish.com/
+       9.1s call to action #2: 'DOWNLOAD'
+      12.5s click at 1359,236
+      51.8s stayed on the site: https://uz-mostbetkirish.com/
+  -- attempt cta2: clicked_stayed
+      12.7s open http://mostbetkirish.com/ → HTTP 200, https://uz-mostbetkirish.com/
+      15.4s call to action #3: '✦\nBonuslar'
+      18.7s click at -640,292
+      57.9s stayed on the site: https://uz-mostbetkirish.com/
+== mostbetuzuzb.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: clicked_stayed
+       6.5s open https://mostbetuzuzb.com/ → HTTP 200, https://mostbetuzuzb.com/
+       9.1s link https://mostbetuzuzb.com/mostbet/ (scan: DBbet) found: ''
+      13.2s click at 109,34
+      52.4s stayed on the site: https://mostbetuzuzb.com/
+  -- attempt link0: open_failed
+      21.0s open https://mostbetuzuzb.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: clicked_stayed
+       6.2s open http://mostbetuzuzb.com/ → HTTP 200, https://mostbetuzuzb.com/
+       8.8s link https://mostbetuzuzb.com/mostbet/ (scan: DBbet) found: ''
+      13.0s click at 109,34
+      52.3s stayed on the site: https://mostbetuzuzb.com/
+  -- attempt link1: link_not_found
+       5.8s open http://mostbetuzuzb.com/ → HTTP 200, https://mostbetuzuzb.com/
+      16.4s link https://refpa96317.com/L?tag=d_3662051m_11213c_mostbetuzuzb-com&site=3662051&ad=11213 (scan: db-bet-09317.pro) not on the page now; page now: mostbet Mostbet, title 'Mostbet UZ — Bukmeker va Online Kazino - Mostbet Kirish'
+  -- attempt cta0: open_failed
+      18.5s open http://mostbetuzuzb.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== uz-mostbetkirish.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: landed
+       7.7s open https://uz-mostbetkirish.com/ → HTTP 200, https://uz-mostbetkirish.com/
+      10.3s link https://uz-mostbetkirish.com/play (scan: 1win) found: 'Gonzos Quest'
+      14.3s click at 401,270
+      15.9s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      22.4s left the site → https://kakyfzmb.com/preland/casino/uz/santas_jackpot/?cid=8581189837&pid=336038&sip=0&h=mixxad.com&mphost=mostbet.partn
+      30.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+      15.5s open https://uz-mostbetkirish.com/ → HTTP 200, https://uz-mostbetkirish.com/
+      18.0s link https://uz-mostbetkirish.com/play (scan: 1win) found: 'Starburst'
+      22.1s click at 401,270
+      22.5s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      29.2s left the site → https://kakyfzmb.com/preland/casino/uz/gold_of_east/?cid=8581191305&pid=336038&sip=0&h=mixxad.com&mphost=mostbet.partner
+      29.2s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta0: open_failed
+      17.5s open https://uz-mostbetkirish.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       6.2s open http://uz-mostbetkirish.com/ → HTTP 200, https://uz-mostbetkirish.com/
+       8.8s call to action #1: 'BONUS BILAN OʻYNASH'
+      12.9s click at -640,149
+      52.1s stayed on the site: https://uz-mostbetkirish.com/
+  -- attempt cta1: clicked_stayed
+       8.2s open http://uz-mostbetkirish.com/ → HTTP 200, https://uz-mostbetkirish.com/
+      10.9s call to action #2: 'DOWNLOAD'
+      14.2s click at 1359,236
+      53.4s stayed on the site: https://uz-mostbetkirish.com/
+  -- attempt cta2: clicked_stayed
+       5.9s open http://uz-mostbetkirish.com/ → HTTP 200, https://uz-mostbetkirish.com/
+       8.5s call to action #3: '✦\nBonuslar'
+      11.8s click at -640,292
+      50.9s stayed on the site: https://uz-mostbetkirish.com/
+== mostbet-uz.org [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+      33.2s open https://mostbet-uz.org/ (referer Google) → HTTP 200, https://mostbet-uz.org/
+      36.1s link https://mostbet-uz.org/go.php (scan: 1xBet) found: 'Войти'
+      40.2s click at 922,42
+      47.2s left the site → https://vlgnubmb.com/uz/casino/registration?type=one-click&bonus=casino
+      47.3s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: open_failed
+      16.9s open https://mostbet-uz.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       7.8s open http://mostbet-uz.org/ (referer Google) → HTTP 200, https://mostbet-uz.org/
+      10.5s link https://mostbet-uz.org/go.php (scan: 1xBet) found: 'Войти'
+      14.6s click at 922,42
+      47.3s left the site → https://vlgnubmb.com/uz/casino/registration?cid=8581654011&pid=9278&sip=0
+      55.3s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: open_failed
+      21.0s open http://mostbet-uz.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-uz-com.ru [bait] → ACCEPTED
+  -- attempt link0: error
+      13.6s open https://mostbet-uz-com.ru/ → HTTP 200, https://mostbet-uz-com.ru/uz/
+      31.4s link https://mostbet-uz-com.ru/out.php?book=1xbet&lang=uz (scan: 1xBet) found: 'Saytga o‘tish'
+      35.3s click at 726,304
+      89.5s stayed on the site: https://1xlite-43736.pro/uz?tag=d_6449864m_1599c_
+     104.5s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt link0: clicked_stayed
+       6.0s open https://mostbet-uz-com.ru/ → HTTP 200, https://mostbet-uz-com.ru/uz/
+       9.1s link https://mostbet-uz-com.ru/out.php?book=1xbet&lang=uz (scan: 1xBet) found: 'Saytga o‘tish'
+      12.9s click at 726,208
+      52.1s stayed on the site: https://mostbet-uz-com.ru/uz/
+  -- attempt link1: landed
+       6.7s open https://mostbet-uz-com.ru/ → HTTP 200, https://mostbet-uz-com.ru/uz/
+       9.8s link https://mostbet-uz-com.ru/out.php?book=melbet&lang=uz (scan: Melbet) found: 'Saytga o‘tish'
+      13.7s click at 1129,213
+      23.2s left the site → https://melbet-60409.pro/uz?tag=d_6449802m_61049c_
+      23.2s landing: other_gambling Melbet (fields:MelBet)
+== polistastrips.ru [mono_other] → ACCEPTED
+  -- attempt link0: landed
+       7.1s open https://polistastrips.ru/ (referer Google) → HTTP 200, https://polistastrips.ru/
+       9.7s link https://polistastrips.ru/play (scan: Betwinner) found: ''
+      13.9s click at 130,62
+      21.1s left the site → https://betwinner-85123.pro/uz/registration?btag=d_94057m_517587c_bw_6K8nMTepv8GgRpeHDkmVLE
+      29.1s landing: other_gambling Betwinner (fields:BetWinner)
+== apk-ios-bonus.com [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      21.0s open https://apk-ios-bonus.com/en/mostbet/apk/ → HTTP 200, https://apk-ios-bonus.com/en/mostbet/apk/
+      31.7s link https://bvwdcuyr2ogy.top/14GO?s1=OZBETVIP (scan: Betwinner) not on the page now; page now: mostbet Mostbet, title 'Mostbet — APK'
+  -- attempt link1: open_failed
+      13.8s open https://apk-ios-bonus.com/en/mostbet/apk/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       7.1s open http://apk-ios-bonus.com/en/mostbet/apk/ → HTTP 200, https://apk-ios-bonus.com/en/mostbet/apk/
+      17.7s link https://refpa27918.com/L?tag=s_238505m_355c_&site=238505&ad=355 (scan: Melbet) not on the page now; page now: mostbet Mostbet, title 'Mostbet — APK'
+  -- attempt link2: open_failed
+       8.7s open http://apk-ios-bonus.com/en/mostbet/apk/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== aviator-uz.bet [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      11.0s open https://aviator-uz.bet/ → HTTP 200, https://aviator-uz.bet/
+      22.8s link https://winlinkroute.com/jKxhzs6g?aviator-uz.bet&sub_id_1=aviator-uz.bet&type=cross&ref_type=default (scan: Spinbetter) not on the page now; page now: other_gambling Aviator Game UZ, title "Aviator O'yini UZ 2026 ▷ Spribe Crash Game Batafsil Tahlili"
+  -- attempt cta0: open_failed
+      13.7s open https://aviator-uz.bet/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       7.1s open http://aviator-uz.bet/ → HTTP 200, https://aviator-uz.bet/
+      10.9s call to action #1: 'Bonuslar'
+      14.2s click at 640,195
+      53.4s stayed on the site: https://aviator-uz.bet/
+  -- attempt cta1: open_failed
+       6.3s open http://aviator-uz.bet/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== aviator-uz.reviews [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       6.4s open https://aviator-uz.reviews/ → HTTP 200, https://aviator-uz.reviews/
+      18.2s link https://winlinkroute.com/jKxhzs6g?aviator-uz.reviews&sub_id_1=aviator-uz.reviews&type=cross&ref_type (scan: Spinbetter) not on the page now; page now: other_gambling Aviator Game UZ, title "Aviator O'yini ▷ 97% RTP Crash Game — Batafsil Yo'riqnoma 20"
+  -- attempt cta0: open_failed
+      14.9s open https://aviator-uz.reviews/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       6.7s open http://aviator-uz.reviews/ → HTTP 200, https://aviator-uz.reviews/
+      10.5s call to action #1: 'Bonuslar'
+      13.9s click at 640,187
+      53.1s stayed on the site: https://aviator-uz.reviews/
+  -- attempt cta1: open_failed
+      23.3s open http://aviator-uz.reviews/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== aviator-uz.site [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       6.8s open https://aviator-uz.site/ → HTTP 200, https://aviator-uz.site/
+      18.6s link https://winlinkroute.com/jKxhzs6g?aviator-uz.site&sub_id_1=aviator-uz.site&type=cross&ref_type=defau (scan: Spinbetter) not on the page now; page now: other_gambling Aviator Game UZ, title "Aviator O'yini UZ ▷ Spribe Crash Game To'liq Ko'rib Chiqish "
+  -- attempt cta0: open_failed
+       6.3s open https://aviator-uz.site/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       6.1s open http://aviator-uz.site/ → HTTP 200, https://aviator-uz.site/
+       9.9s call to action #1: 'Bonuslar'
+      13.2s click at 640,191
+      52.4s stayed on the site: https://aviator-uz.site/
+  -- attempt cta1: clicked_stayed
+       6.9s open http://aviator-uz.site/ → HTTP 200, https://aviator-uz.site/
+      10.6s call to action #2: '1xBet Aviator va NEWBONUS kod'
+      14.8s click at 521,223
+      54.0s stayed on the site: https://aviator-uz.site/1xbet/
+  -- attempt cta2: open_failed
+      11.3s open http://aviator-uz.site/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== aviator-uz.xyz [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       7.0s open https://aviator-uz.xyz/ → HTTP 200, https://aviator-uz.xyz/
+      17.8s link https://winlinkroute.com/jKxhzs6g?aviator-uz.xyz&sub_id_1=aviator-uz.xyz&type=cross&ref_type=default (scan: Spinbetter) not on the page now; page now: other_gambling Aviator Game UZ, title "Aviator O'yini UZ ▷ Spribe Crash Game Batafsil Sharh 2026"
+  -- attempt cta0: clicked_stayed
+       8.8s open https://aviator-uz.xyz/ → HTTP 200, https://aviator-uz.xyz/
+      11.6s call to action #1: 'Bonuslar'
+      14.9s click at 640,187
+      54.1s stayed on the site: https://aviator-uz.xyz/
+  -- attempt cta1: clicked_stayed
+       5.9s open https://aviator-uz.xyz/ → HTTP 200, https://aviator-uz.xyz/
+       8.6s call to action #2: '1xBet Aviator va NEWBONUS kod'
+      13.1s click at 473,298
+      52.3s stayed on the site: https://aviator-uz.xyz/1xbet/
+  -- attempt cta2: open_failed
+      50.4s open https://aviator-uz.xyz/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta2: open_failed
+       6.7s open http://aviator-uz.xyz/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== aviator-uzbekistan.pro [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       6.0s open https://aviator-uzbekistan.pro/ → HTTP 200, https://aviator-uzbekistan.pro/
+      16.8s link https://winlinkroute.com/jKxhzs6g?aviator-uzbekistan.pro&sub_id_1=aviator-uzbekistan.pro&type=cross& (scan: Spinbetter) not on the page now; page now: other_gambling Aviator Game UZ, title "Aviator O'yini UZ — Spribe Crash Game ▷ To'liq Ko'rib Chiqis"
+  -- attempt cta0: clicked_stayed
+       6.1s open https://aviator-uzbekistan.pro/ → HTTP 200, https://aviator-uzbekistan.pro/
+       8.9s call to action #1: 'Bonuslar'
+      12.2s click at 640,191
+      51.4s stayed on the site: https://aviator-uzbekistan.pro/
+  -- attempt cta1: open_failed
+      16.0s open https://aviator-uzbekistan.pro/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: link_not_found
+       6.6s open http://aviator-uzbekistan.pro/ → HTTP 200, https://aviator-uzbekistan.pro/
+       9.4s no call to action #2 on the page; page now: other_gambling Aviator Game UZ, title "Aviator O'yini UZ — Spribe Crash Game ▷ To'liq Ko'rib Chiqis"
+  -- attempt cta2: open_failed
+      22.0s open http://aviator-uzbekistan.pro/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== aviatorgame-uz.com [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       8.1s open https://aviatorgame-uz.com/ → HTTP 200, https://aviatorgame-uz.com/
+      20.0s link https://winlinkroute.com/jKxhzs6g?aviatorgame-uz.com&sub_id_1=aviatorgame-uz.com&type=cross&ref_type (scan: Spinbetter) not on the page now; page now: other_gambling Aviator Game UZ, title "Aviator O'yini UZ 2026 ▷ Spribe Crash Game To'liq Sharhi"
+  -- attempt cta0: clicked_stayed
+       7.0s open https://aviatorgame-uz.com/ → HTTP 200, https://aviatorgame-uz.com/
+       9.8s call to action #1: 'Bonuslar'
+      13.1s click at 640,191
+      52.3s stayed on the site: https://aviatorgame-uz.com/
+  -- attempt cta1: open_failed
+       9.8s open https://aviatorgame-uz.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: link_not_found
+       8.1s open http://aviatorgame-uz.com/ → HTTP 200, https://aviatorgame-uz.com/
+      11.9s no call to action #2 on the page; page now: other_gambling Aviator Game UZ, title "Aviator O'yini UZ 2026 ▷ Spribe Crash Game To'liq Sharhi"
+  -- attempt cta2: open_failed
+      14.6s open http://aviatorgame-uz.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== aviatorgame-uz.online [mb_page_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+       7.9s open https://aviatorgame-uz.online/ → HTTP 200, https://aviatorgame-uz.online/
+      18.7s link https://winlinkroute.com/jKxhzs6g?aviatorgame-uz.online&sub_id_1=aviatorgame-uz.online&type=cross&re (scan: Spinbetter) not on the page now; page now: other_gambling Aviator Game UZ, title "Aviator O'yini ▷ Crash Game RTP 97% — Qo'llanma 2026"
+  -- attempt cta0: clicked_stayed
+       7.7s open https://aviatorgame-uz.online/ → HTTP 200, https://aviatorgame-uz.online/
+      10.4s call to action #1: 'Bonuslar'
+      13.9s click at 640,191
+      53.1s stayed on the site: https://aviatorgame-uz.online/
+  -- attempt cta1: open_failed
+      10.0s open https://aviatorgame-uz.online/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: clicked_stayed
+       8.2s open http://aviatorgame-uz.online/ → HTTP 200, https://aviatorgame-uz.online/
+      11.9s call to action #2: "Pin-Up'da Aviator o'ynash — bonus va shartlar"
+      16.6s click at 325,140
+      55.8s stayed on the site: https://aviatorgame-uz.online/pin-up/
+  -- attempt cta2: open_failed
+      50.7s open http://aviatorgame-uz.online/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== aviatorgameuz.games [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      27.4s open https://aviatorgameuz.games/ → HTTP 200, https://aviatorgameuz.games/
+      38.3s link https://winlinkroute.com/jKxhzs6g?aviatorgameuz.games&sub_id_1=aviatorgameuz.games&type=cross&ref_ty (scan: Spinbetter) not on the page now; page now: other_gambling Aviator Game UZ, title "Aviator O'yini O'zbekiston — Spribe Crash Game To'liq Sharh "
+  -- attempt cta0: open_failed
+      13.2s open https://aviatorgameuz.games/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       6.0s open http://aviatorgameuz.games/ → HTTP 200, https://aviatorgameuz.games/
+      11.8s call to action #1: 'Bonuslar'
+      15.1s click at 640,187
+      54.3s stayed on the site: https://aviatorgameuz.games/
+  -- attempt cta1: link_not_found
+       6.0s open http://aviatorgameuz.games/ → HTTP 200, https://aviatorgameuz.games/
+       9.8s no call to action #2 on the page; page now: other_gambling Aviator Game UZ, title "Aviator O'yini O'zbekiston — Spribe Crash Game To'liq Sharh "
+  -- attempt cta2: open_failed
+      16.0s open http://aviatorgameuz.games/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== aviatoronline-uz.com [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       7.3s open https://aviatoronline-uz.com/ → HTTP 200, https://aviatoronline-uz.com/
+      19.2s link https://winlinkroute.com/jKxhzs6g?aviatoronline-uz.com&sub_id_1=aviatoronline-uz.com&type=cross&ref_ (scan: Spinbetter) not on the page now; page now: other_gambling Aviator Game UZ, title "Aviator O'yin UZ ▷ Eng Yaxshi Kazinolar va Qo'llanma 2026"
+  -- attempt cta0: open_failed
+       6.4s open https://aviatoronline-uz.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       6.1s open http://aviatoronline-uz.com/ → HTTP 200, https://aviatoronline-uz.com/
+      23.6s call to action #1: 'Bonuslar'
+      27.1s click at 640,191
+      68.4s stayed on the site: https://aviatoronline-uz.com/
+  -- attempt cta1: link_not_found
+       5.7s open http://aviatoronline-uz.com/ → HTTP 200, https://aviatoronline-uz.com/
+       9.5s no call to action #2 on the page; page now: other_gambling Aviator Game UZ, title "Aviator O'yin UZ ▷ Eng Yaxshi Kazinolar va Qo'llanma 2026"
+  -- attempt cta2: open_failed
+      14.2s open http://aviatoronline-uz.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== aviatorspribe-uz.com [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       6.5s open https://aviatorspribe-uz.com/ → HTTP 200, https://aviatorspribe-uz.com/
+      18.3s link https://winlinkroute.com/jKxhzs6g?aviatorspribe-uz.com&sub_id_1=aviatorspribe-uz.com&type=cross&ref_ (scan: Spinbetter) not on the page now; page now: other_gambling Aviator Game UZ, title "Aviator O'yini UZ ▷ To'liq Qo'llanma va Kazinolar 2026"
+  -- attempt cta0: clicked_stayed
+      11.2s open https://aviatorspribe-uz.com/ → HTTP 200, https://aviatorspribe-uz.com/
+      15.0s call to action #1: 'Bonuslar'
+      18.4s click at 640,191
+      57.5s stayed on the site: https://aviatorspribe-uz.com/
+  -- attempt cta1: open_failed
+      21.9s open https://aviatorspribe-uz.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: link_not_found
+       6.7s open http://aviatorspribe-uz.com/ → HTTP 200, https://aviatorspribe-uz.com/
+      10.5s no call to action #2 on the page; page now: other_gambling Aviator Game UZ, title "Aviator O'yini UZ ▷ To'liq Qo'llanma va Kazinolar 2026"
+  -- attempt cta2: open_failed
+      14.3s open http://aviatorspribe-uz.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== casino-bonuses-uz.com [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       5.7s open https://casino-bonuses-uz.com/mostbet/ → HTTP 200, https://casino-bonuses-uz.com/mostbet/
+      16.3s link https://bobaffs.org/click?o=1887&a=189 (scan: 1xBet) not on the page now; page now: mostbet Mostbet, title "Mostbet bonuslari O'zbekistonda 2026"
+  -- attempt cta0: open_failed
+      14.3s open https://casino-bonuses-uz.com/mostbet/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       6.5s open http://casino-bonuses-uz.com/mostbet/ → HTTP 200, https://casino-bonuses-uz.com/mostbet/
+       9.0s call to action #1: 'Bonusni olish →'
+      12.6s click at 129,318
+      28.2s new tab https://kakyfzmb.com/sport/casino/uz/100freespins/?cid=8581684271&pid=496339&sip=0&h=yfpmee.com&mphost=mostbet.partners → opened in the recorded page
+      28.2s new tab https://kakyfzmb.com/sport/casino/uz/100freespins/?cid=8581684273&pid=496339&sip=0&h=yfpmee.com&mphost=mostbet.partners → opened in the recorded page
+      35.0s left the site → https://kakyfzmb.com/sport/casino/uz/100freespins/?cid=8581684273&pid=496339&sip=0&h=yfpmee.com&mphost=mostbet.partners
+      43.1s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta1: open_failed
+      14.2s open http://casino-bonuses-uz.com/mostbet/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== freshincfestival.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       6.0s open https://freshincfestival.com/ → HTTP 200, https://freshincfestival.com/
+       8.8s link https://freshincfestival.com/link (scan: 1xBet) found: 'Oynashni boshlang'
+      13.0s click at 691,45
+      20.0s left the site → https://vlgnubmb.com/uz/casino/registration?type=one-click&bonus=casino
+      20.0s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: open_failed
+      12.7s open https://freshincfestival.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       6.9s open http://freshincfestival.com/ → HTTP 200, https://freshincfestival.com/
+       9.6s link https://freshincfestival.com/link (scan: 1xBet) found: 'Oynashni boshlang'
+      13.7s click at 691,45
+      20.7s left the site → https://vlgnubmb.com/uz/casino/registration?type=one-click&bonus=casino
+      20.8s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: open_failed
+      19.5s open http://freshincfestival.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-gamble.net [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+       6.9s open https://mostbet-gamble.net/ (referer Google) → HTTP 403, https://mostbet-gamble.net/
+      32.1s bot check did not clear; stop
+== galabavaqti.online [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       7.9s open https://galabavaqti.online/ → HTTP 200, https://galabavaqti.online/
+      18.9s link https://akcktrack.com/fLPjwFK4?external_id=01a0f579-23f8-7363-99ef-b302768648b1&ad_campaign_id=&sour (scan: w84pmr6.gifttakestreasure.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Kazino'
+  -- attempt link1: open_failed
+      21.6s open https://galabavaqti.online/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       7.4s open http://galabavaqti.online/ → HTTP 200, https://galabavaqti.online/
+      18.4s link https://winahoraly.com/l/699eca81141a50e2b80fb6e3?sub_id=RS&click_id=2t20l9f3uc13m (scan: thespeedredirect.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Kazino'
+  -- attempt cta0: open_failed
+      19.2s open http://galabavaqti.online/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-uzbksn.com [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      10.6s open https://mostbet-uzbksn.com/ (referer Google) → HTTP 200, https://mostbet-uzbksn.com/
+      13.2s link https://mostbet-uzbksn.com/reg (scan: Flagman) found: 'Registratsiya'
+      17.5s click at 1177,75
+      52.7s left the site → https://casinoflagman114.com/registration?stag=241436_6b3310346af6ce9f841ba2b9&affb_id=97&cmp=1335792&ctag=1hn291u5a2o6&
+      60.7s landing: other_gambling Flagman (fields:flagman)
+== mostbet2no.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       6.3s open https://mostbet2no.com/ → HTTP 200, https://mostbet2no.com/
+      17.7s link https://gotraf.com/zpzTm6 (scan: via gotraf.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet - Offisiell nettside i Norge | Spill Online Med Best'
+  -- attempt cta0: open_failed
+      19.7s open https://mostbet2no.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       6.4s open http://mostbet2no.com/ → HTTP 200, https://mostbet2no.com/
+       9.5s call to action #1: 'SIGN UP'
+      13.8s click at 1105,30
+      14.9s new tab https://gotraf.com/zpzTm6 → opened in the recorded page
+      21.3s left the site → https://gotraf.com/zpzTm6
+      29.3s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: open_failed
+      19.1s open http://mostbet2no.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetuz2025.com [mono_mixed] → REJECTED: error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt page0: error
+       8.1s open https://mostbetuz2025.com/ → HTTP 200, https://mostbetuz2025.com/
+      11.1s page brand by content: mostbet Mostbet
+      13.1s cursor to brand mark <A> ''
+      19.2s scrolled down two screens and back
+      35.7s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+== mostbetuzbek.com [mono_mixed] → ACCEPTED
+  -- attempt link0: landed
+       6.6s open https://mostbetuzbek.com/ → HTTP 200, https://mostbetuzbek.com/
+       9.2s link https://1xbetapp.com/ (scan: 1xBet) found: '1xBet Ilova Yuklash'
+      15.0s click at 648,567
+      37.1s left the site → https://1xbetapp.com/
+      37.1s landing: other_gambling 1xBet (fields:1xBet)
+== uzbek-casinos.com [mb_page_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+       8.5s open https://uzbek-casinos.com/mostbet-casino/ → HTTP 403, https://uzbek-casinos.com/mostbet-casino/?__cf_chl_rt_tk=CraA8utYNHYiMdH8-aX2Ti3uwGQrv27zE553EI4vEEn
+      33.7s bot check did not clear; stop
+== mostbetdanske.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       5.9s open https://mostbetdanske.com/ → HTTP 200, https://mostbetdanske.com/
+      17.8s link https://vrsroute.com/GxZcq8?source=cross-valhalla (scan: via vrsroute.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet – Stor velkomstbonus & sikre udbetalinger'
+  -- attempt cta0: open_failed
+      12.3s open https://mostbetdanske.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       7.6s open http://mostbetdanske.com/ → HTTP 200, https://mostbetdanske.com/
+      11.4s call to action #1: 'REGISTRERING'
+      15.9s click at 1077,27
+      46.6s left the site → https://vrsroute.com/GxZcq8?source=cross-valhalla&sub_id_2=https%3A%2F%2Fmostbetdanske.com%2F
+      54.6s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: landed
+       6.6s open http://mostbetdanske.com/ → HTTP 200, https://mostbetdanske.com/
+      10.3s call to action #2: 'REGISTRER DIG OG FÅ 150% AŽ DO 4.500 DKK & 250 FS'
+      15.2s click at 640,127
+      21.7s left the site → https://vrsroute.com/GxZcq8?source=cross-valhalla&sub_id_2=https%3A%2F%2Fmostbetdanske.com%2F
+      29.7s landing: non_gambling  (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       6.6s open http://mostbetdanske.com/ → HTTP 200, https://mostbetdanske.com/
+      10.3s call to action #3: 'VELKOMST\n150% AŽ DO 4.500 DKK & 250 FS\n\nHos Mostbet får nye '
+      14.5s click at 640,199
+      53.6s stayed on the site: https://mostbetdanske.com/
+== uzreyting.com [mb_page_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: bot_check
+       7.2s open https://uzreyting.com/bonuslar/mostbet/stavka-sugurtasi → HTTP 403, https://uzreyting.com/bonuslar/mostbet/stavka-sugurtasi
+      32.3s bot check did not clear; stop

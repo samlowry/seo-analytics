@@ -1,0 +1,142 @@
+== casinosmostbet.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      15.2s open https://casinosmostbet.com/ (referer Google) → HTTP 200, https://casinosmostbet.com/
+      26.6s link https://gotogame1.com/G93Zfv?sub_id_1=4207&sub_id_10=Mostbet+Casino (scan: Luckygem) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino en Ligne ▷ Site Officiel France: 4000€ + 300 '
+  -- attempt link1: open_failed
+      10.3s open https://casinosmostbet.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       8.2s open http://casinosmostbet.com/ (referer Google) → HTTP 200, https://casinosmostbet.com/
+      19.2s link https://gotogame1.com/G93Zfv?sub_id_1=4207&amp;sub_id_10=Mostbet+Casino (scan: luckygem7.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino en Ligne ▷ Site Officiel France: 4000€ + 300 '
+  -- attempt cta0: landed
+      17.1s open http://casinosmostbet.com/ (referer Google) → HTTP 200, https://casinosmostbet.com/
+      19.9s call to action #1: 'JOUER MAINTENANT'
+      23.3s click at 222,377
+      30.9s left the site → https://www.brunospin.com/fr?stag=103685_6b32dd364f8d7bf2ec051208&bonusId=7&cmp=185635&http_referrer=https%3A%2F%2Fcasin
+      39.0s landing: non_gambling BrunoSpin (no_gambling_words)
+  -- attempt cta1: landed
+       5.7s open http://casinosmostbet.com/ (referer Google) → HTTP 200, https://casinosmostbet.com/
+       8.6s call to action #2: 'Casino'
+      13.1s click at 780,31
+      22.4s left the site → https://winhero.com/de/?stag=92498_6b32dd53322b17502c2e91a7&aff_sub2=159716697dff&http_referrer=https%3A%2F%2Fcasinosmos
+      22.5s landing: other_gambling Winhero (gambling_words_unrecognized)
+== casinosmostbet.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      38.2s open https://casinosmostbet.net/ (referer Google) phone → HTTP 200, https://casinosmostbet.net/
+      49.2s link https://gotogame1.com/G93Zfv?sub_id_1=4208&sub_id_10=Mostbet+Casino (scan: Luckygem) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: Bonus 4000€ + 300 FS, Connexion à Most Bet F'
+  -- attempt link1: link_not_found
+      17.4s open https://casinosmostbet.net/ (referer Google) phone → HTTP 200, https://casinosmostbet.net/
+      28.3s link https://gotogame1.com/G93Zfv?sub_id_1=4208&amp;sub_id_10=Mostbet+Casino (scan: luckygem7.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: Bonus 4000€ + 300 FS, Connexion à Most Bet F'
+  -- attempt cta0: open_failed
+      14.5s open https://casinosmostbet.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       5.8s open http://casinosmostbet.net/ (referer Google) phone → HTTP 200, https://casinosmostbet.net/
+       9.5s call to action #1: 'JOUER MAINTENANT →'
+      13.0s click at 170,336
+      22.8s left the site → https://winhero.com/fr/?stag=92498_6b32dd574f8d7bf2ec05150a&aff_sub2=721ac6089a68&http_referrer=https%3A%2F%2Fcasinosmos
+      22.8s landing: other_gambling Winhero (gambling_words_unrecognized)
+== mostbet-casino.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      36.4s open https://mostbet-casino.net/ (referer Google) phone → HTTP 200, https://mostbet-casino.net/
+      48.4s link https://gotogame1.com/G93Zfv?sub_id_1=1095&sub_id_10=Mostbet+Casino (scan: Luckygem) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino en Ligne en ligne: Bonus 3000€ + 300Free Spin'
+  -- attempt link1: link_not_found
+      14.8s open https://mostbet-casino.net/ (referer Google) phone → HTTP 200, https://mostbet-casino.net/
+      25.6s link https://gotogame1.com/G93Zfv?sub_id_1=1095&amp;sub_id_10=Mostbet+Casino (scan: via gotogame1.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino en Ligne en ligne: Bonus 3000€ + 300Free Spin'
+  -- attempt cta0: open_failed
+      16.8s open https://mostbet-casino.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       7.0s open http://mostbet-casino.net/ (referer Google) phone → HTTP 200, https://mostbet-casino.net/
+       9.9s call to action #1: 'Jouer Maintenant'
+      13.6s click at 206,438
+      21.1s left the site → https://www.brunospin.com/fr/casino?http_referrer=https%3A%2F%2Fmostbet-casino.net%2F&visit_id=faefea4830df
+      21.2s landing: other_gambling BrunoSpin (gambling_words_unrecognized)
+== mostbet-casino3.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      25.9s open https://mostbet-casino3.com/ (referer Google) phone → HTTP 200, https://mostbet-casino3.com/
+      36.9s link https://gotogame1.com/G93Zfv?sub_id_1=1094&sub_id_10=Mostbet+Casino (scan: Luckygem) not on the page now; page now: mostbet Mostbet, title 'Most Bet Casino en Ligne ▷ Promotion 3000€ + 300 Tours Gratu'
+  -- attempt link1: link_not_found
+      23.1s open https://mostbet-casino3.com/ (referer Google) phone → HTTP 200, https://mostbet-casino3.com/
+      34.1s link https://gotogame1.com/G93Zfv?sub_id_1=1094&amp;sub_id_10=Mostbet+Casino (scan: via gotogame1.com) not on the page now; page now: mostbet Mostbet, title 'Most Bet Casino en Ligne ▷ Promotion 3000€ + 300 Tours Gratu'
+  -- attempt cta0: open_failed
+      16.0s open https://mostbet-casino3.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       7.0s open http://mostbet-casino3.com/ (referer Google) phone → HTTP 200, https://mostbet-casino3.com/
+       9.8s call to action #1: 'Jouer Maintenant'
+      13.5s click at 206,369
+      23.0s left the site → https://winhero.com/fr/?stag=92498_6b32ddca24598ca20d816927&aff_sub2=61aeede440a4&http_referrer=https%3A%2F%2Fmostbet-ca
+      23.0s landing: other_gambling Winhero (gambling_words_unrecognized)
+== mostbet-casino55.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      13.2s open https://mostbet-casino55.com/ (referer Google) phone → HTTP 200, https://mostbet-casino55.com/
+      24.1s link https://gotogame1.com/G93Zfv?sub_id_1=1093&sub_id_10=Mostbet+Casino (scan: Luckygem) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino ▷ Bonus 3000€ + 300Free Spins | Most Bet'
+  -- attempt link1: open_failed
+      23.0s open https://mostbet-casino55.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       8.1s open http://mostbet-casino55.com/ (referer Google) phone → HTTP 200, https://mostbet-casino55.com/
+      19.0s link https://gotogame1.com/G93Zfv?sub_id_1=1093&amp;sub_id_10=Mostbet+Casino (scan: via gotogame1.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino ▷ Bonus 3000€ + 300Free Spins | Most Bet'
+  -- attempt cta0: landed
+      14.1s open http://mostbet-casino55.com/ (referer Google) phone → HTTP 200, https://mostbet-casino55.com/
+      16.9s call to action #1: 'Jouer Maintenant'
+      20.3s click at 149,328
+      27.9s left the site → https://www.brunospin.com/fr/casino?http_referrer=https%3A%2F%2Fmostbet-casino55.com%2F&visit_id=bb73c6e7b28f
+      28.0s landing: other_gambling BrunoSpin (gambling_words_unrecognized)
+== mostbetcasinovip.com [mono_other] → ACCEPTED
+  -- attempt link0: clicked_stayed
+      12.7s open https://mostbetcasinovip.com/ → HTTP 200, https://mostbetcasinovip.com/
+      15.5s link https://mostbetcasinovip.com/go/ (scan: Luckygem) found: 'Casino'
+      19.8s click at 465,41
+      61.6s stayed on the site: https://mostbetcasinovip.com/go/?__cf_chl_tk=CnJuejNwmZHqEBkH8UJMYPtl4lrGRqF2kRDAUUQWhEx2hTUqWsZwJozFZGD9vXAt853hFqQtaH_
+  -- attempt link0: landed
+      16.1s open https://mostbetcasinovip.com/ → HTTP 200, https://mostbetcasinovip.com/
+      18.9s link https://mostbetcasinovip.com/go/ (scan: Luckygem) found: 'Casino'
+      23.2s click at 465,41
+      41.9s left the site → https://www.brunospin.com/fr/casino?http_referrer=https%3A%2F%2Fmostbetcasinovip.com%2F&visit_id=271fcdc592f4
+      42.1s landing: other_gambling BrunoSpin (gambling_words_unrecognized)
+== mostbet-france.org [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      17.5s open https://mostbet-france.org/ → HTTP 200, https://mostbet-france.org/
+      20.1s link https://mostbet-france.org/play (scan: 1win) found: 'Gates of Olympus'
+      24.2s click at 401,230
+      24.7s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      31.2s left the site → https://luckyboom.com/nl/?stag=74585_6b32de5d602f8100d42bad4a&cmp=174443&prm=197862&sub1=6b32de5d71cbe600016e9146-18926&
+      31.2s landing: other_gambling Luckyboom (gambling_words_unrecognized)
+== mostbet-casino.fr [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       7.5s open https://mostbet-casino.fr/ (referer Google) phone → HTTP 200, https://mostbet-casino.fr/
+      18.5s link https://gotogame1.com/G93Zfv?sub_id_1=1305&sub_id_10=Mostbet+Casino (scan: Luckygem) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino 🎖️ Bonus 3000€ + 300 Tours Gratuits - Most Be'
+  -- attempt link1: open_failed
+       7.1s open https://mostbet-casino.fr/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link1: link_not_found
+       5.8s open http://mostbet-casino.fr/ (referer Google) phone → HTTP 200, https://mostbet-casino.fr/
+      16.9s link https://gotogame1.com/G93Zfv?sub_id_1=1305&amp;sub_id_10=Mostbet+Casino (scan: luckygem7.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino 🎖️ Bonus 3000€ + 300 Tours Gratuits - Most Be'
+  -- attempt cta0: open_failed
+      17.8s open http://mostbet-casino.fr/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetcasino-fr.eu.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      16.4s open https://mostbetcasino-fr.eu.com/ → HTTP 200, https://mostbetcasino-fr.eu.com/
+      27.3s link https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=nav-app&brand=M (scan: Casea) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino En Ligne France : Jeux, Bonus, Application Mo'
+  -- attempt cta0: landed
+       5.9s open https://mostbetcasino-fr.eu.com/ → HTTP 200, https://mostbetcasino-fr.eu.com/
+       8.7s call to action #1: 'Fruits-n-Appetizers'
+      13.3s click at 122,360
+      20.4s left the site → https://spinnfoxx.com/?stag=45067_6b32de91003e2061b3efbb78&clickid=dcpdt48o0vrc73bjopvg&cmp=85062&prm=98854&sign-up=moda
+      28.4s landing: non_gambling Loading https://www.spinfox3.com/?stag=45067_6b32de91003e206 (no_gambling_words)
+  -- attempt cta1: landed
+       7.9s open https://mostbetcasino-fr.eu.com/ → HTTP 200, https://mostbetcasino-fr.eu.com/
+      10.8s call to action #2: 'Jouer maintenant'
+      14.5s click at 164,360
+      21.0s left the site → https://www.spinfox3.com/fr?sign-up=modal
+      21.1s landing: other_gambling Casino & Sport (gambling_words_unrecognized)
+== mostbet-fr.eu.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      31.8s open https://mostbet-fr.eu.com/ → HTTP 200, https://mostbet-fr.eu.com/
+      42.7s link https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=nav-bonus&brand (scan: Casea) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Online France : Bonus, Jeux, Application Mobi'
+  -- attempt cta0: open_failed
+      14.2s open https://mostbet-fr.eu.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       6.6s open http://mostbet-fr.eu.com/ → HTTP 200, https://mostbet-fr.eu.com/
+       9.5s call to action #1: 'Jouer maintenant'
+      13.1s click at 164,337
+      51.2s left the site → https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=hero-play&brand=Mostbet&source=&fir
+      51.3s landing: other_gambling Erreur de chargement de la page (gambling_words_unrecognized)
+  -- attempt cta1: open_failed
+      23.5s open http://mostbet-fr.eu.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET

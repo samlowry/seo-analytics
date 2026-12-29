@@ -1,0 +1,11 @@
+7 to record, 0 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 188.214.122.92
+[0] OK  1x mb_page_other   arabic-casino.best             
+[1] OK  1x mb_page_other   alrouletteonline.com           
+[1] OK  2x mb_page_other   bettingegypt.com               
+[0] REJ 4x mb_page_other   aviator-eg.com                 open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 4x mb_page_other   mightytips.tv                  open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x mb_page_other   topcasinoegypt.com             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 6x mb_page_other   xn--igbhb6b1ejmbcpbuh.com      link_not_found: no call to action #3

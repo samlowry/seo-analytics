@@ -1,0 +1,190 @@
+== cleanix-service.de [mb_page_other] → REJECTED: no other brand recognised on the page (non_gambling 403 Forbidden)
+  -- attempt page0: shown
+       4.3s open https://cleanix-service.de/ (referer Google) → HTTP 403, https://cleanix-service.de/
+       7.0s page brand by content: non_gambling 403 Forbidden
+       9.8s cursor to brand mark <H1> 'Forbidden'
+      15.9s scrolled down two screens and back
+== casinos-mostbet.com [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      12.1s open https://casinos-mostbet.com/ → HTTP 200, https://casinos-mostbet.com/
+      15.0s page brand by content: mostbet Mostbet
+      19.6s cursor to brand mark <A> 'Mostbet'
+      25.9s scrolled down two screens and back
+== mostbet-germany.org [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      13.5s open https://mostbet-germany.org/ → HTTP 200, https://mostbet-germany.org/
+      16.2s link https://mostbet-germany.org/play (scan: 1win) found: 'Le Cowboy'
+      20.4s click at 401,239
+      20.8s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      27.0s left the site → https://www.crownpokies4.com/de/users/sign_up?stag=248831_6b32e73d322b17502c2f737a&cmp=497768&tr_src=seo_cross_brand&tra
+      27.0s landing: other_gambling Crown Pokies (gambling_words_unrecognized)
+== mostbet-offiziell.de [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.4s open https://mostbet-offiziell.de/ → HTTP 200, https://mostbet-offiziell.de/
+      17.1s link https://rollix.top/xdtjSq9I (scan: Lizaro) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino 🎰 DE: Jetzt starten & fette Gewinne holen!'
+  -- attempt cta0: open_failed
+      16.5s open https://mostbet-offiziell.de/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       6.8s open http://mostbet-offiziell.de/ → HTTP 200, https://mostbet-offiziell.de/
+       9.3s call to action #1: 'Registrieren'
+      13.4s click at 1135,32
+      13.7s new tab https://rollix.top/HxdbwvkF?sub_id_5=home--header-menu-reg → opened in the recorded page
+      20.0s left the site → https://crusado-g.com/de/registration/tw4c42yd
+      20.0s landing: other_gambling Crusado (gambling_words_unrecognized)
+== are-musikverlag.de [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      14.0s open https://are-musikverlag.de/ → HTTP 200, https://www.are-musikverlag.de/
+      24.8s link https://zeusshow.today/gsLn8K17?utm_campaign=redirect_are-musikverlag.de&utm_source=redirect_depbn&u (scan: betmatch2.de) not on the page now; page now: mostbet Mostbet, title 'MostBet DE: Offizielle Website des Casinos und Sportwetten'
+  -- attempt cta0: open_failed
+       6.3s open https://are-musikverlag.de/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       6.8s open http://are-musikverlag.de/ → HTTP 200, https://www.are-musikverlag.de/
+       9.4s call to action #1: 'Registrieren'
+      13.5s click at 1179,74
+      21.1s left the site → https://betmatch2.de/de/registration?utm_source=redirect_depbn&utm_content=redirect_placement&utm_term=redirect_Mostbet&
+      21.1s landing: other_gambling BetMatch Registrierung (gambling_words_unrecognized)
+== dimsan.de [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      15.2s open https://dimsan.de/ → HTTP 200, https://dimsan.de/
+      26.2s link https://toptraffgo.top/st/?domain=dimsan.de&sub0=&src=NoBrand&sub1=nobrand&sub2=&sub3=grecha (scan: via toptraffgo.top) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino 2026 – 500% bis 1.600 € + 455 Freispiele + 30'
+  -- attempt cta0: clicked_stayed
+       6.7s open https://dimsan.de/ → HTTP 200, https://dimsan.de/
+       9.5s call to action #1: 'Jetzt spielen'
+      13.4s click at 225,192
+      52.5s stayed on the site: https://dimsan.de/
+  -- attempt cta1: landed
+       6.6s open https://dimsan.de/ → HTTP 200, https://dimsan.de/
+       9.5s call to action #2: 'CASINO'
+      13.6s click at 980,39
+      24.4s left the site → https://slotornado.com/de/registration?refcode=s74498s&sub0=nobrand&sub1=none&sub2=dimsan.de&sub3=/&sub4=grecha&sub5=Ger
+      24.6s landing: other_gambling Slotornado (gambling_words_unrecognized)
+== mostbetcasino1.pro [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      17.8s open https://mostbetcasino1.pro/ → HTTP 200, https://mostbetcasino1.pro/
+      28.8s link https://globalisation.pro/ccv9cSJT?utm_campaign=redirect_mostbetcasino1.pro_mostbetcasino1.pro&utm_s (scan: royalsea1.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino – Ihre Plattform für spannende Spiele'
+  -- attempt cta0: open_failed
+       7.4s open https://mostbetcasino1.pro/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       7.1s open http://mostbetcasino1.pro/ → HTTP 200, https://mostbetcasino1.pro/
+       9.7s call to action #1: 'Registration'
+      13.8s click at 658,46
+      53.0s stayed on the site: https://mostbetcasino1.pro/registration/
+  -- attempt cta1: clicked_stayed
+      37.2s open http://mostbetcasino1.pro/ → HTTP 200, https://mostbetcasino1.pro/
+      39.8s call to action #2: 'Erhalten Sie einen Bonus!'
+      43.2s click at 442,220
+      82.4s stayed on the site: https://mostbetcasino1.pro/
+  -- attempt cta2: clicked_stayed
+       6.8s open http://mostbetcasino1.pro/ → HTTP 200, https://mostbetcasino1.pro/
+       9.4s call to action #3: 'Mostbet Casino'
+      13.5s click at 310,46
+      52.6s stayed on the site: https://mostbetcasino1.pro/
+== dogandesign.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      10.3s open https://dogandesign.net/ → HTTP 200, https://dogandesign.net/
+      21.9s link https://toptraffgo.top/st/?domain=dogandesign.net&sub0=&src=NoBrand&sub1=nobrand&sub2=&sub3=grecha (scan: via toptraffgo.top) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino – 125% Bonus bis 300€ + 125 Freispiele | Jetz'
+  -- attempt cta0: landed
+       5.3s open https://dogandesign.net/ → HTTP 200, https://dogandesign.net/
+       8.1s call to action #1: 'Jetzt kostenlos registrieren'
+      12.0s click at 640,294
+      42.8s left the site → https://slotornado.com/de/registration?refcode=s74498s&sub0=nobrand&sub1=none&sub2=dogandesign.net&sub3=/&sub4=grecha&su
+      43.0s landing: other_gambling Slotornado (gambling_words_unrecognized)
+== mostbet-bet.de [bait] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_REDIRECT_LOOP
+  -- attempt link0: open_failed
+       9.3s open https://mostbet-bet.de/ → failed: Error: Page.goto: NS_ERROR_REDIRECT_LOOP
+  -- attempt link0: open_failed
+       8.0s open http://mostbet-bet.de/ → failed: Error: Page.goto: NS_ERROR_REDIRECT_LOOP
+== mostbet-hub.com [mono_other] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      21.6s open https://mostbet-hub.com/ → HTTP 200, https://mostbet-hub.com/
+      24.4s page brand by content: mostbet Mostbet
+      26.4s cursor to brand mark <IMG> 'Mostbet'
+      32.5s scrolled down two screens and back
+== mostbet2de.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+       7.0s open https://mostbet2de.com/ → HTTP 200, https://mostbet2de.com/
+      18.1s link https://gotraf.com/zpzTm6 (scan: via gotraf.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet - Offizielle Website in Deutschland: Wetten & Casino'
+  -- attempt cta0: open_failed
+       7.1s open https://mostbet2de.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: landed
+       6.7s open http://mostbet2de.com/ → HTTP 200, https://mostbet2de.com/
+       9.6s call to action #1: 'SIGN UP'
+      13.9s click at 1111,30
+      14.8s new tab https://gotraf.com/zpzTm6 → opened in the recorded page
+      21.4s left the site → https://gotraf.com/zpzTm6
+      29.4s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: open_failed
+      14.8s open http://mostbet2de.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== franziskavonkempis.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: link_not_found
+      20.4s open https://franziskavonkempis.com/ → HTTP 200, https://franziskavonkempis.com/
+      31.2s link https://xxxreff.xyz/3SbMqc?source=mostbets-deutschland.de (scan: 593nv.casino) not on the page now; page now: non_gambling Franziska von Kempis, title 'Franziska von Kempis – Household money, explained'
+  -- attempt cta0: open_failed
+      16.2s open https://franziskavonkempis.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta0: clicked_stayed
+       6.8s open http://franziskavonkempis.com/ → HTTP 200, https://franziskavonkempis.com/
+      10.5s call to action #1: 'A budget that survives a bad month'
+      13.9s click at 1027,401
+      53.1s stayed on the site: https://franziskavonkempis.com/2026/12/10/a-budget-that-survives-a-bad-month/
+  -- attempt cta1: clicked_stayed
+       6.6s open http://franziskavonkempis.com/ → HTTP 200, https://franziskavonkempis.com/
+      10.3s call to action #2: 'Budgeting'
+      13.9s click at 909,308
+      53.1s stayed on the site: https://franziskavonkempis.com/category/budgeting/
+  -- attempt cta2: open_failed
+      18.9s open http://franziskavonkempis.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetcasino.de [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       5.9s open https://mostbetcasino.de/ → HTTP 200, https://sedo.com/search/details/?domain=mostbetcasino.de&campaignId=329145&origin=sales_lander_15
+      16.5s link https://globalisation.pro/ccv9cSJT?utm_campaign=redirect_mostbetcasino1.pro_mostbetcasino1.pro&utm_s (scan: 1bet-match.com) not on the page now; page now: mostbet Mostbet, title 'mostbetcasino.de steht zum Verkauf - Sedo.com'
+  -- attempt cta0: link_not_found
+       5.5s open https://mostbetcasino.de/ → HTTP 503, https://sedo.com/search/details/?domain=mostbetcasino.de&campaignId=329145&origin=sales_lander_15
+       8.2s no call to action #1 on the page; page now: non_gambling The page is temporarily unavailable, title 'The page is temporarily unavailable'
+  -- attempt cta1: open_failed
+      14.6s open https://mostbetcasino.de/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: link_not_found
+       6.4s open http://mostbetcasino.de/ → HTTP 200, https://sedo.com/search/details/?domain=mostbetcasino.de&campaignId=329145&origin=sales_lander_15
+       9.0s no call to action #2 on the page; page now: mostbet Mostbet, title 'mostbetcasino.de steht zum Verkauf - Sedo.com'
+  -- attempt cta2: link_not_found
+       5.6s open http://mostbetcasino.de/ → HTTP 503, https://sedo.com/search/details/?domain=mostbetcasino.de&campaignId=329145&origin=sales_lander_15
+       8.2s no call to action #3 on the page; page now: non_gambling The page is temporarily unavailable, title 'The page is temporarily unavailable'
+== mostbetde.com.de [mono_other] → ACCEPTED
+  -- attempt link0: landed
+       6.3s open https://mostbetde.com.de/ → HTTP 200, https://mostbetde.com.de/
+       9.1s link https://mostbetde.com.de/go/ (scan: WAF Block) found: 'Jetzt anmelden'
+      13.2s click at 1044,31
+      23.9s left the site → https://slotornado.com/de/registration?refcode=s74498s&sub0=nobrand&sub1=none&sub2=mostbetde.com.de&sub3=none&sub4=onizu
+      24.1s landing: other_gambling Slotornado (gambling_words_unrecognized)
+== mostbetonlinede.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: clicked_stayed
+       6.0s open https://mostbetonlinede.com/ → HTTP 200, https://mostbetonlinede.com/
+       8.8s link https://mostbetonlinede.com/play/ (scan: Loading https://sp1n1278line.com/de/?mid=301808_2122492&flui) found: 'Aktionen'
+      13.1s click at 562,46
+      52.3s stayed on the site: https://mostbetonlinede.com/
+  -- attempt link0: open_failed
+      13.9s open https://mostbetonlinede.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: landed
+       7.0s open http://mostbetonlinede.com/ → HTTP 200, https://mostbetonlinede.com/
+       9.6s link https://mostbetonlinede.com/play/ (scan: Loading https://sp1n1278line.com/de/?mid=301808_2122492&flui) found: 'Aktionen'
+      13.7s click at 562,46
+      21.2s left the site → https://redirect-path.com/?s=169&ref=bb_w275837c420099l26939p3686_sub_id_1&encoded_url=I3BvcHVwLXJlZw==&sub_id=sub_id_1
+      29.3s landing: non_gambling Loading https://redirect-path.com/away.php?visitorId=6b33197 (no_gambling_words)
+  -- attempt cta0: open_failed
+       5.8s open http://mostbetonlinede.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== tinel-brand.de [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      19.0s open https://tinel-brand.de/ → HTTP 200, https://tinel-brand.de/
+      29.9s link https://toptraffgo.top/st/?domain=tinel-brand.de&sub0=&src=NoBrand&sub1=nobrand&sub2=&sub3=grecha (scan: via toptraffgo.top) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Deutschland – Offizieller Testbericht 2026'
+  -- attempt cta0: clicked_stayed
+       6.6s open https://tinel-brand.de/ → HTTP 200, https://tinel-brand.de/
+       9.3s call to action #1: '300€ Bonus sichern'
+      13.2s click at 210,393
+      52.4s stayed on the site: https://tinel-brand.de/
+  -- attempt cta1: open_failed
+       8.7s open https://tinel-brand.de/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt cta1: landed
+       5.3s open http://tinel-brand.de/ → HTTP 200, https://tinel-brand.de/
+       9.0s call to action #2: 'JETZT SPIELEN'
+      13.4s click at 1107,32
+      24.1s left the site → https://slotornado.com/de/registration?refcode=s74498s&sub0=nobrand&sub1=none&sub2=tinel-brand.de&sub3=/&sub4=grecha&sub
+      24.3s landing: other_gambling Slotornado (gambling_words_unrecognized)
