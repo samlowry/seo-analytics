@@ -2,3 +2,35 @@
 /Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
   alias(globals(), "camoucore.camoucat")
 exit IP for geoip: 74.118.126.138
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[5] OK  1x url_page        asportsi.com                   
+[5] OK  1x mb_page_other   bestbettingcasinos.com         
+[2] REJ 4x url_page        africatopsports.com            landed on non_gambling Attention Required!
+[0] REJ 4x url_page        aquaseal.me                    landed on mostbet Mostbet
+[2] OK  1x url_page        drpinkeshthakkar.com           
+[4] REJ 3x mb_page_other   betbrain.com                   clicked_stayed
+[3] REJ 4x url_page        artysoul.net                   clicked_stayed
+[5] REJ 4x url_page        cyrusproximity.com             error page: about:neterror netReset
+[4] OK  1x mb_page_other   fr.johnnybet.com               
+[1] REJ 4x mb_page_other   aicloud.com.tr                 clicked_stayed
+[2] OK  3x url_page        forum.askgamblers.com          
+[0] REJ 4x url_page        emvisao.com                    landed on mostbet Mostbet
+[0] OK  1x mb_page_other   johnnybet.com                  
+[2] REJ 2x redirect_other  howtofight.fr                  no_redirect
+[5] REJ 4x mb_page_other   gamblerslab.com                clicked_stayed
+[4] REJ 4x url_page        grenoblefoot.info              clicked_stayed
+[4] REJ 3x mono_other      mostbet-app.world              link_not_found: no call to action #3
+[0] REJ 2x redirect_other  les1001creas.fr                no_redirect
+[1] REJ 4x url_page        hitxgh.com                     clicked_stayed
+[3] REJ 4x url_page        fr.revieweek.com               clicked_stayed
+[0] OK  1x mono_other      mostbet-mar.net                
+[1] REJ 3x mono_other      mostbet-mobile.app             link_not_found: no call to action #3
+[1] OK  1x mb_page_other   nodepositfriend.org            
+[1] OK  1x mb_page_other   nyerogep.com                   
+[5] REJ 7x mono_other      most-bet.com.pt                landed on mostbet Mostbet
+[3] REJ 3x mono_other      mostbet-nepal.org              clicked_stayed
+[0] REJ 7x mono_other      mostbetmorocco.net             link_not_found: no call to action #3
+[4] REJ 3x mono_other      mostbet-aviator.ink            error page: about:neterror netReset
+[2] REJ 4x mb_page_other   m.johnnybetru.com              clicked_stayed
+[3] REJ 2x mb_page_other   yeewu.net                      link_not_found: no element with /ar/
+[1] REJ 5x mono_other      promow.in                      landed on non_gambling 1win
