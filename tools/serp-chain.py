@@ -283,7 +283,7 @@ async def main():
     async with AsyncCamoufox(headless=True, geoip=ip or True, humanize=False, i_know_what_im_doing=True,
                              exclude_addons=[DefaultAddons.UBO], proxy={"server": f"socks5://{u.hostname}:{u.port}"},
                              # a button that opens the casino with window.open after an async step is a popup to Firefox
-                             firefox_user_prefs={"dom.disable_open_during_load": False, "dom.popup_maximum": -1,
+                             firefox_user_prefs={"media.volume_scale": "0.0", "dom.disable_open_during_load": False, "dom.popup_maximum": -1,
                                                  "privacy.popups.showBrowserMessage": False}) as browser:
 
         async def home_of(ctx, h):
