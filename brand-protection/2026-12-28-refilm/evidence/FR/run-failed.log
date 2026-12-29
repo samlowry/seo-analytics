@@ -11,3 +11,8 @@ exit IP for geoip: 159.26.112.12
 [0] OK  1x mono_other      mostbet-france.org             
 [1] REJ 4x mono_other      mostbet-casino.fr              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [0] OK  3x mono_other      mostbetcasino-fr.eu.com        
+1 to record, 8 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 159.26.112.12
+[5] OK  3x mono_other      mostbet-casino.fr              

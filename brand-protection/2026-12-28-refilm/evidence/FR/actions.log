@@ -140,3 +140,26 @@
       51.3s landing: other_gambling Erreur de chargement de la page (gambling_words_unrecognized)
   -- attempt cta1: open_failed
       23.5s open http://mostbet-fr.eu.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-casino.fr [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      26.5s open https://mostbet-casino.fr/ (referer Google) phone → HTTP 200, https://mostbet-casino.fr/
+      52.5s link https://gotogame1.com/G93Zfv?sub_id_1=1305&sub_id_10=Mostbet+Casino (scan: Luckygem) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino 🎖️ Bonus 3000€ + 300 Tours Gratuits - Most Be'
+  -- attempt link1: link_not_found
+      14.9s open https://mostbet-casino.fr/ (referer Google) phone → HTTP 200, https://mostbet-casino.fr/
+      25.8s link https://gotogame1.com/G93Zfv?sub_id_1=1305&amp;sub_id_10=Mostbet+Casino (scan: luckygem7.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino 🎖️ Bonus 3000€ + 300 Tours Gratuits - Most Be'
+  -- attempt cta0: landed
+       5.5s open https://mostbet-casino.fr/ (referer Google) phone → HTTP 200, https://mostbet-casino.fr/
+       8.3s call to action #1: 'Jouer Maintenant'
+      11.6s click at 149,328
+      34.8s left the site → https://winhero.com/fr/?stag=92498_6b33420c4f8d7bf2ec0df9a8&aff_sub2=09474f2165b6&http_referrer=https%3A%2F%2Fmostbet-ca
+      34.8s landing: other_gambling Winhero (gambling_words_unrecognized)
+== mostbet-fr.eu.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      16.0s open https://mostbet-fr.eu.com/ → HTTP 200, https://mostbet-fr.eu.com/
+      30.5s link https://vip.w1ncasino.org/click?key=bcb09393f8e24f3db9f0df4e253f1012&page=index&link=nav-bonus&brand (scan: Casea) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Online France : Bonus, Jeux, Application Mobi'
+  -- attempt cta0: landed
+       7.7s open https://mostbet-fr.eu.com/ → HTTP 200, https://mostbet-fr.eu.com/
+      10.5s call to action #1: 'Jouer maintenant'
+      14.1s click at 164,335
+      20.7s left the site → https://www.spinfox3.com/es?sign-up=modal
+      20.8s landing: other_gambling Casino y Deportes (gambling_words_unrecognized)

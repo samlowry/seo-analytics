@@ -76,3 +76,32 @@
   -- attempt cta2: link_not_found
       27.9s open https://mostsbetcasino.com/ → HTTP 403, https://mostsbetcasino.com/
       30.4s no call to action #3 on the page; page now: other_gambling Access to this website is restricted, title 'Access to this website is restricted'
+== mostbet-ca.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      30.1s open https://mostbet-ca.net/ → HTTP 200, https://www.mostbet-ca.net/
+      40.7s link https://mostbet-ca.net/click/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Official Site ᐉ Mostbet Login'
+  -- attempt cta0: landed
+       6.8s open https://mostbet-ca.net/ → HTTP 200, https://www.mostbet-ca.net/
+       9.3s call to action #1: 'Play now'
+      13.0s click at 640,311
+      15.9s new tab https://casoola.com/registration?mid=247633_2022686&fluid=42fb0762-e568-4017-972e-42d44854663a&subid=rezerv&clickid=15br → opened in the recorded page
+      27.3s left the site → https://casoola.com/fr/registration?mid=247633_2022686&fluid=42fb0762-e568-4017-972e-42d44854663a&subid=rezerv&clickid=1
+      27.3s landing: other_gambling Casoola (gambling_words_unrecognized)
+== mostbet-ca.org [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      26.4s open https://mostbet-ca.org/ → HTTP 200, https://www.mostbet-ca.org/
+      37.0s link https://mostbet-ca.org/out/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Official Site ᐉ Mostbet Login'
+  -- attempt cta0: landed
+       7.1s open https://mostbet-ca.org/ → HTTP 200, https://www.mostbet-ca.org/
+       9.7s call to action #1: 'Play now'
+      13.3s click at 640,311
+      18.8s new tab https://csl--07cs.com/registration?mid=247633_2022686&fluid=1f03f860-2111-4fe3-97f5-47f6cb175160&subid=rezerv&clickid=tn → opened in the recorded page
+      53.8s left the site → https://casoola.com/ca/registration
+      61.9s landing: non_gambling Casoola (no_gambling_words)
+  -- attempt cta1: landed
+       6.5s open https://mostbet-ca.org/ → HTTP 200, https://www.mostbet-ca.org/
+       9.0s call to action #2: 'Register'
+      13.2s click at 1222,33
+      17.0s new tab https://csl--07cs.com/registration?mid=247633_2022686&fluid=ec910801-3c5a-4114-96e6-c9eff84d7859&subid=rezerv&clickid=tn → opened in the recorded page
+      52.0s left the site → https://casoola.com/ca/registration?mid=247633_2022686&fluid=ec910801-3c5a-4114-96e6-c9eff84d7859&subid=rezerv&clickid=t
+      52.0s landing: other_gambling Casoola (gambling_words_unrecognized)

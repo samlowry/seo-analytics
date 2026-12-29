@@ -36,3 +36,23 @@ exit IP for geoip: 45.83.124.10
 [0] REJ 6x mono_other      studiocarnley.com              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [1] REJ 6x mono_other      ozgurlukcudemokrasi.com        link_not_found: no call to action #3
 [0] OK  3x mb_page_other   sunstripe.io                   
+15 to record, 28 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 45.83.124.10
+[5] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[0] REJ 2x mono_other      amp-best-play573.cfd           open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[4] REJ 5x mono_other      amp-game-super937.cfd          link_not_found: no call to action #3
+[2] REJ 5x mono_other      amp-site-best-77.cfd           link_not_found: no call to action #3
+[1] REJ 5x mono_other      amp-super-top815.cfd           link_not_found: no call to action #3
+[3] REJ 5x mono_other      amp-game-top915.cfd            link_not_found: no call to action #3
+[5] REJ 7x mono_other      antoshka.kz                    link_not_found: no element with https://mirror-bonus.com/index.php?key
+[0] REJ 4x mono_other      best-game-top539.cfd           link_not_found: no call to action #3
+[0] OK  2x mono_other      nadafund.org                   
+[3] REJ 5x mono_other      gloriaperezsalmeron.org        landed on mostbet Mostbet
+[4] REJ 4x mono_other      bet-lucky-top895.cfd           link_not_found: no call to action #3
+[0] REJ 4x mb_page_other   nandigramlive.com              link_not_found: no call to action #3
+[5] REJ 4x mono_other      mostbetaz-casinos.com          link_not_found: no call to action #3
+[2] REJ 5x mono_other      davidstuckenberg.com           landed on mostbet Mostbet
+[1] REJ 5x mono_other      emisco.eu                      landed on mostbet Mostbet
+[3] REJ 5x mono_other      studiocarnley.com              landed on mostbet Mostbet

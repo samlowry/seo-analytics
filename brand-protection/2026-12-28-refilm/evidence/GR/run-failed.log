@@ -8,3 +8,7 @@ exit IP for geoip: 45.92.33.172
 [1] REJ 1x mono_other      mostbet-casino-greece.com      bot_check: bot check did not clear by itself; not clicked
 [0] REJ 1x mono_other      mostbet-grc.com                bot_check: bot check did not clear by itself; not clicked
 [1] REJ 5x mono_other      mostbetcasino.net.gr           link_not_found: no call to action #3
+0 to record, 10 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 45.92.33.172

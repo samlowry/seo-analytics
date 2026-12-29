@@ -16,3 +16,15 @@ exit IP for geoip: 146.70.120.220
 [0] REJ 3x mono_other      mostbetcasinoy.com             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [1] REJ 2x mono_other      mostbets-hun.com               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [0] OK  2x mono_other      scholagraphidis.hu             
+7 to record, 13 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.120.220
+[0] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[5] OK  1x mono_other      1mostbet.net                   
+[2] REJ 5x mono_other      mostbet-hungary-casino.com     link_not_found: no call to action #3
+[5] OK  2x mono_other      mostbetcasinoy.com             
+[4] REJ 4x mono_other      mostbetcasino4.org             link_not_found: no call to action #3
+[3] REJ 4x mono_other      mostbetcasino247.net           link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbetcasino24.net            clicked_stayed
+[0] REJ 4x mono_other      mostbets-hun.com               open_failed: Error: Page.goto: NS_BINDING_ABORTED

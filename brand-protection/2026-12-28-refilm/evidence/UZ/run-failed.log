@@ -12,3 +12,12 @@ exit IP for geoip: 79.135.105.206
 [1] REJ 7x mono_other      mostbetkirish.com              clicked_stayed
 [0] REJ 5x mono_other      mostbetuzuzb.com               open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [1] REJ 6x mono_other      uz-mostbetkirish.com           clicked_stayed
+5 to record, 11 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 79.135.105.206
+[1] OK  3x mono_other      mostbet-uzbeki.com             
+[2] REJ 5x mono_other      mostbet-uz-uzb.com             link_not_found: no call to action #3
+[0] REJ 6x mono_other      mostbetuzuzb.com               link_not_found: no call to action #3
+[4] REJ 5x mono_other      uz-mostbetkirish.com           clicked_stayed
+[3] REJ 6x mono_other      mostbetkirish.com              clicked_stayed

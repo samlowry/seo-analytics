@@ -246,3 +246,189 @@
       43.5s click at 640,465
       51.4s left the site → https://1xlite-9737.pro/en/block?tag=d_1741723m_1599c_cipc
       51.4s landing: other_gambling 1xBet (fields:1xBet)
+== mostbet-t.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      27.8s open https://mostbet-t.com/ → HTTP 200, https://mostbet-t.com/
+      40.5s link https://mostbet-t.com/go/login (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Türkiye: Gerçek Para Casino Avantajları'
+  -- attempt cta0: landed
+      16.3s open https://mostbet-t.com/ → HTTP 200, https://mostbet-t.com/
+      19.0s call to action #1: 'Giriş'
+      23.1s click at 1063,35
+      35.8s left the site → https://tk45--tikitaka.com/en/registration?mid=235202_2195627&fluid=816e6714-ba93-47ba-a5ad-9f8dd681666f&clickid=01MB042
+      35.9s landing: other_gambling Tikitaka (gambling_words_unrecognized)
+== trmostbetapp.com [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      10.5s open https://trmostbetapp.com/ → HTTP 200, https://trmostbetapp.com/
+      21.9s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=39933 (scan: 17JL) not on the page now; page now: other_gambling Cafe Casino: Play Real Money Slots, Jackpots & Table Games, title 'Cafe Casino: Play Real Money Slots, Jackpots & Table Games'
+  -- attempt cta0: landed
+       6.5s open https://trmostbetapp.com/ → HTTP 200, https://trmostbetapp.com/
+       9.4s call to action #1: 'Play Now'
+      19.0s click at 510,330
+      19.9s new tab https://www.atm777j.com/?business_id=2898665 → opened in the recorded page
+      28.0s left the site → https://www.atm777j.com/?business_id=2898665
+      28.1s landing: other_gambling ATM777 (gambling_words_unrecognized)
+== mostsbet.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      48.7s open https://mostsbet.com/ (referer Google) phone → HTTP 200, https://mostsbet.com/
+      60.4s link https://t2po.com/hizli-giris (scan: poliwin251.com) not on the page now; page now: other_gambling mostsbet.com is registered at Namecheap, title 'mostsbet.com is registered at Namecheap'
+  -- attempt link1: link_not_found
+       9.9s open https://mostsbet.com/ (referer Google) phone → HTTP 200, https://mostsbet.com/
+      21.3s link https://t2m.co/okanparavan (scan: Herkülbet) not on the page now; page now: other_gambling mostsbet.com is registered at Namecheap, title 'mostsbet.com is registered at Namecheap'
+  -- attempt cta0: link_not_found
+       7.4s open https://mostsbet.com/ (referer Google) phone → HTTP 200, https://mostsbet.com/
+      10.9s no call to action #1 on the page; page now: other_gambling mostsbet.com is registered at Namecheap, title 'mostsbet.com is registered at Namecheap'
+  -- attempt cta1: link_not_found
+       7.9s open https://mostsbet.com/ (referer Google) phone → HTTP 200, https://mostsbet.com/
+      11.2s no call to action #2 on the page; page now: other_gambling mostsbet.com is registered at Namecheap, title 'mostsbet.com is registered at Namecheap'
+  -- attempt cta2: link_not_found
+       6.9s open https://mostsbet.com/ (referer Google) phone → HTTP 200, https://mostsbet.com/
+      10.3s no call to action #3 on the page; page now: other_gambling mostsbet.com is registered at Namecheap, title 'mostsbet.com is registered at Namecheap'
+== mostbetclub.com [mono_other] → REJECTED: link_not_found: no element with https://t2m.co/OA0Tg43
+  -- attempt link0: link_not_found
+      46.7s open https://mostbetclub.com/ → HTTP 403, https://mostbetclub.com/
+      57.5s link https://roysshort.com/ceoRoys (scan: www.casinoroys422.com) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link1: link_not_found
+       9.4s open https://mostbetclub.com/ → HTTP 403, https://mostbetclub.com/
+      20.3s link https://grndbt.top/zsxpt5 (scan: www.grandbahis1090.com) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link2: link_not_found
+       5.5s open https://mostbetclub.com/ → HTTP 403, https://mostbetclub.com/
+      16.3s link https://t.ly/netbahisaff?btag=1524 (scan: www.467netbahis.com) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link3: link_not_found
+       5.6s open https://mostbetclub.com/ → HTTP 403, https://mostbetclub.com/
+      16.5s link https://t.ly/betraaff?btag=2264 (scan: www.752betra.com) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link4: link_not_found
+       5.2s open https://mostbetclub.com/ → HTTP 403, https://mostbetclub.com/
+      16.0s link https://t2m.co/OA0Tg43 (scan: www.rekorbet674.com) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+== trmostbet.info [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+      49.3s open https://trmostbet.info/ → HTTP 200, https://trmostbet.info/
+      60.5s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=37038 (scan: 17JL) not on the page now; page now: other_gambling Cafe Casino: Play Real Money Slots, Jackpots & Table Games, title 'Cafe Casino: Play Real Money Slots, Jackpots & Table Games'
+  -- attempt cta0: clicked_stayed
+       8.6s open https://trmostbet.info/ → HTTP 200, https://trmostbet.info/
+      11.5s call to action #1: 'Download App'
+      15.0s click at 640,411
+      54.2s stayed on the site: https://trmostbet.info/fortune-apk.html
+  -- attempt cta1: clicked_stayed
+       6.0s open https://trmostbet.info/ → HTTP 200, https://trmostbet.info/
+       8.9s call to action #2: 'Join Now'
+      12.3s click at 640,349
+      51.5s stayed on the site: https://trmostbet.info/account-register.html
+  -- attempt cta2: landed
+       5.9s open https://trmostbet.info/ → HTTP 200, https://trmostbet.info/
+       8.9s call to action #3: 'Join Now & Play'
+      17.3s click at 640,91
+      18.3s new tab https://www.atm777j.com/?business_id=2898665 → opened in the recorded page
+      26.2s left the site → https://www.atm777j.com/?business_id=2898665
+      26.3s landing: other_gambling ATM777 (gambling_words_unrecognized)
+== mostbetguncel.com [mono_other] → ACCEPTED
+  -- attempt page0: shown
+      39.9s open https://mostbetguncel.com/ → HTTP 200, https://mostbetguncel.com/
+      42.7s page brand by content: mostbet Mostbet
+      42.7s Mostbet only in title/meta, logo says 'İçeriğe atla': another brand
+      44.7s cursor to brand mark <BODY> 'İçeriğe atla\n\n\n\t\t\t\n\t\t\t\n\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t'
+      50.8s scrolled down two screens and back
+== 2025mostbet.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      16.4s open https://2025mostbet.com/ (referer Google) phone → HTTP 403, https://2025mostbet.com/
+      29.2s link https://t2po.com/hizli-giris (scan: poliwin251.com) not on the page now; page now: mostbet Mostbet, title 'Access denied | 2025mostbet.com used Cloudflare to restrict '
+  -- attempt link1: link_not_found
+      21.9s open https://2025mostbet.com/ (referer Google) phone → HTTP 403, https://2025mostbet.com/
+      32.5s link https://t2m.co/okanparavan (scan: Herkülbet) not on the page now; page now: mostbet Mostbet, title 'Access denied | 2025mostbet.com used Cloudflare to restrict '
+  -- attempt cta0: link_not_found
+       6.7s open https://2025mostbet.com/ (referer Google) phone → HTTP 403, https://2025mostbet.com/
+       9.3s no call to action #1 on the page; page now: mostbet Mostbet, title 'Access denied | 2025mostbet.com used Cloudflare to restrict '
+  -- attempt cta1: link_not_found
+      26.3s open https://2025mostbet.com/ (referer Google) phone → HTTP 403, https://2025mostbet.com/
+      28.9s no call to action #2 on the page; page now: mostbet Mostbet, title 'Access denied | 2025mostbet.com used Cloudflare to restrict '
+  -- attempt cta2: link_not_found
+       5.8s open https://2025mostbet.com/ (referer Google) phone → HTTP 403, https://2025mostbet.com/
+       8.3s no call to action #3 on the page; page now: mostbet Mostbet, title 'Access denied | 2025mostbet.com used Cloudflare to restrict '
+== mostbetguncel.net [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      39.9s open https://mostbetguncel.net/ (referer Google) phone → HTTP 403, https://mostbetguncel.net/
+      50.5s link https://t2po.com/hizli-giris (scan: poliwin251.com) not on the page now; page now: mostbet Mostbet, title 'Access denied | mostbetguncel.net used Cloudflare to restric'
+  -- attempt link1: link_not_found
+       8.9s open https://mostbetguncel.net/ (referer Google) phone → HTTP 403, https://mostbetguncel.net/
+      19.4s link https://t2m.co/okanparavan (scan: Herkülbet) not on the page now; page now: mostbet Mostbet, title 'Access denied | mostbetguncel.net used Cloudflare to restric'
+  -- attempt cta0: link_not_found
+      12.1s open https://mostbetguncel.net/ (referer Google) phone → HTTP 403, https://mostbetguncel.net/
+      14.6s no call to action #1 on the page; page now: mostbet Mostbet, title 'Access denied | mostbetguncel.net used Cloudflare to restric'
+  -- attempt cta1: link_not_found
+       5.7s open https://mostbetguncel.net/ (referer Google) phone → HTTP 403, https://mostbetguncel.net/
+       8.2s no call to action #2 on the page; page now: mostbet Mostbet, title 'Access denied | mostbetguncel.net used Cloudflare to restric'
+  -- attempt cta2: link_not_found
+       5.7s open https://mostbetguncel.net/ (referer Google) phone → HTTP 403, https://mostbetguncel.net/
+       8.3s no call to action #3 on the page; page now: mostbet Mostbet, title 'Access denied | mostbetguncel.net used Cloudflare to restric'
+== mostbetgiris.ink [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      44.8s open https://mostbetgiris.ink/ (referer Google) phone → HTTP 200, https://mostbetgiris.ink/
+      56.4s link https://t2po.com/hizli-giris (scan: poliwin251.com) not on the page now; page now: mostbet Mostbet, title 'mostbetgiris.ink is registered at Namecheap'
+  -- attempt link1: link_not_found
+      10.3s open https://mostbetgiris.ink/ (referer Google) phone → HTTP 200, https://mostbetgiris.ink/
+      21.9s link https://t2m.co/okanparavan (scan: Herkülbet) not on the page now; page now: mostbet Mostbet, title 'mostbetgiris.ink is registered at Namecheap'
+  -- attempt link2: link_not_found
+      12.7s open https://mostbetgiris.ink/ (referer Google) phone → HTTP 200, https://mostbetgiris.ink/
+      24.0s link https://casibomxtr.com/ (scan: Casibom) not on the page now; page now: mostbet Mostbet, title 'mostbetgiris.ink is registered at Namecheap'
+  -- attempt cta0: link_not_found
+       7.0s open https://mostbetgiris.ink/ (referer Google) phone → HTTP 200, https://mostbetgiris.ink/
+      10.4s no call to action #1 on the page; page now: mostbet Mostbet, title 'mostbetgiris.ink is registered at Namecheap'
+  -- attempt cta1: link_not_found
+       7.4s open https://mostbetgiris.ink/ (referer Google) phone → HTTP 200, https://mostbetgiris.ink/
+      10.7s no call to action #2 on the page; page now: mostbet Mostbet, title 'mostbetgiris.ink is registered at Namecheap'
+  -- attempt cta2: link_not_found
+       7.9s open https://mostbetgiris.ink/ (referer Google) phone → HTTP 200, https://mostbetgiris.ink/
+      11.4s no call to action #3 on the page; page now: mostbet Mostbet, title 'mostbetgiris.ink is registered at Namecheap'
+== yenimostbet.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       6.7s open https://yenimostbet.com/ (referer Google) phone → HTTP 403, https://yenimostbet.com/
+      17.3s link https://t2po.com/hizli-giris (scan: poliwin251.com) not on the page now; page now: mostbet Mostbet, title 'Access denied | yenimostbet.com used Cloudflare to restrict '
+  -- attempt link1: link_not_found
+      11.1s open https://yenimostbet.com/ (referer Google) phone → HTTP 403, https://yenimostbet.com/
+      21.7s link https://t2m.co/okanparavan (scan: Herkülbet) not on the page now; page now: mostbet Mostbet, title 'Access denied | yenimostbet.com used Cloudflare to restrict '
+  -- attempt link2: link_not_found
+       5.7s open https://yenimostbet.com/ (referer Google) phone → HTTP 403, https://yenimostbet.com/
+      16.3s link https://casibomgirislink.com/ (scan: Casibom) not on the page now; page now: mostbet Mostbet, title 'Access denied | yenimostbet.com used Cloudflare to restrict '
+  -- attempt cta0: link_not_found
+       6.1s open https://yenimostbet.com/ (referer Google) phone → HTTP 403, https://yenimostbet.com/
+       8.6s no call to action #1 on the page; page now: mostbet Mostbet, title 'Access denied | yenimostbet.com used Cloudflare to restrict '
+  -- attempt cta1: link_not_found
+       6.2s open https://yenimostbet.com/ (referer Google) phone → HTTP 403, https://yenimostbet.com/
+       8.8s no call to action #2 on the page; page now: mostbet Mostbet, title 'Access denied | yenimostbet.com used Cloudflare to restrict '
+  -- attempt cta2: link_not_found
+       5.7s open https://yenimostbet.com/ (referer Google) phone → HTTP 403, https://yenimostbet.com/
+       8.2s no call to action #3 on the page; page now: mostbet Mostbet, title 'Access denied | yenimostbet.com used Cloudflare to restrict '
+== mostbetindir.info [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      40.0s open https://mostbetindir.info/ → HTTP 200, https://mostbetindir.info/
+      51.2s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=37039 (scan: 17JL) not on the page now; page now: other_gambling Cafe Casino: Real Money Online Slots, Blackjack & Fast Payou, title 'Cafe Casino: Real Money Online Slots, Blackjack & Fast Payou'
+  -- attempt cta0: clicked_stayed
+       9.3s open https://mostbetindir.info/ → HTTP 200, https://mostbetindir.info/
+      12.2s call to action #1: 'Play Now'
+      21.7s click at 789,268
+      61.0s stayed on the site: https://mostbetindir.info/
+  -- attempt cta1: landed
+       6.6s open https://mostbetindir.info/ → HTTP 200, https://mostbetindir.info/
+       9.5s call to action #2: 'Join Now and Win'
+      15.5s click at 640,289
+      16.6s new tab https://www.atm777j.com/?business_id=2898665 → opened in the recorded page
+      24.2s left the site → https://www.atm777j.com/?business_id=2898665
+      24.4s landing: other_gambling ATM777 (gambling_words_unrecognized)
+== mostbetgirisadresi.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      44.0s open https://mostbetgirisadresi.com/ → HTTP 200, https://mostbetgirisadresi.com/
+      54.9s link https://refpa28543.top/L?tag=d_51101m_1264c_bahiscisitelericom&site=51101&ad=1264 (scan: refpa28543.top) not on the page now; page now: mostbet Mostbet, title 'Mostbet, Mostbet Giriş, Mostbet Güncel Giriş Adresi'
+  -- attempt cta0: clicked_stayed
+       9.2s open https://mostbetgirisadresi.com/ → HTTP 200, https://mostbetgirisadresi.com/
+      11.8s call to action #1: 'Mostbet Güncel Giriş Adresi'
+      15.5s click at 178,147
+      54.6s stayed on the site: https://mostbetgirisadresi.com/mostbet-guncel-giris-adresi/
+  -- attempt cta1: clicked_stayed
+       6.2s open https://mostbetgirisadresi.com/ → HTTP 200, https://mostbetgirisadresi.com/
+       9.0s call to action #2: 'Mostbet Türkiye Güncel Giriş'
+      12.6s click at 1067,291
+      51.7s stayed on the site: https://mostbetgirisadresi.com/mostbet-turkiye-guncel-giris/
+  -- attempt cta2: clicked_stayed
+       5.8s open https://mostbetgirisadresi.com/ → HTTP 200, https://mostbetgirisadresi.com/
+       8.4s call to action #3: 'Mostbet Bonus Nedir'
+      11.9s click at 1039,361
+      51.1s stayed on the site: https://mostbetgirisadresi.com/mostbet-bonus-nedir/

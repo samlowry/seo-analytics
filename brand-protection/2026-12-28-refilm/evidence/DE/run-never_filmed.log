@@ -14,3 +14,13 @@ exit IP for geoip: 217.138.216.140
 [1] OK  1x mono_other      mostbetde.com.de               
 [0] REJ 4x mono_other      mostbetonlinede.com            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [1] OK  4x mono_other      tinel-brand.de                 
+4 to record, 12 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.138.216.140
+[0] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[2] OK  1x mono_other      mostbetonlinede.com            
+[5] OK  3x mono_other      mostbetcasino1.pro             
+[3] REJ 4x mono_other      mostbet2de.com                 landed on non_gambling
+[1] REJ 4x mono_other      franziskavonkempis.com         clicked_stayed

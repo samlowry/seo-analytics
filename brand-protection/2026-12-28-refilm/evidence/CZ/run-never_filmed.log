@@ -51,3 +51,21 @@ exit IP for geoip: 146.70.129.28
 [0] OK  1x mono_other      unicity-living.cz              
 [1] REJ 6x mono_other      schandara.cz                   open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [0] REJ 6x mono_other      zvonyprosumavu.cz              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+13 to record, 111 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.129.28
+[3] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[3] REJ 1x mono_other      mostbet-cz.eu                  no other brand recognised on the page (non_gambling Přístup na tuto we
+[0] OK  2x mb_page_other   botkymanie.cz                  
+[0] REJ 2x mono_other      mostbetscasino-cz.com          open_failed: Error: Page.goto: NS_ERROR_NET_ERROR_RESPONSE
+[5] REJ 5x mono_other      kameny-pardubice.cz            link_not_found: no call to action #3
+[2] OK  4x mono_other      mostbet-best1.com              
+[1] REJ 4x mono_other      foundbubbly.com                error page: about:neterror netReset
+[3] OK  3x mono_other      mostbetkasino.cz               
+[4] REJ 5x mono_other      hribecek.cz                    clicked_stayed
+[5] REJ 4x mono_other      oxyd.cz                        clicked_stayed
+[0] REJ 4x mono_other      odchazimonline.cz              clicked_stayed
+[1] REJ 5x mono_other      schandara.cz                   landed on mostbet Mostbet
+[3] REJ 5x mono_other      zvonyprosumavu.cz              clicked_stayed
+[2] REJ 5x mono_other      piercing-factory.cz            link_not_found: no call to action #3

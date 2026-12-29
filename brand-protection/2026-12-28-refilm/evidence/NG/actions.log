@@ -80,3 +80,40 @@
       23.7s cursor to brand mark <H1> 'Match Miracle: Triple 3D Game'
       28.5s call to action 'DOWNLOAD': click at 640,283
       35.7s left the site → https://play.google.com/store/apps/details?id=com.tile.triplematch.matching&hl=en; landing: non_gambling Match Miracle: Triple 3D Game
+== mostbet-niger.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      16.6s open https://mostbet-niger.com/ → HTTP 200, https://mostbet-niger.com/
+      28.5s link https://mostbet-niger.com/go/login (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Nigeria Casino: Real Money & Fun Games'
+  -- attempt cta0: landed
+      15.6s open https://mostbet-niger.com/ → HTTP 200, https://mostbet-niger.com/
+      18.3s call to action #1: 'Sign Up Now'
+      21.7s click at 640,397
+      29.7s left the site → https://oxkhpu.com/jE6U=17f92re.5.d9m7?sub1=17f92re.5.d9m7
+      37.8s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: landed
+       5.5s open https://mostbet-niger.com/ → HTTP 200, https://mostbet-niger.com/
+       8.2s call to action #2: 'SIGN UP'
+      12.4s click at 1167,35
+      20.5s left the site → https://oxkhpu.com/jE6U=17f92re.5.d9mb?sub1=17f92re.5.d9mb
+      28.5s landing: non_gambling  (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+      21.1s open https://mostbet-niger.com/ → HTTP 200, https://mostbet-niger.com/
+      23.9s call to action #3: 'Online Casino'
+      28.0s click at 520,35
+      67.2s stayed on the site: https://mostbet-niger.com/casino
+== bet-ng.com [mb_page_other] → REJECTED: link_not_found: no element with https://www.betway.com.ng/?btag=P59108-PR38253-CM114767-TS192890&
+  -- attempt link0: link_not_found
+      36.4s open https://bet-ng.com/ → HTTP 200, https://bet-ng.com/
+      47.1s link https://prod.trk21.com/click?offer=FF6KHCE84X3G&uid=YiPG3cge (scan: 21bet.ng) not on the page now; page now: other_gambling Top 10 Betting Sites & Casino Apps in Nigeria, title 'Top 10 Betting Sites & Casino Apps in Nigeria - 2026 Ranking'
+  -- attempt link1: link_not_found
+       6.5s open https://bet-ng.com/ → HTTP 200, https://bet-ng.com/
+      17.2s link https://bwredir.com/28Wu (scan: Betwinner) not on the page now; page now: other_gambling Top 10 Betting Sites & Casino Apps in Nigeria, title 'Top 10 Betting Sites & Casino Apps in Nigeria - 2026 Ranking'
+  -- attempt link2: link_not_found
+      11.2s open https://bet-ng.com/ → HTTP 200, https://bet-ng.com/
+      21.9s link https://www.betway.com.ng/?btag=P59108-PR38253-CM114767-TS192890&#038; (scan: Betway) not on the page now; page now: other_gambling Top 10 Betting Sites & Casino Apps in Nigeria, title 'Top 10 Betting Sites & Casino Apps in Nigeria - 2026 Ranking'
+  -- attempt link3: link_not_found
+       7.5s open https://bet-ng.com/ → HTTP 200, https://bet-ng.com/
+      18.1s link http://3539132.luckisyours.online (scan: Megapari) not on the page now; page now: other_gambling Top 10 Betting Sites & Casino Apps in Nigeria, title 'Top 10 Betting Sites & Casino Apps in Nigeria - 2026 Ranking'
+  -- attempt link4: link_not_found
+       6.9s open https://bet-ng.com/ → HTTP 200, https://bet-ng.com/
+      17.6s link https://www.betway.com.ng/?btag=P59108-PR38253-CM114767-TS192890& (scan: betway.com.ng) not on the page now; page now: other_gambling Top 10 Betting Sites & Casino Apps in Nigeria, title 'Top 10 Betting Sites & Casino Apps in Nigeria - 2026 Ranking'

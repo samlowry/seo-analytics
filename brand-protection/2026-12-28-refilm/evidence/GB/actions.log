@@ -89,3 +89,73 @@
       20.1s link https://www.betandskill.com/links/horse-racing-betting/racebets.html (scan: media.racebets.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Review | Casino & Sportsbook | An In-Depth Look At A'
   -- attempt link4: open_failed
        9.4s open http://www.betandskill.com/casino/mostbet/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== yukon-casino1-nz.com [bait] → ACCEPTED
+  -- attempt link0: landed
+      25.4s open https://yukon-casino1-nz.com/ → HTTP 200, https://yukon-casino1-nz.com/
+      28.6s link http://yukon-casino1-nz.com/go-to (scan: 1win) found: 'Claim Bonus & Play'
+      32.2s click at 163,400
+      40.3s left the site → https://www.1red44.com/en-GH
+      40.4s landing: other_gambling Online Casino & Real Money Games (gambling_words_unrecognized)
+== mostbets.eu.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      25.3s open https://mostbets.eu.com/ → HTTP 403, https://mostbets.eu.com/
+      36.3s link https://1wfafs.life/casino/list?open=register&p=oa30&sub1=3rv99s0674rp (scan: 1win) not on the page now; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+  -- attempt link1: link_not_found
+       7.6s open https://mostbets.eu.com/ → HTTP 403, https://mostbets.eu.com/
+      18.3s link https://new-promos.com/l/67ef8c794c31bda68205c53f?click_id=2t20l9f66oqg (scan: redirect-verde.com) not on the page now; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+  -- attempt cta0: link_not_found
+      10.7s open https://mostbets.eu.com/ → HTTP 403, https://mostbets.eu.com/
+      13.3s no call to action #1 on the page; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+  -- attempt cta1: link_not_found
+       5.4s open https://mostbets.eu.com/ → HTTP 403, https://mostbets.eu.com/
+       8.1s no call to action #2 on the page; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+  -- attempt cta2: link_not_found
+       5.4s open https://mostbets.eu.com/ → HTTP 403, https://mostbets.eu.com/
+       8.1s no call to action #3 on the page; page now: non_gambling This page is inaccessible, title 'This page is inaccessible'
+== mostbetcasino.one [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      36.3s open https://mostbetcasino.one/ → HTTP 200, https://mostbetcasino.one/
+      47.1s link https://mostbetcasino.one/to/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino United Kingdom 2026 | Games, Bonuses and Paym'
+  -- attempt cta0: clicked_stayed
+       8.7s open https://mostbetcasino.one/ → HTTP 200, https://mostbetcasino.one/
+      11.3s call to action #1: 'Registration'
+      15.4s click at 1207,33
+      54.6s stayed on the site: https://mostbetcasino.one/
+  -- attempt cta1: landed
+      13.4s open https://mostbetcasino.one/ → HTTP 200, https://mostbetcasino.one/
+      16.0s call to action #2: 'Login'
+      20.1s click at 1111,33
+      21.2s new tab https://winbeast-net.co/users/sign_up?stag=236520_6b334a87003e2061b3f92724&cmp=460365&http_referrer=https%3A%2F%2Fmostbe → opened in the recorded page
+      29.3s left the site → https://www.winbeast.com/users/sign_up?stag=236520_6b334a87003e2061b3f92724&cmp=460365&http_referrer=https://mostbetcasi
+      37.4s landing: other_gambling Win Beast (gambling_words_unrecognized)
+== mostbetcasinouk.com [mono_other] → REJECTED: landed on non_gambling 404 Not Found
+  -- attempt link0: link_not_found
+      29.9s open https://mostbetcasinouk.com/ → HTTP 200, https://mostbetcasinouk.com/
+      40.9s link https://bonuses777b.com/fvVxhb (scan: Званични сајт казина SpingrannySpingrannySpingranny) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino UK 2026 | Explore a World of Online Casino Ga'
+  -- attempt cta0: clicked_stayed
+       9.0s open https://mostbetcasinouk.com/ → HTTP 200, https://mostbetcasinouk.com/
+      11.8s call to action #1: 'Sign up'
+      16.1s click at 1203,31
+      55.2s stayed on the site: https://mostbetcasinouk.com/#
+  -- attempt cta1: clicked_stayed
+      12.4s open https://mostbetcasinouk.com/ → HTTP 200, https://mostbetcasinouk.com/
+      15.3s call to action #2: 'Sign up'
+      19.6s click at 571,31
+      58.8s stayed on the site: https://mostbetcasinouk.com/sign-up/
+  -- attempt cta2: landed
+       6.9s open https://mostbetcasinouk.com/ → HTTP 200, https://mostbetcasinouk.com/
+       9.7s call to action #3: 'PLAY'
+      13.2s click at 255,418
+      29.3s new tab https://evo.linkplay.io/en-PH?stag=254667_6b334acc602f8100d4352ec0&http_referrer=https%3A%2F%2Fmostbetcasinouk.com%2F&si → opened in the recorded page
+      35.8s left the site → https://country-block.me/country-block.html
+      43.8s landing: non_gambling 404 Not Found (no_gambling_words)
+== betandskill.com [mb_page_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      45.8s open https://www.betandskill.com/casino/mostbet/ → HTTP 200, https://www.betandskill.com/casino/mostbet/
+      57.2s link https://www.betandskill.com/links/betting/bet365.html (scan: bet365.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Review | Casino & Sportsbook | An In-Depth Look At A'
+  -- attempt link1: landed
+      27.3s open https://www.betandskill.com/casino/mostbet/ → HTTP 200, https://www.betandskill.com/casino/mostbet/
+      30.4s link https://www.betandskill.com/links/horse-racing-betting/williamhill.html (scan: William Hill) found: 'Full T&Cs apply'
+      34.7s click at 1111,76
+      44.4s left the site → https://promotion.williamhill.com/uk/sports/horse-racing/all/fbb40?btag=a_442b_1476c_&utm_source=incomeaccess&utm_medium
+      44.4s landing: other_gambling William Hill (gambling_words_unrecognized)

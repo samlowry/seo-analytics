@@ -148,3 +148,139 @@
       16.4s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_webtelegram.net_webt (scan: stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Mostbet UA — огляд казино і ставок, бонус 125% + 250 FS'
   -- attempt cta0: open_failed
       11.1s open http://webtelegram.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet.kherson.ua [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      19.8s open https://mostbet.kherson.ua/ → HTTP 200, https://mostbet.kherson.ua/
+      31.9s link https://mostbet.kherson.ua/go (scan: BETON) not on the page now; page now: mostbet Mostbet, title 'Mostbet Україна — офіційний сайт казино та ставок | Мостбет '
+  -- attempt link1: link_not_found
+       7.4s open https://mostbet.kherson.ua/ → HTTP 200, https://mostbet.kherson.ua/
+      19.3s link https://go.affiliate-beton.com/click?pid=1119&offer_id=101&sub1=mostbet (scan: beton.ua) not on the page now; page now: mostbet Mostbet, title 'Mostbet Україна — офіційний сайт казино та ставок | Мостбет '
+  -- attempt cta0: landed
+       8.4s open https://mostbet.kherson.ua/ → HTTP 200, https://mostbet.kherson.ua/
+      11.2s call to action #1: '💸 Отримати бонус 150% + 250 FS 💸'
+      14.8s click at 253,287
+      15.9s new tab https://beton.ua/sportsbook?bigModal=registration&bigModalTab=phone&refcode=aff_6b3352ddfa7f930001a7fb05_1119&subid=s1_m → opened in the recorded page
+      48.1s left the site → https://beton.ua/sportsbook?bigModal=registration&bigModalTab=phone&refcode=aff_6b3352ddfa7f930001a7fb05_1119&subid=s1_m
+      48.2s landing: other_gambling BETON (gambling_words_unrecognized)
+== mostbet.in.ua [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      26.7s open https://mostbet.in.ua/ → HTTP 200, https://mostbet.in.ua/
+      38.8s link https://ggbetuapromotion.com/l/6915d3f1067e0c5d98015152?utm_source=Aff&utm_medium=214634&utm_campaig (scan: GGBet) not on the page now; page now: mostbet Mostbet, title 'Mostbet в Україні – Ігрові автомати, ставки на спорт та бону'
+  -- attempt cta0: clicked_stayed
+       7.3s open https://mostbet.in.ua/ → HTTP 200, https://mostbet.in.ua/
+      11.2s call to action #1: 'З якого віку можна реєструватися в онлайн казино Mostbet?'
+      16.5s click at 640,175
+      55.6s stayed on the site: https://mostbet.in.ua/
+  -- attempt cta1: clicked_stayed
+       6.4s open https://mostbet.in.ua/ → HTTP 200, https://mostbet.in.ua/
+      10.2s call to action #2: 'Як отримати бездепозитний бонус?'
+      15.7s click at 640,200
+      54.9s stayed on the site: https://mostbet.in.ua/
+  -- attempt cta2: link_not_found
+      20.9s open https://mostbet.in.ua/ → HTTP 200, https://mostbet.in.ua/
+      24.7s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet в Україні – Ігрові автомати, ставки на спорт та бону'
+== freeprogs.kiev.ua [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      24.4s open https://freeprogs.kiev.ua/ → HTTP 200, https://mostbetukraine.com.ua/
+      35.6s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_mostbet.freeprogs.ki (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Mostbet (Мостбет) казино та БК: бонуси, каса та ліцензія'
+  -- attempt link1: link_not_found
+      13.6s open https://freeprogs.kiev.ua/ → HTTP 200, https://mostbetukraine.com.ua/
+      24.4s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_mostbet.freeprogs.ki (scan: Parik24) not on the page now; page now: mostbet Mostbet, title 'Mostbet (Мостбет) казино та БК: бонуси, каса та ліцензія'
+  -- attempt link2: link_not_found
+      10.1s open https://freeprogs.kiev.ua/ → HTTP 200, https://mostbetukraine.com.ua/
+      20.9s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_mostbet.freeprogs.ki (scan: start.topmatch-ua.club) not on the page now; page now: mostbet Mostbet, title 'Mostbet (Мостбет) казино та БК: бонуси, каса та ліцензія'
+  -- attempt cta0: landed
+      21.8s open https://freeprogs.kiev.ua/ → HTTP 200, https://mostbetukraine.com.ua/
+      24.5s call to action #1: 'ЗАСТОСУНОК MOSTBET\nВстановіть застосунок — ставки й казино з'
+      28.1s click at 610,267
+      28.7s new tab https://spaceyour.xyz/cgFqpWFB?utm_source=redirect_html_ss&utm_term=seo_mostbet&utm_campaign=seo_mostbetukraine.com.ua_m → opened in the recorded page
+      35.1s left the site → https://start.24jb.live/ngu3/c_seo_better_terms_uk_o_160/?utm_source=redirect_html_ss&utm_content=seo_hero_free_money&ut
+      35.2s landing: other_gambling JohnBit ᐈ ДжонБіт ᐈ Онлайн ставки на спорт та онлайн казино (gambling_words_unrecognized)
+== multiplaz.com.ua [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      44.8s open https://multiplaz.com.ua/ → HTTP 200, https://mostbet.multiplaz.com.ua/
+      55.8s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_mostbet.multiplaz.co (scan: stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Казино Mostbet: регистрация, мобильное приложение'
+  -- attempt link1: link_not_found
+      10.0s open https://multiplaz.com.ua/ → HTTP 200, https://mostbet.multiplaz.com.ua/
+      21.0s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_mostbet.multiplaz.co (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Казино Mostbet: регистрация, мобильное приложение'
+  -- attempt cta0: landed
+      17.1s open https://multiplaz.com.ua/ → HTTP 200, https://mostbet.multiplaz.com.ua/
+      19.9s call to action #1: 'Регистрация'
+      24.1s click at 1130,34
+      31.8s left the site → https://start.24jb.live/ngu3/c_seo_casino_o_160_g/?utm_source=redirect_html_ss&utm_content=seo_button_header&utm_term=se
+      39.9s landing: other_gambling JohnBit ᐈ ДжонБіт ᐈ Онлайн ставки на спорт та онлайн казино (gambling_words_unrecognized)
+== oknatop.com.ua [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      43.8s open https://oknatop.com.ua/ → HTTP 200, https://oknatop.com.ua/
+      55.0s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_oknatop.com.ua_oknat (scan: stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'MostBet — Ставь на спорт, выигрывай больше!'
+  -- attempt link1: link_not_found
+       9.8s open https://oknatop.com.ua/ → HTTP 200, https://oknatop.com.ua/
+      20.9s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_oknatop.com.ua_oknat (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'MostBet — Ставь на спорт, выигрывай больше!'
+  -- attempt cta0: landed
+      20.1s open https://oknatop.com.ua/ → HTTP 200, https://oknatop.com.ua/
+      24.1s call to action #1: 'Регистрация'
+      28.6s click at 1110,37
+      36.2s left the site → https://start.24jb.live/ngu3/c_seo_casino_o_160_g/?utm_source=redirect_html_ss&utm_content=seo_button_header&utm_term=se
+      44.3s landing: other_gambling JohnBit ᐈ ДжонБіт ᐈ Онлайн ставки на спорт та онлайн казино (gambling_words_unrecognized)
+== porohobot.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      43.8s open https://porohobot.net/ → HTTP 200, https://porohobot.net/
+      55.8s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_porohobot.net_poroho (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Онлайн казино Mostbet Україна — офіційний сайт, бонус 9000 ₴'
+  -- attempt link1: link_not_found
+       9.7s open https://porohobot.net/ → HTTP 200, https://porohobot.net/
+      20.7s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_porohobot.net_poroho (scan: stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Онлайн казино Mostbet Україна — офіційний сайт, бонус 9000 ₴'
+  -- attempt cta0: landed
+      20.1s open https://porohobot.net/ → HTTP 200, https://porohobot.net/
+      23.9s call to action #1: 'Регистрация'
+      35.1s click at 490,677
+      67.3s left the site → https://start.24jb.live/ngu3/c_seo_casino_o_160_g/?utm_source=redirect_html_ss&utm_content=seo_button_footer&utm_term=se
+      75.3s landing: other_gambling JohnBit ᐈ ДжонБіт ᐈ Онлайн ставки на спорт та онлайн казино (gambling_words_unrecognized)
+== stilnaya-svadba.com.ua [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      11.7s open https://stilnaya-svadba.com.ua/ → HTTP 200, https://stilnaya-svadba.com.ua/
+      22.8s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_stilnaya-svadba.com. (scan: stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Официальный сайт Мостбет в Украине — регистра'
+  -- attempt link1: link_not_found
+      11.3s open https://stilnaya-svadba.com.ua/ → HTTP 200, https://stilnaya-svadba.com.ua/
+      22.3s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_stilnaya-svadba.com. (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Официальный сайт Мостбет в Украине — регистра'
+  -- attempt cta0: landed
+       6.9s open https://stilnaya-svadba.com.ua/ → HTTP 200, https://stilnaya-svadba.com.ua/
+      10.7s call to action #1: 'Регистрация'
+      20.1s click at 490,677
+      65.3s left the site → https://start.24jb.live/ngu3/c_seo_casino_o_160_g/?utm_source=redirect_html_ss&utm_content=seo_button_footer&utm_term=se
+      73.4s landing: other_gambling JohnBit ᐈ ДжонБіт ᐈ Онлайн ставки на спорт та онлайн казино (gambling_words_unrecognized)
+== kasino128.com [mb_page_other] → REJECTED: link_not_found: no element with https://kasino128.com/play/first
+  -- attempt link0: clicked_stayed
+      35.3s open https://kasino128.com/mostbet/ → HTTP 200, https://kasino128.com/mostbet/
+      38.5s link https://kasino128.com/play/riobet (scan: tracker.referiiqlinks.com) found: 'Получить бонус'
+      42.2s click at 259,426
+      81.5s stayed on the site: https://kasino128.com/mostbet/
+  -- attempt link0: clicked_stayed
+       6.1s open https://kasino128.com/mostbet/ → HTTP 200, https://kasino128.com/mostbet/
+       8.6s link https://kasino128.com/play/riobet (scan: tracker.referiiqlinks.com) found: 'Получить бонус'
+      12.1s click at 259,426
+      51.3s stayed on the site: https://kasino128.com/mostbet/
+  -- attempt link1: link_not_found
+      20.6s open https://kasino128.com/mostbet/ → HTTP 200, https://kasino128.com/mostbet/
+      31.3s link https://kasino128.com/play/vbet (scan: Country was blocked) not on the page now; page now: mostbet Mostbet, title 'Mostbet Украина 2026: обзор, бонусы за депозит 100%'
+  -- attempt link2: link_not_found
+       5.9s open https://kasino128.com/mostbet/ → HTTP 200, https://kasino128.com/mostbet/
+      16.6s link https://kasino128.com/play/1win (scan: BC.Game) not on the page now; page now: mostbet Mostbet, title 'Mostbet Украина 2026: обзор, бонусы за депозит 100%'
+  -- attempt link3: link_not_found
+      17.9s open https://kasino128.com/mostbet/ → HTTP 200, https://kasino128.com/mostbet/
+      28.5s link https://kasino128.com/play/flint (scan: tracker.rreflink.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Украина 2026: обзор, бонусы за депозит 100%'
+  -- attempt link4: link_not_found
+       6.9s open https://kasino128.com/mostbet/ → HTTP 200, https://kasino128.com/mostbet/
+      17.5s link https://kasino128.com/play/first (scan: Weiss) not on the page now; page now: mostbet Mostbet, title 'Mostbet Украина 2026: обзор, бонусы за депозит 100%'
+== webtelegram.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      36.7s open https://webtelegram.net/ → HTTP 200, https://mostbet.co.ua/
+      47.3s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_webtelegram.net_webt (scan: go.stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Mostbet UA — огляд казино і ставок, бонус 125% + 250 FS'
+  -- attempt link1: link_not_found
+      24.8s open https://webtelegram.net/ → HTTP 200, https://mostbet.co.ua/
+      35.6s link https://workaroundxyz.com/1bYSbzSH?utm_source=redirect_html_ss&utm_campaign=seo_webtelegram.net_webt (scan: stawkibet4.io) not on the page now; page now: mostbet Mostbet, title 'Mostbet UA — огляд казино і ставок, бонус 125% + 250 FS'
+  -- attempt cta0: landed
+       7.8s open https://webtelegram.net/ → HTTP 200, https://mostbet.co.ua/
+      10.5s call to action #1: 'ОТРИМАТИ БОНУС'
+      14.2s click at 1089,429
+      20.7s left the site → https://gorilla.ua/uk/registration?x_pm_click=e8b0c9026136cae714cca177448526bb&qtag=a100620_t61386504_c4175_s1qv5lhq.57.
+      20.8s landing: other_gambling gorilla.ua (gambling_words_unrecognized)

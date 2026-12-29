@@ -79,3 +79,40 @@ exit IP for geoip: 146.70.129.28
 [0] REJ 4x mono_other      vsupliku.cz                    clicked_stayed
 [1] REJ 2x mono_other      zaridakci.cz                   open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
 [0] REJ 4x mono_other      zatravnovacishop.cz            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+32 to record, 79 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.129.28
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[5] OK  3x mono_other      casinosmostbet.org             
+[0] REJ 5x mono_other      cezsolarni.cz                  link_not_found: no call to action #3
+[3] REJ 5x mono_other      cesana.cz                      link_not_found: no call to action #3
+[1] REJ 4x mono_other      centrumzdraviaregenerace.cz    clicked_stayed
+[5] REJ 4x mono_other      chorvatsko-ubytovani-apartman.cz clicked_stayed
+[4] REJ 4x mono_other      chcidomrazaku.cz               clicked_stayed
+[4] OK  2x mono_other      elektronika-levne.cz           
+[2] REJ 6x mono_other      autobaterie-vyhodne.cz         clicked_stayed
+[0] REJ 4x mono_other      chutnej-sejr.cz                clicked_stayed
+[4] REJ 4x mono_other      gpstrenink.cz                  link_not_found: no call to action #3
+[3] REJ 4x mono_other      dolarky.cz                     clicked_stayed
+[5] REJ 4x mono_other      ebmedi.cz                      clicked_stayed
+[1] REJ 4x mono_other      drstastna.cz                   clicked_stayed
+[2] REJ 4x mono_other      letemkrajem.cz                 clicked_stayed
+[5] REJ 4x mono_other      mostbest.cz                    link_not_found: no call to action #3
+[3] REJ 4x mono_other      most-betczech.com              link_not_found: no call to action #3
+[0] REJ 4x mono_other      localdog.cz                    clicked_stayed
+[4] REJ 4x mono_other      lunababy.cz                    clicked_stayed
+[1] REJ 4x mono_other      mostbet-casinoo.info           clicked_stayed
+[5] REJ 4x mono_other      mostbets-czech.cz              link_not_found: no call to action #3
+[3] REJ 4x mono_other      mostbetz-czech.cz              link_not_found: no call to action #3
+[0] OK  3x mono_other      mrsmoletovice.cz               
+[5] OK  2x mono_other      schneider-group.cz             
+[2] REJ 4x mono_other      mostbetcz-casino.com           clicked_stayed
+[4] REJ 4x mono_other      mudrjaskova.cz                 clicked_stayed
+[1] REJ 4x mono_other      ordinace-hladikova.cz          link_not_found: no call to action #3
+[5] REJ 5x mono_other      soudkydubove.cz                link_not_found: no call to action #3
+[4] REJ 4x mono_other      zaridakci.cz                   link_not_found: no call to action #3
+[3] REJ 4x mono_other      sibirskachaga.cz               clicked_stayed
+[0] REJ 5x mono_other      skoupa-notar.cz                clicked_stayed
+[1] REJ 4x mono_other      zatravnovacishop.cz            link_not_found: no call to action #3
+[2] REJ 4x mono_other      vsupliku.cz                    clicked_stayed

@@ -50,3 +50,40 @@
       54.3s stayed on the site: https://mostbet-online-play.org/
   -- attempt cta1: open_failed
       12.9s open http://mostbet-online-play.org/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== fallacepeda.es [mb_page_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      34.2s open https://fallacepeda.es/mostbet-onlayn-kazino-o-zbekistonda-ro-yxatdan-o-tish-va-kirish/ → HTTP 404, https://fallacepeda.es/mostbet-onlayn-kazino-o-zbekistonda-ro-yxatdan-o-tish-va-kirish/
+      44.9s link https://w3n7z2qt.top/v1GxGYrB (scan: 1xBet) not on the page now; page now: non_gambling 404 Bad Gateway, title '404 Bad Gateway'
+  -- attempt cta0: link_not_found
+       5.2s open https://fallacepeda.es/mostbet-onlayn-kazino-o-zbekistonda-ro-yxatdan-o-tish-va-kirish/ → HTTP 404, https://fallacepeda.es/mostbet-onlayn-kazino-o-zbekistonda-ro-yxatdan-o-tish-va-kirish/
+       7.9s no call to action #1 on the page; page now: non_gambling 404 Bad Gateway, title '404 Bad Gateway'
+  -- attempt cta1: link_not_found
+       5.2s open https://fallacepeda.es/mostbet-onlayn-kazino-o-zbekistonda-ro-yxatdan-o-tish-va-kirish/ → HTTP 404, https://fallacepeda.es/mostbet-onlayn-kazino-o-zbekistonda-ro-yxatdan-o-tish-va-kirish/
+       7.8s no call to action #2 on the page; page now: non_gambling 404 Bad Gateway, title '404 Bad Gateway'
+  -- attempt cta2: link_not_found
+       5.2s open https://fallacepeda.es/mostbet-onlayn-kazino-o-zbekistonda-ro-yxatdan-o-tish-va-kirish/ → HTTP 404, https://fallacepeda.es/mostbet-onlayn-kazino-o-zbekistonda-ro-yxatdan-o-tish-va-kirish/
+       7.8s no call to action #3 on the page; page now: non_gambling 404 Bad Gateway, title '404 Bad Gateway'
+== mostbet-online-play.org [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      35.9s open https://mostbet-online-play.org/ → HTTP 200, https://mostbet-online-play.org/
+      46.8s link https://lzr--40lz.com/es/registration?mid=260893_2032367&fluid=d68a6a23-5ae8-4c6a-b58e-acc4677eb206& (scan: Lizaro) not on the page now; page now: mostbet Mostbet, title 'MostBet En Spain: Casino Online Y Juegos | Entra Ya'
+  -- attempt link1: link_not_found
+       6.1s open https://mostbet-online-play.org/ → HTTP 200, https://mostbet-online-play.org/
+      16.9s link https://csl--47cs.com/es/registration?mid=253504_2032263&fluid=3d56e48e-e383-4520-8721-0b43a71fcb2d& (scan: Casoola) not on the page now; page now: mostbet Mostbet, title 'MostBet En Spain: Casino Online Y Juegos | Entra Ya'
+  -- attempt cta0: clicked_stayed
+      26.3s open https://mostbet-online-play.org/ → HTTP 200, https://mostbet-online-play.org/
+      28.9s call to action #1: 'Qué datos conviene preparar antes de registrarme?'
+      35.2s click at 640,184
+      74.4s stayed on the site: https://mostbet-online-play.org/
+  -- attempt cta1: landed
+       5.6s open https://mostbet-online-play.org/ → HTTP 200, https://mostbet-online-play.org/
+       8.2s call to action #2: '¡Jugar Ahora!'
+      11.7s click at 136,396
+      16.1s new tab https://csl--07cs.com/es/registration?mid=253504_2032263&fluid=343fce98-e023-44e4-bd12-4874b01bea47&clickid=19309pm8rqd3 → opened in the recorded page
+      44.0s left the site → https://cs21--casoola.com/es/registration?mid=253504_2032263&fluid=343fce98-e023-44e4-bd12-4874b01bea47&clickid=19309pm8
+      44.0s landing: non_gambling 403 (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       5.7s open https://mostbet-online-play.org/ → HTTP 200, https://mostbet-online-play.org/
+       8.3s call to action #3: 'Cómo empiezo a jugar desde Spain sin complicarme?'
+      14.4s click at 640,108
+      53.5s stayed on the site: https://mostbet-online-play.org/

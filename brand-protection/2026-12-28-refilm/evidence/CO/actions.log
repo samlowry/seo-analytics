@@ -213,3 +213,144 @@
       16.1s click at 725,245
       70.2s stayed on the site: https://mostbetonlineco.com/registro
       85.2s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+== mostbet-col.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      14.1s open https://mostbet-col.com/ → HTTP 200, https://mostbet-col.com/
+      25.0s link https://mostbet-col.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Colombia: Casino y Apuestas 2026'
+  -- attempt cta0: landed
+      16.0s open https://mostbet-col.com/ → HTTP 200, https://mostbet-col.com/
+      18.7s call to action #1: 'REGISTRARSE'
+      22.8s click at 1142,35
+      75.2s left the site → https://sp77--spinboss.com/en/registration?mid=383041_2299551&fluid=686e37b3-2471-429f-8986-a882dfe9c23d&clickid=lt6aqg7
+      75.2s landing: other_gambling SpinBoss (gambling_words_unrecognized)
+== comostbet.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      32.8s open https://comostbet.com/ → HTTP 200, https://comostbet.com/
+      59.0s link https://c4.maxcloudlink.com/?ch=4CVQH&wid=20208 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'comostbet | mejores slots y bonos mostbet'
+  -- attempt cta0: clicked_stayed
+      10.2s open https://comostbet.com/ → HTTP 200, https://comostbet.com/
+      14.5s call to action #1: 'Descargar App'
+      18.7s click at 742,65
+      57.9s stayed on the site: https://comostbet.com/vegas-apk.html
+  -- attempt cta1: landed
+       9.9s open https://comostbet.com/ → HTTP 200, https://comostbet.com/
+      14.1s call to action #2: 'JUGAR AHORA'
+      22.6s click at 818,266
+      24.8s new tab https://eluck.pro/?ch=540001 → opened in the recorded page
+      56.3s left the site → https://eluck.pro/?ch=540001
+      56.3s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt cta2: link_not_found
+      14.7s open https://comostbet.com/ → HTTP 200, https://comostbet.com/
+      19.0s no call to action #3 on the page; page now: mostbet Mostbet, title 'comostbet | mejores slots y bonos mostbet'
+== comostbet.net [mono_other] → REJECTED: landed on non_gambling Attention Required!
+  -- attempt link0: link_not_found
+      45.7s open https://comostbet.net/ → HTTP 200, https://comostbet.net/
+      58.0s link https://c3.maxcloudlink.com/?ch=FNG0B&wid=21176 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'comostbet Official Site | Play Best Online Games & Get Bonus'
+  -- attempt cta0: clicked_stayed
+       9.9s open https://comostbet.net/ → HTTP 200, https://comostbet.net/
+      14.1s call to action #1: 'Registrarse Ahora'
+      17.8s click at 543,357
+      57.0s stayed on the site: https://comostbet.net/join-now.html
+  -- attempt cta1: clicked_stayed
+       8.8s open https://comostbet.net/ → HTTP 200, https://comostbet.net/
+      12.7s call to action #2: 'Descargar App'
+      16.3s click at 748,357
+      55.5s stayed on the site: https://comostbet.net/fortune-apk.html
+  -- attempt cta2: landed
+      12.0s open https://comostbet.net/ → HTTP 200, https://comostbet.net/
+      16.4s call to action #3: 'Jugar Ahora'
+      25.3s click at 642,339
+      27.1s new tab https://eluck.pro/?ch=540001 → opened in the recorded page
+      58.9s left the site → https://eluck.pro/?ch=540001
+      58.9s landing: non_gambling Attention Required! (no_gambling_words)
+== descargarmostbet.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      37.5s open https://descargarmostbet.com/ → HTTP 200, https://descargarmostbet.com/
+      50.0s link https://c3.maxcloudlink.com/?ch=FNG0B&wid=21178 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'descargarmostbet | mejores slots y bonos mostbet'
+  -- attempt cta0: landed
+      10.5s open https://descargarmostbet.com/ → HTTP 200, https://descargarmostbet.com/
+      14.8s call to action #1: 'Jugar Ahora'
+      19.6s click at 640,348
+      21.9s new tab https://eluck.pro/?ch=540001 → opened in the recorded page
+      53.8s left the site → https://eluck.pro/?ch=540001
+      53.8s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       9.6s open https://descargarmostbet.com/ → HTTP 200, https://descargarmostbet.com/
+      13.8s call to action #2: 'Shining Hot 40 Jackpot Play\n\nTop Provider'
+      18.0s click at 479,222
+      57.2s stayed on the site: https://descargarmostbet.com/shining-hot-40-jackpot-play.html
+  -- attempt cta2: clicked_stayed
+      14.7s open https://descargarmostbet.com/ → HTTP 200, https://descargarmostbet.com/
+      18.8s call to action #3: 'Egg Rush Jackpot Play\n\nTop Provider'
+      23.2s click at 479,184
+      62.3s stayed on the site: https://descargarmostbet.com/egg-rush-jackpot-play.html
+== comostbetcasino.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      37.4s open https://comostbetcasino.com/ → HTTP 200, https://comostbetcasino.com/
+      49.9s link https://c3.maxcloudlink.com/?ch=FNG0B&wid=21179 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'COMOSTBETCASINO | mostbet 2026/27'
+  -- attempt cta0: clicked_stayed
+      10.3s open https://comostbetcasino.com/ → HTTP 200, https://comostbetcasino.com/
+      14.4s call to action #1: 'Registrarse Ahora'
+      18.2s click at 484,372
+      57.3s stayed on the site: https://comostbetcasino.com/signup-page.html
+  -- attempt cta1: landed
+       8.9s open https://comostbetcasino.com/ → HTTP 200, https://comostbetcasino.com/
+      13.0s call to action #2: 'Casino'
+      27.7s click at 600,681
+      29.7s new tab https://eluck.pro/?ch=540001 → opened in the recorded page
+      61.3s left the site → https://eluck.pro/?ch=540001
+      61.3s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       8.4s open https://comostbetcasino.com/ → HTTP 200, https://comostbetcasino.com/
+      12.6s call to action #3: 'Casino'
+      16.7s click at 399,58
+      55.8s stayed on the site: https://comostbetcasino.com/index.html
+== mostbetonlineco.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      60.4s open https://mostbetonlineco.com/ → HTTP 200, https://mostbetonlineco.com/
+      71.0s link https://bridgemakvor.com/md042cv?sub_id_1=pzlafaqamc (scan: via bridgemakvor.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Colombia | Sitio oficial, bono y tragamonedas'
+  -- attempt cta0: clicked_stayed
+       7.9s open https://mostbetonlineco.com/ → HTTP 200, https://mostbetonlineco.com/
+      10.5s call to action #1: 'Registro\n\nCómo crear tu cuenta en Mostbet en menos de 2 minu'
+      14.8s click at 508,223
+      53.9s stayed on the site: https://mostbetonlineco.com/registro
+  -- attempt cta1: landed
+       8.0s open https://mostbetonlineco.com/ → HTTP 200, https://mostbetonlineco.com/
+      10.5s call to action #2: 'Jugar en Mostbet →'
+      13.8s click at 209,447
+      33.5s left the site → https://oroplay-520.com/es/registration?x_pm_click=fbb0b734889dbc3c847a7385dbd08426&qtag=a89666_t61373138_c8891_seb191d1
+      33.5s landing: other_gambling Oroplay (gambling_words_unrecognized)
+== mostbetplay.co [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      57.0s open https://mostbetplay.co/ → HTTP 200, https://mostbetplay.co/
+      67.6s link https://bridgemakvor.com/md042cv?sub_id_1=xiytjrtyba (scan: via bridgemakvor.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Colombia — Casino, Apuestas Deportivas y Bono (Guía '
+  -- attempt cta0: clicked_stayed
+       7.5s open https://mostbetplay.co/ → HTTP 200, https://mostbetplay.co/
+      10.0s call to action #1: 'Registro\n\nCrea tu cuenta en menos de 3 minutos y verifica tu'
+      14.1s click at 1034,163
+      53.3s stayed on the site: https://mostbetplay.co/registro/
+  -- attempt cta1: landed
+       8.4s open https://mostbetplay.co/ → HTTP 200, https://mostbetplay.co/
+      10.9s call to action #2: 'Jugar en Mostbet →'
+      14.4s click at 209,287
+      32.7s left the site → https://oroplay-520.com/es/registration?x_pm_click=e19d7c2dd7acc8238b6c759433838877&qtag=a89666_t61373138_c8891_s5451548
+      32.7s landing: other_gambling oroplay-520.com (gambling_words_unrecognized)
+== mostbetcolombia.org [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      38.9s open https://mostbetcolombia.org/ → HTTP 200, https://mostbetcolombia.org/
+      51.5s link https://c3.maxcloudlink.com/?ch=FNG0B&wid=21177 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'mostbet en Colombia | mostbetcolombia'
+  -- attempt cta0: clicked_stayed
+      11.3s open https://mostbetcolombia.org/ → HTTP 200, https://mostbetcolombia.org/
+      15.7s call to action #1: 'PLAY NOW'
+      21.9s click at -763,-78
+      61.1s stayed on the site: https://mostbetcolombia.org/
+  -- attempt cta1: clicked_stayed
+       9.6s open https://mostbetcolombia.org/ → HTTP 200, https://mostbetcolombia.org/
+      13.5s call to action #2: 'Descargar App'
+      17.1s click at 481,383
+      56.2s stayed on the site: https://mostbetcolombia.org/jackpot-free.html
+  -- attempt cta2: clicked_stayed
+      15.2s open https://mostbetcolombia.org/ → HTTP 200, https://mostbetcolombia.org/
+      19.3s call to action #3: 'Jugar Ahora'
+      23.0s click at 615,287
+      62.1s stayed on the site: https://mostbetcolombia.org/casino-base.html

@@ -10,3 +10,16 @@ exit IP for geoip: 45.83.124.10
 [1] REJ 2x mono_other      mostbet-bonusy.pro             open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
 [0] REJ 6x mono_other      mostbet-casino7.com            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [1] REJ 6x mono_other      primacinema.com                clicked_stayed
+7 to record, 21 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 45.83.124.10
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[2] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[0] REJ 4x mono_other      asomiforg595.top               link_not_found: no call to action #3
+[0] REJ 5x mono_other      mostbet-casino7.com            link_not_found: no call to action #3
+[3] REJ 4x mono_other      mostbet-a.com                  clicked_stayed
+[2] REJ 2x mono_other      mostbet-bonusy.pro             open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[5] REJ 6x mono_other      aze-mostbetgiris.com           clicked_stayed
+[1] REJ 6x mono_other      mostbet-az-bet.com             clicked_stayed
+[4] REJ 5x mono_other      primacinema.com                clicked_stayed

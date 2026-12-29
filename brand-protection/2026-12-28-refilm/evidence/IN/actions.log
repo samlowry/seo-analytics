@@ -579,3 +579,233 @@
       28.5s call to action #3: 'Bonuses'
       32.6s click at 300,40
       71.8s stayed on the site: https://indianhomestays.org/mostbet-bonuses/
+== ind-mostbet.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      35.3s open https://ind-mostbet.com/ → HTTP 200, https://ind-mostbet.com/
+      46.2s link https://ind-mostbet.com/go/login (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet India: Real Money Casino 2026'
+  -- attempt cta0: landed
+       7.1s open https://ind-mostbet.com/ → HTTP 200, https://ind-mostbet.com/
+       9.7s call to action #1: 'SIGN UP'
+      13.9s click at 1183,41
+      41.4s left the site → https://hitnspin9.win/en?ref=vp_w264436c371985l17172p2075_&affdata%5Bsubdata%5D=d476b84c450ea114d68c3801fef20f06&affdata
+      41.5s landing: other_gambling Hitnspin (fields:hitnspin)
+== mostbet-india.ink [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      30.4s open https://mostbet-india.ink/ → HTTP 200, https://mostbet-india.ink/
+      43.1s link https://link4go.org/Xnwywy (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'Mostbet India — Official Casino & Sports Betting | ₹45,000 B'
+  -- attempt cta0: clicked_stayed
+       7.0s open https://mostbet-india.ink/ → HTTP 200, https://mostbet-india.ink/
+      11.4s call to action #1: 'REGISTER & GET ₹45,000'
+      14.8s click at 172,434
+      69.0s stayed on the site: https://mostbet-india.ink/registration
+  -- attempt cta1: clicked_stayed
+      14.8s open https://mostbet-india.ink/ → HTTP 200, https://mostbet-india.ink/
+      19.2s call to action #2: 'REGISTER'
+      27.5s click at 1545,577
+      66.8s stayed on the site: https://mostbet-india.ink/
+  -- attempt cta2: clicked_stayed
+      20.1s open https://mostbet-india.ink/ → HTTP 200, https://mostbet-india.ink/
+      24.7s call to action #3: '✍️\nRegistration'
+      41.0s click at 1477,448
+      80.2s stayed on the site: https://mostbet-india.ink/
+== onlinemarriageregistration.com [mb_page_other] → ACCEPTED
+  -- attempt link0: landed
+      30.1s open https://onlinemarriageregistration.com/ → HTTP 200, https://onlinemarriageregistration.com/
+      35.6s link https://rpw.aviators.game/?general=HjJ4nGg (scan: 1win) found: 'PLAY NOW'
+      39.8s click at 1064,28
+      52.2s left the site → https://batery-official.com/authProcess/registration?affijet-click=uc977f18761cf41b095ef50e05bf78d05&partner_id=6725&sub
+      52.2s landing: other_gambling Batery (fields:Batery)
+== online-aviator-game.ink [mb_page_other] → ACCEPTED
+  -- attempt link0: landed
+      38.2s open https://online-aviator-game.ink/ → HTTP 200, https://sblinfra.com/
+      43.5s link https://rpw.aviators.game/?general=HjJ4nGg (scan: 1win) found: 'PLAY NOW'
+      47.7s click at 1064,28
+      64.3s left the site → https://foratraffi.com/casino/slot/aviator?show_reg_6=true&gsp=1&val_cur=INR&balance=10000000&bonus=casino&click_id=01a2
+      72.4s landing: other_gambling Not available in your region (gambling_words_unrecognized)
+== mostbet-et.com [bait] → REJECTED: no other brand recognised on the page (mostbet Mostbet)
+  -- attempt page0: shown
+      48.9s open https://mostbet-et.com/ → HTTP 200, https://mostbet-et.com/
+      66.7s page brand by content: mostbet Mostbet
+      68.3s cursor to brand mark <BODY> 'Mostbet casino Mostbet of Health Sciences\n\n\t\t\t\t\t\t\t\t\nMostbet '
+      74.0s call to action 'Mostbet india login': click at 678,148
+     102.1s stayed on the site: https://mostbet-et.com/
+== mostbetwagering.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      31.9s open https://mostbetwagering.com/ → HTTP 200, https://mostbetwagering.com/
+      43.6s link https://playkingofviolence.com/mostbet (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'Mostbet Wagering Requirements Explained (2026 Guide)'
+  -- attempt cta0: clicked_stayed
+       7.8s open https://mostbetwagering.com/ → HTTP 200, https://mostbetwagering.com/
+      11.3s call to action #1: 'What is the wagering requirement for Mostbet casino bonus?'
+      17.9s click at 469,402
+      57.0s stayed on the site: https://mostbetwagering.com/
+  -- attempt cta1: clicked_stayed
+       7.4s open https://mostbetwagering.com/ → HTTP 200, https://mostbetwagering.com/
+      10.7s call to action #2: "What happens if I don't finish wagering in 7 days?"
+      17.1s click at 469,281
+      56.3s stayed on the site: https://mostbetwagering.com/
+  -- attempt cta2: clicked_stayed
+      39.0s open https://mostbetwagering.com/ → HTTP 200, https://mostbetwagering.com/
+      42.5s call to action #3: 'Is the sports bonus easier to clear?'
+      48.7s click at 469,336
+      87.9s stayed on the site: https://mostbetwagering.com/
+== angolaembassyindia.com [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      29.1s open https://angolaembassyindia.com/ → HTTP 200, https://angolaembassyindia.com/
+      31.7s link https://angolaembassyindia.com/go.php (scan: 1xBet) found: ''
+      35.9s click at 132,41
+      45.0s left the site → https://pxzasnbweir-amakdfs.top/click?lp=1&bcid=dcpmf5g790kg009s7l0g&myclickid=dcpmf5g790kg009s7l0g
+      53.0s landing: non_gambling Loading https://vo03b3f07lnxk8emst.com/G9ws?sub1=dcpmf5g790k (no_gambling_words)
+  -- attempt link0: landed
+      29.3s open https://angolaembassyindia.com/ → HTTP 200, https://angolaembassyindia.com/
+      31.9s link https://angolaembassyindia.com/go.php (scan: 1xBet) found: ''
+      36.0s click at 132,41
+      45.2s left the site → https://pxzasnbweir-amakdfs.top/click?lp=1&bcid=dcpmfj8790kg009s7nog&myclickid=dcpmfj8790kg009s7nog
+      53.2s landing: non_gambling Loading https://vo03b3f07lnxk8emst.com/G9ws?sub1=dcpmfj8790k (no_gambling_words)
+  -- attempt cta0: landed
+      23.9s open https://angolaembassyindia.com/ → HTTP 200, https://angolaembassyindia.com/
+      26.4s call to action #1: 'Register'
+      30.5s click at 1152,46
+      39.1s left the site → https://pxzasnbweir-amakdfs.top/click?lp=1&bcid=dcpmfv8790kg009s7qmg&myclickid=dcpmfv8790kg009s7qmg
+      47.2s landing: non_gambling Loading https://vo03b3f07lnxk8emst.com/G9ws?sub1=dcpmfv8790k (no_gambling_words)
+  -- attempt cta1: landed
+      25.2s open https://angolaembassyindia.com/ → HTTP 200, https://angolaembassyindia.com/
+      27.7s call to action #2: 'Login'
+      31.8s click at 1017,46
+      40.1s left the site → https://pxzasnbweir-amakdfs.top/click?lp=1&bcid=dcpmgbg790kg009s80ag&myclickid=dcpmgbg790kg009s80ag
+      48.2s landing: non_gambling Loading https://vo03b3f07lnxk8emst.com/G9ws?sub1=dcpmgbg790k (no_gambling_words)
+  -- attempt cta2: landed
+       9.7s open https://angolaembassyindia.com/ → HTTP 200, https://angolaembassyindia.com/
+      12.2s call to action #3: 'Deneme Bonusu Veren Siteler'
+      16.9s click at 296,508
+      42.8s left the site → https://toucheurope.org/
+      42.8s landing: other_gambling Deneme Bonusu Veren Siteler ᐉ Güvenilir ve Yeni Liste 2025 (gambling_words_unrecognized)
+== mostbetindia.info [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      11.3s open https://mostbetindia.info/ → HTTP 200, https://mostbetindia.info/
+      22.4s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=40297 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'MOSTBETINDIA - PLATAFORMA OFICIAL - 🎁 - MOSTBETINDIA.COM'
+  -- attempt cta0: clicked_stayed
+       6.0s open https://mostbetindia.info/ → HTTP 200, https://mostbetindia.info/
+       8.9s call to action #1: 'Platinum Lightning\nPlay Now'
+      13.5s click at 508,-179
+      52.7s stayed on the site: https://mostbetindia.info/
+  -- attempt cta1: clicked_stayed
+       5.9s open https://mostbetindia.info/ → HTTP 200, https://mostbetindia.info/
+       8.9s call to action #2: 'Hammerstorm\nPlay Now'
+      13.7s click at 772,360
+      53.1s stayed on the site: https://mostbetindia.info/hammerstorm.html
+  -- attempt cta2: clicked_stayed
+       5.9s open https://mostbetindia.info/ → HTTP 200, https://mostbetindia.info/
+       8.7s call to action #3: 'Easy Mostbet Login Access'
+      12.4s click at -388,228
+      51.5s stayed on the site: https://mostbetindia.info/
+== nukkadwala.co.in [mono_mixed] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+      20.0s open https://nukkadwala.co.in/ → HTTP 200, https://nukkadwala.co.in/
+      24.3s link https://nukkadwala.co.in/go (scan: 1xBet) found: 'APP DOWNLOAD'
+      28.5s click at 406,38
+      37.5s left the site → https://hiebdjmb.com/casino/registration?cid=8582750085&pid=9278&sip=0
+      45.6s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+      38.2s open https://nukkadwala.co.in/ → HTTP 200, https://nukkadwala.co.in/
+      40.8s link https://nukkadwala.co.in/go (scan: 1xBet) found: 'APP DOWNLOAD'
+      45.0s click at 406,38
+      53.5s left the site → https://hiebdjmb.com/casino/registration?cid=8582754149&pid=9278&sip=0
+      61.6s landing: mostbet Mostbet (name_only_weak)
+== aviatorgamecrash.com [mb_page_other] → REJECTED: clicked_stayed
+  -- attempt link0: landed
+      29.3s open https://aviatorgamecrash.com/aviator-mostbet/ → HTTP 200, https://aviatorgamecrash.com/aviator-mostbet/
+      32.4s link https://aviatorgamecrash.com/visit/ (scan: 1xBet) found: 'Play now\n↗'
+      35.9s click at 125,299
+      48.0s left the site → https://1wfbel.life/hi/casino?p=16ab&castId=9b71b8c0-2c49-4ca4-8927-dd061ce2c849
+      53.3s landing: non_gambling 1win (no_gambling_words)
+  -- attempt link0: landed
+      28.3s open https://aviatorgamecrash.com/aviator-mostbet/ → HTTP 200, https://aviatorgamecrash.com/aviator-mostbet/
+      30.8s link https://aviatorgamecrash.com/visit/ (scan: 1xBet) found: 'Play now\n↗'
+      34.4s click at 125,299
+      45.9s left the site → https://1wgqnf.life/hi/casino?p=16ab&castId=ce509f40-d568-46ce-926e-9577aea3106a
+      50.2s landing: non_gambling 1win (no_gambling_words)
+  -- attempt cta0: landed
+      26.4s open https://aviatorgamecrash.com/aviator-mostbet/ → HTTP 200, https://aviatorgamecrash.com/aviator-mostbet/
+      29.0s call to action #1: 'Play now\n↗'
+      32.5s click at 125,299
+      44.1s left the site → https://1wfbel.life/hi/casino?p=16ab&castId=3c917028-74a4-46ab-9df4-e9273614d227
+      48.2s landing: non_gambling 1win (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+      26.5s open https://aviatorgamecrash.com/aviator-mostbet/ → HTTP 200, https://aviatorgamecrash.com/aviator-mostbet/
+      29.1s call to action #2: 'Casinos\n⌄'
+      33.3s click at 1199,41
+      72.5s stayed on the site: https://aviatorgamecrash.com/aviator-casino/
+  -- attempt cta2: clicked_stayed
+       9.5s open https://aviatorgamecrash.com/aviator-mostbet/ → HTTP 200, https://aviatorgamecrash.com/aviator-mostbet/
+      12.1s call to action #3: 'How to play'
+      16.2s click at 812,41
+      55.3s stayed on the site: https://aviatorgamecrash.com/how-to-play-aviator/
+== online-aviator-game-india.ink [mb_page_other] → ACCEPTED
+  -- attempt link0: landed
+       9.0s open https://online-aviator-game-india.ink/ → HTTP 200, https://sblinfra.com/
+      14.5s link https://rpw.aviators.game/?general=HjJ4nGg (scan: 1win) found: 'PLAY NOW'
+      18.9s click at 1064,28
+      34.1s left the site → https://foratraffi.com/casino/slot/aviator?show_reg_6=true&gsp=1&val_cur=INR&balance=10000000&bonus=casino&click_id=01a2
+      42.2s landing: other_gambling Not available in your region (gambling_words_unrecognized)
+== bengalistories.in [mono_other] → REJECTED: landed on non_gambling Loading https://ofoyru.com/xHzF?sub1=dcpmh0o790kg009s86c0
+  -- attempt link0: landed
+      30.9s open https://bengalistories.in/ → HTTP 200, https://bengalistories.in/
+      34.5s link https://bengalistories.in/link/ (scan: 1xBet) found: 'App'
+      38.7s click at 340,35
+      47.4s left the site → https://hiebdjmb.com/?cid=8582743501&pid=9278&sip=0
+      55.5s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+      19.6s open https://bengalistories.in/ → HTTP 200, https://bengalistories.in/
+      23.2s link https://bengalistories.in/link/ (scan: 1xBet) found: 'App'
+      27.4s click at 340,35
+      35.9s left the site → https://hiebdjmb.com/?cid=8582746479&pid=9278&sip=0
+      44.0s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta0: landed
+      23.7s open https://bengalistories.in/ → HTTP 200, https://bengalistories.in/
+      27.5s call to action #1: 'Register and get your bonus 🎁'
+      30.9s click at 954,314
+      39.2s left the site → https://hiebdjmb.com/?cid=8582749557&pid=9278&sip=0
+      47.3s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta1: landed
+      10.1s open https://bengalistories.in/ → HTTP 200, https://bengalistories.in/
+      13.7s call to action #2: 'Registration'
+      17.8s click at 1165,35
+      42.4s left the site → https://hiebdjmb.com/?cid=8582752971&pid=9278&sip=0
+      50.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta2: landed
+       7.8s open https://bengalistories.in/ → HTTP 200, https://bengalistories.in/
+      11.4s call to action #3: 'Register'
+      15.5s click at 869,94
+      24.3s left the site → https://hxezh5p82b.top/click?lp=1&bcid=dcpmh0o790kg009s86c0&myclickid=dcpmh0o790kg009s86c0
+      32.3s landing: non_gambling Loading https://ofoyru.com/xHzF?sub1=dcpmh0o790kg009s86c0 (no_gambling_words)
+== opiomgallery.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: error
+       9.5s open https://opiomgallery.com/ → HTTP 200, https://indianhomestays.org/
+      13.0s link https://indianhomestays.org/link (scan: 1xBet) found: 'Log in'
+      17.1s click at 964,40
+      26.7s left the site → https://hiebdjmb.com/casino/registration?cid=8582754977&pid=9278&sip=0
+      34.7s landing: mostbet Mostbet (name_only_weak)
+      49.7s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt link0: landed
+       9.5s open https://opiomgallery.com/ → HTTP 200, https://indianhomestays.org/
+      12.4s link https://indianhomestays.org/link (scan: 1xBet) found: 'Log in'
+      16.6s click at 964,40
+      25.8s left the site → https://hiebdjmb.com/casino/registration?cid=8582758167&pid=9278&sip=0
+      33.8s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta0: landed
+      17.4s open https://opiomgallery.com/ → HTTP 200, https://indianhomestays.org/
+      20.4s call to action #1: 'Registration'
+      23.7s click at 191,257
+      33.3s left the site → https://hiebdjmb.com/casino/registration?cid=8582760541&pid=9278&sip=0
+      41.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta1: landed
+      25.2s open https://opiomgallery.com/ → HTTP 200, https://indianhomestays.org/
+      28.2s call to action #2: 'Play now'
+      31.7s click at 640,353
+      40.7s left the site → https://hiebdjmb.com/casino/registration?cid=8582763501&pid=9278&sip=0
+      48.8s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta2: clicked_stayed
+      24.6s open https://opiomgallery.com/ → HTTP 200, https://indianhomestays.org/
+      27.5s call to action #3: 'Bonuses'
+      31.7s click at 300,40
+      70.9s stayed on the site: https://indianhomestays.org/mostbet-bonuses/

@@ -7,3 +7,11 @@ exit IP for geoip: 45.83.125.10
 [1] OK  4x mono_other      mostbetloginnepal.net          
 [0] REJ 4x mono_other      mostbetloginnepal.org          clicked_stayed
 [1] REJ 4x mono_other      mostbetnepallogin.com          clicked_stayed
+3 to record, 17 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 45.83.125.10
+[2] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[1] REJ 4x mono_other      mostbetloginnepal.org          clicked_stayed
+[0] REJ 4x mono_other      mostbetnepallogin.com          clicked_stayed
+[3] REJ 5x bait            888mbet.org                    landed on mostbet Mostbet

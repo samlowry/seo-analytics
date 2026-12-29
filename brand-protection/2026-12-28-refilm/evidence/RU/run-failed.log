@@ -58,3 +58,48 @@ exit IP for geoip: 146.70.231.12
 [0] REJ 2x mono_other      mostbetultimate.ru             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [0] REJ 2x mono_other      registration-mostbet.ru        open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [1] REJ 2x mono_other      mosttbet.cc                    open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+41 to record, 91 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.231.12
+[0] REJ 2x redirect_other  mostbet-t445.xyz               no_redirect
+[1] REJ 5x mono_other      mostbetcasino811.team          link_not_found: no element with https://myslotdice.com/l/686171df5737c
+[4] OK  4x mono_other      mostbetmostbet.com             
+[1] REJ 2x mono_other      bk-mostbetsite.ru              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[4] REJ 2x mono_other      bonusmostbet.ru                open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[3] REJ 2x mono_other      betmostbetcas.live             open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[3] REJ 2x mono_other      cazino-mostbet-game.ru         open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 6x mono_other      casino-mostbet.online          link_not_found: no call to action #3
+[0] REJ 2x mono_other      betmostbetcas.online           open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[0] REJ 2x mono_other      mostbet-555.ru                 open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 2x mono_other      mostbet-azerbaycan.ru          open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[3] REJ 5x mono_other      mosstbet.cc                    link_not_found: no call to action #1
+[4] REJ 2x mono_other      casinomostbet.cc               open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[0] REJ 2x mono_other      mostbet-bookmaker.ru           error page: about:neterror netReset
+[5] REJ 6x mono_other      betmostbet.site                clicked_stayed
+[0] REJ 2x mono_other      mostbet-go.ru                  open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[5] REJ 2x mono_other      mostbet-onlineru.ru            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 2x mono_other      mostbet-promocodes.ru          open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[5] REJ 2x mono_other      mostbet-registraciya.ru        open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[1] REJ 2x mono_other      mostbbet.cc                    open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[2] REJ 7x mono_other      betmostbet.co                  clicked_stayed
+[5] REJ 5x bait            mostbet-z2n.buzz               link_not_found: no element with https://lexyway1.com/c79030631?sub2=mo
+[3] REJ 2x mono_other      mostbet-cazic.top              open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[1] REJ 5x mono_other      mostbet0926.cc                 link_not_found: no element with https://sx8zh7sy328v.com:443//registra
+[2] REJ 5x bait            mostbet1-kazino.org            link_not_found: no call to action #3
+[0] REJ 2x mono_other      mostbet-vip.cc                 open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[4] REJ 4x bait            mostbet-fonbet-1xbet.ru        error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+[2] REJ 2x mono_other      mostbetavtomaty.ru             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[5] REJ 5x mono_other      mostbet1.live                  link_not_found: no element with https://sx8zh7sy328v.com:443//registra
+[4] REJ 2x mono_other      mostbetcasino777x.ru           open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[5] REJ 2x mono_other      mostbetcasinoofficial.ru       open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[4] REJ 2x mono_other      mostbetcasinowin888.ru         open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[4] REJ 2x mono_other      mostbetpartners.ru             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[2] REJ 5x mono_other      mostbetcasino821.buzz          link_not_found: no element with https://myslotdice.com/l/686171df5737c
+[3] REJ 2x mono_other      mostbet1.site                  open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[4] REJ 2x mono_other      mostbetultimate.ru             error page: about:neterror netReset
+[1] REJ 2x mono_other      mostbet1026.cc                 open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[3] REJ 2x mono_other      registration-mostbet.ru        open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[5] REJ 5x mono_other      mostbetkazin.top               link_not_found: no element with https://copper-ray.com/?serial=6136702
+[0] REJ 2x mono_other      mostbetcasin.com               open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[2] REJ 2x mono_other      mosttbet.cc                    open_failed: Error: Page.goto: NS_BINDING_ABORTED

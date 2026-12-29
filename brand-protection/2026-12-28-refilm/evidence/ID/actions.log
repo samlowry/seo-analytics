@@ -161,3 +161,70 @@
       49.2s link https://www.samsung.com/lv/ (scan: via samsung.com) not on the page now; page now: other_gambling MABAR88 x ALASKA-HUB 々 Strategi Jitu, Kemenangan Telak, Real, title 'MABAR88 x ALASKA-HUB 々 Strategi Jitu, Kemenangan Telak, Real'
   -- attempt cta0: open_failed
       51.3s open http://mostbet-star.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-app-pl.com [bait] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      19.6s open https://mostbet-app-pl.com/ → HTTP 200, https://www.allit-abgastechnik.com/
+      37.6s link https://teepublic.zendesk.com/hc/en-us (scan: via teepublic.zendesk.com) found: 'Product Safety'
+      41.8s click at 57,362
+      81.0s stayed on the site: https://www.allit-abgastechnik.com/
+  -- attempt link0: clicked_stayed
+      12.3s open https://mostbet-app-pl.com/ → HTTP 200, https://www.allit-abgastechnik.com/
+      16.3s link https://teepublic.zendesk.com/hc/en-us (scan: via teepublic.zendesk.com) found: 'Product Safety'
+      21.9s click at 57,35
+      61.0s stayed on the site: https://www.allit-abgastechnik.com/
+  -- attempt cta0: clicked_stayed
+      10.3s open https://mostbet-app-pl.com/ → HTTP 200, https://www.allit-abgastechnik.com/
+      14.3s call to action #1: 'Account\nLOGIN\nDAFTAR'
+      17.7s click at 640,337
+      56.9s stayed on the site: https://www.allit-abgastechnik.com/
+  -- attempt cta1: clicked_stayed
+      10.5s open https://mostbet-app-pl.com/ → HTTP 200, https://www.allit-abgastechnik.com/
+      14.5s call to action #2: 'DAFTAR'
+      17.9s click at 693,360
+      57.1s stayed on the site: https://www.allit-abgastechnik.com/
+  -- attempt cta2: clicked_stayed
+       9.2s open https://mostbet-app-pl.com/ → HTTP 200, https://www.allit-abgastechnik.com/
+      13.0s call to action #3: 'Artist Sign Up'
+      19.1s click at 109,516
+      32.1s the click did not move the page; the button's own address (data-href) https://www.allit-abgastechnik.com/designer-signup opened as its script does
+      58.2s stayed on the site: https://www.allit-abgastechnik.com/
+== mostbetaze.com [bait] → ACCEPTED
+  -- attempt page0: shown
+      26.7s open https://mostbetaze.com/ → HTTP 200, https://mostbetaze.com/
+      30.5s page brand by content: other_gambling HASEAGAMING
+      32.5s cursor to brand mark <A> 'Unduh APK'
+      37.7s call to action 'DAFTAR': click at 1173,32
+      50.8s stayed on the site: https://mostbetaze.com/
+== entermostbet.com [bait] → REJECTED: landed on non_gambling WhatsApp.com
+  -- attempt link0: link_not_found
+      29.4s open https://entermostbet.com/ → HTTP 200, https://entermostbet.com/
+      55.1s link https://app.kompas.com/download?source=Twitter&medium=Social&campaign=TwitterShare (scan: via app.kompas.com) not on the page now; page now: other_gambling KOMPAS.com, title 'TOTO4D Official – Pilihan Platform Hiburan Online Paling Sta'
+  -- attempt cta0: landed
+      28.0s open https://entermostbet.com/ → HTTP 200, https://entermostbet.com/
+      34.1s call to action #1: 'DAFTAR'
+      37.6s click at 660,329
+      47.6s left the site → https://entermostbet.furiosa791.workers.dev/
+      47.6s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta1: landed
+      17.1s open https://entermostbet.com/ → HTTP 200, https://entermostbet.com/
+      24.6s call to action #2: 'LOGIN'
+      28.3s click at 290,137
+      37.4s left the site → https://entermostbet.furiosa791.workers.dev/
+      37.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta2: landed
+      16.0s open https://entermostbet.com/ → HTTP 200, https://entermostbet.com/
+      22.8s call to action #3: ''
+      26.7s click at 161,124
+      52.2s left the site → https://www.whatsapp.com/channel/0029VaFPbedBPzjZrk13HO3D
+      52.2s landing: non_gambling WhatsApp.com (no_gambling_words)
+== mostbet-star.com [bait] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT_EXTERNAL
+  -- attempt link0: open_failed
+     117.7s open https://mostbet-star.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      13.9s open http://mostbet-star.com/ → HTTP 200, https://alaskahub.org/
+      27.1s link https://account.samsung.com/iam/oauth2/authorize?null (scan: via account.samsung.com) not on the page now; page now: other_gambling MABAR88 x ALASKA-HUB 々 Strategi Jitu, Kemenangan Telak, Real, title 'MABAR88 x ALASKA-HUB 々 Strategi Jitu, Kemenangan Telak, Real'
+  -- attempt link1: link_not_found
+      17.6s open http://mostbet-star.com/ → HTTP 200, https://alaskahub.org/
+      30.4s link https://www.samsung.com/lv/ (scan: via samsung.com) not on the page now; page now: other_gambling MABAR88 x ALASKA-HUB 々 Strategi Jitu, Kemenangan Telak, Real, title 'MABAR88 x ALASKA-HUB 々 Strategi Jitu, Kemenangan Telak, Real'
+  -- attempt cta0: open_failed
+      63.7s open http://mostbet-star.com/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT_EXTERNAL

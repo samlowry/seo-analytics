@@ -188,3 +188,66 @@
       13.4s click at 1107,32
       24.1s left the site → https://slotornado.com/de/registration?refcode=s74498s&sub0=nobrand&sub1=none&sub2=tinel-brand.de&sub3=/&sub4=grecha&sub
       24.3s landing: other_gambling Slotornado (gambling_words_unrecognized)
+== mostbetonlinede.com [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      42.8s open https://mostbetonlinede.com/ → HTTP 200, https://mostbetonlinede.com/
+      47.4s link https://mostbetonlinede.com/play/ (scan: Loading https://sp1n1278line.com/de/?mid=301808_2122492&flui) found: 'Aktionen'
+      51.6s click at 562,46
+      59.2s left the site → https://581brionis8.casino/de/?sub_id=sub_id_1&refCode=bb_w275837c420099l26939p3686_sub_id_1&affdata%5Bsubdata%5D=8e3e44
+      59.3s landing: other_gambling ? (gambling_words_unrecognized)
+== mostbetcasino1.pro [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      19.6s open https://mostbetcasino1.pro/ → HTTP 200, https://mostbetcasino1.pro/
+      34.0s link https://globalisation.pro/ccv9cSJT?utm_campaign=redirect_mostbetcasino1.pro_mostbetcasino1.pro&utm_s (scan: royalsea1.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino – Ihre Plattform für spannende Spiele'
+  -- attempt cta0: clicked_stayed
+      21.4s open https://mostbetcasino1.pro/ → HTTP 200, https://mostbetcasino1.pro/
+      24.0s call to action #1: 'Registration'
+      28.2s click at 658,46
+      67.3s stayed on the site: https://mostbetcasino1.pro/registration/
+  -- attempt cta1: landed
+       6.3s open https://mostbetcasino1.pro/ → HTTP 200, https://mostbetcasino1.pro/
+       8.9s call to action #2: 'Erhalten Sie einen Bonus!'
+      12.3s click at 442,220
+      45.5s left the site → https://start.betmatch2.de/regmail_o_seo_44_3/?utm_source=redirect_html_ae&utm_content=redirect_button_reg&utm_term=redi
+      53.5s landing: other_gambling Registration on the official site Bet match (gambling_words_unrecognized)
+== mostbet2de.com [mono_other] → REJECTED: landed on non_gambling
+  -- attempt link0: link_not_found
+      42.8s open https://mostbet2de.com/ → HTTP 200, https://mostbet2de.com/
+      53.9s link https://gotraf.com/zpzTm6 (scan: via gotraf.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet - Offizielle Website in Deutschland: Wetten & Casino'
+  -- attempt cta0: landed
+       7.1s open https://mostbet2de.com/ → HTTP 200, https://mostbet2de.com/
+      10.0s call to action #1: 'SIGN UP'
+      14.2s click at 1105,30
+      14.8s new tab https://gotraf.com/zpzTm6 → opened in the recorded page
+      21.2s left the site → https://gotraf.com/zpzTm6
+      29.2s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       9.6s open https://mostbet2de.com/ → HTTP 200, https://mostbet2de.com/
+      12.5s call to action #2: 'REGISTRATION'
+      16.7s click at 633,89
+      55.8s stayed on the site: https://mostbet2de.com/registration/
+  -- attempt cta2: landed
+       5.8s open https://mostbet2de.com/ → HTTP 200, https://mostbet2de.com/
+       8.7s call to action #3: 'CLAIM'
+      12.4s click at 130,286
+      19.5s left the site → https://gotraf.com/zpzTm6
+      27.5s landing: non_gambling  (no_gambling_words)
+== franziskavonkempis.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      12.4s open https://franziskavonkempis.com/ → HTTP 200, https://franziskavonkempis.com/
+      23.3s link https://xxxreff.xyz/3SbMqc?source=mostbets-deutschland.de (scan: 593nv.casino) not on the page now; page now: non_gambling Franziska von Kempis, title 'Franziska von Kempis – Household money, explained'
+  -- attempt cta0: clicked_stayed
+      17.9s open https://franziskavonkempis.com/ → HTTP 200, https://franziskavonkempis.com/
+      20.6s call to action #1: 'A budget that survives a bad month'
+      23.9s click at 1027,401
+      63.1s stayed on the site: https://franziskavonkempis.com/2026/12/10/a-budget-that-survives-a-bad-month/
+  -- attempt cta1: clicked_stayed
+       7.9s open https://franziskavonkempis.com/ → HTTP 200, https://franziskavonkempis.com/
+      11.5s call to action #2: 'Budgeting'
+      15.4s click at 909,292
+      54.5s stayed on the site: https://franziskavonkempis.com/category/budgeting/
+  -- attempt cta2: clicked_stayed
+       3.9s open https://franziskavonkempis.com/ → HTTP 200, https://franziskavonkempis.com/
+       7.6s call to action #3: 'the budget that survives a bad month'
+      11.9s click at 484,142
+      51.2s stayed on the site: https://franziskavonkempis.com/2026/12/03/a-budget-that-survives-a-bad-month/

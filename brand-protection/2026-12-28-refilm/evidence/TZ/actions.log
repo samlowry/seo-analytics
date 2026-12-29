@@ -32,3 +32,15 @@
       54.4s open https://mostbet.lifestyle/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
   -- attempt page0: open_failed
       10.0s open http://mostbet.lifestyle/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet.lifestyle [bait] → REJECTED: no other brand recognised on the page (non_gambling Match Miracle: Triple 3D Game)
+  -- attempt page0: shown
+      23.0s open https://mostbet.lifestyle/ → HTTP 200, https://mostbet.lifestyle/
+      28.5s page brand by content: non_gambling Match Miracle: Triple 3D Game
+      31.9s cursor to brand mark <H1> 'Match Miracle: Triple 3D Game'
+      36.4s call to action 'DOWNLOAD': click at 640,283
+      49.4s stayed on the site: https://mostbet.lifestyle/
+== onlinesportsbooksguide.com [mb_page_other] → REJECTED: open_failed: Error: Page.goto: SSL_ERROR_UNKNOWN
+  -- attempt link0: open_failed
+      25.5s open https://onlinesportsbooksguide.com/ → failed: Error: Page.goto: SSL_ERROR_UNKNOWN
+  -- attempt link0: open_failed
+      23.3s open http://onlinesportsbooksguide.com/ → failed: Error: Page.goto: SSL_ERROR_UNKNOWN

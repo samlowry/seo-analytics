@@ -2999,3 +2999,1050 @@
   -- attempt cta2: link_not_found
        6.2s open http://zoneathleticapparel.com/ → HTTP 200, https://www.zoneathleticapparel.com/
        8.8s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Polska 2026: Twoja Brama do Świata Zakładów i Kasyna'
+== bazaslowian.pl [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      48.4s open https://bazaslowian.pl/ → HTTP 522, https://bazaslowian.pl/
+      59.1s link https://bazaslowian.pl/play/ (scan: 1win) not on the page now; page now: non_gambling bazaslowian.pl, title 'bazaslowian.pl | 522: Connection timed out'
+  -- attempt cta0: link_not_found
+      28.6s open https://bazaslowian.pl/ → HTTP 522, https://bazaslowian.pl/
+      31.2s no call to action #1 on the page; page now: non_gambling bazaslowian.pl, title 'bazaslowian.pl | 522: Connection timed out'
+  -- attempt cta1: link_not_found
+      27.7s open https://bazaslowian.pl/ → HTTP 522, https://bazaslowian.pl/
+      30.3s no call to action #2 on the page; page now: non_gambling bazaslowian.pl, title 'bazaslowian.pl | 522: Connection timed out'
+  -- attempt cta2: link_not_found
+      28.2s open https://bazaslowian.pl/ → HTTP 522, https://bazaslowian.pl/
+      30.8s no call to action #3 on the page; page now: non_gambling bazaslowian.pl, title 'bazaslowian.pl | 522: Connection timed out'
+== banery-warszawa.pl [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      48.8s open https://banery-warszawa.pl/ → HTTP 522, https://www.banery-warszawa.pl/
+      59.5s link https://www.banery-warszawa.pl/play/ (scan: 1win) not on the page now; page now: non_gambling banery-warszawa.pl, title 'banery-warszawa.pl | 522: Connection timed out'
+  -- attempt cta0: link_not_found
+      28.9s open https://banery-warszawa.pl/ → HTTP 522, https://www.banery-warszawa.pl/
+      31.5s no call to action #1 on the page; page now: non_gambling banery-warszawa.pl, title 'banery-warszawa.pl | 522: Connection timed out'
+  -- attempt cta1: link_not_found
+      28.0s open https://banery-warszawa.pl/ → HTTP 522, https://www.banery-warszawa.pl/
+      30.6s no call to action #2 on the page; page now: non_gambling banery-warszawa.pl, title 'banery-warszawa.pl | 522: Connection timed out'
+  -- attempt cta2: link_not_found
+      28.3s open https://banery-warszawa.pl/ → HTTP 522, https://www.banery-warszawa.pl/
+      30.9s no call to action #3 on the page; page now: non_gambling banery-warszawa.pl, title 'banery-warszawa.pl | 522: Connection timed out'
+== cmrdymek.pl [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      48.2s open https://cmrdymek.pl/ → HTTP 522, https://cmrdymek.pl/
+      58.8s link https://cmrdymek.pl/play/ (scan: 1win) not on the page now; page now: non_gambling cmrdymek.pl, title 'cmrdymek.pl | 522: Connection timed out'
+  -- attempt cta0: link_not_found
+      28.8s open https://cmrdymek.pl/ → HTTP 522, https://cmrdymek.pl/
+      31.4s no call to action #1 on the page; page now: non_gambling cmrdymek.pl, title 'cmrdymek.pl | 522: Connection timed out'
+  -- attempt cta1: link_not_found
+      28.1s open https://cmrdymek.pl/ → HTTP 522, https://cmrdymek.pl/
+      30.8s no call to action #2 on the page; page now: non_gambling cmrdymek.pl, title 'cmrdymek.pl | 522: Connection timed out'
+  -- attempt cta2: link_not_found
+      28.5s open https://cmrdymek.pl/ → HTTP 522, https://cmrdymek.pl/
+      31.3s no call to action #3 on the page; page now: non_gambling cmrdymek.pl, title 'cmrdymek.pl | 522: Connection timed out'
+== curiosa.pl [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      49.1s open https://curiosa.pl/ → HTTP 522, https://curiosa.pl/
+      59.8s link https://curiosa.pl/play/ (scan: 1win) not on the page now; page now: non_gambling curiosa.pl, title 'curiosa.pl | 522: Connection timed out'
+  -- attempt cta0: link_not_found
+      28.8s open https://curiosa.pl/ → HTTP 522, https://curiosa.pl/
+      31.4s no call to action #1 on the page; page now: non_gambling curiosa.pl, title 'curiosa.pl | 522: Connection timed out'
+  -- attempt cta1: link_not_found
+      28.0s open https://curiosa.pl/ → HTTP 522, https://curiosa.pl/
+      30.6s no call to action #2 on the page; page now: non_gambling curiosa.pl, title 'curiosa.pl | 522: Connection timed out'
+  -- attempt cta2: link_not_found
+      28.5s open https://curiosa.pl/ → HTTP 522, https://curiosa.pl/
+      31.3s no call to action #3 on the page; page now: non_gambling curiosa.pl, title 'curiosa.pl | 522: Connection timed out'
+== mostbet-bonus.net.pl [mono_other] → ACCEPTED
+  -- attempt link0: landed
+       9.9s open https://mostbet-bonus.net.pl/ → HTTP 200, https://mostbet-bonus.net.pl/
+      12.9s link https://mostbet-bonus.net.pl/play (scan: 1win) found: 'Mega Moolah'
+      17.5s click at 387,219
+      18.0s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      24.5s left the site → https://voxcasino117.com/en/#popup-reg
+      24.6s landing: other_gambling Vox Casino Online: Best Bonuses & Top Slots (gambling_words_unrecognized)
+== a-s-t.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      22.9s open https://a-s-t.pl/ → HTTP 200, https://www.a-s-t.pl/
+      34.7s link https://a-s-t.pl/click/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: clicked_stayed
+       7.0s open https://a-s-t.pl/ → HTTP 200, https://www.a-s-t.pl/
+       9.6s call to action #1: 'Odbierz bonus startowy Mostbet'
+      13.4s click at 640,23
+      52.7s stayed on the site: https://www.a-s-t.pl/
+  -- attempt cta1: clicked_stayed
+       7.2s open https://a-s-t.pl/ → HTTP 200, https://www.a-s-t.pl/
+       9.9s call to action #2: 'Mostbet login i rejestracja'
+      15.2s click at 619,362
+      54.4s stayed on the site: https://www.a-s-t.pl/
+  -- attempt cta2: landed
+       7.0s open https://a-s-t.pl/ → HTTP 200, https://www.a-s-t.pl/
+       9.6s call to action #3: 'Zaloguj się'
+      13.9s click at 1063,36
+      20.1s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=f4c0de23-a79d-4432-9f12-4480853346f6&var1=240&pubid=rezerv&clic → opened in the recorded page
+      58.8s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=f4c0de23-a79d-4432-9f12-4480853346f6&var1=240&pubid=reze
+      58.8s landing: other_gambling Casea (gambling_words_unrecognized)
+== mostbet-casinoo.click [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       9.6s open https://mostbet-casinoo.click/ → HTTP 503, https://www.mostbet-casinoo.click/
+      20.2s link https://mostbet-casinoo.click/jump/ (scan: Winshark) not on the page now; page now: non_gambling , title ''
+  -- attempt cta0: link_not_found
+       7.2s open https://mostbet-casinoo.click/ → HTTP 503, https://www.mostbet-casinoo.click/
+       9.8s no call to action #1 on the page; page now: non_gambling , title ''
+  -- attempt cta1: link_not_found
+       5.7s open https://mostbet-casinoo.click/ → HTTP 503, https://www.mostbet-casinoo.click/
+       8.3s no call to action #2 on the page; page now: non_gambling , title ''
+  -- attempt cta2: link_not_found
+       7.0s open https://mostbet-casinoo.click/ → HTTP 503, https://www.mostbet-casinoo.click/
+       9.6s no call to action #3 on the page; page now: non_gambling , title ''
+== mostbet-casinoo.casino [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       9.9s open https://mostbet-casinoo.casino/ → HTTP 200, https://www.mostbet-casinoo.casino/
+      20.8s link https://mostbet-casinoo.casino/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino ᐉ Mostbet Login'
+  -- attempt cta0: landed
+       7.2s open https://mostbet-casinoo.casino/ → HTTP 200, https://www.mostbet-casinoo.casino/
+       9.9s call to action #1: 'Graj teraz'
+      13.7s click at 640,317
+      17.0s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=f9a2e7d9-81bf-44cb-839f-a44571e744ec&var1=240&pubid=rezerv&clic → opened in the recorded page
+      50.9s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=f9a2e7d9-81bf-44cb-839f-a44571e744ec&var1=240&pubid=reze
+      51.0s landing: other_gambling Casea (gambling_words_unrecognized)
+== mostbet-kasyno-strona-pl.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       6.8s open https://mostbet-kasyno-strona-pl.com/ → HTTP 410, https://mostbet-kasyno-strona-pl.com/
+      17.5s link https://mostbet-kasyno-strona-pl.com/go/mostbet/ (scan: 1win) not on the page now; page now: non_gambling , title ''
+  -- attempt link1: link_not_found
+       5.6s open https://mostbet-kasyno-strona-pl.com/ → HTTP 410, https://mostbet-kasyno-strona-pl.com/
+      16.2s link https://r1wtvmb.life/casino/list?open=register&p=77pf (scan: r1wtvmb.life) not on the page now; page now: non_gambling , title ''
+  -- attempt cta0: link_not_found
+       5.3s open https://mostbet-kasyno-strona-pl.com/ → HTTP 410, https://mostbet-kasyno-strona-pl.com/
+       7.9s no call to action #1 on the page; page now: non_gambling , title ''
+  -- attempt cta1: link_not_found
+       7.3s open https://mostbet-kasyno-strona-pl.com/ → HTTP 410, https://mostbet-kasyno-strona-pl.com/
+       9.9s no call to action #2 on the page; page now: non_gambling , title ''
+  -- attempt cta2: link_not_found
+       6.1s open https://mostbet-kasyno-strona-pl.com/ → HTTP 410, https://mostbet-kasyno-strona-pl.com/
+       8.7s no call to action #3 on the page; page now: non_gambling , title ''
+== mostbet-poland-casino.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       6.4s open https://mostbet-poland-casino.com/ → HTTP 403, https://mostbet-poland-casino.com/
+      17.3s link https://mostbet-poland-casino.com/?kitgo=kdb5QOpgb8Sw (scan: gg257.bet) not on the page now; page now: non_gambling 403 Forbidden, title '403 Forbidden'
+  -- attempt cta0: link_not_found
+       5.9s open https://mostbet-poland-casino.com/ → HTTP 403, https://mostbet-poland-casino.com/
+       8.5s no call to action #1 on the page; page now: non_gambling 403 Forbidden, title '403 Forbidden'
+  -- attempt cta1: link_not_found
+       6.3s open https://mostbet-poland-casino.com/ → HTTP 403, https://mostbet-poland-casino.com/
+       8.9s no call to action #2 on the page; page now: non_gambling 403 Forbidden, title '403 Forbidden'
+  -- attempt cta2: link_not_found
+       5.9s open https://mostbet-poland-casino.com/ → HTTP 403, https://mostbet-poland-casino.com/
+       8.5s no call to action #3 on the page; page now: non_gambling 403 Forbidden, title '403 Forbidden'
+== 1mostbet.edu.pl [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      14.6s open https://1mostbet.edu.pl/ → HTTP 200, https://1mostbet.edu.pl/
+      19.5s link https://1mostbet.edu.pl/go.php (scan: Casea) found: 'Zaloguj się'
+      29.3s click at 993,34
+      68.6s stayed on the site: https://1mostbet.edu.pl/
+  -- attempt link0: clicked_stayed
+      10.5s open https://1mostbet.edu.pl/ → HTTP 200, https://1mostbet.edu.pl/
+      13.5s link https://1mostbet.edu.pl/go.php (scan: Casea) found: 'Zaloguj się'
+      17.6s click at 993,34
+      56.8s stayed on the site: https://1mostbet.edu.pl/
+  -- attempt cta0: clicked_stayed
+       5.8s open https://1mostbet.edu.pl/ → HTTP 200, https://1mostbet.edu.pl/
+       9.8s call to action #1: 'ZAREJESTRUJ SIĘ I GRAJ'
+      14.5s click at 461,360
+      53.7s stayed on the site: https://1mostbet.edu.pl/
+  -- attempt cta1: clicked_stayed
+       7.4s open https://1mostbet.edu.pl/ → HTTP 200, https://1mostbet.edu.pl/
+      11.4s call to action #2: 'ZAREJESTRUJ SIĘ'
+      15.7s click at 1157,34
+      54.8s stayed on the site: https://1mostbet.edu.pl/
+  -- attempt cta2: clicked_stayed
+       8.1s open https://1mostbet.edu.pl/ → HTTP 200, https://1mostbet.edu.pl/
+      12.0s call to action #3: 'ODBIERZ BONUS'
+      16.2s click at 770,360
+      55.4s stayed on the site: https://1mostbet.edu.pl/
+== juliove.pl [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      28.6s open https://juliove.pl/ → HTTP 522, https://juliove.pl/
+      39.2s link https://juliove.pl/play/ (scan: 1win) not on the page now; page now: non_gambling juliove.pl, title 'juliove.pl | 522: Connection timed out'
+  -- attempt cta0: link_not_found
+      26.7s open https://juliove.pl/ → HTTP 522, https://juliove.pl/
+      29.3s no call to action #1 on the page; page now: non_gambling juliove.pl, title 'juliove.pl | 522: Connection timed out'
+  -- attempt cta1: link_not_found
+      26.0s open https://juliove.pl/ → HTTP 522, https://juliove.pl/
+      28.7s no call to action #2 on the page; page now: non_gambling juliove.pl, title 'juliove.pl | 522: Connection timed out'
+  -- attempt cta2: link_not_found
+      25.9s open https://juliove.pl/ → HTTP 522, https://juliove.pl/
+      28.6s no call to action #3 on the page; page now: non_gambling juliove.pl, title 'juliove.pl | 522: Connection timed out'
+== mostbet-pl-online.fun [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      25.9s open https://mostbet-pl-online.fun/ → HTTP 522, https://mostbet-pl-online.fun/
+      36.5s link https://mostbet-pl-online.fun/go (scan: 1xBet) not on the page now; page now: mostbet Mostbet, title 'mostbet-pl-online.fun | 522: Connection timed out'
+  -- attempt cta0: link_not_found
+      27.6s open https://mostbet-pl-online.fun/ → HTTP 522, https://mostbet-pl-online.fun/
+      30.2s no call to action #1 on the page; page now: mostbet Mostbet, title 'mostbet-pl-online.fun | 522: Connection timed out'
+  -- attempt cta1: link_not_found
+      25.3s open https://mostbet-pl-online.fun/ → HTTP 522, https://mostbet-pl-online.fun/
+      27.9s no call to action #2 on the page; page now: mostbet Mostbet, title 'mostbet-pl-online.fun | 522: Connection timed out'
+  -- attempt cta2: link_not_found
+      26.4s open https://mostbet-pl-online.fun/ → HTTP 522, https://mostbet-pl-online.fun/
+      29.0s no call to action #3 on the page; page now: mostbet Mostbet, title 'mostbet-pl-online.fun | 522: Connection timed out'
+== mostbet.rzeszow.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.7s open https://mostbet.rzeszow.pl/ → HTTP 200, https://www.mostbet.rzeszow.pl/
+      17.4s link https://mostbet.rzeszow.pl/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Na Żywo – Oficjalny Serwis | Aviator, Wypłaty'
+  -- attempt cta0: landed
+       6.9s open https://mostbet.rzeszow.pl/ → HTTP 200, https://www.mostbet.rzeszow.pl/
+       9.5s call to action #1: 'Zarejestruj się'
+      13.2s click at 640,189
+      16.5s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=c93066a2-9be3-475f-99db-db98879c5272&var1=240&pubid=rezerv&clic → opened in the recorded page
+      53.8s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=c93066a2-9be3-475f-99db-db98879c5272&var1=240&pubid=reze
+      53.9s landing: other_gambling Casea (gambling_words_unrecognized)
+== mostbet67.casino [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.7s open https://mostbet67.casino/ → HTTP 200, https://www.mostbet67.casino/
+      17.5s link https://mostbet67.casino/visit/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino ᐉ Mostbet Login'
+  -- attempt cta0: landed
+       8.0s open https://mostbet67.casino/ → HTTP 200, https://www.mostbet67.casino/
+      10.6s call to action #1: 'Zarejestruj'
+      14.7s click at 1213,33
+      19.5s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=b388d670-54ab-48c3-9c5f-628612b06b31&var1=240&pubid=rezerv&clic → opened in the recorded page
+      55.6s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=b388d670-54ab-48c3-9c5f-628612b06b31&var1=240&pubid=reze
+      55.7s landing: other_gambling Casea (gambling_words_unrecognized)
+== mostbet-casinos-pl.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       6.1s open https://mostbet-casinos-pl.com/ → HTTP 200, https://mostbet-casinos-pl.com/
+      17.0s link https://casino.casino-link.workers.dev/?source=mostbet-casinos-pl.com (scan: Slotuna online casino and sports betting) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Poland | Oficjalna strona online'
+  -- attempt cta0: clicked_stayed
+       6.6s open https://mostbet-casinos-pl.com/ → HTTP 200, https://mostbet-casinos-pl.com/
+       9.1s call to action #1: 'ODBIERZ DUŻY BONUS DEPOZYTOWY\n\nOdbierz'
+      20.1s click at 160,656
+      59.3s stayed on the site: https://mostbet-casinos-pl.com/
+  -- attempt cta1: clicked_stayed
+       6.2s open https://mostbet-casinos-pl.com/ → HTTP 200, https://mostbet-casinos-pl.com/
+       8.8s call to action #2: 'CENTRUM NAGRÓD\n\nOdbierz'
+      13.0s click at 160,170
+      52.2s stayed on the site: https://mostbet-casinos-pl.com/
+  -- attempt cta2: clicked_stayed
+       7.1s open https://mostbet-casinos-pl.com/ → HTTP 200, https://mostbet-casinos-pl.com/
+       9.6s call to action #3: '🎁\nOdbierz swój bonus\n09 : 57 : 49\nOdbierz'
+      13.9s click at 283,41
+      53.1s stayed on the site: https://mostbet-casinos-pl.com/
+== mostbet-poland.jp.net [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      25.9s open https://mostbet-poland.jp.net/ → HTTP 522, https://mostbet-poland.jp.net/
+      36.6s link https://mostbet-poland.jp.net/play/ (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'mostbet-poland.jp.net | 522: Connection timed out'
+  -- attempt cta0: link_not_found
+      27.4s open https://mostbet-poland.jp.net/ → HTTP 522, https://mostbet-poland.jp.net/
+      30.0s no call to action #1 on the page; page now: mostbet Mostbet, title 'mostbet-poland.jp.net | 522: Connection timed out'
+  -- attempt cta1: link_not_found
+      27.3s open https://mostbet-poland.jp.net/ → HTTP 522, https://mostbet-poland.jp.net/
+      29.9s no call to action #2 on the page; page now: mostbet Mostbet, title 'mostbet-poland.jp.net | 522: Connection timed out'
+  -- attempt cta2: link_not_found
+      25.7s open https://mostbet-poland.jp.net/ → HTTP 522, https://mostbet-poland.jp.net/
+      28.3s no call to action #3 on the page; page now: mostbet Mostbet, title 'mostbet-poland.jp.net | 522: Connection timed out'
+== mostbet67.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       8.5s open https://mostbet67.com/ → HTTP 200, https://www.mostbet67.com/
+      19.1s link https://mostbet67.com/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino ᐉ Oficjalna strona i logowanie'
+  -- attempt cta0: landed
+       5.8s open https://mostbet67.com/ → HTTP 200, https://www.mostbet67.com/
+       8.4s call to action #1: 'Zarejestruj'
+      12.6s click at 1213,33
+      15.9s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=f085a264-968a-43ac-bb0a-11787db2153c&var1=240&pubid=rezerv&clic → opened in the recorded page
+      52.3s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=f085a264-968a-43ac-bb0a-11787db2153c&var1=240&pubid=reze
+      52.3s landing: other_gambling Casea (gambling_words_unrecognized)
+== mostbetcasino-bonus-pl.click [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       5.9s open https://mostbetcasino-bonus-pl.click/ → HTTP 200, https://mostbetcasino-bonus-pl.click/
+      16.5s link https://mostbetcasino-bonus-pl.click/mostbet-casino/ (scan: NV Casino Online) not on the page now; page now: non_gambling Welcome to nginx!, title 'Welcome to nginx!'
+  -- attempt link1: link_not_found
+       6.2s open https://mostbetcasino-bonus-pl.click/ → HTTP 200, https://mostbetcasino-bonus-pl.click/
+      16.9s link https://eutraffproject.pro/PpnpzwBN?site=36503 (scan: trafcloverstream.com) not on the page now; page now: non_gambling Welcome to nginx!, title 'Welcome to nginx!'
+  -- attempt cta0: link_not_found
+       7.2s open https://mostbetcasino-bonus-pl.click/ → HTTP 200, https://mostbetcasino-bonus-pl.click/
+       9.9s no call to action #1 on the page; page now: non_gambling Welcome to nginx!, title 'Welcome to nginx!'
+  -- attempt cta1: link_not_found
+       7.7s open https://mostbetcasino-bonus-pl.click/ → HTTP 200, https://mostbetcasino-bonus-pl.click/
+      10.5s no call to action #2 on the page; page now: non_gambling Welcome to nginx!, title 'Welcome to nginx!'
+  -- attempt cta2: link_not_found
+       7.7s open https://mostbetcasino-bonus-pl.click/ → HTTP 200, https://mostbetcasino-bonus-pl.click/
+      10.3s no call to action #3 on the page; page now: non_gambling Welcome to nginx!, title 'Welcome to nginx!'
+== mostbetcasino.net.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.4s open https://mostbetcasino.net.pl/ → HTTP 200, https://mostbetcasino.net.pl/
+      17.3s link https://mostbetcasino.net.pl/click/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino – Oficjalny Serwis | Rejestracja, Logowanie, '
+  -- attempt cta0: landed
+       7.1s open https://mostbetcasino.net.pl/ → HTTP 200, https://mostbetcasino.net.pl/
+       9.7s call to action #1: 'Zarejestruj się i odbierz bonus'
+      13.8s click at 640,189
+      19.5s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=66b5de00-628e-48be-b2c5-7a5b71660034&var1=240&pubid=rezerv&clic → opened in the recorded page
+      58.9s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=66b5de00-628e-48be-b2c5-7a5b71660034&var1=240&pubid=reze
+      59.0s landing: other_gambling Casea (gambling_words_unrecognized)
+== mostbet.agro.pl [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       6.6s open https://mostbet.agro.pl/ → HTTP 200, https://getname.pl/domain/mostbet.agro.pl
+      17.3s link https://mostbet.agro.pl/play (scan: Casea) not on the page now; page now: mostbet Mostbet, title 'mostbet.agro.pl - Domena na sprzedaż - GetName.pl | GetName.'
+  -- attempt cta0: clicked_stayed
+       6.0s open https://mostbet.agro.pl/ → HTTP 200, https://getname.pl/domain/mostbet.agro.pl
+       8.6s call to action #1: 'Zarejestruj się'
+      13.0s click at 1207,30
+      52.2s stayed on the site: https://getname.pl/auth/register
+  -- attempt cta1: clicked_stayed
+       6.4s open https://mostbet.agro.pl/ → HTTP 200, https://getname.pl/domain/mostbet.agro.pl
+       9.0s call to action #2: 'Zaloguj się'
+      13.4s click at 1096,30
+      52.6s stayed on the site: https://getname.pl/auth/login
+  -- attempt cta2: clicked_stayed
+       8.4s open https://mostbet.agro.pl/ → HTTP 200, https://getname.pl/domain/mostbet.agro.pl
+      11.0s call to action #3: 'GetName'
+      15.2s click at 427,386
+      54.6s stayed on the site: https://getname.pl/
+== mostbetcasino1.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.8s open https://mostbetcasino1.pl/ → HTTP 200, https://www.mostbetcasino1.pl/
+      18.5s link https://mostbetcasino1.pl/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Official Site ᐉ Mostbet Login'
+  -- attempt cta0: landed
+       7.9s open https://mostbetcasino1.pl/ → HTTP 200, https://www.mostbetcasino1.pl/
+      10.5s call to action #1: 'Zarejestruj'
+      14.8s click at 1213,33
+      20.0s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=94945d2a-5753-4cc3-b209-999371883a04&var1=240&pubid=rezerv&clic → opened in the recorded page
+      55.9s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=94945d2a-5753-4cc3-b209-999371883a04&var1=240&pubid=reze
+      56.0s landing: other_gambling Casea (gambling_words_unrecognized)
+== mostbetcasino-pl.org.pl [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       6.8s open https://mostbetcasino-pl.org.pl/ → HTTP 200, https://hadeka.pl/
+      17.5s link https://mostbetcasino-pl.org.pl/visit/registration (scan: Parimatch) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino – Reguły Gry, RTP, Wager oraz Wypłaty | Porad'
+  -- attempt link1: link_not_found
+       7.0s open https://mostbetcasino-pl.org.pl/ → HTTP 200, https://hadeka.pl/
+      17.7s link https://mostbetcasino-pl.org.pl/visit/promocode (scan: 20Bet) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino – Reguły Gry, RTP, Wager oraz Wypłaty | Porad'
+  -- attempt link2: link_not_found
+       6.4s open https://mostbetcasino-pl.org.pl/ → HTTP 200, https://hadeka.pl/
+      17.4s link https://mostbetcasino-pl.org.pl/visit/games (scan: Hitnspin) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino – Reguły Gry, RTP, Wager oraz Wypłaty | Porad'
+  -- attempt link3: link_not_found
+       7.3s open https://mostbetcasino-pl.org.pl/ → HTTP 200, https://hadeka.pl/
+      18.1s link https://leovegas.space/Wf4VZHkb?source=mostbetcasino-pl.org.pl (scan: LeoVegas) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino – Reguły Gry, RTP, Wager oraz Wypłaty | Porad'
+  -- attempt cta0: clicked_stayed
+       7.4s open https://mostbetcasino-pl.org.pl/ → HTTP 200, https://hadeka.pl/
+      10.1s call to action #1: 'Spaceman\nPragmatic Play'
+      14.1s click at 216,-207
+      53.3s stayed on the site: https://hadeka.pl/
+== noclegiujagody.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.0s open https://noclegiujagody.pl/ → HTTP 200, https://www.noclegiujagody.pl/
+      16.7s link https://noclegiujagody.pl/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: landed
+       6.0s open https://noclegiujagody.pl/ → HTTP 200, https://www.noclegiujagody.pl/
+       8.6s call to action #1: 'Odbierz bonus startowy Mostbet'
+      12.4s click at 640,311
+      17.1s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=e9e07f6c-3d75-4d4f-9f71-63d71a5d8db7&var1=240&pubid=rezerv&clic → opened in the recorded page
+      50.8s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=e9e07f6c-3d75-4d4f-9f71-63d71a5d8db7&var1=240&pubid=reze
+      50.9s landing: other_gambling Casea (gambling_words_unrecognized)
+== oazaprezentow.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.4s open https://oazaprezentow.pl/ → HTTP 200, https://www.oazaprezentow.pl/
+      18.4s link https://oazaprezentow.pl/jump/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: landed
+       6.5s open https://oazaprezentow.pl/ → HTTP 200, https://www.oazaprezentow.pl/
+       9.1s call to action #1: 'Odbierz bonus startowy Mostbet'
+      13.3s click at 640,503
+      16.6s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=53ddceb6-2dbf-4558-bf6a-8213bac4b7da&var1=240&pubid=rezerv&clic → opened in the recorded page
+      50.0s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=53ddceb6-2dbf-4558-bf6a-8213bac4b7da&var1=240&pubid=reze
+      50.0s landing: other_gambling Casea (gambling_words_unrecognized)
+== mostbets.radio.fm [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+     100.0s open https://mostbets.radio.fm/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      54.6s open http://mostbets.radio.fm/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== oloziolo.pl [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       5.8s open https://oloziolo.pl/ → HTTP 404, https://oloziolo.pl/
+      16.5s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap4u6&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: non_gambling 404 Not Found, title '404 Not Found'
+  -- attempt cta0: link_not_found
+       6.7s open https://oloziolo.pl/ → HTTP 404, https://oloziolo.pl/
+       9.4s no call to action #1 on the page; page now: non_gambling 404 Not Found, title '404 Not Found'
+  -- attempt cta1: link_not_found
+       5.6s open https://oloziolo.pl/ → HTTP 404, https://oloziolo.pl/
+       8.2s no call to action #2 on the page; page now: non_gambling 404 Not Found, title '404 Not Found'
+  -- attempt cta2: link_not_found
+       6.2s open https://oloziolo.pl/ → HTTP 404, https://oloziolo.pl/
+       8.8s no call to action #3 on the page; page now: non_gambling 404 Not Found, title '404 Not Found'
+== nationalpastorsconvention.com [mono_mixed] → REJECTED: link_not_found: no element with https://myparuchia.com/go
+  -- attempt link0: open_failed
+      98.4s open https://nationalpastorsconvention.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      14.1s open http://nationalpastorsconvention.com/ → HTTP 200, https://www.nationalpastorsconvention.com/
+      25.6s link https://myparuchia.com/go (scan: Linebet) not on the page now; page now: non_gambling nationalpastorsconvention.com is registered at Namecheap, title 'nationalpastorsconvention.com is registered at Namecheap'
+== musiclightmagic.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       8.0s open https://musiclightmagic.com/ → HTTP 200, https://musiclightmagic.com/
+      18.6s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: mostbet Mostbet, title 'MostBet 2026 Polska – Zakłady, Kasyno Online i Bonus 3000 PL'
+  -- attempt link1: link_not_found
+       6.9s open https://musiclightmagic.com/ → HTTP 200, https://musiclightmagic.com/
+      17.6s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap4rs&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'MostBet 2026 Polska – Zakłady, Kasyno Online i Bonus 3000 PL'
+  -- attempt cta0: clicked_stayed
+       5.7s open https://musiclightmagic.com/ → HTTP 200, https://musiclightmagic.com/
+       8.3s call to action #1: 'Graj Teraz 🎲'
+      11.8s click at 640,294
+      51.0s stayed on the site: https://musiclightmagic.com/#
+  -- attempt cta1: clicked_stayed
+       6.5s open https://musiclightmagic.com/ → HTTP 200, https://musiclightmagic.com/
+       9.1s call to action #2: '🌈 Zarejestruj Się Już'
+      19.4s click at 640,190
+      58.7s stayed on the site: https://musiclightmagic.com/#
+  -- attempt cta2: clicked_stayed
+       6.3s open https://musiclightmagic.com/ → HTTP 200, https://musiclightmagic.com/
+       8.8s call to action #3: '🌈 Wygraj Teraz'
+      17.6s click at 640,318
+      57.0s stayed on the site: https://musiclightmagic.com/#
+== przedszkole29tychy.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       5.9s open https://przedszkole29tychy.pl/ → HTTP 200, https://www.przedszkole29tychy.pl/
+      16.7s link https://przedszkole29tychy.pl/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: landed
+       6.9s open https://przedszkole29tychy.pl/ → HTTP 200, https://www.przedszkole29tychy.pl/
+       9.5s call to action #1: 'Odbierz bonus startowy Mostbet'
+      13.4s click at 640,311
+      18.1s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=3082186a-07c3-4ca3-8bc5-b1f04c2364ff&var1=240&pubid=rezerv&clic → opened in the recorded page
+      59.5s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=3082186a-07c3-4ca3-8bc5-b1f04c2364ff&var1=240&pubid=reze
+      59.6s landing: other_gambling Casea (gambling_words_unrecognized)
+== royse.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.8s open https://royse.pl/ → HTTP 200, https://www.royse.pl/
+      17.6s link https://royse.pl/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: landed
+       8.0s open https://royse.pl/ → HTTP 200, https://www.royse.pl/
+      10.6s call to action #1: 'Odbierz bonus startowy Mostbet'
+      15.2s click at 640,213
+      20.0s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=8367eaf7-71ea-405c-8274-32b635df8f5f&var1=240&pubid=rezerv&clic → opened in the recorded page
+      63.0s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=8367eaf7-71ea-405c-8274-32b635df8f5f&var1=240&pubid=reze
+      63.0s landing: other_gambling Casea (gambling_words_unrecognized)
+== semaro.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.0s open https://semaro.pl/ → HTTP 200, https://www.semaro.pl/
+      17.8s link https://semaro.pl/get/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: landed
+       8.2s open https://semaro.pl/ → HTTP 200, https://www.semaro.pl/
+      10.9s call to action #1: 'Odbierz bonus startowy Mostbet'
+      14.9s click at 640,119
+      20.0s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=bcef6b68-9f0c-425a-8c18-0be8de3f278f&var1=240&pubid=rezerv&clic → opened in the recorded page
+      63.2s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=bcef6b68-9f0c-425a-8c18-0be8de3f278f&var1=240&pubid=reze
+      63.3s landing: other_gambling Casea (gambling_words_unrecognized)
+== nwhvr.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.0s open https://nwhvr.com/ → HTTP 200, https://www.nwhvr.com/
+      16.8s link https://nwhvr.com/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: clicked_stayed
+       6.7s open https://nwhvr.com/ → HTTP 200, https://www.nwhvr.com/
+       9.3s call to action #1: 'Odbierz bonus startowy Mostbet'
+      13.3s click at 640,23
+      52.5s stayed on the site: https://www.nwhvr.com/
+  -- attempt cta1: clicked_stayed
+       7.1s open https://nwhvr.com/ → HTTP 200, https://www.nwhvr.com/
+       9.8s call to action #2: 'Mostbet login i rejestracja'
+      17.2s click at 619,630
+      56.4s stayed on the site: https://www.nwhvr.com/
+  -- attempt cta2: landed
+       7.7s open https://nwhvr.com/ → HTTP 200, https://www.nwhvr.com/
+      10.5s call to action #3: 'Zaloguj się'
+      14.8s click at 1063,36
+      20.7s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=d18e91a6-e6b2-4f47-98e7-ee9fc13c2dc1&var1=240&pubid=rezerv&clic → opened in the recorded page
+      64.3s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=d18e91a6-e6b2-4f47-98e7-ee9fc13c2dc1&var1=240&pubid=reze
+      64.3s landing: other_gambling Casea (gambling_words_unrecognized)
+== radient-pharma.com [mono_mixed] → REJECTED: link_not_found: no element with https://thegarage-cville.com/go
+  -- attempt link0: open_failed
+      98.9s open https://radient-pharma.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      16.3s open http://radient-pharma.com/ → HTTP 200, https://www.radient-pharma.com/
+      27.8s link https://thegarage-cville.com/go (scan: Linebet) not on the page now; page now: non_gambling radient-pharma.com is registered at Namecheap, title 'radient-pharma.com is registered at Namecheap'
+== socialclothingshop.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       8.8s open https://socialclothingshop.com/ → HTTP 200, https://www.socialclothingshop.com/
+      19.7s link https://socialclothingshop.com/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: landed
+       5.9s open https://socialclothingshop.com/ → HTTP 200, https://www.socialclothingshop.com/
+       8.5s call to action #1: 'Odbierz bonus startowy Mostbet'
+      13.3s click at 640,119
+      18.0s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=6ac1e9c6-3f16-4635-931d-c2e4891f89d2&var1=240&pubid=rezerv&clic → opened in the recorded page
+      54.1s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=6ac1e9c6-3f16-4635-931d-c2e4891f89d2&var1=240&pubid=reze
+      54.1s landing: other_gambling Casea (gambling_words_unrecognized)
+== spohnexcavatinginc.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.7s open https://spohnexcavatinginc.net/ → HTTP 200, https://www.spohnexcavatinginc.net/
+      18.5s link https://spohnexcavatinginc.net/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: landed
+       7.1s open https://spohnexcavatinginc.net/ → HTTP 200, https://www.spohnexcavatinginc.net/
+       9.7s call to action #1: 'Odbierz bonus startowy Mostbet'
+      14.2s click at 640,407
+      17.5s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=c23da4b4-6c08-4b61-973b-3572e09e77d9&var1=240&pubid=rezerv&clic → opened in the recorded page
+      54.4s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=c23da4b4-6c08-4b61-973b-3572e09e77d9&var1=240&pubid=reze
+      54.4s landing: other_gambling Casea (gambling_words_unrecognized)
+== szafir-bystra.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       8.0s open https://szafir-bystra.pl/ → HTTP 200, https://www.szafir-bystra.pl/
+      18.7s link https://szafir-bystra.pl/to/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: landed
+       7.3s open https://szafir-bystra.pl/ → HTTP 200, https://www.szafir-bystra.pl/
+       9.9s call to action #1: 'Odbierz bonus startowy Mostbet'
+      14.4s click at 640,407
+      18.6s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=1f4fb2e4-2150-42e9-b9f2-bcb550b391d6&var1=240&pubid=rezerv&clic → opened in the recorded page
+      50.9s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=1f4fb2e4-2150-42e9-b9f2-bcb550b391d6&var1=240&pubid=reze
+      51.0s landing: other_gambling Casea (gambling_words_unrecognized)
+== subjectsplus.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       6.8s open https://subjectsplus.com/ → HTTP 200, https://subjectsplus.com/
+      17.6s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: non_gambling SubjectsPlus: Take Control of Your Library Data, title 'SubjectsPlus: Take Control of Your Library Data'
+  -- attempt link1: link_not_found
+       6.7s open https://subjectsplus.com/ → HTTP 200, https://subjectsplus.com/
+      17.5s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap5cq&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: non_gambling SubjectsPlus: Take Control of Your Library Data, title 'SubjectsPlus: Take Control of Your Library Data'
+  -- attempt cta0: clicked_stayed
+       6.1s open https://subjectsplus.com/ → HTTP 200, https://subjectsplus.com/
+       8.8s call to action #1: 'Get thee to the wiki'
+      12.7s click at 950,229
+      51.9s stayed on the site: https://subjectsplus.com/wiki3/
+  -- attempt cta1: link_not_found
+       7.0s open https://subjectsplus.com/ → HTTP 200, https://subjectsplus.com/
+       9.7s no call to action #2 on the page; page now: non_gambling SubjectsPlus: Take Control of Your Library Data, title 'SubjectsPlus: Take Control of Your Library Data'
+  -- attempt cta2: link_not_found
+       6.4s open https://subjectsplus.com/ → HTTP 200, https://subjectsplus.com/
+       9.0s no call to action #3 on the page; page now: non_gambling SubjectsPlus: Take Control of Your Library Data, title 'SubjectsPlus: Take Control of Your Library Data'
+== wawrzyniecgniezno.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.7s open https://wawrzyniecgniezno.pl/ → HTTP 200, https://www.wawrzyniecgniezno.pl/
+      17.5s link https://wawrzyniecgniezno.pl/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: landed
+       6.9s open https://wawrzyniecgniezno.pl/ → HTTP 200, https://www.wawrzyniecgniezno.pl/
+       9.5s call to action #1: 'Odbierz bonus startowy Mostbet'
+      13.8s click at 640,503
+      17.9s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=d111355d-a35a-4597-a410-8392a7b6d76d&var1=240&pubid=rezerv&clic → opened in the recorded page
+      53.8s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=d111355d-a35a-4597-a410-8392a7b6d76d&var1=240&pubid=reze
+      53.8s landing: other_gambling Casea (gambling_words_unrecognized)
+== woodcraftersresource.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       6.9s open https://woodcraftersresource.com/ → HTTP 200, https://www.woodcraftersresource.com/
+      17.7s link https://woodcraftersresource.com/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: landed
+       7.4s open https://woodcraftersresource.com/ → HTTP 200, https://www.woodcraftersresource.com/
+      10.0s call to action #1: 'Odbierz bonus startowy Mostbet'
+      14.4s click at 640,503
+      18.1s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=3d9e4fe2-983a-4af6-b65c-90d78b0841f6&var1=240&pubid=rezerv&clic → opened in the recorded page
+      50.7s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=3d9e4fe2-983a-4af6-b65c-90d78b0841f6&var1=240&pubid=reze
+      50.7s landing: other_gambling Casea (gambling_words_unrecognized)
+== sprzetbudowlany-wynajem.pl [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      98.6s open https://sprzetbudowlany-wynajem.pl/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      54.9s open http://sprzetbudowlany-wynajem.pl/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== trashvoyage.com [mono_mixed] → REJECTED: link_not_found: no element with https://myparuchia.com/go
+  -- attempt link0: open_failed
+      99.0s open https://trashvoyage.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: link_not_found
+      15.0s open http://trashvoyage.com/ → HTTP 200, https://www.trashvoyage.com/
+      26.6s link https://myparuchia.com/go (scan: Linebet) not on the page now; page now: non_gambling trashvoyage.com is registered at Namecheap, title 'trashvoyage.com is registered at Namecheap'
+== upstreamdownstream.org [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+       6.9s open https://upstreamdownstream.org/ → HTTP 200, https://upstreamdownstream.org/
+       9.8s link https://upstreamdownstream.org/play-now (scan: 1xBet) found: 'Rejestr'
+      19.3s click at 84,668
+      58.5s stayed on the site: https://upstreamdownstream.org/
+  -- attempt link0: clicked_stayed
+       7.4s open https://upstreamdownstream.org/ → HTTP 200, https://upstreamdownstream.org/
+      10.3s link https://upstreamdownstream.org/play-now (scan: 1xBet) found: 'Rejestr'
+      20.0s click at 84,668
+      59.1s stayed on the site: https://upstreamdownstream.org/
+  -- attempt cta0: clicked_stayed
+       6.2s open https://upstreamdownstream.org/ → HTTP 200, https://upstreamdownstream.org/
+       9.1s call to action #1: 'Rejestr'
+      18.6s click at 84,668
+      57.8s stayed on the site: https://upstreamdownstream.org/
+  -- attempt cta1: clicked_stayed
+       7.6s open https://upstreamdownstream.org/ → HTTP 200, https://upstreamdownstream.org/
+      10.4s call to action #2: 'Pobierz na Androida'
+      19.8s click at 1147,600
+      59.1s stayed on the site: https://upstreamdownstream.org/
+  -- attempt cta2: clicked_stayed
+       7.3s open https://upstreamdownstream.org/ → HTTP 200, https://upstreamdownstream.org/
+      10.2s call to action #3: 'Pobierz na IOS'
+      19.5s click at 1147,662
+      58.7s stayed on the site: https://upstreamdownstream.org/
+== shopbloomtastic.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      24.1s open https://shopbloomtastic.com/ → HTTP 200, https://shopbloomtastic.com/
+      36.0s link https://ggbetbestoffer.com/l/6928530182b16f913a02dd52/?sub_id=tier1&click_id=dat9d8bsef0c739lfv10 (scan: GGBet) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: Przejmij Kontrolę Nad Swoją Grą'
+  -- attempt cta0: landed
+       3.3s open https://shopbloomtastic.com/ → HTTP 200, https://shopbloomtastic.com/
+       7.2s call to action #1: 'ZAGRAJ TERAZ'
+      12.1s click at 640,673
+      61.5s left the site → https://gg325.bet/pl/casino?sub_id=tier1&ref=gg_w249721c327917l8366p277_tier1&affdata%5Bsubdata%5D=7a6ae62f51109f4b7e47c
+      61.6s landing: other_gambling GGBet (fields:GG.BET)
+== dhdebates.org [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      27.6s open https://dhdebates.org/ → HTTP 200, https://dhdebates.org/
+      42.4s link https://xxxreff.xyz/3SbMqc?source=parahacker.com (scan: 593nv.casino) not on the page now; page now: non_gambling dhdebates.org is registered at Namecheap, title 'dhdebates.org is registered at Namecheap'
+  -- attempt cta0: link_not_found
+      23.3s open https://dhdebates.org/ → HTTP 200, https://dhdebates.org/
+      27.8s no call to action #1 on the page; page now: non_gambling , title ''
+  -- attempt cta1: link_not_found
+       8.0s open https://dhdebates.org/ → HTTP 200, https://dhdebates.org/
+      12.8s no call to action #2 on the page; page now: non_gambling dhdebates.org is registered at Namecheap, title 'dhdebates.org is registered at Namecheap'
+  -- attempt cta2: link_not_found
+      26.3s open https://dhdebates.org/ → HTTP 200, https://dhdebates.org/
+      29.8s no call to action #3 on the page; page now: non_gambling dhdebates.org is registered at Namecheap, title 'dhdebates.org is registered at Namecheap'
+== filepedia.org [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      20.6s open https://filepedia.org/ → HTTP 200, https://filepedia.org/
+      31.2s link https://traftraf.site/Wn1ZDh/ (scan: Twindor Casino) not on the page now; page now: non_gambling Index of /, title 'Index of /'
+  -- attempt cta0: link_not_found
+       3.7s open https://filepedia.org/ → HTTP 200, https://filepedia.org/
+       6.3s no call to action #1 on the page; page now: non_gambling Index of /, title 'Index of /'
+  -- attempt cta1: link_not_found
+      17.8s open https://filepedia.org/ → HTTP 200, https://filepedia.org/
+      20.3s no call to action #2 on the page; page now: non_gambling Index of /, title 'Index of /'
+  -- attempt cta2: link_not_found
+       3.7s open https://filepedia.org/ → HTTP 200, https://filepedia.org/
+       6.3s no call to action #3 on the page; page now: non_gambling Index of /, title 'Index of /'
+== farmvillelawncare.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      14.2s open https://farmvillelawncare.com/ → HTTP 200, https://farmvillelawncare.com/
+      24.9s link https://partners-official.com/W7RkZgH35 (scan: via partners-official.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Twoje Centrum Rozrywki i Zakładów Sportowyc'
+  -- attempt cta0: landed
+       2.9s open https://farmvillelawncare.com/ → HTTP 200, https://farmvillelawncare.com/
+       5.6s call to action #1: 'Graj Teraz →'
+       9.2s click at 785,328
+      15.7s left the site → https://partners-official.com/W7RkZgH35
+      23.7s landing: non_gambling 404 Not Found (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       8.4s open https://farmvillelawncare.com/ → HTTP 200, https://farmvillelawncare.com/
+      11.0s call to action #2: 'Isabelle Martin • Ekspert Kasynowy & Badacz'
+      14.5s click at 276,333
+      53.6s stayed on the site: https://farmvillelawncare.com/
+  -- attempt cta2: link_not_found
+       2.9s open https://farmvillelawncare.com/ → HTTP 200, https://farmvillelawncare.com/
+       5.6s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Polska – Twoje Centrum Rozrywki i Zakładów Sportowyc'
+== biesiadasmaku-bistro.pl [mb_page_other] → REJECTED: link_not_found: no element with https://playlink.ink/malina?utm_source=dormetmeble.pl&utm_campaign=malina&utm_content=direct_access&utm_term=malina&utm_
+  -- attempt link0: link_not_found
+      26.5s open https://dormetmeble.pl/reviews/mostbet-casino-login/ → HTTP 404, https://przeprowadzkiswidnik.pl/reviews/mostbet-casino-login/
+      37.2s link https://dormetmeble.pl/play/vulkanvegas (scan: Vulkan) not on the page now; page now: mostbet Mostbet, title 'Nothing found for Reviews Mostbet Casino Login'
+  -- attempt link1: link_not_found
+       6.7s open https://dormetmeble.pl/reviews/mostbet-casino-login/ → HTTP 404, https://przeprowadzkiswidnik.pl/reviews/mostbet-casino-login/
+      17.4s link https://dormetmeble.pl/play/nvcasino (scan: Mozzart) not on the page now; page now: mostbet Mostbet, title 'Nothing found for Reviews Mostbet Casino Login'
+  -- attempt link2: link_not_found
+      14.4s open https://dormetmeble.pl/reviews/mostbet-casino-login/ → HTTP 404, https://przeprowadzkiswidnik.pl/reviews/mostbet-casino-login/
+      25.1s link https://dormetmeble.pl/play/vulkanspiele-fs (scan: Fieryplay) not on the page now; page now: mostbet Mostbet, title 'Nothing found for Reviews Mostbet Casino Login'
+  -- attempt link3: link_not_found
+       7.5s open https://dormetmeble.pl/reviews/mostbet-casino-login/ → HTTP 404, https://przeprowadzkiswidnik.pl/reviews/mostbet-casino-login/
+      33.1s link https://playlink.ink/vulkanvegas?utm_source=dormetmeble.pl&utm_campaign=vulkanvegas&utm_content=dire (scan: Slottica) not on the page now; page now: mostbet Mostbet, title 'Nothing found for Reviews Mostbet Casino Login'
+  -- attempt link4: link_not_found
+       7.0s open https://dormetmeble.pl/reviews/mostbet-casino-login/ → HTTP 404, https://przeprowadzkiswidnik.pl/reviews/mostbet-casino-login/
+      17.7s link https://playlink.ink/malina?utm_source=dormetmeble.pl&utm_campaign=malina&utm_content=direct_access& (scan: malinacasino-9047.com) not on the page now; page now: mostbet Mostbet, title 'Nothing found for Reviews Mostbet Casino Login'
+== fotopola.pl [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       8.4s open https://fotopola.pl/ → HTTP 200, https://fotopola.pl/
+      19.1s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: non_gambling Fotopola, title 'Fotopola – fotograf Limanowa, sesje ślubne i plenerowe'
+  -- attempt link1: link_not_found
+       3.1s open https://fotopola.pl/ → HTTP 200, https://fotopola.pl/
+      13.8s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap0v6&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: non_gambling Fotopola, title 'Fotopola – fotograf Limanowa, sesje ślubne i plenerowe'
+  -- attempt cta0: link_not_found
+      12.2s open https://fotopola.pl/ → HTTP 200, https://fotopola.pl/
+      14.8s no call to action #1 on the page; page now: non_gambling Fotopola, title 'Fotopola – fotograf Limanowa, sesje ślubne i plenerowe'
+  -- attempt cta1: link_not_found
+       3.1s open https://fotopola.pl/ → HTTP 200, https://fotopola.pl/
+       5.8s no call to action #2 on the page; page now: non_gambling Fotopola, title 'Fotopola – fotograf Limanowa, sesje ślubne i plenerowe'
+  -- attempt cta2: link_not_found
+       3.2s open https://fotopola.pl/ → HTTP 200, https://fotopola.pl/
+       5.8s no call to action #3 on the page; page now: non_gambling Fotopola, title 'Fotopola – fotograf Limanowa, sesje ślubne i plenerowe'
+== grumetti.pl [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       3.0s open https://grumetti.pl/ → HTTP 200, https://grumetti.pl/
+      13.8s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: non_gambling Grumetti, title 'Grumetti – produkcja i konfekcjonowanie kosmetyków'
+  -- attempt link1: link_not_found
+      11.9s open https://grumetti.pl/ → HTTP 200, https://grumetti.pl/
+      22.8s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap11b&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: non_gambling Grumetti, title 'Grumetti – produkcja i konfekcjonowanie kosmetyków'
+  -- attempt cta0: link_not_found
+       2.9s open https://grumetti.pl/ → HTTP 200, https://grumetti.pl/
+       5.6s no call to action #1 on the page; page now: non_gambling Grumetti, title 'Grumetti – produkcja i konfekcjonowanie kosmetyków'
+  -- attempt cta1: link_not_found
+       3.0s open https://grumetti.pl/ → HTTP 200, https://grumetti.pl/
+       5.7s no call to action #2 on the page; page now: non_gambling Grumetti, title 'Grumetti – produkcja i konfekcjonowanie kosmetyków'
+  -- attempt cta2: link_not_found
+       3.1s open https://grumetti.pl/ → HTTP 200, https://grumetti.pl/
+       5.8s no call to action #3 on the page; page now: non_gambling Grumetti, title 'Grumetti – produkcja i konfekcjonowanie kosmetyków'
+== glosujodpowiedzialnie.pl [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       6.4s open https://glosujodpowiedzialnie.pl/ → HTTP 200, https://glosujodpowiedzialnie.pl/
+      17.2s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: non_gambling Głosuj Odpowiedzialnie, title 'Głosuj Odpowiedzialnie – Manifest na wybory 2015'
+  -- attempt link1: link_not_found
+      15.2s open https://glosujodpowiedzialnie.pl/ → HTTP 200, https://glosujodpowiedzialnie.pl/
+      25.9s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap10t&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: non_gambling Głosuj Odpowiedzialnie, title 'Głosuj Odpowiedzialnie – Manifest na wybory 2015'
+  -- attempt cta0: link_not_found
+       6.1s open https://glosujodpowiedzialnie.pl/ → HTTP 200, https://glosujodpowiedzialnie.pl/
+       8.7s no call to action #1 on the page; page now: non_gambling Głosuj Odpowiedzialnie, title 'Głosuj Odpowiedzialnie – Manifest na wybory 2015'
+  -- attempt cta1: link_not_found
+       5.6s open https://glosujodpowiedzialnie.pl/ → HTTP 200, https://glosujodpowiedzialnie.pl/
+       8.2s no call to action #2 on the page; page now: non_gambling Głosuj Odpowiedzialnie, title 'Głosuj Odpowiedzialnie – Manifest na wybory 2015'
+  -- attempt cta2: link_not_found
+      21.8s open https://glosujodpowiedzialnie.pl/ → HTTP 200, https://glosujodpowiedzialnie.pl/
+      24.4s no call to action #3 on the page; page now: non_gambling Głosuj Odpowiedzialnie, title 'Głosuj Odpowiedzialnie – Manifest na wybory 2015'
+== tdedsportpool.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      26.7s open https://tdedsportpool.com/ → HTTP 200, https://www.tdedsportpool.com/
+      38.6s link https://ggbetbestoffer.com/l/6928530182b16f913a02dd52/?sub_id=tier1&click_id=dat9e63sef0c739lg21g (scan: GGBet) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: Przejmij Kontrolę Nad Swoją Grą'
+  -- attempt cta0: landed
+       6.5s open https://tdedsportpool.com/ → HTTP 200, https://www.tdedsportpool.com/
+      10.5s call to action #1: 'ZAGRAJ TERAZ'
+      15.1s click at 640,673
+      47.7s left the site → https://pinutes.com/click?key=61d3e53be7424e3faf8a390439fcd4a5
+      47.7s landing: non_gambling Błąd wczytywania strony (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+      21.6s open https://tdedsportpool.com/ → HTTP 200, https://www.tdedsportpool.com/
+      25.5s call to action #2: 'ZAREJESTRUJ SIĘ'
+      29.7s click at 1039,33
+      68.8s stayed on the site: https://www.tdedsportpool.com/
+  -- attempt cta2: clicked_stayed
+       6.3s open https://tdedsportpool.com/ → HTTP 200, https://www.tdedsportpool.com/
+      10.2s call to action #3: 'ZALOGUJ SIĘ'
+      14.5s click at 884,33
+      53.6s stayed on the site: https://www.tdedsportpool.com/
+== gorkabravobarreiro.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       3.1s open https://gorkabravobarreiro.com/ → HTTP 200, https://gorkabravobarreiro.com/
+      13.7s link https://partners-official.com/W7RkZgH24 (scan: via partners-official.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska 2026: Twój Przewodnik po Kasynie i Zakładach '
+  -- attempt cta0: landed
+      17.3s open https://gorkabravobarreiro.com/ → HTTP 200, https://gorkabravobarreiro.com/
+      19.8s call to action #1: 'Graj Teraz →'
+      23.5s click at 960,136
+      30.1s left the site → https://partners-official.com/W7RkZgH24
+      38.1s landing: non_gambling 404 Not Found (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       3.1s open https://gorkabravobarreiro.com/ → HTTP 200, https://gorkabravobarreiro.com/
+       5.7s call to action #2: 'Sophie Dupont\nEkspert Kasynowy & Badacz'
+       9.4s click at 304,163
+      48.6s stayed on the site: https://gorkabravobarreiro.com/
+  -- attempt cta2: link_not_found
+       3.4s open https://gorkabravobarreiro.com/ → HTTP 200, https://gorkabravobarreiro.com/
+       5.9s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Polska 2026: Twój Przewodnik po Kasynie i Zakładach '
+== marisena.pl [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       2.9s open https://marisena.pl/ → HTTP 200, https://marisena.pl/
+      13.9s link https://partners-official.com/zpFfMdFL (scan: via partners-official.com) not on the page now; page now: non_gambling Marisena.pl, title 'Marisena.pl - wszystko o kotach, portal dla kociarzy'
+  -- attempt cta0: link_not_found
+      12.2s open https://marisena.pl/ → HTTP 200, https://marisena.pl/
+      15.0s no call to action #1 on the page; page now: non_gambling Marisena.pl, title 'Marisena.pl - wszystko o kotach, portal dla kociarzy'
+  -- attempt cta1: link_not_found
+       3.0s open https://marisena.pl/ → HTTP 200, https://marisena.pl/
+       5.8s no call to action #2 on the page; page now: non_gambling Marisena.pl, title 'Marisena.pl - wszystko o kotach, portal dla kociarzy'
+  -- attempt cta2: link_not_found
+       3.0s open https://marisena.pl/ → HTTP 200, https://marisena.pl/
+       5.7s no call to action #3 on the page; page now: non_gambling Marisena.pl, title 'Marisena.pl - wszystko o kotach, portal dla kociarzy'
+== incheonholdem.net [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       3.1s open https://incheonholdem.net/ → HTTP 200, https://incheonholdem.net/
+      13.8s link https://partners-official.com/W7RkZgH25 (scan: via partners-official.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Twoje Centrum Rozrywki i Zakładów w 2026 Ro'
+  -- attempt cta0: landed
+      22.0s open https://incheonholdem.net/ → HTTP 200, https://incheonholdem.net/
+      24.5s call to action #1: 'Graj Teraz →'
+      28.2s click at 739,324
+      34.7s left the site → https://partners-official.com/W7RkZgH25
+      42.7s landing: non_gambling 404 Not Found (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       3.0s open https://incheonholdem.net/ → HTTP 200, https://incheonholdem.net/
+       5.6s call to action #2: 'Emma Clarke • Ekspert Kasynowy & Badacz'
+       9.0s click at 271,285
+      48.2s stayed on the site: https://incheonholdem.net/
+  -- attempt cta2: link_not_found
+      17.2s open https://incheonholdem.net/ → HTTP 200, https://incheonholdem.net/
+      19.8s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Polska – Twoje Centrum Rozrywki i Zakładów w 2026 Ro'
+== kwwkukiz-15.pl [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       7.6s open https://kwwkukiz-15.pl/ → HTTP 200, https://kwwkukiz-15.pl/
+      18.2s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap1er&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska: Bezpieczeństwo, Licencja i Rzetelne Opinie'
+  -- attempt cta0: clicked_stayed
+       5.9s open https://kwwkukiz-15.pl/ → HTTP 200, https://kwwkukiz-15.pl/
+       8.5s call to action #1: 'Graj teraz'
+      11.8s click at 640,456
+      51.0s stayed on the site: https://kwwkukiz-15.pl/#
+  -- attempt cta1: link_not_found
+      15.6s open https://kwwkukiz-15.pl/ → HTTP 200, https://kwwkukiz-15.pl/
+      18.2s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet Polska: Bezpieczeństwo, Licencja i Rzetelne Opinie'
+  -- attempt cta2: link_not_found
+       5.7s open https://kwwkukiz-15.pl/ → HTTP 200, https://kwwkukiz-15.pl/
+       8.3s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Polska: Bezpieczeństwo, Licencja i Rzetelne Opinie'
+== iraqihealthnow.org [mono_mixed] → REJECTED: landed on non_gambling Cierpliwości...
+  -- attempt link0: landed
+      23.6s open https://iraqihealthnow.org/ → HTTP 200, https://pluromed.com/
+      27.3s link https://thegarage-cville.com/go (scan: Linebet) found: 'Aplikacja'
+      31.5s click at 340,35
+      64.1s left the site → https://f94w6js4v.com/pl/registration?cxd=37015_934147_31uc4654121&utm_campaign=PL_SEOCROSS
+      72.2s landing: non_gambling Cierpliwości... (no_gambling_words)
+  -- attempt link0: landed
+       3.9s open https://iraqihealthnow.org/ → HTTP 200, https://pluromed.com/
+       7.6s link https://thegarage-cville.com/go (scan: Linebet) found: 'Aplikacja'
+      11.7s click at 340,35
+      44.9s left the site → https://f94w6js4v.com/pl/registration?cxd=37015_934147_31uc4654124&utm_campaign=PL_SEOCROSS
+      52.9s landing: non_gambling Cierpliwości... (no_gambling_words)
+== mostbet-pl.click [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      19.2s open https://mostbet-pl.click/ (referer Google) → HTTP 200, https://mostbetkasyno.org.pl/
+      30.0s link https://1wfafs.life/casino/list?open=register&p=oa30&sub1=3rv99s066okm (scan: 1wfafs.life) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino - Wpłać i podwój swój pierwszy bonus'
+  -- attempt cta0: landed
+       3.5s open https://mostbet-pl.click/ (referer Google) → HTTP 200, https://mostbetkasyno.org.pl/
+       6.2s call to action #1: 'Sign Up'
+      10.3s click at 1207,36
+      25.7s new tab https://fatesync.rest/zxSKcNjh?casino=mostbet_casino&source_url=https%3A%2F%2Fmostbetkasyno.org.pl%2F&element=header-sig → opened in the recorded page
+      32.0s left the site → https://casea-9859.com/pl/registration?mid=273831_2106958&fluid=3950b9bf-3ef2-4213-90f2-af2fe80365e6&clickid=31uc4657oha
+      32.0s landing: other_gambling Casea (gambling_words_unrecognized)
+== mostbetkasino.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      29.1s open https://mostbetkasino.pl/ → HTTP 200, https://www.mostbetkasino.pl/
+      39.9s link https://mostbetkasino.pl/visit/ (scan: Piperspin Casino Zvanična Stranica ᐉ Piperspin Prijava) not on the page now; page now: mostbet Mostbet, title 'Mostbet ⭐ Oficjalna Strona Mostbet Casino Polska 2026'
+  -- attempt cta0: landed
+       3.4s open https://mostbetkasino.pl/ → HTTP 200, https://www.mostbetkasino.pl/
+       7.2s call to action #1: 'Rejestracja'
+      10.9s click at 640,331
+      12.6s new tab https://jc57--lolajack.com/registration?mid=399232_2294559&fluid=1c0bbb7b-bbc2-453f-9734-4298ca20e75d&clickid=01MB090KDX → opened in the recorded page
+      22.0s left the site → https://jc57--lolajack.com/pl/registration?mid=399232_2294559&fluid=1c0bbb7b-bbc2-453f-9734-4298ca20e75d&clickid=01MB090
+      22.0s landing: other_gambling LolaJack (gambling_words_unrecognized)
+== imperial-cinepix.com.pl [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      16.8s open https://imperial-cinepix.com.pl/ → HTTP 200, https://imperial-cinepix.com.pl/
+      28.5s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: mostbet Mostbet, title 'Mostbet Kasyno i Bukmacher PL – Bonusy, Rejestracja, Opinie '
+  -- attempt link1: link_not_found
+       7.0s open https://imperial-cinepix.com.pl/ → HTTP 200, https://imperial-cinepix.com.pl/
+      17.8s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap1as&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Kasyno i Bukmacher PL – Bonusy, Rejestracja, Opinie '
+  -- attempt cta0: clicked_stayed
+      18.7s open https://imperial-cinepix.com.pl/ → HTTP 200, https://imperial-cinepix.com.pl/
+      21.4s call to action #1: 'GRAJ TERAZ'
+      24.8s click at 640,440
+      64.0s stayed on the site: https://imperial-cinepix.com.pl/
+  -- attempt cta1: clicked_stayed
+      11.9s open https://imperial-cinepix.com.pl/ → HTTP 200, https://imperial-cinepix.com.pl/
+      14.6s call to action #2: 'REJESTRACJA'
+      19.2s click at 640,325
+      58.4s stayed on the site: https://imperial-cinepix.com.pl/
+  -- attempt cta2: clicked_stayed
+      25.0s open https://imperial-cinepix.com.pl/ → HTTP 200, https://imperial-cinepix.com.pl/
+      27.7s call to action #3: 'OTRZYMAJ BONUS'
+      32.1s click at 640,111
+      71.3s stayed on the site: https://imperial-cinepix.com.pl/
+== leszeksamborski.pl [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       5.8s open https://leszeksamborski.pl/ → HTTP 200, https://leszeksamborski.pl/
+      16.6s link https://partners-official.com/zpFfMdFL (scan: via partners-official.com) not on the page now; page now: non_gambling Leszek Samborski, title 'Leszek Samborski – wybory prezydenckie 2020'
+  -- attempt cta0: clicked_stayed
+       5.5s open https://leszeksamborski.pl/ → HTTP 200, https://leszeksamborski.pl/
+       8.3s call to action #1: 'REJESTR KREDYTÓW'
+      12.4s click at 679,147
+      51.6s stayed on the site: https://leszeksamborski.pl/
+  -- attempt cta1: clicked_stayed
+       5.4s open https://leszeksamborski.pl/ → HTTP 200, https://leszeksamborski.pl/
+       8.0s call to action #2: 'REJESTR WPŁAT'
+      12.2s click at 835,147
+      51.4s stayed on the site: https://leszeksamborski.pl/rejestr-wplat/
+  -- attempt cta2: clicked_stayed
+       5.5s open https://leszeksamborski.pl/ → HTTP 200, https://leszeksamborski.pl/
+       8.1s call to action #3: 'START'
+      12.3s click at 194,147
+      51.5s stayed on the site: https://leszeksamborski.pl/
+== mostbet-troopsocial.it.com [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      95.7s open https://mostbet-troopsocial.it.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      55.0s open http://mostbet-troopsocial.it.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet2pl.com [mono_other] → REJECTED: landed on non_gambling
+  -- attempt link0: link_not_found
+       6.7s open https://mostbet2pl.com/ → HTTP 200, https://mostbet2pl.com/
+      18.7s link https://gotraf.com/zpzTm6 (scan: via gotraf.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet - Oficjalna Strona w Polsce | Zakłady Bukmacherskie '
+  -- attempt cta0: landed
+      11.9s open https://mostbet2pl.com/ → HTTP 200, https://mostbet2pl.com/
+      14.9s call to action #1: 'SIGN UP'
+      19.3s click at 1111,30
+      20.7s new tab https://gotraf.com/zpzTm6 → opened in the recorded page
+      27.3s left the site → https://gotraf.com/zpzTm6
+      35.3s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       7.3s open https://mostbet2pl.com/ → HTTP 200, https://mostbet2pl.com/
+      10.4s call to action #2: 'REGISTRATION'
+      14.8s click at 633,89
+      54.1s stayed on the site: https://mostbet2pl.com/registration/
+  -- attempt cta2: landed
+      19.4s open https://mostbet2pl.com/ → HTTP 200, https://mostbet2pl.com/
+      22.3s call to action #3: 'CLAIM'
+      25.8s click at 130,286
+      33.3s left the site → https://gotraf.com/zpzTm6
+      41.4s landing: non_gambling  (no_gambling_words)
+== piosad.com.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       4.3s open https://piosad.com.pl/ → HTTP 200, https://piosad.com.pl/
+      16.1s link https://track-mono.com/allmono?kg=mostbet&s=piosad.com.pl&bl=body-m-slider-scroll-box&pg=piosad.com. (scan: Crypto Casino & Sportsbook) not on the page now; page now: mostbet Mostbet, title 'Mostbet Kasyno i hazard — Szybka akcja wypłat w Polsce'
+  -- attempt cta0: landed
+      12.7s open https://piosad.com.pl/ → HTTP 200, https://piosad.com.pl/
+      16.5s call to action #1: 'Zarejestruj się'
+      20.0s click at 404,338
+      47.0s new tab https://birdspin2.com/pl?mid=284668_2255053&fluid=ec5ffd4a-e5d1-49b0-a5f1-6dade9a54130&pubid=180&clickid=1om312l.462.dvu → opened in the recorded page
+      77.7s left the site → https://birdspin2.com/pl?mid=284668_2255053&fluid=ec5ffd4a-e5d1-49b0-a5f1-6dade9a54130&pubid=180&clickid=1om312l.462.dvu
+      77.8s landing: other_gambling BirdSpin Casino (gambling_words_unrecognized)
+== podokregzabrze.org [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      21.4s open https://podokregzabrze.org/ → HTTP 200, https://podokregzabrze.org/
+      24.0s link https://podokregzabrze.org/go.php (scan: 1xBet) found: ''
+      28.1s click at 135,41
+      35.1s left the site → https://smvsdv-s215wa.top/click?lp=1&bcid=dcplgl8790kg009rusjg&myclickid=dcplgl8790kg009rusjg
+      43.2s landing: non_gambling Loading https://sdlfhxmb.com/G1Ss?sub1=dcplgl8790kg009rusjg (no_gambling_words)
+  -- attempt link0: landed
+       5.6s open https://podokregzabrze.org/ → HTTP 200, https://podokregzabrze.org/
+       8.2s link https://podokregzabrze.org/go.php (scan: 1xBet) found: ''
+      12.4s click at 135,41
+      19.4s left the site → https://smvsdv-s215wa.top/click?lp=1&bcid=dcplgs8790kg009ruv0g&myclickid=dcplgs8790kg009ruv0g
+      27.4s landing: non_gambling Loading https://sdlfhxmb.com/G1Ss?sub1=dcplgs8790kg009ruv0g (no_gambling_words)
+  -- attempt link1: landed
+       6.7s open https://podokregzabrze.org/ → HTTP 200, https://podokregzabrze.org/
+       9.3s link https://vavada-pln.pl (scan: Vavada) found: 'vavada'
+      13.9s click at 887,640
+      23.9s left the site → https://vavada-pln.pl/
+      23.9s landing: other_gambling Vavada (fields:Vavada)
+== podtrzemarozami.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      17.0s open https://podtrzemarozami.pl/ → HTTP 200, https://www.podtrzemarozami.pl/
+      27.7s link https://podtrzemarozami.pl/go/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: landed
+      15.2s open https://podtrzemarozami.pl/ → HTTP 200, https://www.podtrzemarozami.pl/
+      17.8s call to action #1: 'Odbierz bonus startowy Mostbet'
+      22.1s click at 640,407
+      25.6s new tab https://c64sea.com/registration?mid=240867_2108045&fluid=3e467096-3d3b-47a2-957a-dc410238c20c&var1=240&pubid=rezerv&clic → opened in the recorded page
+      59.6s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=3e467096-3d3b-47a2-957a-dc410238c20c&var1=240&pubid=reze
+      59.6s landing: other_gambling Casea (gambling_words_unrecognized)
+== mostbetp1.ink [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.6s open https://mostbetp1.ink/ → HTTP 200, https://www.mostbetp1.ink/
+      14.3s link https://mostbetp1.ink/click/ (scan: Winshark) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska – Zakłady, Gry Crash i Kasyno Online w PLN'
+  -- attempt cta0: clicked_stayed
+       3.3s open https://mostbetp1.ink/ → HTTP 200, https://www.mostbetp1.ink/
+       6.0s call to action #1: 'Odbierz bonus startowy Mostbet'
+      10.1s click at 640,71
+      49.5s stayed on the site: https://www.mostbetp1.ink/
+  -- attempt cta1: clicked_stayed
+       3.7s open https://mostbetp1.ink/ → HTTP 200, https://www.mostbetp1.ink/
+       6.3s call to action #2: 'Mostbet login i rejestracja'
+      12.1s click at 622,362
+      51.2s stayed on the site: https://www.mostbetp1.ink/
+  -- attempt cta2: landed
+       3.3s open https://mostbetp1.ink/ → HTTP 200, https://www.mostbetp1.ink/
+       5.9s call to action #3: 'Zaloguj się'
+      10.3s click at 1061,36
+      11.2s new tab https://casea-9859.com/registration?mid=240867_2108045&fluid=590098cb-5eec-4d2d-8a42-43408d6b3324&var1=240&pubid=rezerv& → opened in the recorded page
+      20.6s left the site → https://casea-9859.com/pl/registration?mid=240867_2108045&fluid=590098cb-5eec-4d2d-8a42-43408d6b3324&var1=240&pubid=reze
+      20.6s landing: other_gambling Casea (gambling_words_unrecognized)
+== seoprotect.pl [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       7.2s open https://seoprotect.pl/ → HTTP 200, https://seoprotect.pl/
+      18.0s link https://partners-official.com/zpFfMdFL (scan: via partners-official.com) not on the page now; page now: non_gambling Seoprotect, title 'Seoprotect – monitoring stron i analiza linków'
+  -- attempt cta0: link_not_found
+       5.6s open https://seoprotect.pl/ → HTTP 200, https://seoprotect.pl/
+       8.4s no call to action #1 on the page; page now: non_gambling Seoprotect, title 'Seoprotect – monitoring stron i analiza linków'
+  -- attempt cta1: link_not_found
+       6.0s open https://seoprotect.pl/ → HTTP 200, https://seoprotect.pl/
+       8.7s no call to action #2 on the page; page now: non_gambling Seoprotect, title 'Seoprotect – monitoring stron i analiza linków'
+  -- attempt cta2: link_not_found
+       5.4s open https://seoprotect.pl/ → HTTP 200, https://seoprotect.pl/
+       8.3s no call to action #3 on the page; page now: non_gambling Seoprotect, title 'Seoprotect – monitoring stron i analiza linków'
+== technikadiamentowa.net.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.4s open https://technikadiamentowa.net.pl/ → HTTP 200, https://technikadiamentowa.net.pl/
+      14.2s link https://technikadiamentowa.net.pl/go/login (scan: astrofy3.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Kasyno Online Polska – Bonus Powitalny 500 PLN + Dar'
+  -- attempt link1: link_not_found
+       3.2s open https://technikadiamentowa.net.pl/ → HTTP 200, https://technikadiamentowa.net.pl/
+      14.0s link https://technikadiamentowa.net.pl/go/signup (scan: playground.inexusgateway.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Kasyno Online Polska – Bonus Powitalny 500 PLN + Dar'
+  -- attempt cta0: landed
+      18.4s open https://technikadiamentowa.net.pl/ → HTTP 200, https://technikadiamentowa.net.pl/
+      21.0s call to action #1: 'Rejestracja'
+      25.1s click at 1100,40
+      34.9s left the site → https://bigclash-2794.com/pl/registration?mid=302178_2216934&fluid=0ad0e71b-4bf6-4928-9d9f-68fb583e61c8&clickid=6b3358cd
+      34.9s landing: other_gambling BigClash (gambling_words_unrecognized)
+== webowiec.pl [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       3.2s open https://webowiec.pl/ → HTTP 200, https://webowiec.pl/
+      14.0s link https://webowiec.pl/go/login (scan: astrofy3.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Kasyno Online Polska – Bonus Powitalny 500 PLN + Dar'
+  -- attempt link1: link_not_found
+       3.3s open https://webowiec.pl/ → HTTP 200, https://webowiec.pl/
+      14.1s link https://webowiec.pl/go/signup (scan: playground.inexusgateway.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Kasyno Online Polska – Bonus Powitalny 500 PLN + Dar'
+  -- attempt cta0: landed
+      10.8s open https://webowiec.pl/ → HTTP 200, https://webowiec.pl/
+      13.5s call to action #1: 'Rejestracja'
+      17.6s click at 1100,40
+      29.5s left the site → https://bigclash-2794.com/pl/registration?mid=302178_2216934&fluid=f5ee6dcd-c639-40f2-a9d1-4f142a35aa5c&clickid=6b3358ce
+      29.6s landing: other_gambling BigClash (gambling_words_unrecognized)
+== warsawdesignlab.pl [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       7.2s open https://warsawdesignlab.pl/ → HTTP 200, https://warsawdesignlab.pl/
+      17.9s link https://partners-official.com/zpFfMdFL (scan: via partners-official.com) not on the page now; page now: non_gambling Warsaw Design LAB, title 'Warsaw Design LAB – szkoła projektowania graficznego'
+  -- attempt cta0: link_not_found
+      22.6s open https://warsawdesignlab.pl/ → HTTP 200, https://warsawdesignlab.pl/
+      25.1s no call to action #1 on the page; page now: non_gambling Warsaw Design LAB, title 'Warsaw Design LAB – szkoła projektowania graficznego'
+  -- attempt cta1: link_not_found
+       6.4s open https://warsawdesignlab.pl/ → HTTP 200, https://warsawdesignlab.pl/
+       9.1s no call to action #2 on the page; page now: non_gambling Warsaw Design LAB, title 'Warsaw Design LAB – szkoła projektowania graficznego'
+  -- attempt cta2: link_not_found
+       8.3s open https://warsawdesignlab.pl/ → HTTP 200, https://warsawdesignlab.pl/
+      11.0s no call to action #3 on the page; page now: non_gambling Warsaw Design LAB, title 'Warsaw Design LAB – szkoła projektowania graficznego'
+== rossanamitchell.com [mono_mixed] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      95.7s open https://rossanamitchell.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      50.8s open http://rossanamitchell.com/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== treeremovaljolietil.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       6.8s open https://treeremovaljolietil.com/ → HTTP 200, https://treeremovaljolietil.com/
+      17.4s link https://partners-official.com/W7RkZgH27 (scan: via partners-official.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Polska 2026: Twoje Centrum Rozrywki i Zakładów Onlin'
+  -- attempt cta0: landed
+      22.6s open https://treeremovaljolietil.com/ → HTTP 200, https://treeremovaljolietil.com/
+      25.3s call to action #1: 'Graj Teraz →'
+      28.9s click at 979,369
+      35.4s left the site → https://partners-official.com/W7RkZgH27
+      43.4s landing: non_gambling 404 Not Found (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       6.3s open https://treeremovaljolietil.com/ → HTTP 200, https://treeremovaljolietil.com/
+       8.9s call to action #2: 'Sarah Mitchell • Ekspert Kasynowy & Badacz'
+      12.3s click at 274,378
+      51.5s stayed on the site: https://treeremovaljolietil.com/
+  -- attempt cta2: link_not_found
+       6.1s open https://treeremovaljolietil.com/ → HTTP 200, https://treeremovaljolietil.com/
+       8.8s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet Polska 2026: Twoje Centrum Rozrywki i Zakładów Onlin'
+== witchyaromas.pl [mb_page_other] → REJECTED: link_not_found: no element with https://playlink.ink/vulkanvegas?keyword=50fs&utm_source=isuzu-truck.pl&utm_campaign=vulkanvegas-50fs&utm_content=direct
+  -- attempt link0: link_not_found
+      24.7s open https://isuzu-truck.pl/reviews/mostbet-casino-login/ → HTTP 200, https://wgzdrowyptak.pl/reviews/mostbet-casino-login/
+      36.1s link https://isuzu-truck.pl/play/verde-50fs-aviator (scan: Mozzart) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino Login + Bonus 100 Free Spins'
+  -- attempt link1: link_not_found
+       8.2s open https://isuzu-truck.pl/reviews/mostbet-casino-login/ → HTTP 200, https://wgzdrowyptak.pl/reviews/mostbet-casino-login/
+      19.3s link https://isuzu-truck.pl/play/vulkanspiele-fs (scan: Fieryplay) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino Login + Bonus 100 Free Spins'
+  -- attempt link2: link_not_found
+      15.5s open https://isuzu-truck.pl/reviews/mostbet-casino-login/ → HTTP 200, https://wgzdrowyptak.pl/reviews/mostbet-casino-login/
+      26.6s link https://isuzu-truck.pl/play/vulkanvegas-50fs (scan: V.Vegas Casino) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino Login + Bonus 100 Free Spins'
+  -- attempt link3: link_not_found
+       6.6s open https://isuzu-truck.pl/reviews/mostbet-casino-login/ → HTTP 200, https://wgzdrowyptak.pl/reviews/mostbet-casino-login/
+      17.7s link https://playlink.ink/immerion?utm_source=isuzu-truck.pl&utm_campaign=immerion&utm_content=direct_acc (scan: immerion4.com) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino Login + Bonus 100 Free Spins'
+  -- attempt link4: link_not_found
+       6.1s open https://isuzu-truck.pl/reviews/mostbet-casino-login/ → HTTP 200, https://wgzdrowyptak.pl/reviews/mostbet-casino-login/
+      17.2s link https://playlink.ink/vulkanvegas?keyword=50fs&utm_source=isuzu-truck.pl&utm_campaign=vulkanvegas-50f (scan: vvegas-promo.com) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino Login + Bonus 100 Free Spins'
+== wonam.pl [mono_other] → REJECTED: landed on non_gambling Cierpliwości...
+  -- attempt link0: link_not_found
+       4.4s open https://wonam.pl/ → HTTP 200, https://mostbet-polska-online.com/
+      15.4s link https://partners-official.com/zpFfMdFL (scan: via partners-official.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino PL: kod promocyjny, bonus do 5000 PLN i login'
+  -- attempt cta0: landed
+      15.7s open https://wonam.pl/ → HTTP 200, https://mostbet-polska-online.com/
+      18.6s call to action #1: 'Odbierz bonus!'
+      22.2s click at 208,328
+      35.2s the click did not move the page; the button's own address (data-href) https://mostbet-polska-online.com/go opened as its script does
+      67.9s left the site → https://2jzx3b4f8c.com/pl/registration?cxd=35774_786573_31uc465.9ad.lhot8&utm_campaign=SEO_cross
+      67.9s landing: non_gambling Cierpliwości... (no_gambling_words)
+  -- attempt cta1: landed
+      14.2s open https://wonam.pl/ → HTTP 200, https://mostbet-polska-online.com/
+      17.0s call to action #2: 'Zagraj teraz!'
+      20.5s click at 1187,318
+      33.7s the click did not move the page; the button's own address (data-href) https://mostbet-polska-online.com/go opened as its script does
+      65.8s left the site → https://r69sfin1dat.com/pl/registration?cxd=35774_732097_31uc465.9ad.lhovs&utm_campaign=SEO_cross
+      65.8s landing: non_gambling Cierpliwości... (no_gambling_words)
+  -- attempt cta2: landed
+       3.4s open https://wonam.pl/ → HTTP 200, https://mostbet-polska-online.com/
+       6.3s call to action #3: 'Zarejestruj się'
+      10.4s click at 1140,77
+      23.5s the click did not move the page; the button's own address (data-href) https://mostbet-polska-online.com/go opened as its script does
+      56.2s left the site → https://r69sfin1dat.com/pl/registration?cxd=35774_732097_31uc465.9ad.lhp2r&utm_campaign=SEO_cross
+      56.2s landing: non_gambling Cierpliwości... (no_gambling_words)

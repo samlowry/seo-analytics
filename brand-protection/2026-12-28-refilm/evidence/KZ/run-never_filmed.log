@@ -22,3 +22,12 @@ exit IP for geoip: 217.138.11.12
 [1] REJ 4x mono_other      mostbet2kz.com                 landed on non_gambling
 [0] REJ 1x mono_other      omegasports.kz                 no other brand recognised on the page (non_gambling 403 Forbidden)
 [1] OK  3x mono_mixed      rewardslotsteppe1.top          
+4 to record, 42 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.138.11.12
+[3] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[4] OK  1x mono_mixed      mostbet-casino-kz.ru           
+[0] REJ 2x mono_mixed      game-online-top951.site        landed on mostbet Mostbet
+[5] REJ 2x mono_mixed      bk-mostbet-kz-1.top            landed on mostbet Mostbet
+[1] REJ 6x mono_other      aviator-mosbet.kz              link_not_found: no call to action #3

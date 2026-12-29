@@ -1917,3 +1917,1008 @@
       10.5s click at 576,41
       17.9s left the site → https://pushpath-match.com/?s=154&ref=sl_w243680c315077l23829p2981_33018&click_id=mostbet&sub_id=33018
       26.0s landing: other_gambling ON-X (fields:on-x847.casino)
+== mostbet-t445.xyz [redirect_other] → REJECTED: no_redirect
+  -- attempt redirect0: no_redirect
+      15.2s open https://mostbet-t445.xyz/ → HTTP 403, https://mostbet-t445.xyz/
+      41.9s stayed on the site, no redirect: https://mostbet-t445.xyz/
+  -- attempt redirect0: no_redirect
+       7.1s open https://mostbet-t445.xyz/ → HTTP 403, https://mostbet-t445.xyz/
+      33.7s stayed on the site, no redirect: https://mostbet-t445.xyz/
+== mostbetcasino811.team [mono_other] → REJECTED: link_not_found: no element with https://myslotdice.com/l/686171df5737ccc4d305ea06?sub_id=mostbetcasino811&click_id=13d0cd873319ff9b
+  -- attempt link0: link_not_found
+      19.5s open https://mostbetcasino811.team/ → HTTP 200, https://mostbetcasino811.team/
+      32.3s link https://mostbetcasino811.team/go/7k (scan: 7K) not on the page now; page now: non_gambling FASTPANEL, title 'FASTPANEL'
+  -- attempt link1: link_not_found
+       9.1s open https://mostbetcasino811.team/ → HTTP 200, https://mostbetcasino811.team/
+      20.3s link https://mostbetcasino811.team/go/spinto (scan: 142spinto.casino) not on the page now; page now: non_gambling FASTPANEL, title 'FASTPANEL'
+  -- attempt link2: link_not_found
+       5.5s open https://mostbetcasino811.team/ → HTTP 200, https://mostbetcasino811.team/
+      16.7s link https://mostbetcasino811.team/go/velora (scan: Velora Casino) not on the page now; page now: non_gambling FASTPANEL, title 'FASTPANEL'
+  -- attempt link3: link_not_found
+       6.7s open https://mostbetcasino811.team/ → HTTP 200, https://mostbetcasino811.team/
+      17.9s link https://vortex-kinetics.com/s4kjfrrry?ClickID=mostbetcasino811 (scan: 4v3lor4-prev4il.com) not on the page now; page now: non_gambling FASTPANEL, title 'FASTPANEL'
+  -- attempt link4: link_not_found
+       6.3s open https://mostbetcasino811.team/ → HTTP 200, https://mostbetcasino811.team/
+      17.5s link https://myslotdice.com/l/686171df5737ccc4d305ea06?sub_id=mostbetcasino811&click_id=13d0cd873319ff9b (scan: space-best-redirect.com) not on the page now; page now: non_gambling FASTPANEL, title 'FASTPANEL'
+== mostbetmostbet.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      28.3s open https://mostbetmostbet.com/ (referer Google) phone → HTTP 200, https://mostbetmostbet.com/
+      39.4s link https://rdr.pathtocasino.com/r8h3MhNv?casino=mostbet&source_url=https%3A%2F%2Fmostbetmostbet.com%2F& (scan: Slotuna online casino and sports betting) not on the page now; page now: mostbet Mostbet, title 'Мостбет – Вход и Регистрация с Бонусом 125% на Депозит'
+  -- attempt link1: link_not_found
+       6.3s open https://mostbetmostbet.com/ (referer Google) phone → HTTP 200, https://mostbetmostbet.com/
+      17.2s link https://rdr.pathtocasino.com/r8h3MhNv (scan: Lanista) not on the page now; page now: mostbet Mostbet, title 'Мостбет – Вход и Регистрация с Бонусом 125% на Депозит'
+  -- attempt link2: link_not_found
+       7.5s open https://mostbetmostbet.com/ (referer Google) phone → HTTP 200, https://mostbetmostbet.com/
+      18.4s link https://sltna.pclira.com/?mid=387487_2236108&clickid=2t20l9f.c7d.193ja8 (scan: slotuna-0296.com) not on the page now; page now: mostbet Mostbet, title 'Мостбет – Вход и Регистрация с Бонусом 125% на Депозит'
+  -- attempt cta0: landed
+       6.3s open https://mostbetmostbet.com/ (referer Google) phone → HTTP 200, https://mostbetmostbet.com/
+       8.9s call to action #1: 'Регистрация'
+      12.3s click at 206,304
+      13.9s new tab https://goadsoffer.com/?s=170&ref=vp_w118406c412836l27829p3913_https://mostbetmostbet.com/&encoded_url=cmVnaXN0ZXI=&clic → opened in the recorded page
+      21.3s left the site → https://moneymoon614.casino/register?sub_id=https%3A%2F%2Fmostbetmostbet.com%2F&ref=vp_w118406c412836l27829p3913_https%3
+      29.4s landing: other_gambling ? (gambling_words_unrecognized)
+== bk-mostbetsite.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.5s open https://bk-mostbetsite.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      10.8s open http://bk-mostbetsite.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== bonusmostbet.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.2s open https://bonusmostbet.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      12.7s open http://bonusmostbet.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== betmostbetcas.live [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+     120.2s open https://betmostbetcas.live/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      55.1s open http://betmostbetcas.live/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== cazino-mostbet-game.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.6s open https://cazino-mostbet-game.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.6s open http://cazino-mostbet-game.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== casino-mostbet.online [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       7.4s open https://casino-mostbet.online/ → HTTP 404, https://casino-mostbet.online/
+      18.3s link https://lunar-haze.com/?serial=61365759&creative_id=9330&anid=GENA2+casino-mostbet.online (scan: 5lacasino-af.win) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link1: link_not_found
+       5.7s open https://casino-mostbet.online/ → HTTP 404, https://casino-mostbet.online/
+      16.5s link https://copper-ray.com/?serial=61365759&creative_id=9330&anid=GENA2+casino-mostbet.online (scan: 7lacasino-ae.win) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link2: link_not_found
+       6.2s open https://casino-mostbet.online/ → HTTP 404, https://casino-mostbet.online/
+      17.0s link https://autumn-ice.com/?serial=61358943&creative_id=7675&anid=GENA2+casino-mostbet.online (scan: NormCasino) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt cta0: link_not_found
+       7.1s open https://casino-mostbet.online/ → HTTP 404, https://casino-mostbet.online/
+       9.9s no call to action #1 on the page; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt cta1: link_not_found
+       5.6s open https://casino-mostbet.online/ → HTTP 404, https://casino-mostbet.online/
+       8.4s no call to action #2 on the page; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt cta2: link_not_found
+       5.5s open https://casino-mostbet.online/ → HTTP 404, https://casino-mostbet.online/
+       8.4s no call to action #3 on the page; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+== betmostbetcas.online [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      99.0s open https://betmostbetcas.online/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.5s open http://betmostbetcas.online/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbet-555.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      12.5s open https://mostbet-555.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.5s open http://mostbet-555.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-azerbaycan.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      10.9s open https://mostbet-azerbaycan.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.7s open http://mostbet-azerbaycan.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mosstbet.cc [mono_other] → REJECTED: link_not_found: no call to action #1
+  -- attempt link0: link_not_found
+       6.2s open https://mosstbet.cc/ → HTTP 404, https://mosstbet.cc/
+      17.1s link https://lunar-haze.com/?serial=61368665&creative_id=9330&anid=GENA2+mosstbet.cc (scan: 4lacasino-fa.win) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link1: link_not_found
+       6.7s open https://mosstbet.cc/ → HTTP 404, https://mosstbet.cc/
+      17.6s link https://refpa-71803.com/L?tag=d_5888363m_177713c_GENA2+mosstbet.cc&site=5888363&ad=177713&r=registra (scan: 1xCasino) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link2: link_not_found
+       5.7s open https://mosstbet.cc/ → HTTP 404, https://mosstbet.cc/
+      16.5s link https://autumn-ice.com/?serial=61358943&creative_id=7675&anid=GENA2+mosstbet.cc (scan: NormCasino) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link3: link_not_found
+       6.4s open https://mosstbet.cc/ → HTTP 404, https://mosstbet.cc/
+      17.2s link https://sx8zh7sy328v.com:443//registration?tag=d_5888363m_177713c_GENA2 mosstbet.cc (scan: via sx8zh7sy328v.com) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt cta0: link_not_found
+       5.6s open https://mosstbet.cc/ → HTTP 404, https://mosstbet.cc/
+       8.4s no call to action #1 on the page; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+== casinomostbet.cc [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      98.2s open https://casinomostbet.cc/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.7s open http://casinomostbet.cc/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbet-bookmaker.ru [mono_other] → REJECTED: error page: about:neterror netReset
+  -- attempt link0: open_failed
+      11.0s open https://mostbet-bookmaker.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      10.9s open http://mostbet-bookmaker.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== betmostbet.site [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      29.0s open https://betmostbet.site/ → HTTP 200, https://grantclick.ai/
+      41.7s link https://refpa-71803.com/L?tag=d_5888363m_177713c_Mira-betmostbet.site&site=5888363&ad=177713&r=regis (scan: 1xCasino) not on the page now; page now: non_gambling ГрантКлик, title 'ГрантКлик — ИИ-сервис для подготовки заявки на социальные и '
+  -- attempt link1: link_not_found
+       6.1s open https://betmostbet.site/ → HTTP 200, https://grantclick.ai/
+      17.4s link https://autumn-ice.com/?serial=61358943&creative_id=7675&anid=Mira-betmostbet.site (scan: NormCasino) not on the page now; page now: non_gambling ГрантКлик, title 'ГрантКлик — ИИ-сервис для подготовки заявки на социальные и '
+  -- attempt link2: link_not_found
+       6.9s open https://betmostbet.site/ → HTTP 200, https://grantclick.ai/
+      19.1s link https://sx8zh7sy328v.com:443//registration?tag=d_5888363m_177713c_Mira-betmostbet.site (scan: via sx8zh7sy328v.com) not on the page now; page now: non_gambling ГрантКлик, title 'ГрантКлик — ИИ-сервис для подготовки заявки на социальные и '
+  -- attempt cta0: clicked_stayed
+       7.1s open https://betmostbet.site/ → HTTP 200, https://grantclick.ai/
+      11.2s call to action #1: 'Регистрация'
+      15.3s click at 1141,35
+      54.5s stayed on the site: https://grantclick.ai/
+  -- attempt cta1: clicked_stayed
+       6.5s open https://betmostbet.site/ → HTTP 200, https://grantclick.ai/
+      10.6s call to action #2: 'Войти'
+      14.7s click at 1024,35
+      53.9s stayed on the site: https://grantclick.ai/
+  -- attempt cta2: clicked_stayed
+      53.2s open https://betmostbet.site/ → HTTP 200, https://grantclick.ai/
+      57.4s call to action #3: 'Скачать пример заявки DOCX'
+      62.4s click at 212,175
+     101.6s stayed on the site: https://grantclick.ai/
+== mostbet-go.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.0s open https://mostbet-go.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      10.9s open http://mostbet-go.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-onlineru.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.6s open https://mostbet-onlineru.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      12.0s open http://mostbet-onlineru.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-promocodes.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.0s open https://mostbet-promocodes.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      10.8s open http://mostbet-promocodes.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet-registraciya.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.1s open https://mostbet-registraciya.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      10.8s open http://mostbet-registraciya.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbbet.cc [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      98.3s open https://mostbbet.cc/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.7s open http://mostbbet.cc/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== betmostbet.co [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      67.9s open https://betmostbet.co/ → HTTP 200, https://grantclick.ai/
+      80.2s link https://refpa-71803.com/L?tag=d_5888363m_177713c_Mira-betmostbet.co&site=5888363&ad=177713&r=registr (scan: 1xCasino) not on the page now; page now: non_gambling ГрантКлик, title 'ГрантКлик — ИИ-сервис для подготовки заявки на социальные и '
+  -- attempt link1: link_not_found
+       7.3s open https://betmostbet.co/ → HTTP 200, https://grantclick.ai/
+      19.6s link https://autumn-ice.com/?serial=61358943&creative_id=7675&anid=Mira-betmostbet.co (scan: NormCasino) not on the page now; page now: non_gambling ГрантКлик, title 'ГрантКлик — ИИ-сервис для подготовки заявки на социальные и '
+  -- attempt link2: link_not_found
+       6.3s open https://betmostbet.co/ → HTTP 200, https://grantclick.ai/
+      18.5s link https://sx8zh7sy328v.com:443//registration?tag=d_5888363m_177713c_Mira-betmostbet.co (scan: via sx8zh7sy328v.com) not on the page now; page now: non_gambling ГрантКлик, title 'ГрантКлик — ИИ-сервис для подготовки заявки на социальные и '
+  -- attempt cta0: open_failed
+      85.1s open https://betmostbet.co/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+  -- attempt cta0: clicked_stayed
+       6.2s open http://betmostbet.co/ → HTTP 200, https://grantclick.ai/
+      10.4s call to action #1: 'Регистрация'
+      14.6s click at 1141,35
+      53.8s stayed on the site: https://grantclick.ai/
+  -- attempt cta1: clicked_stayed
+       6.2s open http://betmostbet.co/ → HTTP 200, https://grantclick.ai/
+      10.3s call to action #2: 'Войти'
+      14.4s click at 1024,35
+      53.6s stayed on the site: https://grantclick.ai/
+  -- attempt cta2: clicked_stayed
+       6.0s open http://betmostbet.co/ → HTTP 200, https://grantclick.ai/
+      10.2s call to action #3: 'Скачать пример заявки DOCX'
+      15.1s click at 212,175
+      54.3s stayed on the site: https://grantclick.ai/
+== mostbet-z2n.buzz [bait] → REJECTED: link_not_found: no element with https://lexyway1.com/c79030631?sub2=mostbet-z2n.buzz
+  -- attempt link0: link_not_found
+       5.6s open https://mostbet-z2n.buzz/ → HTTP 526, https://mostbet-z2n.buzz/
+      16.3s link https://irisroute64.com/c72e1cacb?sub2=mostbet-z2n.buzz (scan: Iris Casino) not on the page now; page now: mostbet Mostbet, title 'mostbet-z2n.buzz | 526: Invalid SSL certificate'
+  -- attempt link1: link_not_found
+       6.7s open https://mostbet-z2n.buzz/ → HTTP 526, https://mostbet-z2n.buzz/
+      17.4s link https://fuguway610.com/ceddff123?sub2=mostbet-z2n.buzz (scan: Fugu Casino working mirror for today) not on the page now; page now: mostbet Mostbet, title 'mostbet-z2n.buzz | 526: Invalid SSL certificate'
+  -- attempt link2: link_not_found
+       6.2s open https://mostbet-z2n.buzz/ → HTTP 526, https://mostbet-z2n.buzz/
+      16.9s link https://beefway612.com/c60780223?sub2=mostbet-z2n.buzz (scan: Beef) not on the page now; page now: mostbet Mostbet, title 'mostbet-z2n.buzz | 526: Invalid SSL certificate'
+  -- attempt link3: link_not_found
+       5.9s open https://mostbet-z2n.buzz/ → HTTP 526, https://mostbet-z2n.buzz/
+      16.6s link https://izziway66.com/cb5fcdeb3?sub2=mostbet-z2n.buzz (scan: Izzi) not on the page now; page now: mostbet Mostbet, title 'mostbet-z2n.buzz | 526: Invalid SSL certificate'
+  -- attempt link4: link_not_found
+       5.7s open https://mostbet-z2n.buzz/ → HTTP 526, https://mostbet-z2n.buzz/
+      16.4s link https://lexyway1.com/c79030631?sub2=mostbet-z2n.buzz (scan: Lex) not on the page now; page now: mostbet Mostbet, title 'mostbet-z2n.buzz | 526: Invalid SSL certificate'
+== mostbet-cazic.top [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      98.3s open https://mostbet-cazic.top/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.4s open http://mostbet-cazic.top/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbet0926.cc [mono_other] → REJECTED: link_not_found: no element with https://sx8zh7sy328v.com:443//registration?tag=d_5888363m_177713c_GENA2 mostbet0926.cc
+  -- attempt link0: link_not_found
+       6.8s open https://mostbet0926.cc/ → HTTP 404, https://mostbet0926.cc/
+      17.7s link https://lunar-haze.com/?serial=61368665&creative_id=9330&anid=GENA2+mostbet0926.cc (scan: 4lacasino-fa.win) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link1: link_not_found
+       6.5s open https://mostbet0926.cc/ → HTTP 404, https://mostbet0926.cc/
+      17.3s link https://refpa-71803.com/L?tag=d_5888363m_177713c_GENA2+mostbet0926.cc&site=5888363&ad=177713&r=regis (scan: 1xCasino) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link2: link_not_found
+       6.0s open https://mostbet0926.cc/ → HTTP 404, https://mostbet0926.cc/
+      16.8s link https://autumn-ice.com/?serial=61358943&creative_id=7675&anid=GENA2+mostbet0926.cc (scan: NormCasino) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link3: link_not_found
+       6.0s open https://mostbet0926.cc/ → HTTP 404, https://mostbet0926.cc/
+      16.8s link https://lake-ember.com/?serial=61365759&creative_id=9330&anid=GENA2+mostbet0926.cc (scan: 6lacasino-ae.win) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link4: link_not_found
+       5.7s open https://mostbet0926.cc/ → HTTP 404, https://mostbet0926.cc/
+      16.5s link https://sx8zh7sy328v.com:443//registration?tag=d_5888363m_177713c_GENA2 mostbet0926.cc (scan: via sx8zh7sy328v.com) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+== mostbet1-kazino.org [bait] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       6.0s open https://mostbet1-kazino.org/ → HTTP 200, https://mostbet1-kazino.org/
+      17.1s link https://yourlinknow.xyz/Qc6Vjj?source=1casino-x-top (scan: via yourlinknow.xyz) not on the page now; page now: other_gambling Casino-X, title 'Casino X - официальный сайт, зеркало, бонусы и игры в 2026 г'
+  -- attempt link1: link_not_found
+       5.7s open https://mostbet1-kazino.org/ → HTTP 200, https://mostbet1-kazino.org/
+      16.9s link https://1casino-x.top/ (scan: Casino-X) not on the page now; page now: other_gambling Casino-X, title 'Casino X - официальный сайт, зеркало, бонусы и игры в 2026 г'
+  -- attempt cta0: landed
+       5.5s open https://mostbet1-kazino.org/ → HTTP 200, https://mostbet1-kazino.org/
+       8.5s call to action #1: 'Регистрация'
+      12.6s click at 1114,38
+      20.1s left the site → https://52014.call2me.pro/ru/registration?partner=p52014p3326828p544c&promo=2djrh1g.a.26r7
+      28.2s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: landed
+       7.6s open https://mostbet1-kazino.org/ → HTTP 200, https://mostbet1-kazino.org/
+      10.7s call to action #2: 'Играть'
+      14.8s click at 939,38
+      21.8s left the site → https://52014.call2me.pro/ru/registration?partner=p52014p3326828p544c&promo=2djrh1g.a.26r8
+      29.9s landing: non_gambling  (no_gambling_words)
+  -- attempt cta2: link_not_found
+       5.5s open https://mostbet1-kazino.org/ → HTTP 200, https://mostbet1-kazino.org/
+       8.7s no call to action #3 on the page; page now: other_gambling Casino-X, title 'Casino X - официальный сайт, зеркало, бонусы и игры в 2026 г'
+== mostbet-vip.cc [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      98.1s open https://mostbet-vip.cc/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      54.8s open http://mostbet-vip.cc/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbet-fonbet-1xbet.ru [bait] → REJECTED: error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt link0: link_not_found
+       5.9s open https://mostbet-fonbet-1xbet.ru/ (referer Google) → HTTP 200, https://mostbet-fonbet-1xbet.ru/
+      17.3s link https://links-go9.top/1xbet (scan: 1xBet) not on the page now; page now: other_gambling 1xBet, title '1xBet — официальный вход на сайт и зеркало на сегодня'
+  -- attempt cta0: error
+       7.0s open https://mostbet-fonbet-1xbet.ru/ (referer Google) → HTTP 200, https://mostbet-fonbet-1xbet.ru/
+      10.1s call to action #1: 'РЕГИСТРАЦИЯ'
+      13.7s click at 265,297
+      15.1s new tab https://5loqqm9qao6y.top/ru/registration?tag=s_3152073m_1234c_&type=fast&bonus=casino → opened in the recorded page
+      36.7s left the site → https://5loqqm9qao6y.top/ru/registration?tag=s_3152073m_1234c_&type=fast&bonus=casino
+      44.7s landing: other_gambling 1xBet (fields:1xBet)
+      62.7s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt cta1: error
+       6.1s open https://mostbet-fonbet-1xbet.ru/ (referer Google) → HTTP 200, https://mostbet-fonbet-1xbet.ru/
+       9.2s call to action #2: 'ВХОД'
+      12.9s click at 265,320
+      14.1s new tab https://5loqqm9qao6y.top/ru/registration?tag=s_3152073m_1234c_&type=fast&bonus=casino → opened in the recorded page
+      35.4s left the site → https://5loqqm9qao6y.top/ru/registration?tag=s_3152073m_1234c_&type=fast&bonus=casino
+      43.4s landing: other_gambling 1xBet (fields:1xBet)
+      61.4s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt cta2: error
+       6.4s open https://mostbet-fonbet-1xbet.ru/ (referer Google) → HTTP 200, https://mostbet-fonbet-1xbet.ru/
+       9.5s call to action #3: 'ВХОД В 1XBET'
+      13.2s click at 640,183
+      14.4s new tab https://5loqqm9qao6y.top/ru/registration?tag=s_3152073m_1234c_&type=fast&bonus=casino → opened in the recorded page
+      35.7s left the site → https://5loqqm9qao6y.top/ru/registration?tag=s_3152073m_1234c_&type=fast&bonus=casino
+      43.8s landing: other_gambling 1xBet (fields:1xBet)
+      61.8s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+== mostbetavtomaty.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.0s open https://mostbetavtomaty.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.1s open http://mostbetavtomaty.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet1.live [mono_other] → REJECTED: link_not_found: no element with https://sx8zh7sy328v.com:443//registration?tag=d_5888363m_177713c_GENA2 mostbet1.live
+  -- attempt link0: link_not_found
+       5.8s open https://mostbet1.live/ → HTTP 404, https://mostbet1.live/
+      16.6s link https://lunar-haze.com/?serial=61368665&creative_id=9330&anid=GENA2+mostbet1.live (scan: 4lacasino-fa.win) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link1: link_not_found
+       5.6s open https://mostbet1.live/ → HTTP 404, https://mostbet1.live/
+      16.4s link https://refpa-71803.com/L?tag=d_5888363m_177713c_GENA2+mostbet1.live&site=5888363&ad=177713&r=regist (scan: 1xCasino) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link2: link_not_found
+       5.5s open https://mostbet1.live/ → HTTP 404, https://mostbet1.live/
+      16.4s link https://autumn-ice.com/?serial=61358943&creative_id=7675&anid=GENA2+mostbet1.live (scan: NormCasino) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link3: link_not_found
+       5.7s open https://mostbet1.live/ → HTTP 404, https://mostbet1.live/
+      16.6s link https://lake-ember.com/?serial=61365759&creative_id=9330&anid=GENA2+mostbet1.live (scan: 6lacasino-ae.win) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+  -- attempt link4: link_not_found
+       6.6s open https://mostbet1.live/ → HTTP 404, https://mostbet1.live/
+      17.4s link https://sx8zh7sy328v.com:443//registration?tag=d_5888363m_177713c_GENA2 mostbet1.live (scan: via sx8zh7sy328v.com) not on the page now; page now: non_gambling Error 404 (Not Found)!!1, title 'Error 404 (Not Found)!!1'
+== mostbetcasino777x.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      12.1s open https://mostbetcasino777x.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      12.1s open http://mostbetcasino777x.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetcasinoofficial.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.3s open https://mostbetcasinoofficial.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      10.8s open http://mostbetcasinoofficial.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetcasinowin888.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.0s open https://mostbetcasinowin888.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.6s open http://mostbetcasinowin888.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetpartners.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.5s open https://mostbetpartners.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      12.4s open http://mostbetpartners.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetcasino821.buzz [mono_other] → REJECTED: link_not_found: no element with https://myslotdice.com/l/686171df5737ccc4d305ea06?sub_id=mostbetcasino821&click_id=8adcd15eaa8b0037
+  -- attempt link0: link_not_found
+       6.2s open https://mostbetcasino821.buzz/ → HTTP 200, https://mostbetcasino821.buzz/
+      17.4s link https://mostbetcasino821.buzz/go/7k (scan: 7K) not on the page now; page now: non_gambling FASTPANEL, title 'FASTPANEL'
+  -- attempt link1: link_not_found
+       5.4s open https://mostbetcasino821.buzz/ → HTTP 200, https://mostbetcasino821.buzz/
+      16.6s link https://mostbetcasino821.buzz/go/spinto (scan: 142spinto.casino) not on the page now; page now: non_gambling FASTPANEL, title 'FASTPANEL'
+  -- attempt link2: link_not_found
+       6.3s open https://mostbetcasino821.buzz/ → HTTP 200, https://mostbetcasino821.buzz/
+      17.4s link https://mostbetcasino821.buzz/go/velora (scan: Velora Casino) not on the page now; page now: non_gambling FASTPANEL, title 'FASTPANEL'
+  -- attempt link3: link_not_found
+       5.8s open https://mostbetcasino821.buzz/ → HTTP 200, https://mostbetcasino821.buzz/
+      17.0s link https://vortex-kinetics.com/s4kjfrrry?ClickID=mostbetcasino821 (scan: 4v3lor4-prev4il.com) not on the page now; page now: non_gambling FASTPANEL, title 'FASTPANEL'
+  -- attempt link4: link_not_found
+       6.0s open https://mostbetcasino821.buzz/ → HTTP 200, https://mostbetcasino821.buzz/
+      17.2s link https://myslotdice.com/l/686171df5737ccc4d305ea06?sub_id=mostbetcasino821&click_id=8adcd15eaa8b0037 (scan: space-best-redirect.com) not on the page now; page now: non_gambling FASTPANEL, title 'FASTPANEL'
+== mostbet1.site [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      99.7s open https://mostbet1.site/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.8s open http://mostbet1.site/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbetultimate.ru [mono_other] → REJECTED: error page: about:neterror netReset
+  -- attempt link0: open_failed
+      11.5s open https://mostbetultimate.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      10.8s open http://mostbetultimate.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet1026.cc [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      98.1s open https://mostbet1026.cc/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.7s open http://mostbet1026.cc/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== registration-mostbet.ru [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      11.7s open https://registration-mostbet.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      10.7s open http://registration-mostbet.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbetkazin.top [mono_other] → REJECTED: link_not_found: no element with https://copper-ray.com/?serial=61367028&creative_id=9330&anid=mostbetkazintop-kl
+  -- attempt link0: link_not_found
+       6.7s open https://mostbetkazin.top/ (referer Google) phone → HTTP 200, https://mostbetkazin.top/
+      20.2s link https://r1w0lj3.life/casino/list?open=register&p=4c1n&sub1=mostbetkazintop&sub2=kl (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: официальный сайт, зеркало и отзывы игроков'
+  -- attempt link1: link_not_found
+       7.2s open https://mostbetkazin.top/ (referer Google) phone → HTTP 200, https://mostbetkazin.top/
+      20.7s link https://refpa-07755.com/L?tag=d_6012144m_177713c_mostbetkazintop-kl&site=6012144&ad=177713&r=registr (scan: 1xCasino) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: официальный сайт, зеркало и отзывы игроков'
+  -- attempt link2: link_not_found
+       6.4s open https://mostbetkazin.top/ (referer Google) phone → HTTP 200, https://mostbetkazin.top/
+      19.9s link https://autumn-ice.com/?serial=61367030&creative_id=7675&anid=mostbetkazintop-kl (scan: NormCasino) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: официальный сайт, зеркало и отзывы игроков'
+  -- attempt link3: link_not_found
+       5.6s open https://mostbetkazin.top/ (referer Google) phone → HTTP 200, https://mostbetkazin.top/
+      19.0s link https://sx8zh7sy328v.com:443//registration?tag=d_6012144m_177713c_mostbetkazintop-kl (scan: via sx8zh7sy328v.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: официальный сайт, зеркало и отзывы игроков'
+  -- attempt link4: link_not_found
+       5.4s open https://mostbetkazin.top/ (referer Google) phone → HTTP 200, https://mostbetkazin.top/
+      18.8s link https://copper-ray.com/?serial=61367028&creative_id=9330&anid=mostbetkazintop-kl (scan: copper-ray.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: официальный сайт, зеркало и отзывы игроков'
+== mostbetcasin.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      98.3s open https://mostbetcasin.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      54.0s open http://mostbetcasin.com/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mosttbet.cc [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      98.2s open https://mosttbet.cc/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.8s open http://mosttbet.cc/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== melbet-qo1.top [bait] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      21.1s open https://melbet-qo1.top/ → HTTP 502, https://melbet-qo1.top/
+      33.3s link https://melbet-qo1.top/reg (scan: Melbet) not on the page now; page now: non_gambling Error 502, title 'Error 502'
+  -- attempt cta0: link_not_found
+       9.3s open https://melbet-qo1.top/ → HTTP 502, https://melbet-qo1.top/
+      12.0s no call to action #1 on the page; page now: non_gambling Error 502, title 'Error 502'
+  -- attempt cta1: link_not_found
+       9.0s open https://melbet-qo1.top/ → HTTP 502, https://melbet-qo1.top/
+      11.6s no call to action #2 on the page; page now: non_gambling Error 502, title 'Error 502'
+  -- attempt cta2: link_not_found
+      20.1s open https://melbet-qo1.top/ → HTTP 502, https://melbet-qo1.top/
+      22.6s no call to action #3 on the page; page now: non_gambling Error 502, title 'Error 502'
+== 1000bookmakers.com [mb_page_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      26.7s open https://1000bookmakers.com/ → HTTP 200, https://1000bookmakers.com/
+      48.3s link https://1000bookmakers.com/mostbet (scan: refpa68973.pro) not on the page now; page now: other_gambling Рейтинг 1000 букмекеров и лишь один твой - Выбирай лучшие бу, title 'Рейтинг 1000 букмекеров и лишь один твой - Выбирай лучшие бу'
+  -- attempt cta0: clicked_stayed
+       6.7s open https://1000bookmakers.com/ → HTTP 200, https://1000bookmakers.com/
+      10.6s call to action #1: '1ХСТАВКА'
+      13.9s click at 645,286
+      53.1s stayed on the site: https://1000bookmakers.com/bukmekerskaya-kontora-1khstavka/
+  -- attempt cta1: link_not_found
+      20.5s open https://1000bookmakers.com/ → HTTP 200, https://1000bookmakers.com/
+      24.1s no call to action #2 on the page; page now: other_gambling Рейтинг 1000 букмекеров и лишь один твой - Выбирай лучшие бу, title 'Рейтинг 1000 букмекеров и лишь один твой - Выбирай лучшие бу'
+  -- attempt cta2: link_not_found
+       6.2s open https://1000bookmakers.com/ → HTTP 200, https://1000bookmakers.com/
+      10.1s no call to action #3 on the page; page now: other_gambling Рейтинг 1000 букмекеров и лишь один твой - Выбирай лучшие бу, title 'Рейтинг 1000 букмекеров и лишь один твой - Выбирай лучшие бу'
+== mostbet-42mf.buzz [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: link_not_found
+      28.6s open https://mostbet-42mf.buzz/ → HTTP 200, https://mostbet-42mf.buzz/
+      40.9s link https://bigme.buzz/s8PhTV (scan: r1wemeq.life) not on the page now; page now: mostbet Mostbet, title 'МОСТБЕТ РАБОЧЕЕ ЗЕРКАЛО на СЕГОДНЯ | MOSTBET БК Официальный '
+  -- attempt cta0: clicked_stayed
+       9.1s open https://mostbet-42mf.buzz/ → HTTP 200, https://mostbet-42mf.buzz/
+      12.5s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      16.1s click at 1383,331
+      55.2s stayed on the site: https://mostbet-42mf.buzz/
+  -- attempt cta1: landed
+      14.4s open https://mostbet-42mf.buzz/ → HTTP 200, https://mostbet-42mf.buzz/
+      17.8s call to action #2: 'РЕГИСТРАЦИЯ'
+      21.9s click at 1099,23
+      31.0s left the site → https://jbrocrmb.com/?registration=1&cid=8582558411&pid=145707&sip=0
+      31.0s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       7.8s open https://mostbet-42mf.buzz/ → HTTP 200, https://mostbet-42mf.buzz/
+      11.1s call to action #3: 'ВХОД'
+      15.3s click at 1218,23
+      24.2s left the site → https://jbrocrmb.com/?registration=1&cid=8582559735&pid=145707&sip=0
+      24.2s landing: mostbet Mostbet (mostbet_assets)
+== mostbet-9dvj.top [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: link_not_found
+      28.7s open https://mostbet-9dvj.top/ → HTTP 200, https://mostbet-9dvj.top/
+      40.4s link https://bigme.buzz/s8PhTV (scan: r1wemeq.life) not on the page now; page now: mostbet Mostbet, title 'МОСТБЕТ РАБОЧЕЕ ЗЕРКАЛО на СЕГОДНЯ | MOSTBET БК Официальный '
+  -- attempt cta0: clicked_stayed
+       9.1s open https://mostbet-9dvj.top/ → HTTP 200, https://mostbet-9dvj.top/
+      12.5s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      16.1s click at 1383,331
+      55.2s stayed on the site: https://mostbet-9dvj.top/
+  -- attempt cta1: landed
+      14.6s open https://mostbet-9dvj.top/ → HTTP 200, https://mostbet-9dvj.top/
+      18.0s call to action #2: 'РЕГИСТРАЦИЯ'
+      22.1s click at 1099,23
+      33.1s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      33.1s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       7.3s open https://mostbet-9dvj.top/ → HTTP 200, https://mostbet-9dvj.top/
+      10.5s call to action #3: 'ВХОД'
+      14.6s click at 1218,23
+      23.5s left the site → https://jbrocrmb.com/?registration=1&cid=8582559789&pid=145707&sip=0
+      23.5s landing: mostbet Mostbet (mostbet_assets)
+== mostbet-20lz.buzz [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: link_not_found
+      28.7s open https://mostbet-20lz.buzz/ → HTTP 200, https://mostbet-20lz.buzz/
+      40.4s link https://bigme.buzz/s8PhTV (scan: r1wemeq.life) not on the page now; page now: mostbet Mostbet, title 'МОСТБЕТ РАБОЧЕЕ ЗЕРКАЛО на СЕГОДНЯ | MOSTBET БК Официальный '
+  -- attempt cta0: clicked_stayed
+       9.3s open https://mostbet-20lz.buzz/ → HTTP 200, https://mostbet-20lz.buzz/
+      12.5s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      16.0s click at 1383,331
+      55.2s stayed on the site: https://mostbet-20lz.buzz/
+  -- attempt cta1: landed
+      14.7s open https://mostbet-20lz.buzz/ → HTTP 200, https://mostbet-20lz.buzz/
+      18.2s call to action #2: 'РЕГИСТРАЦИЯ'
+      22.3s click at 1099,23
+      31.5s left the site → https://jbrocrmb.com/?registration=1&cid=8582558419&pid=145707&sip=0
+      31.6s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       7.8s open https://mostbet-20lz.buzz/ → HTTP 200, https://mostbet-20lz.buzz/
+      11.2s call to action #3: 'ВХОД'
+      15.3s click at 1218,23
+      29.3s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      29.4s landing: mostbet Mostbet (mostbet_assets)
+== mostbet-6saz.buzz [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: link_not_found
+      28.7s open https://mostbet-6saz.buzz/ → HTTP 200, https://mostbet-6saz.buzz/
+      44.1s link https://bigme.buzz/s8PhTV (scan: r1wemeq.life) not on the page now; page now: mostbet Mostbet, title 'МОСТБЕТ РАБОЧЕЕ ЗЕРКАЛО на СЕГОДНЯ | MOSTBET БК Официальный '
+  -- attempt cta0: clicked_stayed
+       7.7s open https://mostbet-6saz.buzz/ → HTTP 200, https://mostbet-6saz.buzz/
+      11.3s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      14.8s click at 1382,332
+      53.9s stayed on the site: https://mostbet-6saz.buzz/
+  -- attempt cta1: landed
+      13.3s open https://mostbet-6saz.buzz/ → HTTP 200, https://mostbet-6saz.buzz/
+      16.5s call to action #2: 'РЕГИСТРАЦИЯ'
+      20.7s click at 1099,23
+      30.0s left the site → https://jbrocrmb.com/?registration=1&cid=8582558407&pid=145707&sip=0
+      30.0s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       7.9s open https://mostbet-6saz.buzz/ → HTTP 200, https://mostbet-6saz.buzz/
+      11.1s call to action #3: 'ВХОД'
+      15.2s click at 1218,23
+      30.2s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      30.3s landing: mostbet Mostbet (mostbet_assets)
+== kspk-kolpashevo.ru [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       7.1s open https://kspk-kolpashevo.ru/ → HTTP 200, https://kspk-kolpashevo.ru/
+      18.2s link https://dealbest-redirect.com/?s=154&ref=sl_w243680c315077l23829p2981_33018&click_id=mostbet&sub_id= (scan: dealbest-redirect.com) not on the page now; page now: mostbet Mostbet, title 'Мостбет зеркало ᗈ Официальное Mostbet зеркало в России'
+  -- attempt link1: landed
+      15.3s open https://kspk-kolpashevo.ru/ → HTTP 200, https://kspk-kolpashevo.ru/
+      18.3s link https://use-matchtrafficpulse.com/l/68da77e2e094b8be71062252?click_id=mostbet&sub_id=33018 (scan: use-matchtrafficpulse.com) found: 'ВХОД'
+      22.5s click at 576,41
+      30.2s left the site → https://on-x186.casino/ru/
+      30.2s landing: other_gambling ON-X (fields:Казино ON-X)
+== mostbetpoker.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       9.5s open https://mostbetpoker.com/ → HTTP 200, https://mostbetpoker.com/
+      24.2s link https://pinupaz.com (scan: Pin-Up) not on the page now; page now: mostbet Mostbet, title 'Mostbet casino'
+  -- attempt cta0: clicked_stayed
+       9.9s open https://mostbetpoker.com/ → HTTP 200, https://mostbetpoker.com/
+      12.6s call to action #1: 'РЕГИСТРАЦИЯ'
+      16.7s click at 583,100
+      56.1s stayed on the site: https://mostbetpoker.com/#
+  -- attempt cta1: clicked_stayed
+       8.0s open https://mostbetpoker.com/ → HTTP 200, https://mostbetpoker.com/
+      10.6s call to action #2: 'ВХОД'
+      14.9s click at 734,100
+      54.1s stayed on the site: https://mostbetpoker.com/#
+  -- attempt cta2: clicked_stayed
+       7.4s open https://mostbetpoker.com/ → HTTP 200, https://mostbetpoker.com/
+      10.1s call to action #3: 'pin up casino'
+      15.0s click at 121,590
+      54.2s stayed on the site: https://mostbetpoker.com/
+== academypoker.ru [mb_page_other] → REJECTED: link_not_found: no element with https://stake3090.com/join?entry=RU250&offer=POKERRU&tab=register&c=igb7bYc2&source=global_navigation&ctaVariant=registe
+  -- attempt link0: link_not_found
+       7.3s open https://academypoker.ru/poker-rumy/mostbet-poker.html → HTTP 200, https://academypoker.ru/poker-rumy/mostbet-poker.html
+      18.3s link https://academypoker.ru/go/stake/ (scan: Stake) not on the page now; page now: mostbet Mostbet, title 'Официальный сайт Мостбет Покер — скачать и играть онлайн на '
+  -- attempt link1: link_not_found
+      22.3s open https://academypoker.ru/poker-rumy/mostbet-poker.html → HTTP 200, https://academypoker.ru/poker-rumy/mostbet-poker.html
+      33.2s link https://academypoker.ru/go/pokerok/ (scan: ПОКЕРОК - Russia) not on the page now; page now: mostbet Mostbet, title 'Официальный сайт Мостбет Покер — скачать и играть онлайн на '
+  -- attempt link2: link_not_found
+       9.2s open https://academypoker.ru/poker-rumy/mostbet-poker.html → HTTP 200, https://academypoker.ru/poker-rumy/mostbet-poker.html
+      20.1s link https://academypoker.ru/go/pokerdom/ (scan: 4landingfour.com) not on the page now; page now: mostbet Mostbet, title 'Официальный сайт Мостбет Покер — скачать и играть онлайн на '
+  -- attempt link3: link_not_found
+       7.1s open https://academypoker.ru/poker-rumy/mostbet-poker.html → HTTP 200, https://academypoker.ru/poker-rumy/mostbet-poker.html
+      18.0s link https://academypoker.ru/go/1win/ (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'Официальный сайт Мостбет Покер — скачать и играть онлайн на '
+  -- attempt link4: link_not_found
+      10.9s open https://academypoker.ru/poker-rumy/mostbet-poker.html → HTTP 200, https://academypoker.ru/poker-rumy/mostbet-poker.html
+      22.1s link https://stake3090.com/join?entry=RU250&offer=POKERRU&tab=register&c=igb7bYc2&source=global_navigatio (scan: stake3090.com) not on the page now; page now: mostbet Mostbet, title 'Официальный сайт Мостбет Покер — скачать и играть онлайн на '
+== aviatorgame1.com [mb_page_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       7.7s open https://aviatorgame1.com/ → HTTP 200, https://aviatorgame1.com/
+      19.5s link https://www.gotoplaynow.link/c/d3997c16a48e831f (scan: 1win) not on the page now; page now: other_gambling Aviator - игра в онлайн казино, title 'Авиатор игра 2026: Aviator на деньги в лучших казино'
+  -- attempt link1: link_not_found
+      21.3s open https://aviatorgame1.com/ → HTTP 200, https://aviatorgame1.com/
+      32.8s link https://www.gotoplaynow.link/c/d212bc9e60428e4a (scan: Weiss) not on the page now; page now: other_gambling Aviator - игра в онлайн казино, title 'Авиатор игра 2026: Aviator на деньги в лучших казино'
+  -- attempt link2: link_not_found
+       7.5s open https://aviatorgame1.com/ → HTTP 200, https://aviatorgame1.com/
+      18.8s link https://www.gotoplaynow.link/c/531f4d32b72f085e (scan: betweissbet.online) not on the page now; page now: other_gambling Aviator - игра в онлайн казино, title 'Авиатор игра 2026: Aviator на деньги в лучших казино'
+  -- attempt link3: link_not_found
+      37.6s open https://aviatorgame1.com/ → HTTP 200, https://aviatorgame1.com/
+      49.1s link https://1whlvb.com/casino/provider/Galaxsys?sub1=yyfno6aba8cae000ccadc (scan: 1whlvb.com) not on the page now; page now: other_gambling Aviator - игра в онлайн казино, title 'Авиатор игра 2026: Aviator на деньги в лучших казино'
+  -- attempt cta0: clicked_stayed
+       6.3s open https://aviatorgame1.com/ → HTTP 200, https://aviatorgame1.com/
+       9.6s call to action #1: 'Играть в Aviator 1xbet'
+      13.8s click at 1005,94
+      52.9s stayed on the site: https://aviatorgame1.com/
+== mostbet-1xas.top [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       7.7s open https://mostbet-1xas.top/ → HTTP 200, https://mostbet-1xas.top/
+      19.2s link http://mostbet-1xas.top/goto (scan: r1wemeq.life) not on the page now; page now: mostbet Mostbet, title 'mostbet-1xas.top is registered at Namecheap'
+  -- attempt cta0: link_not_found
+       7.5s open https://mostbet-1xas.top/ → HTTP 200, https://mostbet-1xas.top/
+      25.0s no call to action #1 on the page; page now: mostbet Mostbet, title 'mostbet-1xas.top is registered at Namecheap'
+  -- attempt cta1: link_not_found
+       6.8s open https://mostbet-1xas.top/ → HTTP 200, https://mostbet-1xas.top/
+      10.2s no call to action #2 on the page; page now: mostbet Mostbet, title 'mostbet-1xas.top is registered at Namecheap'
+  -- attempt cta2: link_not_found
+       6.9s open https://mostbet-1xas.top/ → HTTP 200, https://mostbet-1xas.top/
+      10.4s no call to action #3 on the page; page now: mostbet Mostbet, title 'mostbet-1xas.top is registered at Namecheap'
+== bbmc.ru [mono_other] → REJECTED: error page: about:neterror netReset
+  -- attempt link0: open_failed
+      95.9s open https://bbmc.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      90.8s open http://bbmc.ru/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbetzerkalo.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       9.2s open https://mostbetzerkalo.com/ → HTTP 200, https://mostbetzerkalo.com/
+      20.0s link https://promopult.ru/ref/9c0d1fe44f8f79c7 (scan: PromoPult.ru) not on the page now; page now: mostbet Mostbet, title 'Зеркало сайта букмекерской конторы Mostbet'
+  -- attempt link1: link_not_found
+       7.8s open https://mostbetzerkalo.com/ → HTTP 200, https://mostbetzerkalo.com/
+      19.0s link https://aff1xstavka.top/L?tag=s_165427m_1341c_&site=165427&ad=1341 (scan: via aff1xstavka.top) not on the page now; page now: mostbet Mostbet, title 'Зеркало сайта букмекерской конторы Mostbet'
+  -- attempt cta0: clicked_stayed
+       7.7s open https://mostbetzerkalo.com/ → HTTP 200, https://mostbetzerkalo.com/
+      10.4s call to action #1: 'Регистрация'
+      13.8s click at 1079,433
+      53.0s stayed on the site: http://mostbetzerkalo.com/registratsiya-v-mostbet/
+  -- attempt cta1: error
+       7.5s open https://mostbetzerkalo.com/ → HTTP 200, https://mostbetzerkalo.com/
+      10.2s call to action #2: 'Регистрация'
+      14.4s click at 569,103
+      68.5s stayed on the site: https://mostbetzerkalo.com/registratsiya-v-mostbet/
+      83.5s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt cta2: clicked_stayed
+      15.1s open https://mostbetzerkalo.com/ → HTTP 200, https://mostbetzerkalo.com/
+      17.9s call to action #3: 'Вход на сайт зеркало'
+      21.3s click at 494,357
+      60.5s stayed on the site: https://mostbetzerkalo.com/
+== mostbet-1g8v.top [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: landed
+       6.5s open https://mostbet-1g8v.top/ → HTTP 200, https://mostbet-1g8v.top/
+       9.3s link http://mostbet-1g8v.top/goto (scan: r1wemeq.life) found: ''
+      13.4s click at 91,23
+      65.0s left the site → https://truvexa418572.com/s8PhTV
+      73.1s landing: non_gambling Проблема при загрузке страницы (no_gambling_words)
+  -- attempt link0: clicked_stayed
+       6.1s open https://mostbet-1g8v.top/ → HTTP 200, https://mostbet-1g8v.top/
+       8.8s link http://mostbet-1g8v.top/goto (scan: r1wemeq.life) found: ''
+      12.9s click at 91,23
+      52.1s stayed on the site: https://mostbet-1g8v.top/
+  -- attempt cta0: clicked_stayed
+       5.8s open https://mostbet-1g8v.top/ → HTTP 200, https://mostbet-1g8v.top/
+       8.5s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      12.0s click at 1287,327
+      51.1s stayed on the site: https://mostbet-1g8v.top/
+  -- attempt cta1: clicked_stayed
+       5.9s open https://mostbet-1g8v.top/ → HTTP 200, https://mostbet-1g8v.top/
+       8.6s call to action #2: 'РЕГИСТРАЦИЯ'
+      12.7s click at 1096,23
+      51.8s stayed on the site: https://mostbet-1g8v.top/goto
+  -- attempt cta2: clicked_stayed
+       5.7s open https://mostbet-1g8v.top/ → HTTP 200, https://mostbet-1g8v.top/
+       8.4s call to action #3: 'ВХОД'
+      12.5s click at 1218,23
+      51.7s stayed on the site: https://mostbet-1g8v.top/goto
+== mostbet-1giv.top [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+       6.9s open https://mostbet-1giv.top/ → HTTP 200, https://mostbet-1giv.top/
+       9.7s link http://mostbet-1giv.top/goto (scan: r1wemeq.life) found: ''
+      13.8s click at 91,23
+      53.0s stayed on the site: https://mostbet-1giv.top/goto
+  -- attempt link0: clicked_stayed
+       5.6s open https://mostbet-1giv.top/ → HTTP 200, https://mostbet-1giv.top/
+       8.3s link http://mostbet-1giv.top/goto (scan: r1wemeq.life) found: ''
+      12.4s click at 91,23
+      51.6s stayed on the site: https://mostbet-1giv.top/goto
+  -- attempt cta0: clicked_stayed
+       5.8s open https://mostbet-1giv.top/ → HTTP 200, https://mostbet-1giv.top/
+       8.5s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      12.0s click at 1287,327
+      51.2s stayed on the site: https://mostbet-1giv.top/
+  -- attempt cta1: clicked_stayed
+       5.6s open https://mostbet-1giv.top/ → HTTP 200, https://mostbet-1giv.top/
+       8.3s call to action #2: 'РЕГИСТРАЦИЯ'
+      12.4s click at 1096,23
+      51.6s stayed on the site: https://mostbet-1giv.top/goto
+  -- attempt cta2: clicked_stayed
+       8.7s open https://mostbet-1giv.top/ → HTTP 200, https://mostbet-1giv.top/
+      11.4s call to action #3: 'ВХОД'
+      15.6s click at 1218,23
+      54.7s stayed on the site: https://mostbet-1giv.top/goto
+== mostbet-2gn5.top [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+       5.8s open https://mostbet-2gn5.top/ → HTTP 200, https://mostbet-2gn5.top/
+       8.6s link http://mostbet-2gn5.top/goto (scan: r1wemeq.life) found: ''
+      12.7s click at 91,23
+      51.9s stayed on the site: https://mostbet-2gn5.top/goto
+  -- attempt link0: clicked_stayed
+       5.9s open https://mostbet-2gn5.top/ → HTTP 200, https://mostbet-2gn5.top/
+       8.6s link http://mostbet-2gn5.top/goto (scan: r1wemeq.life) found: ''
+      12.8s click at 91,23
+      52.0s stayed on the site: https://mostbet-2gn5.top/goto
+  -- attempt cta0: clicked_stayed
+       5.7s open https://mostbet-2gn5.top/ → HTTP 200, https://mostbet-2gn5.top/
+       8.5s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      12.0s click at 1287,327
+      51.1s stayed on the site: https://mostbet-2gn5.top/
+  -- attempt cta1: landed
+       6.3s open https://mostbet-2gn5.top/ → HTTP 200, https://mostbet-2gn5.top/
+       9.0s call to action #2: 'РЕГИСТРАЦИЯ'
+      13.1s click at 1096,23
+      22.2s left the site → https://jbrocrmb.com/?registration=1&cid=8582577213&pid=145707&sip=0
+      22.2s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: clicked_stayed
+       8.1s open https://mostbet-2gn5.top/ → HTTP 200, https://mostbet-2gn5.top/
+      10.9s call to action #3: 'ВХОД'
+      15.1s click at 1218,23
+      54.3s stayed on the site: https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+== mostbet-4gz4.top [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: clicked_stayed
+       5.7s open https://mostbet-4gz4.top/ → HTTP 200, https://mostbet-4gz4.top/
+       8.5s link http://mostbet-4gz4.top/goto (scan: r1wemeq.life) found: ''
+      12.6s click at 91,23
+      51.8s stayed on the site: https://mostbet-4gz4.top/goto
+  -- attempt link0: clicked_stayed
+       5.6s open https://mostbet-4gz4.top/ → HTTP 200, https://mostbet-4gz4.top/
+       8.3s link http://mostbet-4gz4.top/goto (scan: r1wemeq.life) found: ''
+      12.5s click at 91,23
+      51.6s stayed on the site: https://mostbet-4gz4.top/goto
+  -- attempt cta0: clicked_stayed
+       5.5s open https://mostbet-4gz4.top/ → HTTP 200, https://mostbet-4gz4.top/
+       8.2s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      11.7s click at 1287,327
+      50.9s stayed on the site: https://mostbet-4gz4.top/
+  -- attempt cta1: landed
+       5.8s open https://mostbet-4gz4.top/ → HTTP 200, https://mostbet-4gz4.top/
+       8.5s call to action #2: 'РЕГИСТРАЦИЯ'
+      12.6s click at 1096,23
+      21.8s left the site → https://jbrocrmb.com/?registration=1&cid=8582577359&pid=145707&sip=0
+      21.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       6.7s open https://mostbet-4gz4.top/ → HTTP 200, https://mostbet-4gz4.top/
+       9.5s call to action #3: 'ВХОД'
+      13.6s click at 1218,23
+      53.7s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      53.8s landing: mostbet Mostbet (mostbet_assets)
+== mostbet-5n66.buzz [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: clicked_stayed
+       7.2s open https://mostbet-5n66.buzz/ → HTTP 200, https://mostbet-5n66.buzz/
+       9.9s link http://mostbet-5n66.buzz/goto (scan: r1wemeq.life) found: ''
+      14.0s click at 91,23
+      53.2s stayed on the site: https://mostbet-5n66.buzz/goto
+  -- attempt link0: clicked_stayed
+      10.3s open https://mostbet-5n66.buzz/ → HTTP 200, https://mostbet-5n66.buzz/
+      13.0s link http://mostbet-5n66.buzz/goto (scan: r1wemeq.life) found: ''
+      17.2s click at 91,23
+      56.3s stayed on the site: https://mostbet-5n66.buzz/goto
+  -- attempt cta0: clicked_stayed
+       8.9s open https://mostbet-5n66.buzz/ → HTTP 200, https://mostbet-5n66.buzz/
+      11.6s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      15.1s click at 1287,327
+      54.3s stayed on the site: https://mostbet-5n66.buzz/
+  -- attempt cta1: landed
+      16.5s open https://mostbet-5n66.buzz/ → HTTP 200, https://mostbet-5n66.buzz/
+      19.2s call to action #2: 'РЕГИСТРАЦИЯ'
+      23.3s click at 1096,23
+      35.7s left the site → https://jbrocrmb.com/?registration=1&cid=8582580021&pid=145707&sip=0
+      35.8s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       8.6s open https://mostbet-5n66.buzz/ → HTTP 200, https://mostbet-5n66.buzz/
+      11.4s call to action #3: 'ВХОД'
+      15.5s click at 1218,23
+      27.0s left the site → https://jbrocrmb.com/?registration=1&cid=8582581617&pid=145707&sip=0
+      27.0s landing: mostbet Mostbet (mostbet_assets)
+== mostbet-5msb.buzz [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: clicked_stayed
+      20.9s open https://mostbet-5msb.buzz/ → HTTP 200, https://mostbet-5msb.buzz/
+      23.7s link http://mostbet-5msb.buzz/goto (scan: r1wemeq.life) found: ''
+      27.8s click at 91,23
+      67.0s stayed on the site: https://mostbet-5msb.buzz/goto
+  -- attempt link0: clicked_stayed
+      13.7s open https://mostbet-5msb.buzz/ → HTTP 200, https://mostbet-5msb.buzz/
+      16.4s link http://mostbet-5msb.buzz/goto (scan: r1wemeq.life) found: ''
+      20.5s click at 91,23
+      59.7s stayed on the site: https://mostbet-5msb.buzz/goto
+  -- attempt cta0: clicked_stayed
+      12.1s open https://mostbet-5msb.buzz/ → HTTP 200, https://mostbet-5msb.buzz/
+      14.8s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      18.3s click at 1287,327
+      57.5s stayed on the site: https://mostbet-5msb.buzz/
+  -- attempt cta1: landed
+      14.2s open https://mostbet-5msb.buzz/ → HTTP 200, https://mostbet-5msb.buzz/
+      16.9s call to action #2: 'РЕГИСТРАЦИЯ'
+      21.0s click at 1096,23
+      33.1s left the site → https://jbrocrmb.com/?registration=1&cid=8582580041&pid=145707&sip=0
+      33.1s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       8.7s open https://mostbet-5msb.buzz/ → HTTP 200, https://mostbet-5msb.buzz/
+      11.4s call to action #3: 'ВХОД'
+      15.5s click at 1218,23
+      27.0s left the site → https://jbrocrmb.com/?registration=1&cid=8582581611&pid=145707&sip=0
+      27.0s landing: mostbet Mostbet (mostbet_assets)
+== mostbet-6531.buzz [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+       6.0s open https://mostbet-6531.buzz/ → HTTP 200, https://mostbet-6531.buzz/
+       8.7s link http://mostbet-6531.buzz/goto (scan: r1wemeq.life) found: ''
+      12.9s click at 91,23
+      25.4s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      25.4s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: landed
+      26.2s open https://mostbet-6531.buzz/ → HTTP 200, https://mostbet-6531.buzz/
+      28.9s link http://mostbet-6531.buzz/goto (scan: r1wemeq.life) found: ''
+      33.0s click at 91,23
+      42.3s left the site → https://jbrocrmb.com/?registration=1&cid=8582579987&pid=145707&sip=0
+      42.5s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: clicked_stayed
+       8.5s open https://mostbet-6531.buzz/ → HTTP 200, https://mostbet-6531.buzz/
+      11.3s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      14.7s click at 1287,327
+      54.1s stayed on the site: https://mostbet-6531.buzz/
+  -- attempt cta1: landed
+       6.9s open https://mostbet-6531.buzz/ → HTTP 200, https://mostbet-6531.buzz/
+       9.7s call to action #2: 'РЕГИСТРАЦИЯ'
+      14.4s click at 1096,23
+      23.6s left the site → https://jbrocrmb.com/?registration=1&cid=8582584201&pid=145707&sip=0
+      23.6s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+      25.8s open https://mostbet-6531.buzz/ → HTTP 200, https://mostbet-6531.buzz/
+      28.5s call to action #3: 'ВХОД'
+      32.6s click at 1218,23
+      41.7s left the site → https://jbrocrmb.com/?registration=1&cid=8582586285&pid=145707&sip=0
+      41.8s landing: mostbet Mostbet (mostbet_assets)
+== mostbet-6a8o.buzz [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+      17.6s open https://mostbet-6a8o.buzz/ → HTTP 200, https://mostbet-6a8o.buzz/
+      20.3s link http://mostbet-6a8o.buzz/goto (scan: r1wemeq.life) found: ''
+      24.4s click at 91,23
+      39.9s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      39.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: landed
+       6.4s open https://mostbet-6a8o.buzz/ → HTTP 200, https://mostbet-6a8o.buzz/
+       9.1s link http://mostbet-6a8o.buzz/goto (scan: r1wemeq.life) found: ''
+      13.2s click at 91,23
+      24.6s left the site → https://jbrocrmb.com/?registration=1&cid=8582581683&pid=145707&sip=0
+      24.6s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: clicked_stayed
+      21.0s open https://mostbet-6a8o.buzz/ → HTTP 200, https://mostbet-6a8o.buzz/
+      23.7s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      27.2s click at 1938,327
+      66.4s stayed on the site: https://mostbet-6a8o.buzz/
+  -- attempt cta1: landed
+       5.7s open https://mostbet-6a8o.buzz/ → HTTP 200, https://mostbet-6a8o.buzz/
+       8.4s call to action #2: 'РЕГИСТРАЦИЯ'
+      12.6s click at 1096,23
+      21.7s left the site → https://jbrocrmb.com/?registration=1&cid=8582586279&pid=145707&sip=0
+      21.7s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       7.3s open https://mostbet-6a8o.buzz/ → HTTP 200, https://mostbet-6a8o.buzz/
+      10.0s call to action #3: 'ВХОД'
+      14.1s click at 1218,23
+      27.1s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      27.1s landing: mostbet Mostbet (mostbet_assets)
+== mostbet-6sja.buzz [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+       9.1s open https://mostbet-6sja.buzz/ → HTTP 200, https://mostbet-6sja.buzz/
+      11.9s link http://mostbet-6sja.buzz/goto (scan: r1wemeq.life) found: ''
+      16.0s click at 91,23
+      31.0s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      31.0s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: landed
+      20.2s open https://mostbet-6sja.buzz/ → HTTP 200, https://mostbet-6sja.buzz/
+      22.9s link http://mostbet-6sja.buzz/goto (scan: r1wemeq.life) found: ''
+      27.0s click at 91,23
+      36.2s left the site → https://jbrocrmb.com/?registration=1&cid=8582583711&pid=145707&sip=0
+      36.3s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: clicked_stayed
+       8.8s open https://mostbet-6sja.buzz/ → HTTP 200, https://mostbet-6sja.buzz/
+      11.5s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      15.0s click at 1287,327
+      54.2s stayed on the site: https://mostbet-6sja.buzz/
+  -- attempt cta1: landed
+       6.4s open https://mostbet-6sja.buzz/ → HTTP 200, https://mostbet-6sja.buzz/
+       9.1s call to action #2: 'РЕГИСТРАЦИЯ'
+      13.3s click at 1096,23
+      25.5s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      25.6s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       6.3s open https://mostbet-6sja.buzz/ → HTTP 200, https://mostbet-6sja.buzz/
+      10.9s call to action #3: 'ВХОД'
+      15.0s click at 1218,23
+      24.1s left the site → https://jbrocrmb.com/?registration=1&cid=8582589165&pid=145707&sip=0
+      24.2s landing: mostbet Mostbet (mostbet_assets)
+== mostbet-6lb7.buzz [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+       8.9s open https://mostbet-6lb7.buzz/ → HTTP 200, https://mostbet-6lb7.buzz/
+      11.7s link http://mostbet-6lb7.buzz/goto (scan: r1wemeq.life) found: ''
+      15.8s click at 91,23
+      25.0s left the site → https://jbrocrmb.com/?registration=1&cid=8582581543&pid=145707&sip=0
+      25.1s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: landed
+      25.7s open https://mostbet-6lb7.buzz/ → HTTP 200, https://mostbet-6lb7.buzz/
+      28.3s link http://mostbet-6lb7.buzz/goto (scan: r1wemeq.life) found: ''
+      32.5s click at 91,23
+      48.0s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      48.0s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: landed
+      32.5s open https://mostbet-6lb7.buzz/ → HTTP 200, https://mostbet-6lb7.buzz/
+      50.0s call to action #1: 'РЕГИСТРАЦИЯ'
+      54.1s click at 1096,23
+      63.3s left the site → https://jbrocrmb.com/?registration=1&cid=8582587339&pid=145707&sip=0
+      63.3s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: landed
+       5.8s open https://mostbet-6lb7.buzz/ → HTTP 200, https://mostbet-6lb7.buzz/
+       8.5s call to action #2: 'РЕГИСТРАЦИЯ'
+      12.7s click at 1096,23
+      21.9s left the site → https://jbrocrmb.com/?registration=1&cid=8582588425&pid=145707&sip=0
+      21.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       5.7s open https://mostbet-6lb7.buzz/ → HTTP 200, https://mostbet-6lb7.buzz/
+       8.4s call to action #3: 'ВХОД'
+      12.7s click at 1218,23
+      25.0s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      25.0s landing: mostbet Mostbet (mostbet_assets)
+== official-mostbet.ae.org [mono_other] → REJECTED: error page: about:neterror httpErrorPage
+  -- attempt link0: error_page
+       6.6s open https://official-mostbet.ae.org/ → HTTP 444, https://official-mostbet.ae.org/
+       6.7s browser error page: about:neterror httpErrorPage
+  -- attempt link0: error_page
+       9.4s open http://official-mostbet.ae.org/ → HTTP 444, http://official-mostbet.ae.org/
+       9.4s browser error page: about:neterror httpErrorPage
+== wsesam.ru [mb_page_other] → ACCEPTED
+  -- attempt link0: landed
+       6.2s open https://wsesam.ru/mostbet.html → HTTP 200, https://wsesam.ru/mostbet.html
+       8.9s link https://refpa58816.com/L?tag=s_4173503m_1234c_Official&site=4173503&ad=1234&r=registration (scan: Melbet) found: ''
+      12.7s click at 206,268
+      19.7s left the site → https://one-vv6074.com/ru/?p=4o55&sub1=wqcl9av49sur9nonjvjejjoi
+      19.8s landing: other_gambling 1win (fields:1win)
+== mostbet-74sf.top [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+      22.8s open https://mostbet-74sf.top/ → HTTP 200, https://mostbet-74sf.top/
+      25.5s link http://mostbet-74sf.top/goto (scan: r1wemeq.life) found: ''
+      29.6s click at 91,23
+      46.1s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      46.2s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: landed
+      26.1s open https://mostbet-74sf.top/ → HTTP 200, https://mostbet-74sf.top/
+      28.8s link http://mostbet-74sf.top/goto (scan: r1wemeq.life) found: ''
+      33.0s click at 91,23
+      42.4s left the site → https://jbrocrmb.com/?registration=1&cid=8582586237&pid=145707&sip=0
+      42.4s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: clicked_stayed
+       6.9s open https://mostbet-74sf.top/ → HTTP 200, https://mostbet-74sf.top/
+       9.6s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      13.1s click at 1287,327
+      52.3s stayed on the site: https://mostbet-74sf.top/
+  -- attempt cta1: landed
+       6.7s open https://mostbet-74sf.top/ → HTTP 200, https://mostbet-74sf.top/
+       9.4s call to action #2: 'РЕГИСТРАЦИЯ'
+      13.6s click at 1096,23
+      27.8s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      27.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       6.3s open https://mostbet-74sf.top/ → HTTP 200, https://mostbet-74sf.top/
+       9.0s call to action #3: 'ВХОД'
+      13.2s click at 1218,23
+      23.6s left the site → https://jbrocrmb.com/?registration=1&cid=8582591773&pid=145707&sip=0
+      23.6s landing: mostbet Mostbet (mostbet_assets)
+== mostbet-7k5p.buzz [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+      23.0s open https://mostbet-7k5p.buzz/ → HTTP 200, https://mostbet-7k5p.buzz/
+      25.8s link http://mostbet-7k5p.buzz/goto (scan: r1wemeq.life) found: ''
+      29.9s click at 91,23
+      39.1s left the site → https://jbrocrmb.com/?registration=1&cid=8582583727&pid=145707&sip=0
+      39.2s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: clicked_stayed
+       9.1s open https://mostbet-7k5p.buzz/ → HTTP 200, https://mostbet-7k5p.buzz/
+      11.8s link http://mostbet-7k5p.buzz/goto (scan: r1wemeq.life) found: ''
+      15.9s click at 91,23
+      55.0s stayed on the site: https://mostbet-7k5p.buzz/
+  -- attempt cta0: clicked_stayed
+       6.4s open https://mostbet-7k5p.buzz/ → HTTP 200, https://mostbet-7k5p.buzz/
+       9.1s call to action #1: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      12.6s click at 1287,327
+      51.9s stayed on the site: https://mostbet-7k5p.buzz/
+  -- attempt cta1: landed
+       6.2s open https://mostbet-7k5p.buzz/ → HTTP 200, https://mostbet-7k5p.buzz/
+       8.9s call to action #2: 'РЕГИСТРАЦИЯ'
+      13.0s click at 1096,23
+      26.5s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      26.6s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       6.6s open https://mostbet-7k5p.buzz/ → HTTP 200, https://mostbet-7k5p.buzz/
+       9.3s call to action #3: 'ВХОД'
+      13.5s click at 1218,23
+      25.8s left the site → https://jbrocrmb.com/ru/registration?type=one-click&bonus=casino
+      25.9s landing: mostbet Mostbet (mostbet_assets)
+== xn--80aael0aesd4a9b0d.xn--p1ai [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       8.5s open https://xn--80aael0aesd4a9b0d.xn--p1ai/ → HTTP 200, https://xn--80aael0aesd4a9b0d.xn--p1ai/
+      19.6s link https://dealbest-redirect.com/?s=154&ref=sl_w243680c315077l23829p2981_33018&click_id=mostbet&sub_id= (scan: dealbest-redirect.com) not on the page now; page now: mostbet Mostbet, title 'Мостбет зеркало ᗈ Официальное Mostbet зеркало в России'
+  -- attempt link1: landed
+       5.5s open https://xn--80aael0aesd4a9b0d.xn--p1ai/ → HTTP 200, https://xn--80aael0aesd4a9b0d.xn--p1ai/
+       8.5s link https://use-matchtrafficpulse.com/l/68da77e2e094b8be71062252?click_id=mostbet&sub_id=33018 (scan: use-matchtrafficpulse.com) found: 'ВХОД'
+      12.6s click at 576,41
+      20.0s left the site → https://29on-x847.casino/ru/
+      20.1s landing: other_gambling ON-X (fields:Казино ON-X)
+== sam-ek.ru [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      32.6s open https://sam-ek.ru/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      58.3s open http://sam-ek.ru/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-bett1ng.com [mono_other] → REJECTED: error page: about:neterror netReset
+  -- attempt link0: open_failed
+      84.8s open https://mostbet-bett1ng.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt link0: open_failed
+      92.1s open http://mostbet-bett1ng.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== mostbet6033.ru [bait] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       6.6s open https://mostbet6033.ru/ → HTTP 200, https://poker-offline.us/
+      17.5s link https://support.google.com/googleplay?p=appgame_ratings (scan: support.google.com) not on the page now; page now: other_gambling Play Poker Game Free • Offline Poker App for Android, title 'Play Poker Game Free • Offline Poker App for Android'
+  -- attempt cta0: clicked_stayed
+       8.0s open https://mostbet6033.ru/ → HTTP 200, https://poker-offline.us/
+      10.9s call to action #1: 'DOWNLOAD NOW'
+      14.7s click at 185,366
+      54.0s stayed on the site: https://poker-offline.us/install-poker-app/
+  -- attempt cta1: clicked_stayed
+       7.7s open https://mostbet6033.ru/ → HTTP 200, https://poker-offline.us/
+      10.6s call to action #2: 'DOWNLOAD'
+      14.7s click at 1157,31
+      53.9s stayed on the site: https://poker-offline.us/install-poker-app/
+  -- attempt cta2: clicked_stayed
+       6.3s open https://mostbet6033.ru/ → HTTP 200, https://poker-offline.us/
+       9.2s call to action #3: '🎰\nTriple Play Poker\n\n3 Hands • Classic & Joker\n\n→'
+      12.8s click at 646,209
+      52.0s stayed on the site: https://poker-offline.us/triple-play-poker/

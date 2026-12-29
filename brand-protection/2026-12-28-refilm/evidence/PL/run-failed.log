@@ -97,3 +97,50 @@ exit IP for geoip: 146.70.161.188
 [0] REJ 5x mono_other      woodcraftersresource.com       open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [1] REJ 5x mono_other      weneckakinga.pl                landed on non_gambling Один момент…
 [0] OK  5x mono_other      zajazdzielonerykowisko.pl      
+43 to record, 136 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.161.188
+[2] REJ 4x mono_other      bazaslowian.pl                 link_not_found: no call to action #3
+[4] REJ 4x mono_other      banery-warszawa.pl             link_not_found: no call to action #3
+[0] REJ 4x mono_other      cmrdymek.pl                    link_not_found: no call to action #3
+[1] REJ 4x mono_other      curiosa.pl                     link_not_found: no call to action #3
+[4] OK  1x mono_other      mostbet-bonus.net.pl           
+[5] OK  4x mono_other      a-s-t.pl                       
+[1] REJ 4x mono_other      mostbet-casinoo.click          link_not_found: no call to action #3
+[0] OK  2x mono_other      mostbet-casinoo.casino         
+[5] REJ 5x mono_other      mostbet-kasyno-strona-pl.com   link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbet-poland-casino.com      link_not_found: no call to action #3
+[3] REJ 5x mono_other      1mostbet.edu.pl                clicked_stayed
+[2] REJ 4x mono_other      juliove.pl                     link_not_found: no call to action #3
+[1] REJ 4x mono_other      mostbet-pl-online.fun          link_not_found: no call to action #3
+[3] OK  2x mono_other      mostbet.rzeszow.pl             
+[2] OK  2x mono_other      mostbet67.casino               
+[4] REJ 4x mono_other      mostbet-casinos-pl.com         clicked_stayed
+[5] REJ 4x mono_other      mostbet-poland.jp.net          link_not_found: no call to action #3
+[1] OK  2x mono_other      mostbet67.com                  
+[3] REJ 5x mono_other      mostbetcasino-bonus-pl.click   link_not_found: no call to action #3
+[4] OK  2x mono_other      mostbetcasino.net.pl           
+[0] REJ 4x mono_other      mostbet.agro.pl                clicked_stayed
+[5] OK  2x mono_other      mostbetcasino1.pl              
+[2] REJ 5x mono_other      mostbetcasino-pl.org.pl        clicked_stayed
+[0] OK  2x mono_other      noclegiujagody.pl              
+[2] OK  2x mono_other      oazaprezentow.pl               
+[1] REJ 2x mono_other      mostbets.radio.fm              open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[0] REJ 4x mono_other      oloziolo.pl                    link_not_found: no call to action #3
+[4] REJ 2x mono_mixed      nationalpastorsconvention.com  link_not_found: no element with https://myparuchia.com/go
+[3] REJ 5x mono_other      musiclightmagic.com            clicked_stayed
+[2] OK  2x mono_other      przedszkole29tychy.pl          
+[0] OK  2x mono_other      royse.pl                       
+[4] OK  2x mono_other      semaro.pl                      
+[5] OK  4x mono_other      nwhvr.com                      
+[1] REJ 2x mono_mixed      radient-pharma.com             link_not_found: no element with https://thegarage-cville.com/go
+[3] OK  2x mono_other      socialclothingshop.com         
+[2] OK  2x mono_other      spohnexcavatinginc.net         
+[5] OK  2x mono_other      szafir-bystra.pl               
+[4] REJ 5x mono_other      subjectsplus.com               link_not_found: no call to action #3
+[2] OK  2x mono_other      wawrzyniecgniezno.pl           
+[5] OK  2x mono_other      woodcraftersresource.com       
+[0] REJ 2x mono_other      sprzetbudowlany-wynajem.pl     open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[1] REJ 2x mono_mixed      trashvoyage.com                link_not_found: no element with https://myparuchia.com/go
+[3] REJ 5x mono_other      upstreamdownstream.org         clicked_stayed

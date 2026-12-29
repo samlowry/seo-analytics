@@ -7,3 +7,11 @@ exit IP for geoip: 149.40.63.139
 [1] REJ 4x mono_other      mostbetcasinouk.com            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [1] OK  1x bait            yukon-casino1-nz.com           
 [0] REJ 6x mono_other      mostbets.eu.com                open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+4 to record, 3 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 149.40.63.139
+[5] OK  1x bait            yukon-casino1-nz.com           
+[0] REJ 5x mono_other      mostbets.eu.com                link_not_found: no call to action #3
+[1] OK  3x mono_other      mostbetcasino.one              
+[4] REJ 4x mono_other      mostbetcasinouk.com            landed on non_gambling 404 Not Found

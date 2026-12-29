@@ -144,3 +144,49 @@
       11.1s call to action #3: '¿Cuáles son los mejores casinos online de Chile en 2026?'
       18.6s click at 640,198
       57.8s stayed on the site: https://www.casasohiggins.cl/
+== mostbetcasinochile.net [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      36.6s open https://mostbetcasinochile.net/ → HTTP 200, https://mostbetcasinochile.net/
+      62.5s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=24921 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'mostbetcasinochile - mostbet chile y bonos y slots online'
+  -- attempt cta0: clicked_stayed
+      25.6s open https://mostbetcasinochile.net/ → HTTP 200, https://mostbetcasinochile.net/
+      29.1s call to action #1: 'Registrarse Ahora'
+      32.8s click at 524,382
+      72.0s stayed on the site: https://mostbetcasinochile.net/index.html
+  -- attempt cta1: landed
+       8.5s open https://mostbetcasinochile.net/ → HTTP 200, https://mostbetcasinochile.net/
+      12.0s call to action #2: 'Registrarse Ahora'
+      21.8s click at 640,335
+      36.4s new tab https://eluckwin.com/?ch=110001 → opened in the recorded page
+      68.0s left the site → https://eluckwin.com/?ch=110001
+      68.0s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+      17.4s open https://mostbetcasinochile.net/ → HTTP 200, https://mostbetcasinochile.net/
+      20.8s call to action #3: 'Descargar App'
+      24.5s click at 754,382
+      63.6s stayed on the site: https://mostbetcasinochile.net/jackpot-free.html
+== temucoalimentos.cl [mb_page_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      38.3s open https://temucoalimentos.cl/ → HTTP 200, https://www.casasohiggins.cl/
+      49.0s link https://cl-globallink.com/jHk5y8x3 (scan: via cl-globallink.com) not on the page now; page now: other_gambling www.casasohiggins.cl, title 'Mejores casinos online Chile 2026: retiros reales en CLP'
+  -- attempt link1: link_not_found
+      38.2s open https://temucoalimentos.cl/ → HTTP 200, https://www.casasohiggins.cl/
+      48.9s link https://partnerscore-global.com/trXV74fP (scan: via partnerscore-global.com) not on the page now; page now: other_gambling www.casasohiggins.cl, title 'Mejores casinos online Chile 2026: retiros reales en CLP'
+  -- attempt link2: link_not_found
+       8.9s open https://temucoalimentos.cl/ → HTTP 200, https://www.casasohiggins.cl/
+      19.5s link https://partners-official.com/D34WvqR1 (scan: via partners-official.com) not on the page now; page now: other_gambling www.casasohiggins.cl, title 'Mejores casinos online Chile 2026: retiros reales en CLP'
+  -- attempt cta0: clicked_stayed
+      10.5s open https://temucoalimentos.cl/ → HTTP 200, https://www.casasohiggins.cl/
+      13.0s call to action #1: 'Admin\nExperto en casinos y apuestas online'
+      16.4s click at 336,268
+      55.6s stayed on the site: https://www.casasohiggins.cl/author/admin/
+  -- attempt cta1: clicked_stayed
+      10.2s open https://temucoalimentos.cl/ → HTTP 200, https://www.casasohiggins.cl/
+      12.9s call to action #2: '¿Cuáles son los mejores casinos online en Chile?'
+      20.4s click at 640,229
+      59.7s stayed on the site: https://www.casasohiggins.cl/
+  -- attempt cta2: clicked_stayed
+       9.6s open https://temucoalimentos.cl/ → HTTP 200, https://www.casasohiggins.cl/
+      12.2s call to action #3: '¿Cuáles son los mejores casinos online de Chile en 2026?'
+      19.7s click at 640,198
+      58.9s stayed on the site: https://www.casasohiggins.cl/

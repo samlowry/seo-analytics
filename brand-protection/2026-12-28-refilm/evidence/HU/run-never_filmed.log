@@ -16,3 +16,17 @@ exit IP for geoip: 146.70.120.220
 [0] REJ 2x mono_other      mostbetmagyar.org              open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
 [0] REJ 2x mono_other      thecopperacorn.net             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [1] REJ 4x mono_other      satelites-medicina.com         open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+9 to record, 20 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.120.220
+[2] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[1] REJ 4x mono_other      diablicospanama.com            link_not_found: no call to action #3
+[3] REJ 4x mono_other      mostbet2hu.com                 landed on non_gambling
+[5] REJ 2x mono_other      mostbet-hungary.tech           open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[4] REJ 5x mono_other      befitt.net                     landed on non_gambling Betmatch. Bónuszok. Sportfogadás. Online kaszin
+[2] REJ 2x mono_other      mostbetmagyar.org              open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[0] REJ 4x mono_other      betlehemfigurak.hu             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+[5] REJ 4x mono_other      thecopperacorn.net             link_not_found: no call to action #3
+[1] REJ 5x mono_other      numizmatikaclassica.hu         landed on non_gambling royalsea-hu05.com
+[3] REJ 5x mono_other      satelites-medicina.com         clicked_stayed

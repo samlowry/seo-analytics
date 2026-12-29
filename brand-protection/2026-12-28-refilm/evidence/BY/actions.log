@@ -13,3 +13,18 @@
       54.0s open https://iphonepochinka.by/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
   -- attempt link0: open_failed
       50.3s open http://iphonepochinka.by/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== electroday.by [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+     106.0s open https://electroday.by/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.0s open http://electroday.by/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbet-bel.com [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+     109.1s open https://mostbet-bel.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      54.4s open http://mostbet-bel.com/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== iphonepochinka.by [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+     116.0s open https://iphonepochinka.by/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.0s open http://iphonepochinka.by/ → failed: Error: Page.goto: NS_BINDING_ABORTED

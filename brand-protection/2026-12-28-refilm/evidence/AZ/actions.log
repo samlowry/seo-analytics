@@ -577,3 +577,455 @@
       13.1s click at 650,183
       19.6s left the site → https://www.kugep6udxk.com/az?form_email=%7Bform_email%7D&form_key=%7B_form_key%7D&form_phone=%7Bform_phone%7D&landing_i
       19.7s landing: other_gambling Pinco (fields:Pinco)
+== mostbet-azerbajan.com [mono_other] → REJECTED: landed on non_gambling 403
+  -- attempt link0: link_not_found
+      19.6s open https://mostbet-azerbajan.com/ → HTTP 200, https://mostbet-azerbajan.com/
+      40.6s link https://mostbet-azerbajan.com/go/register (scan: Bine ați venit în Lobby-ul Cazinoului Online de la Winairlin) not on the page now; page now: mostbet Mostbet, title 'Mostbet Azərbaycan Onlayn Kazino 2026'
+  -- attempt cta0: landed
+       6.4s open https://mostbet-azerbajan.com/ → HTTP 200, https://mostbet-azerbajan.com/
+       9.1s call to action #1: 'Qeydiyyat'
+      13.2s click at 1162,35
+      21.2s left the site → https://tktk--64tk.com/registration?mid=235202_2195627&fluid=e870690d-5f23-4311-b236-1f191334c441&clickid=01MAZXBCF9NW7D
+      21.2s landing: non_gambling 403 (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       6.6s open https://mostbet-azerbajan.com/ → HTTP 200, https://mostbet-azerbajan.com/
+       9.3s call to action #2: 'Bonuslar'
+      13.5s click at 299,35
+      52.7s stayed on the site: https://mostbet-azerbajan.com/bonus
+  -- attempt cta2: landed
+       5.2s open https://mostbet-azerbajan.com/ → HTTP 200, https://mostbet-azerbajan.com/
+       7.9s call to action #3: 'Bonusunu Qazan!'
+      12.9s click at 640,190
+      20.3s left the site → https://tktk--64tk.com/registration?mid=235202_2195627&fluid=7c76823e-d494-4ecb-ac46-1e7533da3aa1&clickid=01MAZXDNJAA7ZA
+      20.3s landing: non_gambling 403 (no_gambling_words)
+== asomiforg595.top [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      15.1s open https://asomiforg595.top/ → HTTP 521, https://asomiforg595.top/
+      27.0s link https://asomiforg595.top/go.php (scan: 1xBet) not on the page now; page now: non_gambling asomiforg595.top, title 'asomiforg595.top | 521: Web server is down'
+  -- attempt cta0: link_not_found
+      18.5s open https://asomiforg595.top/ → HTTP 521, https://asomiforg595.top/
+      21.1s no call to action #1 on the page; page now: non_gambling asomiforg595.top, title 'asomiforg595.top | 521: Web server is down'
+  -- attempt cta1: link_not_found
+      22.7s open https://asomiforg595.top/ → HTTP 521, https://asomiforg595.top/
+      25.3s no call to action #2 on the page; page now: non_gambling asomiforg595.top, title 'asomiforg595.top | 521: Web server is down'
+  -- attempt cta2: link_not_found
+      10.0s open https://asomiforg595.top/ → HTTP 521, https://asomiforg595.top/
+      12.6s no call to action #3 on the page; page now: non_gambling asomiforg595.top, title 'asomiforg595.top | 521: Web server is down'
+== mostbet-casino7.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       9.6s open https://mostbet-casino7.com/ → HTTP 200, https://mostbet-casino7.com/
+      20.9s link https://aze-mostbetgiris.com/play (scan: 1win) not on the page now; page now: mostbet Mostbet, title 'mostbet-casino7.com is registered at Namecheap'
+  -- attempt link1: link_not_found
+       7.5s open https://mostbet-casino7.com/ → HTTP 200, https://mostbet-casino7.com/
+      18.9s link https://delta.play2win.one/GPP2vTDd (scan: spinempire1.com) not on the page now; page now: mostbet Mostbet, title 'mostbet-casino7.com is registered at Namecheap'
+  -- attempt cta0: link_not_found
+       7.2s open https://mostbet-casino7.com/ → HTTP 200, https://mostbet-casino7.com/
+      10.5s no call to action #1 on the page; page now: mostbet Mostbet, title 'mostbet-casino7.com is registered at Namecheap'
+  -- attempt cta1: link_not_found
+       9.7s open https://mostbet-casino7.com/ → HTTP 200, https://mostbet-casino7.com/
+      13.0s no call to action #2 on the page; page now: mostbet Mostbet, title 'mostbet-casino7.com is registered at Namecheap'
+  -- attempt cta2: link_not_found
+       7.1s open https://mostbet-casino7.com/ → HTTP 200, https://mostbet-casino7.com/
+      10.5s no call to action #3 on the page; page now: mostbet Mostbet, title 'mostbet-casino7.com is registered at Namecheap'
+== mostbet-a.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      31.3s open https://mostbet-a.com/ → HTTP 200, https://mostbet-a.com/
+      42.2s link https://mostbet-a.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Azərbaycan: Onlayn Kazino Həyəcanı'
+  -- attempt cta0: landed
+      17.4s open https://mostbet-a.com/ → HTTP 200, https://mostbet-a.com/
+      20.1s call to action #1: 'İndi Qeydiyyatdan Keç!'
+      23.4s click at 937,375
+      50.6s left the site → https://tktk--64tk.com/registration?mid=235202_2195627&fluid=c853680b-73c2-41df-9fde-f20cb819bdb7&clickid=01MB03Q7TPQHF8
+      50.6s landing: non_gambling 403 (no_gambling_words)
+  -- attempt cta1: landed
+       5.5s open https://mostbet-a.com/ → HTTP 200, https://mostbet-a.com/
+       8.2s call to action #2: 'Qeydiyyat'
+      12.3s click at 1178,41
+      32.0s left the site → https://tktk--64tk.com/registration?mid=235202_2195627&fluid=d57c9add-b9b1-42c7-918d-897b5a7c21ec&clickid=01MB03RFVWEFZD
+      32.0s landing: non_gambling 403 (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       7.7s open https://mostbet-a.com/ → HTTP 200, https://mostbet-a.com/
+      10.4s call to action #3: 'Bonuslar'
+      14.6s click at 400,41
+      53.8s stayed on the site: https://mostbet-a.com/bonus
+== mostbet-bonusy.pro [mono_other] → REJECTED: open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+     103.9s open https://mostbet-bonusy.pro/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      54.2s open http://mostbet-bonusy.pro/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== aze-mostbetgiris.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: landed
+      26.5s open https://aze-mostbetgiris.com/ → HTTP 200, https://aze-mostbetgiris.com/
+      30.7s link https://aze-mostbetgiris.com/play (scan: 1win) found: 'Crystal Catcher'
+      39.3s click at 401,378
+      39.8s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      46.4s left the site → https://kakyfzmb.com/preland/casino/az/santas_jackpot/?cid=8582188937&pid=336038&sip=0&h=ixpzig.com&mphost=mostbet.partn
+      54.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+      10.2s open https://aze-mostbetgiris.com/ → HTTP 200, https://aze-mostbetgiris.com/
+      12.7s link https://aze-mostbetgiris.com/play (scan: 1win) found: 'Legacy of Dead'
+      17.2s click at 401,90
+      17.6s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      23.7s left the site → https://kakyfzmb.com/preland/casino/az/santas_jackpot/?cid=8582190679&pid=336038&sip=0&h=ixpzig.com&mphost=mostbet.partn
+      31.8s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: link_not_found
+       7.2s open https://aze-mostbetgiris.com/ → HTTP 200, https://aze-mostbetgiris.com/
+      17.9s link https://delta.play2win.one/GPP2vTDd (scan: spinempire1.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Kazino - 550 AZN-dək 125% bonus və 250 fırlanma əldə'
+  -- attempt cta0: clicked_stayed
+       6.2s open https://aze-mostbetgiris.com/ → HTTP 200, https://aze-mostbetgiris.com/
+       8.8s call to action #1: 'BONUSLA OYNA'
+      12.9s click at -640,149
+      52.1s stayed on the site: https://aze-mostbetgiris.com/
+  -- attempt cta1: clicked_stayed
+      24.1s open https://aze-mostbetgiris.com/ → HTTP 200, https://aze-mostbetgiris.com/
+      26.6s call to action #2: 'DOWNLOAD'
+      30.0s click at 1359,236
+      69.1s stayed on the site: https://aze-mostbetgiris.com/
+  -- attempt cta2: clicked_stayed
+       6.1s open https://aze-mostbetgiris.com/ → HTTP 200, https://aze-mostbetgiris.com/
+       8.7s call to action #3: '✦\nBonuslar'
+      12.0s click at -640,292
+      51.2s stayed on the site: https://aze-mostbetgiris.com/
+== mostbet-az-bet.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: landed
+      33.3s open https://mostbet-az-bet.com/ → HTTP 200, https://mostbet-az-bet.com/
+      36.1s link https://mostbet-az-bet.com/play (scan: 1win) found: 'Big Bamboo'
+      41.0s click at 401,310
+      65.1s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      72.4s left the site → https://kakyfzmb.com/preland/casino/az/santas_jackpot/?cid=8582190537&pid=336038&sip=0&h=ixpzig.com&mphost=mostbet.partn
+      80.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+       7.5s open https://mostbet-az-bet.com/ → HTTP 200, https://mostbet-az-bet.com/
+      10.1s link https://mostbet-az-bet.com/play (scan: 1win) found: 'Jokers Jewels'
+      14.6s click at 401,214
+      15.0s new tab https://delta.play2win.one/GPP2vTDd → opened in the recorded page
+      22.2s left the site → https://kakyfzmb.com/preland/casino/az/santas_jackpot/?cid=8582192219&pid=336038&sip=0&h=ixpzig.com&mphost=mostbet.partn
+      30.3s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: link_not_found
+       6.8s open https://mostbet-az-bet.com/ → HTTP 200, https://mostbet-az-bet.com/
+      17.7s link https://delta.play2win.one/GPP2vTDd (scan: spinempire1.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Kazino - 125% Bonusla Qazanclarını Artır!'
+  -- attempt cta0: clicked_stayed
+       6.5s open https://mostbet-az-bet.com/ → HTTP 200, https://mostbet-az-bet.com/
+       9.2s call to action #1: 'BONUSLA OYNA'
+      13.4s click at -640,150
+      52.6s stayed on the site: https://mostbet-az-bet.com/
+  -- attempt cta1: clicked_stayed
+       6.1s open https://mostbet-az-bet.com/ → HTTP 200, https://mostbet-az-bet.com/
+       8.7s call to action #2: 'DOWNLOAD'
+      12.0s click at 1359,236
+      51.2s stayed on the site: https://mostbet-az-bet.com/
+  -- attempt cta2: clicked_stayed
+       6.4s open https://mostbet-az-bet.com/ → HTTP 200, https://mostbet-az-bet.com/
+       9.0s call to action #3: '✦\nBonuslar'
+      12.4s click at -640,296
+      51.6s stayed on the site: https://mostbet-az-bet.com/
+== primacinema.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+       4.6s open https://primacinema.com/ (referer Google) → HTTP 200, https://www.primacinema.com/
+       8.4s link https://www.primacinema.com/play (scan: 1xbet.rs) found: 'DOWNLOAD_FOR\n\nIOS'
+      11.8s click at 120,350
+      51.0s stayed on the site: https://www.primacinema.com/
+  -- attempt link0: clicked_stayed
+       3.9s open https://primacinema.com/ (referer Google) → HTTP 200, https://www.primacinema.com/
+       7.7s link https://www.primacinema.com/play (scan: 1xbet.rs) found: 'DOWNLOAD_FOR\n\nIOS'
+      11.0s click at 120,350
+      50.2s stayed on the site: https://www.primacinema.com/
+  -- attempt cta0: clicked_stayed
+       3.6s open https://primacinema.com/ (referer Google) → HTTP 200, https://www.primacinema.com/
+       7.4s call to action #1: 'Qeydiyyat'
+      18.4s click at 171,530
+      57.5s stayed on the site: https://www.primacinema.com/
+  -- attempt cta1: clicked_stayed
+       3.6s open https://primacinema.com/ (referer Google) → HTTP 200, https://www.primacinema.com/
+       7.3s call to action #2: 'DOWNLOAD_FOR\n\nIOS'
+      10.7s click at 120,350
+      49.9s stayed on the site: https://www.primacinema.com/
+  -- attempt cta2: clicked_stayed
+       8.3s open https://primacinema.com/ (referer Google) → HTTP 200, https://www.primacinema.com/
+      12.1s call to action #3: 'DOWNLOAD_FOR\n\nAndroid'
+      15.5s click at 120,410
+      54.7s stayed on the site: https://www.primacinema.com/
+== amp-best-play573.cfd [mono_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+     106.2s open https://amp-best-play573.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.7s open http://amp-best-play573.cfd/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== amp-game-super937.cfd [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      58.1s open https://amp-game-super937.cfd/ → HTTP 522, https://amp-game-super937.cfd/
+      68.8s link https://amp-game-super937.cfd/play.php (scan: 1xBet) not on the page now; page now: non_gambling amp-game-super937.cfd, title 'amp-game-super937.cfd | 522: Connection timed out'
+  -- attempt cta0: link_not_found
+      41.9s open https://amp-game-super937.cfd/ → HTTP 522, https://amp-game-super937.cfd/
+      44.5s no call to action #1 on the page; page now: non_gambling amp-game-super937.cfd, title 'amp-game-super937.cfd | 522: Connection timed out'
+  -- attempt cta1: open_failed
+      73.4s open https://amp-game-super937.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta1: link_not_found
+      43.6s open http://amp-game-super937.cfd/ → HTTP 522, https://amp-game-super937.cfd/
+      46.2s no call to action #2 on the page; page now: non_gambling amp-game-super937.cfd, title 'amp-game-super937.cfd | 522: Connection timed out'
+  -- attempt cta2: link_not_found
+      41.3s open http://amp-game-super937.cfd/ → HTTP 522, https://amp-game-super937.cfd/
+      43.9s no call to action #3 on the page; page now: non_gambling amp-game-super937.cfd, title 'amp-game-super937.cfd | 522: Connection timed out'
+== amp-site-best-77.cfd [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      53.8s open https://amp-site-best-77.cfd/ → HTTP 522, https://amp-site-best-77.cfd/
+      64.4s link https://amp-site-best-77.cfd/play.php (scan: 1xBet) not on the page now; page now: non_gambling amp-site-best-77.cfd, title 'amp-site-best-77.cfd | 522: Connection timed out'
+  -- attempt cta0: link_not_found
+      41.7s open https://amp-site-best-77.cfd/ → HTTP 522, https://amp-site-best-77.cfd/
+      44.5s no call to action #1 on the page; page now: non_gambling amp-site-best-77.cfd, title 'amp-site-best-77.cfd | 522: Connection timed out'
+  -- attempt cta1: open_failed
+      72.4s open https://amp-site-best-77.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta1: link_not_found
+      42.7s open http://amp-site-best-77.cfd/ → HTTP 522, https://amp-site-best-77.cfd/
+      45.3s no call to action #2 on the page; page now: non_gambling amp-site-best-77.cfd, title 'amp-site-best-77.cfd | 522: Connection timed out'
+  -- attempt cta2: link_not_found
+      41.3s open http://amp-site-best-77.cfd/ → HTTP 522, https://amp-site-best-77.cfd/
+      43.9s no call to action #3 on the page; page now: non_gambling amp-site-best-77.cfd, title 'amp-site-best-77.cfd | 522: Connection timed out'
+== amp-super-top815.cfd [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      53.6s open https://amp-super-top815.cfd/ → HTTP 522, https://amp-super-top815.cfd/
+      64.2s link https://amp-super-top815.cfd/play.php (scan: 1xBet) not on the page now; page now: non_gambling amp-super-top815.cfd, title 'amp-super-top815.cfd | 522: Connection timed out'
+  -- attempt cta0: link_not_found
+      42.0s open https://amp-super-top815.cfd/ → HTTP 522, https://amp-super-top815.cfd/
+      44.6s no call to action #1 on the page; page now: non_gambling amp-super-top815.cfd, title 'amp-super-top815.cfd | 522: Connection timed out'
+  -- attempt cta1: open_failed
+      72.5s open https://amp-super-top815.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta1: link_not_found
+      42.8s open http://amp-super-top815.cfd/ → HTTP 522, https://amp-super-top815.cfd/
+      45.4s no call to action #2 on the page; page now: non_gambling amp-super-top815.cfd, title 'amp-super-top815.cfd | 522: Connection timed out'
+  -- attempt cta2: link_not_found
+      41.4s open http://amp-super-top815.cfd/ → HTTP 522, https://amp-super-top815.cfd/
+      44.0s no call to action #3 on the page; page now: non_gambling amp-super-top815.cfd, title 'amp-super-top815.cfd | 522: Connection timed out'
+== amp-game-top915.cfd [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      53.3s open https://amp-game-top915.cfd/ → HTTP 522, https://amp-game-top915.cfd/
+      64.0s link https://amp-game-top915.cfd/play.php (scan: 1xBet) not on the page now; page now: non_gambling amp-game-top915.cfd, title 'amp-game-top915.cfd | 522: Connection timed out'
+  -- attempt cta0: link_not_found
+      42.0s open https://amp-game-top915.cfd/ → HTTP 522, https://amp-game-top915.cfd/
+      44.8s no call to action #1 on the page; page now: non_gambling amp-game-top915.cfd, title 'amp-game-top915.cfd | 522: Connection timed out'
+  -- attempt cta1: open_failed
+      72.5s open https://amp-game-top915.cfd/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt cta1: link_not_found
+      42.6s open http://amp-game-top915.cfd/ → HTTP 522, https://amp-game-top915.cfd/
+      45.2s no call to action #2 on the page; page now: non_gambling amp-game-top915.cfd, title 'amp-game-top915.cfd | 522: Connection timed out'
+  -- attempt cta2: link_not_found
+      41.4s open http://amp-game-top915.cfd/ → HTTP 522, https://amp-game-top915.cfd/
+      44.0s no call to action #3 on the page; page now: non_gambling amp-game-top915.cfd, title 'amp-game-top915.cfd | 522: Connection timed out'
+== antoshka.kz [mono_other] → REJECTED: link_not_found: no element with https://mirror-bonus.com/index.php?key=sn85oghtwfx91imqlw8y&placement=placement&campid=antoshka.kz&creo=creo&keyword=reg
+  -- attempt link0: landed
+      36.9s open https://antoshka.kz/ → HTTP 200, https://mostbetcasinoaz.antoshka.kz/
+      39.6s link https://mostbetcasinoaz.antoshka.kz/app (scan: GETX) found: 'Mobil Tətbiq'
+      43.8s click at 609,40
+      53.0s left the site → https://www.google.com/
+      53.0s landing: non_gambling Google (no_gambling_words)
+  -- attempt link0: landed
+      26.6s open https://antoshka.kz/ → HTTP 200, https://mostbetcasinoaz.antoshka.kz/
+      29.1s link https://mostbetcasinoaz.antoshka.kz/app (scan: GETX) found: 'Mobil Tətbiq'
+      33.3s click at 609,40
+      41.8s left the site → https://www.google.com/
+      41.8s landing: non_gambling Google (no_gambling_words)
+  -- attempt link1: landed
+      16.1s open https://antoshka.kz/ → HTTP 200, https://mostbetcasinoaz.antoshka.kz/
+      18.7s link https://mostbetcasinoaz.antoshka.kz/play (scan: Olymp Casino) found: 'Oyna!'
+      22.1s click at 1079,367
+      31.0s left the site → https://www.google.com/
+      31.0s landing: non_gambling Google (no_gambling_words)
+  -- attempt link1: landed
+      23.9s open https://antoshka.kz/ → HTTP 200, https://mostbetcasinoaz.antoshka.kz/
+      26.5s link https://mostbetcasinoaz.antoshka.kz/play (scan: Olymp Casino) found: 'Oyna!'
+      29.8s click at 1079,367
+      38.9s left the site → https://www.google.com/
+      38.9s landing: non_gambling Google (no_gambling_words)
+  -- attempt link2: link_not_found
+       7.0s open https://antoshka.kz/ → HTTP 200, https://mostbetcasinoaz.antoshka.kz/
+      17.7s link https://mirror-bonus.com/index.php?key=sn85oghtwfx91imqlw8y&placement=placement&campid=antoshka.kz&c (scan: hxp33f3.life) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: Azərbaycanda 10.000 AZN + 500 FS-ə qədər bon'
+  -- attempt link3: link_not_found
+      13.3s open https://antoshka.kz/ → HTTP 200, https://mostbetcasinoaz.antoshka.kz/
+      24.0s link https://mirror-bonus.com/index.php?key=sn85oghtwfx91imqlw8y&placement=placement&campid=antoshka.kz&c (scan: olymp-csn.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: Azərbaycanda 10.000 AZN + 500 FS-ə qədər bon'
+  -- attempt link4: link_not_found
+       6.1s open https://antoshka.kz/ → HTTP 200, https://mostbetcasinoaz.antoshka.kz/
+      16.8s link https://mirror-bonus.com/index.php?key=sn85oghtwfx91imqlw8y&placement=placement&campid=antoshka.kz&c (scan: 0p97p5n.life) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: Azərbaycanda 10.000 AZN + 500 FS-ə qədər bon'
+== best-game-top539.cfd [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      40.6s open https://best-game-top539.cfd/ → HTTP 522, https://best-game-top539.cfd/
+      51.4s link https://best-game-top539.cfd/play.php (scan: 1xBet) not on the page now; page now: non_gambling best-game-top539.cfd, title 'best-game-top539.cfd | 522: Connection timed out'
+  -- attempt cta0: link_not_found
+      26.1s open https://best-game-top539.cfd/ → HTTP 522, https://best-game-top539.cfd/
+      28.7s no call to action #1 on the page; page now: non_gambling best-game-top539.cfd, title 'best-game-top539.cfd | 522: Connection timed out'
+  -- attempt cta1: link_not_found
+      44.8s open https://best-game-top539.cfd/ → HTTP 522, https://best-game-top539.cfd/
+      47.4s no call to action #2 on the page; page now: non_gambling best-game-top539.cfd, title 'best-game-top539.cfd | 522: Connection timed out'
+  -- attempt cta2: link_not_found
+      28.1s open https://best-game-top539.cfd/ → HTTP 522, https://best-game-top539.cfd/
+      30.7s no call to action #3 on the page; page now: non_gambling best-game-top539.cfd, title 'best-game-top539.cfd | 522: Connection timed out'
+== nadafund.org [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      20.7s open https://nadafund.org/ → HTTP 200, https://nadafund.org/
+      31.4s link https://getruvada.com/?promo=dc847072-b5c8-4603-8c92-945e97b21fbc&target=register (scan: getruvada.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet kazinosu haqqında ümumi məlumat'
+  -- attempt cta0: landed
+      10.0s open https://nadafund.org/ → HTTP 200, https://nadafund.org/
+      12.6s call to action #1: 'Bonuslar'
+      16.7s click at 427,35
+      25.3s left the site → https://vavadaaqpa0.com/az/registration/?visit_id=c7519913-1408-47d5-9804-caab4ba3c73d&settings=WG4xeEtZUGMxQlZ3d3hUUFJ3
+      25.3s landing: other_gambling Vavada (fields:VAVADA)
+== gloriaperezsalmeron.org [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+       9.1s open https://gloriaperezsalmeron.org/ → HTTP 200, https://gloriaperezsalmeron.org/
+      13.0s link https://gloriaperezsalmeron.org/go/ (scan: 1xBet) found: 'Yüklə'
+      17.1s click at 402,44
+      23.7s left the site → https://sxmxffuzmb.com/?cid=8582718087&pid=9278&sip=0
+      23.7s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: landed
+      27.9s open https://gloriaperezsalmeron.org/ → HTTP 200, https://gloriaperezsalmeron.org/
+      30.8s link https://gloriaperezsalmeron.org/go/ (scan: 1xBet) found: 'Yüklə'
+      34.9s click at 402,44
+      41.5s left the site → https://sxmxffuzmb.com/?cid=8582720885&pid=9278&sip=0
+      41.5s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: landed
+       8.9s open https://gloriaperezsalmeron.org/ → HTTP 200, https://gloriaperezsalmeron.org/
+      12.8s call to action #1: 'Qeydiyyat'
+      16.8s click at 1177,44
+      23.4s left the site → https://sxmxffuzmb.com/?cid=8582722237&pid=9278&sip=0
+      23.4s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: landed
+       5.7s open https://gloriaperezsalmeron.org/ → HTTP 200, https://gloriaperezsalmeron.org/
+       9.5s call to action #2: '📑Qeydiyyat'
+      13.6s click at 603,154
+      20.1s left the site → https://ypuuxfptf4.top/click?lp=1&bcid=dcpmd20790kg009s72og&myclickid=dcpmd20790kg009s72og
+      28.1s landing: non_gambling Loading https://sxmxffuzmb.com/?cid=8582723609&pid=9278&sip= (no_gambling_words)
+  -- attempt cta2: landed
+       5.5s open https://gloriaperezsalmeron.org/ → HTTP 200, https://gloriaperezsalmeron.org/
+       9.3s call to action #3: 'Bonus qazanın!'
+      12.6s click at 1084,465
+      19.1s left the site → https://sxmxffuzmb.com/?cid=8582725229&pid=9278&sip=0
+      19.2s landing: mostbet Mostbet (mostbet_assets)
+== bet-lucky-top895.cfd [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      28.9s open https://bet-lucky-top895.cfd/ → HTTP 522, https://bet-lucky-top895.cfd/
+      39.5s link https://bet-lucky-top895.cfd/play.php (scan: 1xBet) not on the page now; page now: other_gambling bet-lucky-top895.cfd, title 'bet-lucky-top895.cfd | 522: Connection timed out'
+  -- attempt cta0: link_not_found
+      31.9s open https://bet-lucky-top895.cfd/ → HTTP 522, https://bet-lucky-top895.cfd/
+      34.5s no call to action #1 on the page; page now: other_gambling bet-lucky-top895.cfd, title 'bet-lucky-top895.cfd | 522: Connection timed out'
+  -- attempt cta1: link_not_found
+      24.6s open https://bet-lucky-top895.cfd/ → HTTP 522, https://bet-lucky-top895.cfd/
+      27.2s no call to action #2 on the page; page now: other_gambling bet-lucky-top895.cfd, title 'bet-lucky-top895.cfd | 522: Connection timed out'
+  -- attempt cta2: link_not_found
+      43.0s open https://bet-lucky-top895.cfd/ → HTTP 522, https://bet-lucky-top895.cfd/
+      45.5s no call to action #3 on the page; page now: other_gambling bet-lucky-top895.cfd, title 'bet-lucky-top895.cfd | 522: Connection timed out'
+== nandigramlive.com [mb_page_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+       6.4s open https://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/ → HTTP 500, https://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/
+      17.4s link https://w3n7z2qt.top/v1GxGYrB (scan: 1xBet) not on the page now; page now: mostbet Mostbet, title 'Mostbet AZ - bukmeker ve kazino Mostbet - Giriş rəsmi sayt -'
+  -- attempt cta0: link_not_found
+      14.9s open https://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/ → HTTP 500, https://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/
+      17.5s no call to action #1 on the page; page now: mostbet Mostbet, title 'Mostbet AZ - bukmeker ve kazino Mostbet - Giriş rəsmi sayt -'
+  -- attempt cta1: link_not_found
+       6.7s open https://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/ → HTTP 500, https://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/
+       9.9s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet AZ - bukmeker ve kazino Mostbet - Giriş rəsmi sayt -'
+  -- attempt cta2: link_not_found
+       7.4s open https://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/ → HTTP 500, https://nandigramlive.com/mostbet-az-bukmeker-ve-kazino-mostbet-giris-r-smi-sayt-12/
+      10.1s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet AZ - bukmeker ve kazino Mostbet - Giriş rəsmi sayt -'
+== mostbetaz-casinos.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      11.8s open https://mostbetaz-casinos.com/ → HTTP 200, https://mostbetaz-casinos.com/
+      26.8s link https://glptds.com/tds/4c9a03c0657d43c895cdc402267adc2f/?visit_id=TerlPcsnk1iiB4xfosZY7QgPM&web_id=C (scan: olymp-csn.com) not on the page now; page now: mostbet Mostbet, title 'mostbetaz-casinos.com is registered at Namecheap'
+  -- attempt cta0: link_not_found
+      23.1s open https://mostbetaz-casinos.com/ → HTTP 200, https://mostbetaz-casinos.com/
+      28.5s no call to action #1 on the page; page now: mostbet Mostbet, title 'mostbetaz-casinos.com is registered at Namecheap'
+  -- attempt cta1: link_not_found
+      18.2s open https://mostbetaz-casinos.com/ → HTTP 200, https://mostbetaz-casinos.com/
+      34.7s no call to action #2 on the page; page now: mostbet Mostbet, title 'mostbetaz-casinos.com is registered at Namecheap'
+  -- attempt cta2: link_not_found
+      58.4s open https://mostbetaz-casinos.com/ → HTTP 200, https://mostbetaz-casinos.com/
+      76.0s no call to action #3 on the page; page now: mostbet Mostbet, title 'mostbetaz-casinos.com is registered at Namecheap'
+== davidstuckenberg.com [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+      10.0s open https://davidstuckenberg.com/ → HTTP 200, https://davidstuckenberg.com/
+      13.8s link https://davidstuckenberg.com/play (scan: 1xBet) found: 'DOWNLOAD_FOR\n\nIOS'
+      17.2s click at 120,350
+      24.2s left the site → https://mnvohomb.com/casino/registration?cid=8582718081&pid=9278&sip=0&registration=1
+      24.2s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: landed
+      28.1s open https://davidstuckenberg.com/ → HTTP 200, https://davidstuckenberg.com/
+      31.9s link https://davidstuckenberg.com/play (scan: 1xBet) found: 'DOWNLOAD_FOR\n\nIOS'
+      35.3s click at 120,350
+      42.3s left the site → https://mnvohomb.com/casino/registration?cid=8582720939&pid=9278&sip=0&registration=1
+      42.4s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: landed
+       8.8s open https://davidstuckenberg.com/ → HTTP 200, https://davidstuckenberg.com/
+      12.6s call to action #1: 'Qeydiyyat'
+      24.3s click at 171,530
+      31.3s left the site → https://mnvohomb.com/casino/registration?cid=8582722787&pid=9278&sip=0&registration=1
+      31.3s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: landed
+      27.4s open https://davidstuckenberg.com/ → HTTP 200, https://davidstuckenberg.com/
+      31.2s call to action #2: 'DOWNLOAD_FOR\n\nIOS'
+      34.5s click at 120,350
+      42.5s left the site → https://mnvohomb.com/casino/registration?cid=8582725495&pid=9278&sip=0&registration=1
+      42.6s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       7.0s open https://davidstuckenberg.com/ → HTTP 200, https://davidstuckenberg.com/
+      10.8s call to action #3: 'DOWNLOAD_FOR\n\nAndroid'
+      14.2s click at 120,410
+      46.3s left the site → https://mnvohomb.com/casino/registration?cid=8582728669&pid=9278&sip=0&registration=1
+      46.3s landing: mostbet Mostbet (mostbet_assets)
+== emisco.eu [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+      10.6s open https://emisco.eu/ → HTTP 200, https://www.hungeractionnys.org/
+      14.4s link https://www.hungeractionnys.org/play (scan: 1xBet) found: 'DOWNLOAD_FOR\n\nIOS'
+      17.8s click at 120,350
+      24.8s left the site → https://mnvohomb.com/casino/registration?cid=8582718123&pid=9278&sip=0&registration=1
+      24.8s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: landed
+      27.2s open https://emisco.eu/ → HTTP 200, https://www.hungeractionnys.org/
+      31.0s link https://www.hungeractionnys.org/play (scan: 1xBet) found: 'DOWNLOAD_FOR\n\nIOS'
+      34.4s click at 120,350
+      41.4s left the site → https://mnvohomb.com/casino/registration?cid=8582720913&pid=9278&sip=0&registration=1
+      41.4s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: landed
+       9.2s open https://emisco.eu/ → HTTP 200, https://www.hungeractionnys.org/
+      12.9s call to action #1: 'Qeydiyyat'
+      24.5s click at 171,530
+      31.5s left the site → https://mnvohomb.com/casino/registration?cid=8582722793&pid=9278&sip=0&registration=1
+      31.5s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: landed
+      27.7s open https://emisco.eu/ → HTTP 200, https://www.hungeractionnys.org/
+      31.5s call to action #2: 'DOWNLOAD_FOR\n\nIOS'
+      34.8s click at 120,350
+      42.9s left the site → https://mnvohomb.com/casino/registration?cid=8582725473&pid=9278&sip=0&registration=1
+      42.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       7.0s open https://emisco.eu/ → HTTP 200, https://www.hungeractionnys.org/
+      10.8s call to action #3: 'DOWNLOAD_FOR\n\nAndroid'
+      14.1s click at 120,410
+      51.8s left the site → https://mnvohomb.com/casino/registration?cid=8582728909&pid=9278&sip=0&registration=1
+      51.8s landing: mostbet Mostbet (mostbet_assets)
+== studiocarnley.com [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: clicked_stayed
+      15.1s open https://studiocarnley.com/ (referer Google) → HTTP 200, https://studiocarnley.com/
+      17.9s link https://studiocarnley.com/play (scan: 1xBet) found: 'Daxil ol'
+      22.1s click at 1101,37
+      61.2s stayed on the site: https://studiocarnley.com/
+  -- attempt link0: landed
+       6.8s open https://studiocarnley.com/ (referer Google) → HTTP 200, https://studiocarnley.com/
+       9.5s link https://studiocarnley.com/play (scan: 1xBet) found: 'Daxil ol'
+      13.7s click at 1101,37
+      20.7s left the site → https://sxmxffuzmb.com/?cid=8582730443&pid=9278&sip=0
+      20.7s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: landed
+      19.7s open https://studiocarnley.com/ (referer Google) → HTTP 200, https://studiocarnley.com/
+      22.4s call to action #1: 'Qeydiyyat'
+      26.6s click at 1211,37
+      33.6s left the site → https://sxmxffuzmb.com/?cid=8582732489&pid=9278&sip=0
+      33.6s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: landed
+       7.3s open https://studiocarnley.com/ (referer Google) → HTTP 200, https://studiocarnley.com/
+      10.1s call to action #2: '+500%\xa0bonusla qeyd ol'
+      13.5s click at 138,459
+      20.5s left the site → https://sxmxffuzmb.com/?cid=8582733629&pid=9278&sip=0
+      20.5s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+      17.9s open https://studiocarnley.com/ (referer Google) → HTTP 200, https://studiocarnley.com/
+      20.6s call to action #3: 'DOWNLOAD_FOR\nANDROİD'
+      24.0s click at 1182,366
+      31.6s left the site → https://sxmxffuzmb.com/?cid=8582735719&pid=9278&sip=0
+      31.6s landing: mostbet Mostbet (mostbet_assets)

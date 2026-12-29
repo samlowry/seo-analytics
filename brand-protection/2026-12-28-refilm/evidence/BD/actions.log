@@ -2269,3 +2269,780 @@
   -- attempt cta2: link_not_found
       22.6s open https://zoomostbet.com/ → HTTP 200, https://www.zoomostbet.com/
       26.9s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet লগইন ও রেজিস্ট্রেশন – বাংলাদেশের সেরা অনলাইন ক্যাসিন'
+== lewandowskirobert.com [mono_other] → REJECTED: error page: about:neterror serverError
+  -- attempt link0: error_page
+      13.1s open https://lewandowskirobert.com/ → HTTP 500, https://lewandowskirobert.com/
+      13.7s browser error page: about:neterror serverError
+  -- attempt link0: error_page
+      12.2s open http://lewandowskirobert.com/ → HTTP 500, https://lewandowskirobert.com/
+      12.4s browser error page: about:neterror serverError
+== bdmostbet.org [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      17.5s open https://bdmostbet.org/ → HTTP 200, https://bdmostbet.org/
+      31.7s link https://c4.maxcloudlink.com/?ch=4CVQH (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'BDMOSTBET - PLATAFORMA OFICIAL - 💎 - BDMOSTBET.COM'
+  -- attempt cta0: clicked_stayed
+      15.6s open https://bdmostbet.org/ → HTTP 200, https://bdmostbet.org/
+      18.4s call to action #1: 'PLAY NOW'
+      30.0s click at 804,351
+      69.3s stayed on the site: https://bdmostbet.org/play_game.html
+  -- attempt cta1: clicked_stayed
+      10.6s open https://bdmostbet.org/ → HTTP 200, https://bdmostbet.org/
+      13.3s call to action #2: '📝\nApp'
+      32.0s click at 387,688
+      71.2s stayed on the site: https://bdmostbet.org/download.html
+  -- attempt cta2: clicked_stayed
+       9.1s open https://bdmostbet.org/ → HTTP 200, https://bdmostbet.org/
+      11.9s call to action #3: '📥\nJoin'
+      16.6s click at 640,688
+      55.9s stayed on the site: https://bdmostbet.org/register.html
+== bdmostbetapp.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      43.9s open https://bdmostbetapp.com/ → HTTP 200, https://bdmostbetapp.com/
+      55.8s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=43053 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'BDMOSTBETAPP - PLATAFORMA OFICIAL - 💰️ - BDMOSTBETAPP.COM'
+  -- attempt cta0: clicked_stayed
+       9.7s open https://bdmostbetapp.com/ → HTTP 200, https://bdmostbetapp.com/
+      12.7s call to action #1: 'Tomb of Gold\n\nPLAY NOW'
+      19.0s click at 525,360
+      58.3s stayed on the site: https://bdmostbetapp.com/tomb_of_gold.html
+  -- attempt cta1: clicked_stayed
+      10.9s open https://bdmostbetapp.com/ → HTTP 200, https://bdmostbetapp.com/
+      13.9s call to action #2: 'Lucky Fortune Tree\n\nPLAY NOW'
+      19.2s click at 755,-149
+      58.5s stayed on the site: https://bdmostbetapp.com/
+  -- attempt cta2: clicked_stayed
+      11.4s open https://bdmostbetapp.com/ → HTTP 200, https://bdmostbetapp.com/
+      14.3s call to action #3: 'PLAY NOW'
+      19.9s click at 510,360
+      59.1s stayed on the site: https://bdmostbetapp.com/play_game.html
+== bdmostbetappdownload.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      36.7s open https://bdmostbetappdownload.com/ → HTTP 200, https://bdmostbetappdownload.com/
+      48.5s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=43083 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'BDMOSTBETAPPDOWNLOAD - PLATAFORMA OFICIAL - 💲 - BDMOSTBETAPP'
+  -- attempt cta0: clicked_stayed
+      10.5s open https://bdmostbetappdownload.com/ → HTTP 200, https://bdmostbetappdownload.com/
+      13.5s call to action #1: 'PLAY NOW'
+      19.3s click at 640,360
+      58.6s stayed on the site: https://bdmostbetappdownload.com/play_game.html
+  -- attempt cta1: clicked_stayed
+      12.2s open https://bdmostbetappdownload.com/ → HTTP 200, https://bdmostbetappdownload.com/
+      15.1s call to action #2: 'Date With Miyopng\nPLAY NOW'
+      20.9s click at 510,-288
+      60.3s stayed on the site: https://bdmostbetappdownload.com/
+  -- attempt cta2: clicked_stayed
+      11.2s open https://bdmostbetappdownload.com/ → HTTP 200, https://bdmostbetappdownload.com/
+      14.1s call to action #3: 'Hawaii Vacaypng\nPLAY NOW'
+      19.3s click at 770,360
+      58.5s stayed on the site: https://bdmostbetappdownload.com/hawaii_vacay.html
+== bdmostbetbd2.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      36.7s open https://bdmostbetbd2.com/ → HTTP 200, https://bdmostbetbd2.com/
+      48.5s link https://c3.maxcloudlink.com/?ch=FNG0B&wid=18056 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'BDMOSTBETBD2 - PLATAFORMA OFICIAL - 💎 - BDMOSTBETBD2.COM'
+  -- attempt cta0: clicked_stayed
+      10.4s open https://bdmostbetbd2.com/ → HTTP 200, https://bdmostbetbd2.com/
+      13.3s call to action #1: 'Dragon Chipng\n\nPlay Now'
+      19.7s click at 508,360
+      59.2s stayed on the site: https://bdmostbetbd2.com/dragon_chi.html
+  -- attempt cta1: clicked_stayed
+      11.3s open https://bdmostbetbd2.com/ → HTTP 200, https://bdmostbetbd2.com/
+      14.1s call to action #2: 'Mahjong Ways 3\n\nPlay Now'
+      19.7s click at 772,-309
+      59.0s stayed on the site: https://bdmostbetbd2.com/
+  -- attempt cta2: clicked_stayed
+      11.2s open https://bdmostbetbd2.com/ → HTTP 200, https://bdmostbetbd2.com/
+      14.1s call to action #3: '📝\nJoin'
+      19.9s click at 384,690
+      59.1s stayed on the site: https://bdmostbetbd2.com/register.html
+== mostbet-mostbet.app [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      14.7s open https://mostbet-mostbet.app/ → HTTP 200, https://mostbet-mostbet.app/
+      26.7s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title 'Mostbet Bangladesh – Bet, Play & Win Big Online'
+  -- attempt cta0: clicked_stayed
+       9.3s open https://mostbet-mostbet.app/ → HTTP 200, https://mostbet-mostbet.app/
+      13.0s call to action #1: 'Register'
+      18.0s click at 1135,41
+      57.2s stayed on the site: https://mostbet-mostbet.app/register
+  -- attempt cta1: clicked_stayed
+      19.4s open https://mostbet-mostbet.app/ → HTTP 200, https://mostbet-mostbet.app/
+      23.2s call to action #2: "Register Now – It's Free"
+      28.6s click at 557,199
+      67.9s stayed on the site: https://mostbet-mostbet.app/register
+  -- attempt cta2: clicked_stayed
+      10.5s open https://mostbet-mostbet.app/ → HTTP 200, https://mostbet-mostbet.app/
+      14.2s call to action #3: 'Download App'
+      17.7s click at 398,286
+      57.0s stayed on the site: https://mostbet-mostbet.app/app
+== mostbet-play.club [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      10.7s open https://mostbet-play.club/ → HTTP 200, https://mostbet-play.club/
+      23.5s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title 'Mostbet Play – Top Online Casino & Sports Betting BD'
+  -- attempt cta0: clicked_stayed
+       8.6s open https://mostbet-play.club/ → HTTP 200, https://mostbet-play.club/
+      12.4s call to action #1: 'Register Now'
+      16.7s click at 212,232
+      55.9s stayed on the site: https://mostbet-play.club/register
+  -- attempt cta1: clicked_stayed
+      10.4s open https://mostbet-play.club/ → HTTP 200, https://mostbet-play.club/
+      14.0s call to action #2: 'Join Now'
+      18.3s click at 1145,45
+      57.4s stayed on the site: https://mostbet-play.club/register
+  -- attempt cta2: clicked_stayed
+      10.0s open https://mostbet-play.club/ → HTTP 200, https://mostbet-play.club/
+      13.8s call to action #3: 'Register'
+      20.1s click at 678,389
+      59.3s stayed on the site: https://mostbet-play.club/register
+== mostbet2.vip [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      10.4s open https://mostbet2.vip/ → HTTP 200, https://mostbet2.vip/
+      22.2s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title 'Mostbet2 – Best Online Casino & Sports Betting in Bangladesh'
+  -- attempt cta0: clicked_stayed
+       8.0s open https://mostbet2.vip/ → HTTP 200, https://mostbet2.vip/
+      11.8s call to action #1: 'Register'
+      15.9s click at 1146,45
+      55.1s stayed on the site: https://mostbet2.vip/register
+  -- attempt cta1: clicked_stayed
+       8.8s open https://mostbet2.vip/ → HTTP 200, https://mostbet2.vip/
+      12.4s call to action #2: 'Register Free'
+      18.6s click at 514,207
+      57.8s stayed on the site: https://mostbet2.vip/register
+  -- attempt cta2: clicked_stayed
+       8.7s open https://mostbet2.vip/ → HTTP 200, https://mostbet2.vip/
+      12.5s call to action #3: 'Start Playing Free'
+      16.6s click at 186,250
+      55.8s stayed on the site: https://mostbet2.vip/register
+== mostbetappdownloadapk.info [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      10.5s open https://mostbetappdownloadapk.info/ → HTTP 200, https://mostbetappdownloadapk.info/
+      21.4s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=43072 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'MOSTBETAPPDOWNLOADAPK - PLATAFORMA OFICIAL - 🤑 - MOSTBETAPPD'
+  -- attempt cta0: clicked_stayed
+       9.6s open https://mostbetappdownloadapk.info/ → HTTP 200, https://mostbetappdownloadapk.info/
+      12.5s call to action #1: 'Sweetie Crushpng\n\nPLAY NOW'
+      17.1s click at 508,238
+      56.3s stayed on the site: https://mostbetappdownloadapk.info/sweetie_crush.html
+  -- attempt cta1: clicked_stayed
+      11.9s open https://mostbetappdownloadapk.info/ → HTTP 200, https://mostbetappdownloadapk.info/
+      14.7s call to action #2: 'Candy Barpng\n\nPLAY NOW'
+      19.1s click at 772,136
+      58.4s stayed on the site: https://mostbetappdownloadapk.info/#cat-sports
+  -- attempt cta2: clicked_stayed
+       9.5s open https://mostbetappdownloadapk.info/ → HTTP 200, https://mostbetappdownloadapk.info/
+      12.3s call to action #3: 'PLAY NOW'
+      18.0s click at 784,288
+      57.4s stayed on the site: https://mostbetappdownloadapk.info/play_game.html
+== mostbet3.vip [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       9.9s open https://mostbet3.vip/ → HTTP 200, https://mostbet3.vip/
+      21.8s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title 'Mostbet3 – Best Online Casino & Sports Betting in Bangladesh'
+  -- attempt cta0: clicked_stayed
+       9.4s open https://mostbet3.vip/ → HTTP 200, https://mostbet3.vip/
+      13.0s call to action #1: 'Register'
+      17.4s click at 1136,41
+      56.5s stayed on the site: https://mostbet3.vip/register
+  -- attempt cta1: clicked_stayed
+      11.4s open https://mostbet3.vip/ → HTTP 200, https://mostbet3.vip/
+      15.2s call to action #2: 'How do I register on mostbet3?'
+      20.7s click at 640,333
+      59.9s stayed on the site: https://mostbet3.vip/
+  -- attempt cta2: clicked_stayed
+      10.0s open https://mostbet3.vip/ → HTTP 200, https://mostbet3.vip/
+      13.8s call to action #3: "Register Now — It's Free"
+      18.0s click at 203,117
+      57.3s stayed on the site: https://mostbet3.vip/register
+== mostbet3.org [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      10.4s open https://mostbet3.org/ → HTTP 200, https://mostbet3.org/
+      22.1s link https://c4.maxcloudlink.com/?ch=4CVQH (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'MOSTBET3 - PLATAFORMA OFICIAL - 🤑 - MOSTBET3.COM'
+  -- attempt cta0: clicked_stayed
+      10.0s open https://mostbet3.org/ → HTTP 200, https://mostbet3.org/
+      12.9s call to action #1: 'Dr. Rock & the Riff Reactor\n\nPLAY NOW'
+      19.6s click at 508,263
+      58.8s stayed on the site: https://mostbet3.org/dr_rock_the_riff_reactor.html
+  -- attempt cta1: clicked_stayed
+      11.0s open https://mostbet3.org/ → HTTP 200, https://mostbet3.org/
+      14.1s call to action #2: 'Invaders Takeover\n\nPLAY NOW'
+      19.6s click at 772,49
+      58.9s stayed on the site: https://mostbet3.org/
+  -- attempt cta2: clicked_stayed
+       9.8s open https://mostbet3.org/ → HTTP 200, https://mostbet3.org/
+      12.9s call to action #3: 'PLAY NOW'
+      22.3s click at 801,94
+      61.6s stayed on the site: https://mostbet3.org/
+== mpshikshaportal.in [mono_other] → REJECTED: open_failed: Error: Page.goto: Navigation to "http://mpshikshaportal.in/" is interrupted by another navigation to "https://mpshikshaportal.i
+  -- attempt link0: error_page
+       8.2s open https://mpshikshaportal.in/ → HTTP 500, https://mpshikshaportal.in/
+       8.4s browser error page: about:neterror serverError
+  -- attempt link0: open_failed
+       7.5s open http://mpshikshaportal.in/ → failed: Error: Page.goto: Navigation to "http://mpshikshaportal.in/" is interrupted by another navigation to "https://mpshikshaportal.i
+== mostbetbd2login.net [bait] → ACCEPTED
+  -- attempt link0: link_not_found
+       9.8s open https://mostbetbd2login.net/ → HTTP 200, https://mostbetbd2login.net/
+      21.3s link https://c3.maxcloudlink.com/?ch=FNG0B&wid=18057 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'MOSTBETBD2LOGIN - PLATAFORMA OFICIAL - 🤑 - MOSTBETBD2LOGIN.C'
+  -- attempt cta0: clicked_stayed
+      11.5s open https://mostbetbd2login.net/ → HTTP 200, https://mostbetbd2login.net/
+      14.3s call to action #1: 'Anaconda Wild IIpng\n\nPLAY NOW'
+      19.8s click at 508,-221
+      59.0s stayed on the site: https://mostbetbd2login.net/
+  -- attempt cta1: clicked_stayed
+      10.2s open https://mostbetbd2login.net/ → HTTP 200, https://mostbetbd2login.net/
+      13.1s call to action #2: 'Reel King Megapng\n\nPLAY NOW'
+      18.4s click at 772,360
+      57.7s stayed on the site: https://mostbetbd2login.net/reel_king_mega.html
+  -- attempt cta2: landed
+       9.5s open https://mostbetbd2login.net/ → HTTP 200, https://mostbetbd2login.net/
+      12.4s call to action #3: '☁️\nmostbetbd2login.net অ্যাপ ডাউনলোড করুন এবং গাইড দেখুন'
+      17.7s click at 640,360
+      19.5s new tab https://www.60bd8k.vip/register?affiliateCode=60ge0x → opened in the recorded page
+      31.5s left the site → https://www.60bd8k.vip/register?affiliateCode=60ge0x
+      31.7s landing: other_gambling 60BD (gambling_words_unrecognized)
+== mostbetbd2.app [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       9.2s open https://mostbetbd2.app/ → HTTP 200, https://mostbetbd2.app/
+      20.9s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title "Mostbetbd2 – Bangladesh's Premier Online Betting Platform"
+  -- attempt cta0: clicked_stayed
+       8.9s open https://mostbetbd2.app/ → HTTP 200, https://mostbetbd2.app/
+      12.6s call to action #1: 'Register'
+      16.8s click at 1138,44
+      56.0s stayed on the site: https://mostbetbd2.app/register
+  -- attempt cta1: clicked_stayed
+       8.7s open https://mostbetbd2.app/ → HTTP 200, https://mostbetbd2.app/
+      12.4s call to action #2: 'Register Now'
+      16.7s click at 501,209
+      55.9s stayed on the site: https://mostbetbd2.app/register
+  -- attempt cta2: clicked_stayed
+      11.1s open https://mostbetbd2.app/ → HTTP 200, https://mostbetbd2.app/
+      14.7s call to action #3: 'Play Now'
+      19.5s click at 212,238
+      58.8s stayed on the site: https://mostbetbd2.app/insect-master
+== mostbetbd3.app [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      10.9s open https://mostbetbd3.app/ → HTTP 200, https://mostbetbd3.app/
+      22.6s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title 'mostbetbd3 – Best Online Betting & Casino in Bangladesh'
+  -- attempt cta0: clicked_stayed
+       7.6s open https://mostbetbd3.app/ → HTTP 200, https://mostbetbd3.app/
+      11.4s call to action #1: 'Register'
+      15.7s click at 1138,44
+      54.9s stayed on the site: https://mostbetbd3.app/register
+  -- attempt cta1: clicked_stayed
+       7.5s open https://mostbetbd3.app/ → HTTP 200, https://mostbetbd3.app/
+      11.2s call to action #2: 'Register Free'
+      15.8s click at 184,122
+      54.9s stayed on the site: https://mostbetbd3.app/register
+  -- attempt cta2: clicked_stayed
+       7.9s open https://mostbetbd3.app/ → HTTP 200, https://mostbetbd3.app/
+      11.7s call to action #3: 'Play Now'
+      16.1s click at 1020,126
+      55.2s stayed on the site: https://mostbetbd3.app/coin
+== mostbetbdlogin.net [bait] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      10.9s open https://mostbetbdlogin.net/ → HTTP 200, https://mostbetbdlogin.net/
+      22.1s link https://c2.maxcloudlink.com/?ch=C260V&wid=38894 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'MOSTBETBDLOGIN - PLATAFORMA OFICIAL - ⭐️ - MOSTBETBDLOGIN.CO'
+  -- attempt cta0: clicked_stayed
+       8.5s open https://mostbetbdlogin.net/ → HTTP 200, https://mostbetbdlogin.net/
+      11.3s call to action #1: 'Gem Fire Fortunepng\nPLAY NOW'
+      16.1s click at 508,156
+      55.3s stayed on the site: https://mostbetbdlogin.net/gem_fire_fortune.html
+  -- attempt cta1: clicked_stayed
+       8.0s open https://mostbetbdlogin.net/ → HTTP 200, https://mostbetbdlogin.net/
+      10.8s call to action #2: 'Who Wants To Be A Millionaire Roulette\nPLAY NOW'
+      16.1s click at 772,768
+      55.2s stayed on the site: https://mostbetbdlogin.net/
+  -- attempt cta2: clicked_stayed
+       8.4s open https://mostbetbdlogin.net/ → HTTP 200, https://mostbetbdlogin.net/
+      11.1s call to action #3: 'PLAY NOW'
+      17.8s click at 640,71
+      57.0s stayed on the site: https://mostbetbdlogin.net/
+== mostbet-nepal.net [bait] → ACCEPTED
+  -- attempt page0: shown
+      80.8s open https://mostbet-nepal.net/ → HTTP 522, https://mostbet-nepal.net/
+      83.7s page brand by content: mostbet Mostbet
+      83.8s Mostbet only in title/meta, logo says 'Connection timed out\n                Err': another brand
+      85.9s cursor to brand mark <H1> 'Connection timed out\n                Error code 522'
+      88.4s no call to action to click
+== bd-mostbet-bangladesh.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      46.1s open https://bd-mostbet-bangladesh.com/ → HTTP 200, https://www.bd-mostbet-bangladesh.com/
+      59.0s link https://www.520bd12.vip/m/register?affiliateCode=520ge00c (scan: 520bd12.vip) not on the page now; page now: mostbet Mostbet, title 'Mostbet · সেরা অনলাইন ক্যাসিনো বাংলাদেশ · লগইন ও APK'
+  -- attempt link1: link_not_found
+      11.8s open https://bd-mostbet-bangladesh.com/ → HTTP 200, https://www.bd-mostbet-bangladesh.com/
+      26.4s link https://www.19bdbajee.com/m/register?affiliateCode=seo555 (scan: 19bdbajee.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet · সেরা অনলাইন ক্যাসিনো বাংলাদেশ · লগইন ও APK'
+  -- attempt cta0: link_not_found
+      21.4s open https://bd-mostbet-bangladesh.com/ → HTTP 200, https://www.bd-mostbet-bangladesh.com/
+      25.8s no call to action #1 on the page; page now: mostbet Mostbet, title 'Mostbet · সেরা অনলাইন ক্যাসিনো বাংলাদেশ · লগইন ও APK'
+  -- attempt cta1: link_not_found
+       8.1s open https://bd-mostbet-bangladesh.com/ → HTTP 200, https://www.bd-mostbet-bangladesh.com/
+      12.4s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet · সেরা অনলাইন ক্যাসিনো বাংলাদেশ · লগইন ও APK'
+  -- attempt cta2: link_not_found
+       8.2s open https://bd-mostbet-bangladesh.com/ → HTTP 200, https://www.bd-mostbet-bangladesh.com/
+      12.3s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet · সেরা অনলাইন ক্যাসিনো বাংলাদেশ · লগইন ও APK'
+== bd-mostbet-play.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      40.9s open https://bd-mostbet-play.com/ → HTTP 200, https://www.bd-mostbet-play.com/
+      53.3s link https://www.19tbajee.com/m/register?affiliateCode=seo555 (scan: 19tbajee.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet – সেরা অনলাইন ক্যাসিনো, স্লট গেম, APK এবং লগইন'
+  -- attempt link1: link_not_found
+      12.1s open https://bd-mostbet-play.com/ → HTTP 200, https://www.bd-mostbet-play.com/
+      24.7s link https://www.19bdbajee.com/m/register?affiliateCode=seo555 (scan: 19bdbajee.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet – সেরা অনলাইন ক্যাসিনো, স্লট গেম, APK এবং লগইন'
+  -- attempt cta0: clicked_stayed
+      23.4s open https://bd-mostbet-play.com/ → HTTP 200, https://www.bd-mostbet-play.com/
+      27.6s call to action #1: 'support@bd-mostbet-play.com'
+      35.6s click at 227,627
+      74.8s stayed on the site: https://www.bd-mostbet-play.com/
+  -- attempt cta1: link_not_found
+       7.7s open https://bd-mostbet-play.com/ → HTTP 200, https://www.bd-mostbet-play.com/
+      12.2s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet – সেরা অনলাইন ক্যাসিনো, স্লট গেম, APK এবং লগইন'
+  -- attempt cta2: link_not_found
+       9.3s open https://bd-mostbet-play.com/ → HTTP 200, https://www.bd-mostbet-play.com/
+      13.6s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet – সেরা অনলাইন ক্যাসিনো, স্লট গেম, APK এবং লগইন'
+== bet-mostbet-app.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      16.5s open https://bet-mostbet-app.com/ → HTTP 200, https://www.bet-mostbet-app.com/
+      28.9s link https://www.19tbajee.com/m/register?affiliateCode=seo555 (scan: 19tbajee.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet লগইন ও নিবন্ধন - বাংলাদেশের সেরা অনলাইন ক্যাসিনো প্ল'
+  -- attempt link1: link_not_found
+      11.4s open https://bet-mostbet-app.com/ → HTTP 200, https://www.bet-mostbet-app.com/
+      23.3s link https://www.winbd17.com/m/register?affiliateCode=seo555 (scan: winbd17.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet লগইন ও নিবন্ধন - বাংলাদেশের সেরা অনলাইন ক্যাসিনো প্ল'
+  -- attempt link2: link_not_found
+       8.9s open https://bet-mostbet-app.com/ → HTTP 200, https://www.bet-mostbet-app.com/
+      21.2s link https://www.520bd12.vip/m/register?affiliateCode=520ge00c (scan: 520bd12.vip) not on the page now; page now: mostbet Mostbet, title 'Mostbet লগইন ও নিবন্ধন - বাংলাদেশের সেরা অনলাইন ক্যাসিনো প্ল'
+  -- attempt cta0: clicked_stayed
+      18.7s open https://bet-mostbet-app.com/ → HTTP 200, https://www.bet-mostbet-app.com/
+      22.4s call to action #1: 'support@bet-mostbet-app.com'
+      30.2s click at 228,627
+      69.4s stayed on the site: https://www.bet-mostbet-app.com/
+  -- attempt cta1: link_not_found
+      10.1s open https://bet-mostbet-app.com/ → HTTP 200, https://www.bet-mostbet-app.com/
+      13.8s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet লগইন ও নিবন্ধন - বাংলাদেশের সেরা অনলাইন ক্যাসিনো প্ল'
+  -- attempt cta2: link_not_found
+      10.3s open https://bet-mostbet-app.com/ → HTTP 200, https://www.bet-mostbet-app.com/
+      14.0s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet লগইন ও নিবন্ধন - বাংলাদেশের সেরা অনলাইন ক্যাসিনো প্ল'
+== bd-mostbetcasino.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      41.6s open https://bd-mostbetcasino.com/ → HTTP 200, https://www.bd-mostbetcasino.com/
+      53.5s link https://www.19tbajee.com/m/register?affiliateCode=seo555 (scan: 19tbajee.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino – সেরা অনলাইন ক্যাসিনো, স্লট এবং APK অ্যাপ'
+  -- attempt link1: link_not_found
+      11.8s open https://bd-mostbetcasino.com/ → HTTP 200, https://www.bd-mostbetcasino.com/
+      24.4s link https://www.19bdbajee.com/m/register?affiliateCode=seo555 (scan: 19bdbajee.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino – সেরা অনলাইন ক্যাসিনো, স্লট এবং APK অ্যাপ'
+  -- attempt cta0: clicked_stayed
+      23.2s open https://bd-mostbetcasino.com/ → HTTP 200, https://www.bd-mostbetcasino.com/
+      27.6s call to action #1: 'Mostbet Casino'
+      31.8s click at 133,32
+      71.0s stayed on the site: https://www.bd-mostbetcasino.com/
+  -- attempt cta1: clicked_stayed
+       7.6s open https://bd-mostbetcasino.com/ → HTTP 200, https://www.bd-mostbetcasino.com/
+      12.1s call to action #2: '01\nMostbet Casino থেকে টাকা তোলার নিয়ম\n\nআপনার অ্যাকাউন্ট থেক'
+      16.3s click at 337,29
+      55.5s stayed on the site: https://www.bd-mostbetcasino.com/
+  -- attempt cta2: clicked_stayed
+       9.4s open https://bd-mostbetcasino.com/ → HTTP 200, https://www.bd-mostbetcasino.com/
+      13.6s call to action #3: '02\nMostbet Casino-তে ডিপোজিট করার পদ্ধতি\n\nক্যাশিয়ার ব্যবহার'
+      18.4s click at 943,-46
+      57.6s stayed on the site: https://www.bd-mostbetcasino.com/
+== most-bet.pro [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      27.3s open https://most-bet.pro/ → HTTP 200, https://most-bet.pro/
+      39.2s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title "Most Bet – Bangladesh's Top Online Betting & Casino Platform"
+  -- attempt cta0: clicked_stayed
+       5.6s open https://most-bet.pro/ → HTTP 200, https://most-bet.pro/
+       9.4s call to action #1: 'Register'
+      13.4s click at 1134,45
+      52.6s stayed on the site: https://most-bet.pro/register
+  -- attempt cta1: clicked_stayed
+       5.6s open https://most-bet.pro/ → HTTP 200, https://most-bet.pro/
+       9.4s call to action #2: 'Login'
+      13.5s click at 1012,45
+      52.7s stayed on the site: https://most-bet.pro/login
+  -- attempt cta2: clicked_stayed
+       6.0s open https://most-bet.pro/ → HTTP 200, https://most-bet.pro/
+       9.8s call to action #3: 'Can I play most bet games on my phone?'
+      16.2s click at 882,417
+      55.4s stayed on the site: https://most-bet.pro/
+== most-bet.vip [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      24.4s open https://most-bet.vip/ → HTTP 200, https://most-bet.vip/
+      36.2s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title 'most bet Bangladesh Casino, Sports & Live Play Hub'
+  -- attempt cta0: clicked_stayed
+       8.0s open https://most-bet.vip/ → HTTP 200, https://most-bet.vip/
+      11.8s call to action #1: 'Register'
+      15.4s click at 136,295
+      54.6s stayed on the site: https://most-bet.vip/register
+  -- attempt cta1: clicked_stayed
+       7.9s open https://most-bet.vip/ → HTTP 200, https://most-bet.vip/
+      11.6s call to action #2: 'Login'
+      15.1s click at 253,295
+      54.3s stayed on the site: https://most-bet.vip/
+  -- attempt cta2: clicked_stayed
+       8.2s open https://most-bet.vip/ → HTTP 200, https://most-bet.vip/
+      25.7s call to action #3: 'Virtual Casino'
+      29.8s click at 520,43
+      84.0s stayed on the site: https://most-bet.vip/virtual-casino
+== mostbet-app.app [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      22.9s open https://mostbet-app.app/ → HTTP 200, https://mostbet-app.app/
+      34.6s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title 'Mostbet App – বাংলাদেশের সেরা অনলাইন বেটিং অ্যাপ'
+  -- attempt cta0: clicked_stayed
+       9.3s open https://mostbet-app.app/ → HTTP 200, https://mostbet-app.app/
+      13.0s call to action #1: 'Mostbet App কি বাংলাদেশে বৈধ?'
+      18.8s click at 640,105
+      58.1s stayed on the site: https://mostbet-app.app/
+  -- attempt cta1: clicked_stayed
+       8.1s open https://mostbet-app.app/ → HTTP 200, https://mostbet-app.app/
+      11.9s call to action #2: 'Mostbet App-এ কিভাবে টাকা জমা দেব?'
+      17.7s click at 640,185
+      56.8s stayed on the site: https://mostbet-app.app/
+  -- attempt cta2: clicked_stayed
+      27.1s open https://mostbet-app.app/ → HTTP 200, https://mostbet-app.app/
+      30.7s call to action #3: 'Mostbet App কি মোবাইলে ভালো কাজ করে?'
+      36.6s click at 640,140
+      75.8s stayed on the site: https://mostbet-app.app/
+== mostbet-app.club [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      27.8s open https://mostbet-app.club/ → HTTP 200, https://mostbet-app.club/
+      39.6s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title 'Mostbet App – Best Casino & Sports Betting in Bangladesh'
+  -- attempt cta0: clicked_stayed
+       9.3s open https://mostbet-app.club/ → HTTP 200, https://mostbet-app.club/
+      13.1s call to action #1: 'Play Now'
+      18.5s click at 260,260
+      57.6s stayed on the site: https://mostbet-app.club/
+  -- attempt cta1: clicked_stayed
+       7.8s open https://mostbet-app.club/ → HTTP 200, https://mostbet-app.club/
+      11.4s call to action #2: 'Play Now'
+      16.5s click at 640,134
+      55.7s stayed on the site: https://mostbet-app.club/mermaid-fishing
+  -- attempt cta2: clicked_stayed
+      32.7s open https://mostbet-app.club/ → HTTP 200, https://mostbet-app.club/
+      36.5s call to action #3: 'Play Now'
+      41.6s click at 1020,134
+      80.8s stayed on the site: https://mostbet-app.club/royal-fishing
+== mostbet-bd.one [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       5.2s open https://mostbet-bd.one/ → HTTP 200, https://mostbet-bd.one/
+      16.9s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title 'Mostbet BD – Best Online Casino & Sports Betting Bangladesh'
+  -- attempt cta0: clicked_stayed
+      14.4s open https://mostbet-bd.one/ → HTTP 200, https://mostbet-bd.one/
+      18.2s call to action #1: 'What is the minimum age to register on Mostbet BD?'
+      25.5s click at 640,365
+      64.7s stayed on the site: https://mostbet-bd.one/
+  -- attempt cta1: clicked_stayed
+       5.6s open https://mostbet-bd.one/ → HTTP 200, https://mostbet-bd.one/
+       9.2s call to action #2: "Register Now — It's Free"
+      13.7s click at 640,206
+      52.8s stayed on the site: https://mostbet-bd.one/register
+  -- attempt cta2: clicked_stayed
+       5.5s open https://mostbet-bd.one/ → HTTP 200, https://mostbet-bd.one/
+       9.1s call to action #3: 'Join Now'
+      13.2s click at 1145,46
+      52.4s stayed on the site: https://mostbet-bd.one/register
+== mostbet-bd-login.org [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       7.3s open https://mostbet-bd-login.org/ → HTTP 200, https://mostbet-bd-login.org/
+      19.2s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title 'Mostbet BD Login – Official Bangladesh Betting Platform'
+  -- attempt cta0: clicked_stayed
+      26.6s open https://mostbet-bd-login.org/ → HTTP 200, https://mostbet-bd-login.org/
+      30.4s call to action #1: 'Register'
+      34.6s click at 1134,44
+      73.7s stayed on the site: https://mostbet-bd-login.org/register
+  -- attempt cta1: clicked_stayed
+      10.2s open https://mostbet-bd-login.org/ → HTTP 200, https://mostbet-bd-login.org/
+      13.8s call to action #2: "Register Now — It's Free"
+      18.0s click at 640,163
+      57.1s stayed on the site: https://mostbet-bd-login.org/register
+  -- attempt cta2: clicked_stayed
+       8.1s open https://mostbet-bd-login.org/ → HTTP 200, https://mostbet-bd-login.org/
+      11.9s call to action #3: 'Login Now'
+      15.4s click at 390,370
+      54.7s stayed on the site: https://mostbet-bd-login.org/login
+== mostbet-bd-1.app [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      27.9s open https://mostbet-bd-1.app/ → HTTP 200, https://mostbet-bd-1.app/
+      39.6s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title 'Mostbet BD 1 – Official Betting & Casino Site in Bangladesh'
+  -- attempt cta0: clicked_stayed
+       8.5s open https://mostbet-bd-1.app/ → HTTP 200, https://mostbet-bd-1.app/
+      12.2s call to action #1: 'Register'
+      16.3s click at 1132,75
+      55.5s stayed on the site: https://mostbet-bd-1.app/
+  -- attempt cta1: clicked_stayed
+       8.1s open https://mostbet-bd-1.app/ → HTTP 200, https://mostbet-bd-1.app/
+      11.7s call to action #2: 'Register Free'
+      17.7s click at 557,234
+      56.9s stayed on the site: https://mostbet-bd-1.app/register
+  -- attempt cta2: clicked_stayed
+      42.1s open https://mostbet-bd-1.app/ → HTTP 200, https://mostbet-bd-1.app/
+      45.9s call to action #3: 'Get Started'
+      51.4s click at 260,420
+      90.6s stayed on the site: https://mostbet-bd-1.app/register
+== mostbet-bd2.vip [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       8.0s open https://mostbet-bd2.vip/ → HTTP 200, https://mostbet-bd2.vip/
+      19.9s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title "Mostbet BD2 – Bangladesh's Premier Online Betting Platform"
+  -- attempt cta0: clicked_stayed
+       8.1s open https://mostbet-bd2.vip/ → HTTP 200, https://mostbet-bd2.vip/
+      25.7s call to action #1: 'Register'
+      29.9s click at 1146,38
+      69.1s stayed on the site: https://mostbet-bd2.vip/register
+  -- attempt cta1: clicked_stayed
+      12.7s open https://mostbet-bd2.vip/ → HTTP 200, https://mostbet-bd2.vip/
+      16.5s call to action #2: 'Login'
+      20.6s click at 1229,38
+      59.7s stayed on the site: https://mostbet-bd2.vip/login
+  -- attempt cta2: clicked_stayed
+      26.1s open https://mostbet-bd2.vip/ → HTTP 200, https://mostbet-bd2.vip/
+      29.9s call to action #3: 'Monkey King Fishing\nMultiplayer'
+      33.8s click at 782,286
+      73.0s stayed on the site: https://mostbet-bd2.vip/monkey-king-fishing
+== mostbet-com-login.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       9.2s open https://mostbet-com-login.com/ → HTTP 200, https://mostbet-com-login.com/
+      21.0s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title 'Mostbet Com Login – বাংলাদেশের সেরা অনলাইন গেমিং প্ল্যাটফর্ম'
+  -- attempt cta0: clicked_stayed
+       8.1s open https://mostbet-com-login.com/ → HTTP 200, https://mostbet-com-login.com/
+      11.9s call to action #1: 'Mostbet com login কীভাবে করব?'
+      18.2s click at 640,156
+      57.3s stayed on the site: https://mostbet-com-login.com/
+  -- attempt cta1: clicked_stayed
+       8.5s open https://mostbet-com-login.com/ → HTTP 200, https://mostbet-com-login.com/
+      12.2s call to action #2: 'বিকাশ দিয়ে কি Mostbet com login-এ ডিপোজিট করা যায়?'
+      18.5s click at 640,285
+      57.7s stayed on the site: https://mostbet-com-login.com/
+  -- attempt cta2: clicked_stayed
+       8.1s open https://mostbet-com-login.com/ → HTTP 200, https://mostbet-com-login.com/
+      11.9s call to action #3: 'Mostbet com login-এ জেতা টাকা কত দ্রুত উইথড্র করা যায়?'
+      18.2s click at 640,349
+      57.4s stayed on the site: https://mostbet-com-login.com/
+== mostbet-com-login.net [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       8.2s open https://mostbet-com-login.net/ → HTTP 200, https://mostbet-com-login.net/
+      20.1s link https://www.11kk.co/register?affiliateCode=gg0003 (scan: www.11kk.co) not on the page now; page now: mostbet Mostbet, title 'Mostbet Com Login – Official Sportsbook & Casino Bangladesh'
+  -- attempt cta0: clicked_stayed
+       8.1s open https://mostbet-com-login.net/ → HTTP 200, https://mostbet-com-login.net/
+      11.9s call to action #1: 'Register'
+      16.0s click at 1034,40
+      55.2s stayed on the site: https://mostbet-com-login.net/register
+  -- attempt cta1: clicked_stayed
+       7.9s open https://mostbet-com-login.net/ → HTTP 200, https://mostbet-com-login.net/
+      11.6s call to action #2: 'Register Free'
+      16.5s click at 260,227
+      55.7s stayed on the site: https://mostbet-com-login.net/register
+  -- attempt cta2: clicked_stayed
+       8.8s open https://mostbet-com-login.net/ → HTTP 200, https://mostbet-com-login.net/
+      12.4s call to action #3: 'Register Now'
+      18.6s click at 405,235
+      57.8s stayed on the site: https://mostbet-com-login.net/register
+== mostbet.ws [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      26.2s open https://mostbet.ws/ → HTTP 200, https://mostbet.ws/
+      36.9s link https://www.bj77x.com/m/register?tid=1454&affiliateCode=tcg31seopwa05 (scan: bj77x.com) not on the page now; page now: mostbet Mostbet, title 'mostbet Bangladesh Online Casino & Sportsbook Hub'
+  -- attempt cta0: clicked_stayed
+       4.9s open https://mostbet.ws/ → HTTP 200, https://mostbet.ws/
+       7.5s call to action #1: 'Register'
+      11.1s click at 186,187
+      50.4s stayed on the site: https://mostbet.ws/register
+  -- attempt cta1: clicked_stayed
+       4.6s open https://mostbet.ws/ → HTTP 200, https://mostbet.ws/
+       7.3s call to action #2: 'Go to Register'
+      12.9s click at 230,734
+      52.1s stayed on the site: https://mostbet.ws/
+  -- attempt cta2: clicked_stayed
+       4.7s open https://mostbet.ws/ → HTTP 200, https://mostbet.ws/
+       7.3s call to action #3: 'Login'
+      11.0s click at 298,-353
+      50.2s stayed on the site: https://mostbet.ws/
+== mostbet1.bid [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      18.2s open https://mostbet1.bid/ → HTTP 200, https://mostbet1.bid/
+      29.8s link https://www.bj77d.com/m/register?tid=5052&affiliateCode=tcg31seopwa04 (scan: bj77d.com) not on the page now; page now: mostbet Mostbet, title 'mostbet1 - Safe Casino and Slots Room and Fast Login Access'
+  -- attempt cta0: clicked_stayed
+       7.7s open https://mostbet1.bid/ → HTTP 200, https://mostbet1.bid/
+      12.0s call to action #1: 'mostbet1 Casino'
+      16.2s click at 1009,42
+      55.4s stayed on the site: https://mostbet1.bid/mostbet1-casino
+  -- attempt cta1: clicked_stayed
+       9.1s open https://mostbet1.bid/ → HTTP 200, https://mostbet1.bid/
+      12.7s call to action #2: 'mostbet1 Login'
+      16.9s click at 1137,42
+      56.0s stayed on the site: https://mostbet1.bid/mostbet1-login
+  -- attempt cta2: clicked_stayed
+       8.2s open https://mostbet1.bid/ → HTTP 200, https://mostbet1.bid/
+      11.7s call to action #3: 'Login & Start Playing'
+      15.6s click at 882,233
+      54.8s stayed on the site: https://mostbet1.bid/mostbet1-login
+== mostbet2.club [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      12.7s open https://mostbet2.club/ → HTTP 200, https://mostbet2.club/
+      24.6s link https://www.bj77d.com/m/register?tid=5052&affiliateCode=tcg31seopwa04 (scan: bj77d.com) not on the page now; page now: mostbet Mostbet, title 'mostbet2 - ফ্রি স্পিন নিয়ে অনলাইন স্লট খেলুন'
+  -- attempt cta0: clicked_stayed
+       8.0s open https://mostbet2.club/ → HTTP 200, https://mostbet2.club/
+      11.6s call to action #1: 'mostbet2 Casino'
+      15.8s click at 1005,43
+      55.4s stayed on the site: https://mostbet2.club/mostbet2-casino
+  -- attempt cta1: clicked_stayed
+       9.3s open https://mostbet2.club/ → HTTP 200, https://mostbet2.club/
+      12.9s call to action #2: 'mostbet2 Login'
+      17.0s click at 1135,43
+      56.2s stayed on the site: https://mostbet2.club/mostbet2-login
+  -- attempt cta2: clicked_stayed
+      43.7s open https://mostbet2.club/ → HTTP 200, https://mostbet2.club/
+      47.3s call to action #3: 'Google Play'
+      54.6s click at 172,148
+      93.8s stayed on the site: https://mostbet2.club/mostbet2-login
+== mostbetapp.bid [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       8.3s open https://mostbetapp.bid/ → HTTP 200, https://mostbetapp.bid/
+      19.3s link https://www.fg8016.com/register?affiliateCode=gg6662 (scan: FG8.COM আপনাদের জন্য বিভিন্ন ধরণের অনলাইন গেম ব্র্যান্ড উপস্) not on the page now; page now: mostbet Mostbet, title 'mostbet app Bangladesh Sportsbook & Casino Guide'
+  -- attempt cta0: clicked_stayed
+       7.3s open https://mostbetapp.bid/ → HTTP 200, https://mostbetapp.bid/
+       9.9s call to action #1: 'Register'
+      14.0s click at 1144,43
+      53.2s stayed on the site: https://mostbetapp.bid/
+  -- attempt cta1: clicked_stayed
+      16.1s open https://mostbetapp.bid/ → HTTP 200, https://mostbetapp.bid/
+      18.7s call to action #2: 'Login'
+      22.9s click at 1037,43
+      62.1s stayed on the site: https://mostbetapp.bid/login
+  -- attempt cta2: clicked_stayed
+      16.5s open https://mostbetapp.bid/ → HTTP 200, https://mostbetapp.bid/
+      19.1s call to action #3: 'Play Responsibly'
+      24.7s click at 1051,193
+      63.9s stayed on the site: https://mostbetapp.bid/responsible-gaming
+== mostbet3.club [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       9.6s open https://mostbet3.club/ → HTTP 200, https://mostbet3.club/
+      21.5s link https://www.bj77d.com/m/register?tid=5052&affiliateCode=tcg31seopwa04 (scan: bj77d.com) not on the page now; page now: mostbet Mostbet, title 'mostbet3 - বাংলাদেশি ক্যাসিনোতে প্রোমোশনসহ খেলুন'
+  -- attempt cta0: clicked_stayed
+       9.5s open https://mostbet3.club/ → HTTP 200, https://mostbet3.club/
+      13.1s call to action #1: 'mostbet3 Casino'
+      17.2s click at 1018,43
+      56.4s stayed on the site: https://mostbet3.club/mostbet3-casino
+  -- attempt cta1: clicked_stayed
+      41.6s open https://mostbet3.club/ → HTTP 200, https://mostbet3.club/
+      44.2s call to action #2: 'mostbet3 Login'
+      47.5s click at 134,209
+      86.7s stayed on the site: https://mostbet3.club/mostbet3-login
+  -- attempt cta2: clicked_stayed
+       7.9s open https://mostbet3.club/ → HTTP 200, https://mostbet3.club/
+      11.5s call to action #3: 'ডাউনলোড করুন\nGoogle Play'
+      18.0s click at 198,315
+      57.2s stayed on the site: https://mostbet3.club/mostbet3-login
+== mostbetapp.co [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       7.4s open https://mostbetapp.co/ → HTTP 200, https://mostbetapp.co/
+      20.1s link https://www.fg8017.com/register?affiliateCode=gg6663 (scan: FG8.COM আপনাদের জন্য বিভিন্ন ধরণের অনলাইন গেম ব্র্যান্ড উপস্) not on the page now; page now: mostbet Mostbet, title 'mostbet app – বাংলাদেশের সেরা গেমিং প্ল্যাটফর্ম'
+  -- attempt cta0: clicked_stayed
+      16.5s open https://mostbetapp.co/ → HTTP 200, https://mostbetapp.co/
+      21.1s call to action #1: 'mostbet app কি বাংলাদেশ থেকে ব্যবহার করা যায়?'
+      26.6s click at 640,195
+      65.7s stayed on the site: https://mostbetapp.co/
+  -- attempt cta1: clicked_stayed
+      12.6s open https://mostbetapp.co/ → HTTP 200, https://mostbetapp.co/
+      17.0s call to action #2: 'mostbet app-এ কোন ধরনের বিনোদন পাওয়া যায়?'
+      22.6s click at 640,57
+      61.8s stayed on the site: https://mostbetapp.co/
+  -- attempt cta2: clicked_stayed
+      13.3s open https://mostbetapp.co/ → HTTP 200, https://mostbetapp.co/
+      17.8s call to action #3: 'mostbet app মোবাইলে কীভাবে ব্যবহার করব?'
+      23.9s click at 640,306
+      63.1s stayed on the site: https://mostbetapp.co/
+== mostbetbet-bd.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      25.7s open https://mostbetbet-bd.com/ → HTTP 200, https://mostbetbet-bd.com/
+      36.3s link https://gemix-demo.com/HTNGDWLj?creative_id=signup&lang=en-BD&source=mostbetbet-bd-com (scan: Lucky Star) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Bangladesh Review: Huge Game Lobby, BDT Payme'
+  -- attempt cta0: landed
+       7.1s open https://mostbetbet-bd.com/ → HTTP 200, https://mostbetbet-bd.com/
+       9.7s call to action #1: 'SIGN UP'
+      13.2s click at 640,297
+      21.1s left the site → https://one-vv3702.com/casino/list?open=register&p=1a0f&sub1=6b336096dcb9050001ea02a6&sub2=250
+      27.3s landing: other_gambling 1win (fields:1win)
+== mostbetapp.pro [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       5.7s open https://mostbetapp.pro/ → HTTP 200, https://mostbetapp.pro/
+      17.5s link https://www.fg8015.com/register?affiliateCode=gg6661 (scan: fg8015.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet App Bangladesh Sportsbook & Casino Guide'
+  -- attempt cta0: clicked_stayed
+       4.7s open https://mostbetapp.pro/ → HTTP 200, https://mostbetapp.pro/
+       8.4s call to action #1: 'Register'
+      11.9s click at 169,206
+      51.1s stayed on the site: https://mostbetapp.pro/
+  -- attempt cta1: clicked_stayed
+       5.1s open https://mostbetapp.pro/ → HTTP 200, https://mostbetapp.pro/
+       8.4s call to action #2: 'Login'
+      11.9s click at 283,206
+      51.1s stayed on the site: https://mostbetapp.pro/login
+  -- attempt cta2: clicked_stayed
+       5.2s open https://mostbetapp.pro/ → HTTP 200, https://mostbetapp.pro/
+       8.8s call to action #3: 'Choose Starter'
+      15.3s click at 260,-21
+      54.5s stayed on the site: https://mostbetapp.pro/
+== mostbetbd.bid [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       8.7s open https://mostbetbd.bid/ → HTTP 200, https://mostbetbd.bid/
+      20.7s link https://www.fg8016.com/register?affiliateCode=gg6662 (scan: FG8.COM আপনাদের জন্য বিভিন্ন ধরণের অনলাইন গেম ব্র্যান্ড উপস্) not on the page now; page now: mostbet Mostbet, title 'mostbet bd Sports Betting and Casino in Bangladesh'
+  -- attempt cta0: clicked_stayed
+      17.3s open https://mostbetbd.bid/ → HTTP 200, https://mostbetbd.bid/
+      21.2s call to action #1: 'Register'
+      25.4s click at 1144,44
+      64.6s stayed on the site: https://mostbetbd.bid/register
+  -- attempt cta1: clicked_stayed
+      15.3s open https://mostbetbd.bid/ → HTTP 200, https://mostbetbd.bid/
+      19.2s call to action #2: 'Member Login'
+      23.0s click at 340,140
+      62.2s stayed on the site: https://mostbetbd.bid/login
+  -- attempt cta2: clicked_stayed
+      24.3s open https://mostbetbd.bid/ → HTTP 200, https://mostbetbd.bid/
+      28.1s call to action #3: 'Login'
+      32.4s click at 1035,44
+      71.6s stayed on the site: https://mostbetbd.bid/login
+== mostbetbd.vip [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       7.6s open https://mostbetbd.vip/ → HTTP 200, https://mostbetbd.vip/
+      18.3s link https://www.bj77x.com/m/register?tid=1454&affiliateCode=tcg31seopwa05 (scan: bj77x.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet BD Bangladesh Betting, Casino and Rugby Hub'
+  -- attempt cta0: clicked_stayed
+       7.2s open https://mostbetbd.vip/ → HTTP 200, https://mostbetbd.vip/
+       9.9s call to action #1: 'Register Now'
+      13.6s click at 156,158
+      52.7s stayed on the site: https://mostbetbd.vip/register
+  -- attempt cta1: clicked_stayed
+       7.8s open https://mostbetbd.vip/ → HTTP 200, https://mostbetbd.vip/
+      10.4s call to action #2: 'Login'
+      14.4s click at 289,158
+      53.6s stayed on the site: https://mostbetbd.vip/login
+  -- attempt cta2: clicked_stayed
+       7.3s open https://mostbetbd.vip/ → HTTP 200, https://mostbetbd.vip/
+      10.0s call to action #3: 'Register'
+      17.1s click at 492,455
+      56.2s stayed on the site: https://mostbetbd.vip/register
+== mostbetloginbd.net [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      14.0s open https://mostbetloginbd.net/ → HTTP 200, https://mostbetloginbd.net/
+      24.9s link https://c2.maxcloudlink.com/?ch=C260V&wid=38936 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'MOSTBETLOGINBD - PLATAFORMA OFICIAL - 🤑 - MOSTBETLOGINBD.COM'
+  -- attempt cta0: clicked_stayed
+       8.2s open https://mostbetloginbd.net/ → HTTP 200, https://mostbetloginbd.net/
+      11.0s call to action #1: 'Rabid Randy Dark Trails\n\nPlay Now'
+      16.0s click at 525,79
+      55.3s stayed on the site: https://mostbetloginbd.net/
+  -- attempt cta1: clicked_stayed
+       8.3s open https://mostbetloginbd.net/ → HTTP 200, https://mostbetloginbd.net/
+      11.1s call to action #2: 'WiXXpng\n\nPlay Now'
+      15.9s click at 755,-227
+      55.2s stayed on the site: https://mostbetloginbd.net/
+  -- attempt cta2: clicked_stayed
+       8.1s open https://mostbetloginbd.net/ → HTTP 200, https://mostbetloginbd.net/
+      10.9s call to action #3: 'PLAY NOW'
+      18.3s click at 790,607
+      57.6s stayed on the site: https://mostbetloginbd.net/play_game.html
+== oasiseth.org [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      24.7s open https://oasiseth.org/ → HTTP 200, https://www.advanceopp.org/
+      35.3s link https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF (scan: Lanista) not on the page now; page now: other_gambling www.advanceopp.org, title 'Magyar online casino 2026 – Top 10 legjobb online casino'
+  -- attempt link1: link_not_found
+       9.1s open https://oasiseth.org/ → HTTP 200, https://www.advanceopp.org/
+      19.8s link https://sltna.pclira.com/?mid=371788_2157771&clickid=rmmqcc.7b.ap4tn&pubid=DAFF&subid=cros (scan: slotuna-0296.com) not on the page now; page now: other_gambling www.advanceopp.org, title 'Magyar online casino 2026 – Top 10 legjobb online casino'
+  -- attempt cta0: clicked_stayed
+       8.9s open https://oasiseth.org/ → HTTP 200, https://www.advanceopp.org/
+      11.8s call to action #1: 'Melyik a legjobb online casino?'
+      18.6s click at 640,62
+      57.7s stayed on the site: https://www.advanceopp.org/
+  -- attempt cta1: clicked_stayed
+       8.9s open https://oasiseth.org/ → HTTP 200, https://www.advanceopp.org/
+      11.6s call to action #2: 'Melyik a legjobb online kaszinó magyar játékosoknak?'
+      18.6s click at 640,422
+      57.9s stayed on the site: https://www.advanceopp.org/
+  -- attempt cta2: clicked_stayed
+       9.4s open https://oasiseth.org/ → HTTP 200, https://www.advanceopp.org/
+      12.1s call to action #3: 'Hány kaszinó van Magyarországon?'
+      18.9s click at 640,171
+      58.1s stayed on the site: https://www.advanceopp.org/

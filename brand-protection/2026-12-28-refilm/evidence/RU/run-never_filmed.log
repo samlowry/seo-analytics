@@ -108,3 +108,38 @@ exit IP for geoip: 146.70.231.12
 [1] REJ 4x mono_other      xn--80aael0aesd4a9b0d.xn--p1ai open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [0] OK  3x mono_other      xn--80abbijju5a2a.xn--p1ai     
 [1] OK  3x mono_other      xn--h1acdfggncfk.xn--p1ai      
+31 to record, 132 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.231.12
+[4] REJ 4x bait            melbet-qo1.top                 link_not_found: no call to action #3
+[3] REJ 4x mb_page_other   1000bookmakers.com             link_not_found: no call to action #3
+[0] REJ 4x mono_other      mostbet-42mf.buzz              landed on mostbet Mostbet
+[2] REJ 4x mono_other      mostbet-9dvj.top               landed on mostbet Mostbet
+[1] REJ 4x mono_other      mostbet-20lz.buzz              landed on mostbet Mostbet
+[5] REJ 4x mono_other      mostbet-6saz.buzz              landed on mostbet Mostbet
+[5] OK  2x mono_other      kspk-kolpashevo.ru             
+[4] REJ 4x mono_other      mostbetpoker.com               clicked_stayed
+[0] REJ 5x mb_page_other   academypoker.ru                link_not_found: no element with https://stake3090.com/join?entry=RU250
+[2] REJ 5x mb_page_other   aviatorgame1.com               clicked_stayed
+[0] REJ 4x mono_other      mostbet-1xas.top               link_not_found: no call to action #3
+[1] REJ 2x mono_other      bbmc.ru                        error page: about:neterror netReset
+[3] REJ 5x mono_other      mostbetzerkalo.com             clicked_stayed
+[5] REJ 5x mono_other      mostbet-1g8v.top               clicked_stayed
+[4] REJ 5x mono_other      mostbet-1giv.top               clicked_stayed
+[2] REJ 5x mono_other      mostbet-2gn5.top               clicked_stayed
+[0] REJ 5x mono_other      mostbet-4gz4.top               landed on mostbet Mostbet
+[3] REJ 5x mono_other      mostbet-5n66.buzz              landed on mostbet Mostbet
+[1] REJ 5x mono_other      mostbet-5msb.buzz              landed on mostbet Mostbet
+[5] REJ 5x mono_other      mostbet-6531.buzz              landed on mostbet Mostbet
+[4] REJ 5x mono_other      mostbet-6a8o.buzz              landed on mostbet Mostbet
+[0] REJ 5x mono_other      mostbet-6sja.buzz              landed on mostbet Mostbet
+[2] REJ 5x mono_other      mostbet-6lb7.buzz              landed on mostbet Mostbet
+[0] REJ 2x mono_other      official-mostbet.ae.org        error page: about:neterror httpErrorPage
+[0] OK  1x mb_page_other   wsesam.ru                      
+[3] REJ 5x mono_other      mostbet-74sf.top               landed on mostbet Mostbet
+[1] REJ 5x mono_other      mostbet-7k5p.buzz              landed on mostbet Mostbet
+[0] OK  2x mono_other      xn--80aael0aesd4a9b0d.xn--p1ai 
+[2] REJ 2x mono_other      sam-ek.ru                      open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[5] REJ 2x mono_other      mostbet-bett1ng.com            error page: about:neterror netReset
+[4] REJ 4x bait            mostbet6033.ru                 clicked_stayed

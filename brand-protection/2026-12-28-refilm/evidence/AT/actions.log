@@ -25,3 +25,17 @@
       26.3s new tab https://www.goldenring.io/de-AT?stag=54926_6b32ebbe602f8100d42cdd89&cmp=84802&http_referrer=https%3A%2F%2Fmostbets.at%2F → opened in the recorded page
       48.3s left the site → https://www.goldenring.io/de-AT?sign-up=modal
       48.6s landing: other_gambling Golden Ring Club (gambling_words_unrecognized)
+== most-bet.at [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      34.0s open https://most-bet.at/ → HTTP 200, https://most-bet.at/
+      44.9s link https://signup-page.com/NJytTx?casino=mostbet&source_url=https%3A%2F%2Fmost-bet.at%2F&element=header (scan: Vulkan) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Österreich – Spiele & Boni'
+  -- attempt link1: link_not_found
+       6.9s open https://most-bet.at/ → HTTP 200, https://most-bet.at/
+      17.6s link https://hitnspinpromo.com/l/6aa3ee292d2304862a0ae6e2?click_id=2t20l9f.a.9hdn (scan: Hitnspin) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Österreich – Spiele & Boni'
+  -- attempt cta0: landed
+      15.4s open https://most-bet.at/ → HTTP 200, https://most-bet.at/
+      18.0s call to action #1: 'Registrieren'
+      21.6s click at 640,308
+      22.6s new tab https://ww.wildechange.com/?register=&click_id=16orme7.a.u0o9&refcode=9O2ur8YGztJZ&forward=aHR0cHM6Ly93dy53aWxkZWNoYW5nZ → opened in the recorded page
+      33.2s left the site → https://wildwinz5.com/?register=
+      33.3s landing: other_gambling ? (gambling_words_unrecognized)

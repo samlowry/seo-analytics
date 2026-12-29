@@ -7,3 +7,12 @@ exit IP for geoip: 74.118.126.139
 [1] REJ 5x mono_other      mostbet-apk-ma.com             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [0] OK  3x mono_other      mostbet-casino-ma.com          
 [1] REJ 4x mono_other      mostbetmaroc-ma.com            open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+3 to record, 4 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 74.118.126.139
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[2] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[5] OK  1x mono_other      mostbetmaroc-ma.com            
+[3] OK  1x mono_other      mostbet-apk-ma.com             
+[0] REJ 5x mono_other      crashbooster.com               landed on non_gambling

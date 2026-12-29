@@ -8,3 +8,7 @@ exit IP for geoip: 217.113.171.12
 [1] REJ 5x mono_other      mostbetpkr.com                 link_not_found: no call to action #3
 [0] REJ 1x mono_other      pakistantribe.com              no other brand recognised on the page (mostbet Mostbet)
 [1] REJ 5x mono_other      pkmostbet.net                  link_not_found: no call to action #3
+0 to record, 30 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.113.171.12

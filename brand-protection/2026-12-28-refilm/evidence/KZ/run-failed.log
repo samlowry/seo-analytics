@@ -21,3 +21,21 @@ exit IP for geoip: 217.138.11.12
 [0] REJ 5x mono_other      bastau.kz                      clicked_stayed
 [1] REJ 6x mono_other      mostbetcasino-kz.org           landed on non_gambling 403
 [0] OK  2x bait            mostbetskz.com                 
+13 to record, 29 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.138.11.12
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[0] REJ 5x mono_other      1mostbet.cc                    link_not_found: no call to action #1
+[1] REJ 2x mono_other      1mostbet.buzz                  open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[5] REJ 2x mono_other      casino-mostbet.cc              open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[3] REJ 2x mono_other      mostbet-rus-casino.top         open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[2] REJ 2x mono_other      mostbet-vip-01.online          open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[4] REJ 2x mono_other      mostbet-vip.win                open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[0] REJ 2x mono_other      mostbet01.cc                   open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[5] REJ 2x mono_other      mostbet2309.online             open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[2] REJ 2x mono_other      mostbettcasino.top             open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 5x mono_other      mostbet01.online               link_not_found: no call to action #1
+[3] REJ 2x mono_other      mostbetkasino.win              open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[4] REJ 2x mono_other      mosttbet.online                open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[0] REJ 5x mono_other      bastau.kz                      clicked_stayed

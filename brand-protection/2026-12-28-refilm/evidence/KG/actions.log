@@ -99,3 +99,129 @@
       51.5s stayed on the site: https://mostbetkyrgyzstan.com/bonus
   -- attempt cta2: open_failed
        7.5s open http://mostbetkyrgyzstan.com/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== kgmostbet.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      17.9s open https://kgmostbet.com/ → HTTP 200, https://kgmostbet.com/
+      29.6s link https://kgmostbet.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Кыргызстан казино 2026'
+  -- attempt cta0: clicked_stayed
+      10.2s open https://kgmostbet.com/ → HTTP 200, https://kgmostbet.com/
+      13.0s call to action #1: 'Онлайн Казино'
+      17.2s click at 651,41
+      56.4s stayed on the site: https://kgmostbet.com/casino
+  -- attempt cta1: clicked_stayed
+       5.3s open https://kgmostbet.com/ → HTTP 200, https://kgmostbet.com/
+       7.9s call to action #2: 'Бонустар'
+      12.1s click at 382,41
+      51.3s stayed on the site: https://kgmostbet.com/bonus
+  -- attempt cta2: landed
+       6.2s open https://kgmostbet.com/ → HTTP 200, https://kgmostbet.com/
+       8.9s call to action #3: 'Бонус ал!'
+      13.9s click at 640,222
+      37.0s left the site → https://www.cafecasino.lv/join?referral=uycrPSK7JEA6fDO-u3q6yGNd7ZgqdRLk&affid=23504
+      37.0s landing: other_gambling Join Cafe Casino (gambling_words_unrecognized)
+== mostbet05638.help [mono_hidden] → REJECTED: open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt hidden0: open_failed
+      31.1s open https://mostbet05638.help/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+  -- attempt hidden0: open_failed
+       8.8s open http://mostbet05638.help/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== delo.kg [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+      35.7s open https://delo.kg/ (referer Google) → HTTP 200, https://www.delo.kg/
+      38.9s link https://www.delo.kg/go/ (scan: 1xBet) found: 'Регистрация'
+      43.2s click at 1092,56
+      51.2s left the site → https://zjamrtmb.com/ru/casino/registration?type=one-click&bonus=casino
+      51.2s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: landed
+       7.7s open https://delo.kg/ (referer Google) → HTTP 200, https://www.delo.kg/
+      10.6s link https://www.delo.kg/go/ (scan: 1xBet) found: 'Регистрация'
+      14.7s click at 1092,56
+      48.4s left the site → https://zjamrtmb.com/ru/casino/registration?type=one-click&bonus=casino
+      48.4s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: landed
+      37.7s open https://delo.kg/ (referer Google) → HTTP 200, https://www.delo.kg/
+      40.6s call to action #1: 'Регистрация'
+      44.7s click at 1092,56
+      52.7s left the site → https://zjamrtmb.com/ru/casino/registration?type=one-click&bonus=casino
+      52.8s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: landed
+      16.1s open https://delo.kg/ (referer Google) → HTTP 200, https://www.delo.kg/
+      19.0s call to action #2: 'Скачать'
+      22.3s click at 1025,269
+      30.3s left the site → https://zjamrtmb.com/ru/casino/registration?type=one-click&bonus=casino
+      30.4s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: landed
+       7.8s open https://delo.kg/ (referer Google) → HTTP 200, https://www.delo.kg/
+      10.7s call to action #3: 'Вход'
+      14.8s click at 1211,56
+      35.4s left the site → https://mdacaimb.com/ru/casino/registration?type=one-click&bonus=casino
+      35.4s landing: mostbet Mostbet (mostbet_assets)
+== mostbetkyrgyzstan.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+       8.2s open https://mostbetkyrgyzstan.com/ → HTTP 200, https://mostbetkyrgyzstan.com/
+      19.0s link https://mostbetkyrgyzstan.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Кыргызстан: Бактыңызды сынаңыз'
+  -- attempt cta0: clicked_stayed
+      13.0s open https://mostbetkyrgyzstan.com/ → HTTP 200, https://mostbetkyrgyzstan.com/
+      15.7s call to action #1: 'Онлайн Казино'
+      19.8s click at 564,35
+      59.0s stayed on the site: https://mostbetkyrgyzstan.com/casino
+  -- attempt cta1: clicked_stayed
+       6.0s open https://mostbetkyrgyzstan.com/ → HTTP 200, https://mostbetkyrgyzstan.com/
+       8.7s call to action #2: 'Бонустар'
+      12.8s click at 302,35
+      52.0s stayed on the site: https://mostbetkyrgyzstan.com/bonus
+  -- attempt cta2: landed
+       7.2s open https://mostbetkyrgyzstan.com/ → HTTP 200, https://mostbetkyrgyzstan.com/
+       9.9s call to action #3: 'Бонус 2026 алыш'
+      15.2s click at 640,310
+      58.8s left the site → https://www.cafecasino.lv/join?referral=TO8sAL2kmaaNdxUeg47IK2Nd7ZgqdRLk&affid=23504
+      58.8s landing: other_gambling Join Cafe Casino (gambling_words_unrecognized)
+== mostbet98724.help [bait] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      28.8s open https://mostbet98724.help/ → HTTP 200, https://casino-kg.com/
+      40.4s link https://refpa3665.com/L?tag=d_5490745m_45415c_&site=5490745&ad=45415&r=registration (scan: Melbet) not on the page now; page now: other_gambling Casino-KG, title 'Casino-KG — онлайн-казино Кыргызстана: рейтинг и условия'
+  -- attempt link1: link_not_found
+       8.2s open https://mostbet98724.help/ → HTTP 200, https://casino-kg.com/
+      19.7s link https://refpa61797.com/L?tag=s_5415486m_355c_&site=5415486&ad=355&r=registration (scan: 1xBet) not on the page now; page now: other_gambling Casino-KG, title 'Casino-KG — онлайн-казино Кыргызстана: рейтинг и условия'
+  -- attempt link2: link_not_found
+      13.3s open https://mostbet98724.help/ → HTTP 200, https://casino-kg.com/
+      24.8s link https://lkmn.cc/b413c1 (scan: 1wwoeg.com) not on the page now; page now: other_gambling Casino-KG, title 'Casino-KG — онлайн-казино Кыргызстана: рейтинг и условия'
+  -- attempt cta0: clicked_stayed
+       7.6s open https://mostbet98724.help/ → HTTP 200, https://casino-kg.com/
+      11.0s call to action #1: 'Бонусы, которые стоит смотреть до регистрации'
+      15.5s click at 205,361
+      54.7s stayed on the site: https://casino-kg.com/
+  -- attempt cta1: clicked_stayed
+      15.5s open https://mostbet98724.help/ → HTTP 200, https://casino-kg.com/
+      18.9s call to action #2: 'Рейтинг казино'
+      23.3s click at 1182,46
+      62.6s stayed on the site: https://casino-kg.com/
+  -- attempt cta2: clicked_stayed
+       7.0s open https://mostbet98724.help/ → HTTP 200, https://casino-kg.com/
+      10.4s call to action #3: 'Смотреть бонусы'
+      14.8s click at 299,360
+      54.0s stayed on the site: https://casino-kg.com/
+== mostbet47129.help [bait] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      29.0s open https://mostbet47129.help/ → HTTP 200, https://casino-kg.com/
+      40.6s link https://refpa3665.com/L?tag=d_5490745m_45415c_&site=5490745&ad=45415&r=registration (scan: Melbet) not on the page now; page now: other_gambling Casino-KG, title 'Casino-KG — онлайн-казино Кыргызстана: рейтинг и условия'
+  -- attempt link1: link_not_found
+       8.4s open https://mostbet47129.help/ → HTTP 200, https://casino-kg.com/
+      20.0s link https://refpa61797.com/L?tag=s_5415486m_355c_&site=5415486&ad=355&r=registration (scan: 1xBet) not on the page now; page now: other_gambling Casino-KG, title 'Casino-KG — онлайн-казино Кыргызстана: рейтинг и условия'
+  -- attempt link2: link_not_found
+      13.0s open https://mostbet47129.help/ → HTTP 200, https://casino-kg.com/
+      24.5s link https://lkmn.cc/b413c1 (scan: 1wwoeg.com) not on the page now; page now: other_gambling Casino-KG, title 'Casino-KG — онлайн-казино Кыргызстана: рейтинг и условия'
+  -- attempt cta0: clicked_stayed
+       8.0s open https://mostbet47129.help/ → HTTP 200, https://casino-kg.com/
+      11.4s call to action #1: 'Бонусы, которые стоит смотреть до регистрации'
+      15.8s click at 205,361
+      55.0s stayed on the site: https://casino-kg.com/
+  -- attempt cta1: clicked_stayed
+      15.7s open https://mostbet47129.help/ → HTTP 200, https://casino-kg.com/
+      19.1s call to action #2: 'Рейтинг казино'
+      23.5s click at 1182,46
+      62.8s stayed on the site: https://casino-kg.com/
+  -- attempt cta2: clicked_stayed
+       7.3s open https://mostbet47129.help/ → HTTP 200, https://casino-kg.com/
+      10.7s call to action #3: 'Смотреть бонусы'
+      15.1s click at 299,360
+      54.3s stayed on the site: https://casino-kg.com/

@@ -378,3 +378,281 @@
       29.5s call to action #3: 'Highway Fortune\n\nPragmatic Play'
       38.8s click at 412,360
       78.1s stayed on the site: https://mostbetnepallogin.com/
+== mostbet-himalaya.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      16.6s open https://mostbet-himalaya.com/ → HTTP 200, https://mostbet-himalaya.com/
+      30.3s link https://mostbet-himalaya.com/go/login (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Nepal: Best Casino & Real Money Hub'
+  -- attempt cta0: clicked_stayed
+      15.7s open https://mostbet-himalaya.com/ → HTTP 200, https://mostbet-himalaya.com/
+      18.3s call to action #1: 'SIGN UP'
+      22.6s click at 1167,35
+      61.8s stayed on the site: https://mostbet-himalaya.com/
+  -- attempt cta1: clicked_stayed
+       7.2s open https://mostbet-himalaya.com/ → HTTP 200, https://mostbet-himalaya.com/
+       9.8s call to action #2: 'Join Now'
+      13.2s click at 640,397
+      53.9s stayed on the site: https://mostbet-himalaya.com/
+  -- attempt cta2: clicked_stayed
+       7.0s open https://mostbet-himalaya.com/ → HTTP 200, https://mostbet-himalaya.com/
+       9.6s call to action #3: 'Online Casino'
+      13.7s click at 520,35
+      52.8s stayed on the site: https://mostbet-himalaya.com/casino
+== mostbetappdownload.net [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      22.3s open https://mostbetappdownload.net/ → HTTP 200, https://mostbetappdownload.net/
+      33.5s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=23129 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'MOSTBETAPPDOWNLOAD - PLATAFORMA OFICIAL - ❤️ - MOSTBETAPPDOW'
+  -- attempt cta0: clicked_stayed
+      17.1s open https://mostbetappdownload.net/ → HTTP 200, https://mostbetappdownload.net/
+      20.0s call to action #1: 'Arctic Sorcerer Gigablox\n\nPLAY NOW'
+      25.9s click at 508,683
+      65.1s stayed on the site: https://mostbetappdownload.net/deposit.html
+  -- attempt cta1: clicked_stayed
+       9.5s open https://mostbetappdownload.net/ → HTTP 200, https://mostbetappdownload.net/
+      12.2s call to action #2: 'Asgardian Stones\n\nPLAY NOW'
+      18.8s click at 772,385
+      58.1s stayed on the site: https://mostbetappdownload.net/asgardian_stones.html
+  -- attempt cta2: clicked_stayed
+       6.1s open https://mostbetappdownload.net/ → HTTP 200, https://mostbetappdownload.net/
+       8.9s call to action #3: '☁️\nmostbetappdownload.net एप डाउनलोड गर्नुहोस् र गाइड हेर्नु'
+      18.0s click at 640,-190
+      57.3s stayed on the site: https://mostbetappdownload.net/
+== mostbetapkdownload.net [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      35.2s open https://mostbetapkdownload.net/ → HTTP 200, https://mostbetapkdownload.net/
+      47.2s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=32505 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'Mostbet APK Download for Android & iOS | Official Nepal App'
+  -- attempt cta0: clicked_stayed
+      13.6s open https://mostbetapkdownload.net/ → HTTP 200, https://mostbetapkdownload.net/
+      17.2s call to action #1: 'Play Now'
+      26.1s click at 640,141
+      65.3s stayed on the site: https://mostbetapkdownload.net/quick-play.html
+  -- attempt cta1: clicked_stayed
+       9.0s open https://mostbetapkdownload.net/ → HTTP 200, https://mostbetapkdownload.net/
+      12.6s call to action #2: 'Bird of Thunder\nPragmatic Play\nRTP: 99.18%\nBet: NPR 100\nMORE'
+      16.1s click at 640,314
+      55.3s stayed on the site: https://mostbetapkdownload.net/bird-of-thunder.html
+  -- attempt cta2: clicked_stayed
+      10.5s open https://mostbetapkdownload.net/ → HTTP 200, https://mostbetapkdownload.net/
+      14.3s call to action #3: 'Gems of Serengeti™\nEvolution Gaming\nRTP: 97.30%\nBet: NPR 50\n'
+      17.8s click at 640,278
+      57.1s stayed on the site: https://mostbetapkdownload.net/gems-of-serengeti.html
+== mostbetappdownload.info [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      35.4s open https://mostbetappdownload.info/ → HTTP 200, https://mostbetappdownload.info/
+      47.3s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=32531 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'Mostbet App Download Nepal: Get the Official APK for Mobile '
+  -- attempt cta0: clicked_stayed
+      13.5s open https://mostbetappdownload.info/ → HTTP 200, https://mostbetappdownload.info/
+      17.2s call to action #1: 'PLAY NOW'
+      20.6s click at -229,376
+      59.8s stayed on the site: https://mostbetappdownload.info/
+  -- attempt cta1: clicked_stayed
+      11.0s open https://mostbetappdownload.info/ → HTTP 200, https://mostbetappdownload.info/
+      14.7s call to action #2: 'Play Now'
+      22.1s click at 821,220
+      61.3s stayed on the site: https://mostbetappdownload.info/free-play.html
+  -- attempt cta2: clicked_stayed
+      10.3s open https://mostbetappdownload.info/ → HTTP 200, https://mostbetappdownload.info/
+      14.0s call to action #3: 'PRAGMATIC PLAY\n\n5 Boxing\nRTP\n96.5%\nVOL\nHigh\nMAX\nNPR 50,000\nB'
+      17.6s click at 468,279
+      56.9s stayed on the site: https://mostbetappdownload.info/
+== mostbetapkdownload.info [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      37.5s open https://mostbetapkdownload.info/ → HTTP 200, https://mostbetapkdownload.info/
+      49.5s link https://c2.maxcloudlink.com/?ch=C260V&wid=32668 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'mostbet apk en Nepali | mostbetapkdownload'
+  -- attempt cta0: clicked_stayed
+      11.8s open https://mostbetapkdownload.info/ → HTTP 200, https://mostbetapkdownload.info/
+      15.6s call to action #1: 'Play Now'
+      24.1s click at 640,274
+      63.3s stayed on the site: https://mostbetapkdownload.info/game-try.html
+  -- attempt cta1: clicked_stayed
+       9.2s open https://mostbetapkdownload.info/ → HTTP 200, https://mostbetapkdownload.info/
+      12.7s call to action #2: '98.9%\nFive Blessings Arrive\n\nPRAGMATIC PLAY\n\nGo'
+      16.5s click at 770,322
+      55.7s stayed on the site: https://mostbetapkdownload.info/five-blessings-arrive.html
+  -- attempt cta2: clicked_stayed
+      10.8s open https://mostbetapkdownload.info/ → HTTP 200, https://mostbetapkdownload.info/
+      14.4s call to action #3: '97.3%\nFury Max Lucky Road\n\nPLAYTECH\n\nGo'
+      18.7s click at 770,190
+      57.9s stayed on the site: https://mostbetapkdownload.info/
+== mostbetappdownloadapk.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      13.3s open https://mostbetappdownloadapk.com/ → HTTP 200, https://mostbetappdownloadapk.com/
+      25.2s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=32506 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'MOSTBETAPPDOWNLOADAPK - mobile slots | mostbetappdownloadapk'
+  -- attempt cta0: clicked_stayed
+       8.0s open https://mostbetappdownloadapk.com/ → HTTP 200, https://mostbetappdownloadapk.com/
+      11.8s call to action #1: 'PLAY NOW'
+      15.1s click at -227,348
+      54.3s stayed on the site: https://mostbetappdownloadapk.com/
+  -- attempt cta1: clicked_stayed
+      38.1s open https://mostbetappdownloadapk.com/ → HTTP 200, https://mostbetappdownloadapk.com/
+      41.9s call to action #2: 'Play Now'
+      50.5s click at 42,207
+      89.7s stayed on the site: https://mostbetappdownloadapk.com/
+  -- attempt cta2: clicked_stayed
+      24.6s open https://mostbetappdownloadapk.com/ → HTTP 200, https://mostbetappdownloadapk.com/
+      28.2s call to action #3: 'Burning Pearl\n\nPRAGMATIC PLAY'
+      32.4s click at 640,296
+      71.6s stayed on the site: https://mostbetappdownloadapk.com/burning-pearl.html
+== mostbetaviatorgame.net [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+       5.5s open https://mostbetaviatorgame.net/ → HTTP 200, https://mostbetaviatorgame.net/
+      17.4s link https://c2.maxcloudlink.com/?ch=C260V&wid=32604 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'Play Mostbet Aviator Game Online – Official Download & Real '
+  -- attempt cta0: clicked_stayed
+       9.5s open https://mostbetaviatorgame.net/ → HTTP 200, https://mostbetaviatorgame.net/
+      12.9s call to action #1: 'PLAY NOW'
+      16.5s click at -230,336
+      55.7s stayed on the site: https://mostbetaviatorgame.net/
+  -- attempt cta1: clicked_stayed
+      11.7s open https://mostbetaviatorgame.net/ → HTTP 200, https://mostbetaviatorgame.net/
+      15.5s call to action #2: 'PLAY NOW'
+      23.9s click at 640,138
+      63.1s stayed on the site: https://mostbetaviatorgame.net/trygame.html
+  -- attempt cta2: clicked_stayed
+       5.9s open https://mostbetaviatorgame.net/ → HTTP 200, https://mostbetaviatorgame.net/
+       9.6s call to action #3: 'LittleWitch\nPragmatic Play\nRTP: 96.50%\nVol: High'
+      13.6s click at 511,119
+      52.8s stayed on the site: https://mostbetaviatorgame.net/littlewitch.html
+== mostbetappdownloadapk.net [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      19.9s open https://mostbetappdownloadapk.net/ → HTTP 200, https://mostbetappdownloadapk.net/
+      31.8s link https://c2.maxcloudlink.com/?ch=C260V&wid=32669 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'Mostbet APK Download Nepal - Get the Official App for Androi'
+  -- attempt cta0: clicked_stayed
+       9.1s open https://mostbetappdownloadapk.net/ → HTTP 200, https://mostbetappdownloadapk.net/
+      12.6s call to action #1: 'Cu Ju\n\nPragmatic Play'
+      16.5s click at 468,310
+      55.7s stayed on the site: https://mostbetappdownloadapk.net/cu-ju.html
+  -- attempt cta1: clicked_stayed
+       8.5s open https://mostbetappdownloadapk.net/ → HTTP 200, https://mostbetappdownloadapk.net/
+      12.3s call to action #2: "Illuvium Master\n\nPlay'n GO"
+      15.8s click at 640,310
+      55.0s stayed on the site: https://mostbetappdownloadapk.net/illuvium-master.html
+  -- attempt cta2: clicked_stayed
+      50.6s open https://mostbetappdownloadapk.net/ → HTTP 200, https://mostbetappdownloadapk.net/
+      54.3s call to action #3: 'Play Classic 3-Reel Slots'
+      60.2s click at 640,550
+      99.4s stayed on the site: https://mostbetappdownloadapk.net/
+== npmostbet.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      26.1s open https://npmostbet.com/ → HTTP 200, https://npmostbet.com/
+      37.4s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=23148 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'NPMOSTBET - PLATAFORMA OFICIAL - 🎁 - NPMOSTBET.COM'
+  -- attempt cta0: clicked_stayed
+      11.5s open https://npmostbet.com/ → HTTP 200, https://npmostbet.com/
+      14.3s call to action #1: 'PLAY NOW'
+      21.7s click at 769,817
+      60.9s stayed on the site: https://npmostbet.com/
+  -- attempt cta1: clicked_stayed
+       9.0s open https://npmostbet.com/ → HTTP 200, https://npmostbet.com/
+      11.9s call to action #2: 'Lucky Rooster\n\nPragmatic Play'
+      16.9s click at 463,71
+      56.1s stayed on the site: https://npmostbet.com/index.html
+  -- attempt cta2: clicked_stayed
+      23.5s open https://npmostbet.com/ → HTTP 200, https://npmostbet.com/
+      26.2s call to action #3: 'Ancients Blessing\n\nPragmatic Play'
+      33.3s click at 640,431
+      72.7s stayed on the site: https://npmostbet.com/ancients-blessing.html
+== npmostbetnepal.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      25.8s open https://npmostbetnepal.com/ → HTTP 200, https://npmostbetnepal.com/
+      37.3s link https://c2.maxcloudlink.com/?ch=C260V&wid=25577 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'NPMOSTBETNEPAL - PLATAFORMA OFICIAL - 💎 - NPMOSTBETNEPAL.COM'
+  -- attempt cta0: clicked_stayed
+      11.2s open https://npmostbetnepal.com/ → HTTP 200, https://npmostbetnepal.com/
+      14.0s call to action #1: 'Phoenix Reborn\nPlay Now'
+      20.6s click at 508,523
+      59.9s stayed on the site: https://npmostbetnepal.com/phoenix_reborn.html
+  -- attempt cta1: clicked_stayed
+       9.3s open https://npmostbetnepal.com/ → HTTP 200, https://npmostbetnepal.com/
+      12.2s call to action #2: 'Retro Reels: Diamond Glitz\nPlay Now'
+      17.7s click at 772,421
+      57.1s stayed on the site: https://npmostbetnepal.com/retro_reels_diamond_glitz.html
+  -- attempt cta2: clicked_stayed
+      23.4s open https://npmostbetnepal.com/ → HTTP 200, https://npmostbetnepal.com/
+      26.3s call to action #3: 'PLAY NOW'
+      33.9s click at 779,333
+      73.2s stayed on the site: https://npmostbetnepal.com/play_game.html
+== np-mostbet.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      29.5s open https://np-mostbet.com/ → HTTP 200, https://np-mostbet.com/
+      40.1s link https://np-mostbet.com/go/login (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Nepal Casino: Real Money Fun 2026'
+  -- attempt cta0: landed
+       8.2s open https://np-mostbet.com/ → HTTP 200, https://np-mostbet.com/
+      10.8s call to action #1: 'SIGN UP'
+      14.9s click at 1183,41
+      55.1s left the site → https://tk45--tikitaka.com/registration?mid=235202_2195627&fluid=335f84c8-7b3e-4f43-a761-36a19f58261a&clickid=01MB02EK1B
+      63.1s landing: non_gambling Loading https://tk45--tikitaka.com/registration?mid=235202_2 (no_gambling_words)
+  -- attempt cta1: landed
+      26.6s open https://np-mostbet.com/ → HTTP 200, https://np-mostbet.com/
+      29.2s call to action #2: 'Join Now'
+      32.7s click at 937,375
+      92.0s left the site → https://tk45--tikitaka.com/registration?mid=235202_2195627&fluid=37982017-e34b-4aca-ad59-5c2a155e0a7d&clickid=01MB02H3E4
+     100.0s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       6.9s open https://np-mostbet.com/ → HTTP 200, https://np-mostbet.com/
+       9.5s call to action #3: 'Online Casino'
+      13.6s click at 632,41
+      52.8s stayed on the site: https://np-mostbet.com/casino
+== mostbetloginnepal.org [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      28.6s open https://mostbetloginnepal.org/ → HTTP 200, https://mostbetloginnepal.org/
+      39.9s link https://c2.maxcloudlink.com/?ch=C260V&wid=25578 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'MOSTBETLOGINNEPAL - PLATAFORMA OFICIAL - 🎰 - MOSTBETLOGINNEP'
+  -- attempt cta0: clicked_stayed
+       9.1s open https://mostbetloginnepal.org/ → HTTP 200, https://mostbetloginnepal.org/
+      13.4s call to action #1: 'Darkside Prairie Magical Beast\nPLAY NOW'
+      18.8s click at 529,-320
+      58.0s stayed on the site: https://mostbetloginnepal.org/
+  -- attempt cta1: clicked_stayed
+      11.0s open https://mostbetloginnepal.org/ → HTTP 200, https://mostbetloginnepal.org/
+      13.9s call to action #2: 'Rise of Dead\nPLAY NOW'
+      18.8s click at 751,-14
+      58.0s stayed on the site: https://mostbetloginnepal.org/
+  -- attempt cta2: clicked_stayed
+       8.6s open https://mostbetloginnepal.org/ → HTTP 200, https://mostbetloginnepal.org/
+      11.5s call to action #3: 'PLAY NOW'
+      19.7s click at 777,435
+      58.9s stayed on the site: https://mostbetloginnepal.org/play_game.html
+== mostbetnepallogin.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      28.9s open https://mostbetnepallogin.com/ → HTTP 200, https://mostbetnepallogin.com/
+      40.0s link https://c2.maxcloudlink.com/?ch=C260V&wid=25579 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'MOSTBETNEPALLOGIN - PLATAFORMA OFICIAL - ❤️ - MOSTBETNEPALLO'
+  -- attempt cta0: clicked_stayed
+       9.2s open https://mostbetnepallogin.com/ → HTTP 200, https://mostbetnepallogin.com/
+      12.3s call to action #1: 'PLAY NOW'
+      21.6s click at 640,503
+      60.8s stayed on the site: https://mostbetnepallogin.com/
+  -- attempt cta1: clicked_stayed
+       8.5s open https://mostbetnepallogin.com/ → HTTP 200, https://mostbetnepallogin.com/
+      11.3s call to action #2: 'mostbetnepallogin.com एप डाउनलोड गर्नुहोस् र गाइड हेर्नुहोस्'
+      20.0s click at 640,-128
+      59.3s stayed on the site: https://mostbetnepallogin.com/
+  -- attempt cta2: clicked_stayed
+       8.6s open https://mostbetnepallogin.com/ → HTTP 200, https://mostbetnepallogin.com/
+      11.6s call to action #3: 'Highway Fortune\n\nPragmatic Play'
+      18.8s click at 412,79
+      58.1s stayed on the site: https://mostbetnepallogin.com/index.html
+== 888mbet.org [bait] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+      36.2s open https://888mbet.org/ → HTTP 200, https://888mbet.org/
+      41.4s link https://888mbet.org/go (scan: Betwinner) found: 'Kayıt'
+      45.5s click at 858,66
+      59.7s left the site → https://bibhipmb.com/?registration=1&cid=8582976197&pid=184831&sip=0&pr=MOSTBETGLOBAL24
+      59.7s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt link0: clicked_stayed
+      76.0s open https://888mbet.org/ → HTTP 200, https://888mbet.org/
+      80.1s link https://888mbet.org/go (scan: Betwinner) found: 'Kayıt'
+      84.2s click at 858,66
+     123.4s stayed on the site: https://bibhipmb.com/?registration=1&cid=8582983939&pid=184831&sip=0&pr=MOSTBETGLOBAL24
+  -- attempt cta0: landed
+       8.1s open https://888mbet.org/ → HTTP 200, https://888mbet.org/
+      25.6s call to action #1: 'Kayıt'
+      29.8s click at 856,66
+      60.9s left the site → https://bibhipmb.com/?registration=1&cid=8582986345&pid=184831&sip=0&pr=MOSTBETGLOBAL24
+      60.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: clicked_stayed
+       8.4s open https://888mbet.org/ → HTTP 200, https://888mbet.org/
+      13.1s call to action #2: 'PLAY NOW!'
+      20.9s click at 1124,1145
+      60.1s stayed on the site: https://888mbet.org/
+  -- attempt cta2: landed
+      22.7s open https://888mbet.org/ → HTTP 200, https://888mbet.org/
+      27.8s call to action #3: 'Claim Your Bonus Now'
+      31.4s click at 221,270
+      62.5s left the site → https://bibhipmb.com/?registration=1&cid=8582994489&pid=184831&sip=0&pr=MOSTBETGLOBAL24
+      62.6s landing: mostbet Mostbet (mostbet_assets)

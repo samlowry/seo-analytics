@@ -314,3 +314,106 @@
       50.3s open https://slots786p0.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
   -- attempt link0: open_failed
       53.0s open http://slots786p0.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+== mostbet-22.com [bait] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+      97.1s open https://mostbet-22.com/ → failed: Error: Page.goto: NS_ERROR_NET_TIMEOUT
+  -- attempt link0: open_failed
+      54.0s open http://mostbet-22.com/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbet-0.com [bait] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+     114.7s open https://mostbet-0.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.0s open http://mostbet-0.com/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbetp0.com [bait] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+     119.3s open https://mostbetp0.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      54.2s open http://mostbetp0.com/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== mostbetd.com [bait] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+     119.3s open https://mostbetd.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      54.2s open http://mostbetd.com/ → failed: Error: Page.goto: NS_BINDING_ABORTED
+== plinkoapostas.com [mb_page_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      34.2s open https://plinkoapostas.com/review/mostbet-casino/ → HTTP 200, https://plinkoapostas.com/review/mostbet-casino/
+      44.8s link https://plinkoapostas.com/go/Librabet_Casino (scan: Librabet) not on the page now; page now: mostbet Mostbet, title 'MostBet Casino - plinkoapostas.com'
+  -- attempt link1: landed
+       9.1s open https://plinkoapostas.com/review/mostbet-casino/ → HTTP 200, https://plinkoapostas.com/review/mostbet-casino/
+      12.4s link https://plinkoapostas.com/go/Booi_Casino (scan: Booi) found: 'Play Now'
+      16.1s click at 216,172
+      65.7s left the site → https://booi.com/pt
+      73.7s landing: other_gambling Booi (fields:Booi)
+== demodayopeninnovation.com [mono_other] → REJECTED: landed on non_gambling Geo block
+  -- attempt link0: link_not_found
+      27.0s open https://demodayopeninnovation.com/ → HTTP 200, https://www.demodayopeninnovation.com/
+      40.5s link https://conela2020.com.br/go/?sub1=a51 (scan: conela2020.com.br) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino: é Confiável Apostas no Brasil | Mostbet Bônu'
+  -- attempt cta0: landed
+       7.8s open https://demodayopeninnovation.com/ → HTTP 200, https://www.demodayopeninnovation.com/
+      12.0s call to action #1: 'Registro'
+      16.1s click at 503,46
+      30.2s left the site → https://slotcity.ua/registration?refcode=aff_6b33709bc6d11a0001d20978_36&subid=s1_e257b3vx9m7vre74_s2_AndriiS_s3_uac_s4_
+      38.2s landing: non_gambling Geo block (no_gambling_words)
+  -- attempt cta1: landed
+      11.6s open https://demodayopeninnovation.com/ → HTTP 200, https://www.demodayopeninnovation.com/
+      15.9s call to action #2: 'Registo no site da Mostbet'
+      19.5s click at 640,133
+      32.1s left the site → https://slotcity.ua/registration?refcode=aff_6b3370c5ef8fde00014bf3f1_36&subid=s1_4167e3vx9m76of62_s2_AndriiS_s3_uac_s4_
+      40.1s landing: non_gambling Geo block (no_gambling_words)
+  -- attempt cta2: landed
+       7.5s open https://demodayopeninnovation.com/ → HTTP 200, https://www.demodayopeninnovation.com/
+      11.8s call to action #3: '⚽ Apostas esportivas'
+      15.9s click at 184,138
+      28.8s left the site → https://slotcity.ua/registration?refcode=aff_6b3370ebc6d11a0001d338b7_36&subid=s1_019253vx9ib0ba3_s2_AndriiS_s3_uac_s4__
+      36.8s landing: non_gambling Geo block (no_gambling_words)
+== achajogobarato.com.br [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      35.8s open https://achajogobarato.com.br/ → HTTP 200, https://achajogobarato.com.br/
+      39.8s link https://achajogobarato.com.br/go/ (scan: 1xBet) found: 'Ir para o site'
+      43.4s click at 179,342
+      51.9s left the site → https://mcxvko223saaskr.top/click?lp=1&bcid=dcpn10o790kg009scni0&myclickid=dcpn10o790kg009scni0
+      60.0s landing: non_gambling Loading https://poba3zfmsomst.com/zGLF?sub1=dcpn10o790kg009s (no_gambling_words)
+  -- attempt link0: landed
+       7.8s open https://achajogobarato.com.br/ → HTTP 200, https://achajogobarato.com.br/
+      11.3s link https://achajogobarato.com.br/go/ (scan: 1xBet) found: 'Ir para o site'
+      14.8s click at 179,342
+      22.8s left the site → https://mcxvko223saaskr.top/click?lp=1&bcid=dcpn18o790kg009scp2g&myclickid=dcpn18o790kg009scp2g
+      30.9s landing: non_gambling Loading https://poba3zfmsomst.com/zGLF?sub1=dcpn18o790kg009s (no_gambling_words)
+  -- attempt cta0: clicked_stayed
+       7.7s open https://achajogobarato.com.br/ → HTTP 200, https://achajogobarato.com.br/
+      11.1s call to action #1: 'Registro'
+      15.2s click at 984,37
+      54.4s stayed on the site: https://achajogobarato.com.br/mostbet-registration/
+  -- attempt cta1: landed
+       7.5s open https://achajogobarato.com.br/ → HTTP 200, https://achajogobarato.com.br/
+      11.0s call to action #2: 'deneme bonusu veren siteler'
+      15.4s click at 245,575
+      24.5s left the site → https://toucheurope.org/
+      24.5s landing: other_gambling Deneme Bonusu Veren Siteler ᐉ Güvenilir ve Yeni Liste 2025 (gambling_words_unrecognized)
+== mostbet2br.com [mono_other] → REJECTED: landed on non_gambling
+  -- attempt link0: link_not_found
+      33.0s open https://mostbet2br.com/ → HTTP 200, https://mostbet2br.com/
+      45.7s link https://gotraf.com/zpzTm6 (scan: via gotraf.com) not on the page now; page now: mostbet Mostbet, title 'Mostbet - Site Oficial no Brasil | Apostas Esportivas e Cass'
+  -- attempt cta0: landed
+       8.2s open https://mostbet2br.com/ → HTTP 200, https://mostbet2br.com/
+      12.5s call to action #1: 'SIGN UP'
+      16.8s click at 1111,30
+      18.6s new tab https://gotraf.com/zpzTm6 → opened in the recorded page
+      25.3s left the site → https://gotraf.com/zpzTm6
+      33.4s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       7.6s open https://mostbet2br.com/ → HTTP 200, https://mostbet2br.com/
+      11.9s call to action #2: 'REGISTRATION'
+      16.2s click at 633,89
+      55.4s stayed on the site: https://mostbet2br.com/registration/
+  -- attempt cta2: landed
+       7.8s open https://mostbet2br.com/ → HTTP 200, https://mostbet2br.com/
+      12.2s call to action #3: 'CLAIM'
+      15.7s click at 130,286
+      23.7s left the site → https://gotraf.com/zpzTm6
+      31.8s landing: non_gambling  (no_gambling_words)
+== slots786p0.com [mb_page_other] → REJECTED: open_failed: Error: Page.goto: NS_BINDING_ABORTED
+  -- attempt link0: open_failed
+     122.3s open https://slots786p0.com/ → failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+  -- attempt link0: open_failed
+      53.0s open http://slots786p0.com/ → failed: Error: Page.goto: NS_BINDING_ABORTED

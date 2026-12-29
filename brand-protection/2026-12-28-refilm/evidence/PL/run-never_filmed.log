@@ -119,3 +119,40 @@ exit IP for geoip: 146.70.161.188
 [1] OK  3x mono_other      ydawnictwoc2.pl                
 [0] REJ 5x mono_other      wonam.pl                       clicked_stayed
 [1] REJ 5x mono_other      zoneathleticapparel.com        link_not_found: no call to action #3
+32 to record, 179 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.161.188
+[5] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[4] OK  2x mono_other      shopbloomtastic.com            
+[1] REJ 4x mono_other      dhdebates.org                  link_not_found: no call to action #3
+[5] REJ 4x mono_other      filepedia.org                  link_not_found: no call to action #3
+[0] REJ 4x mono_other      farmvillelawncare.com          link_not_found: no call to action #3
+[2] REJ 5x mb_page_other   biesiadasmaku-bistro.pl        link_not_found: no element with https://playlink.ink/malina?utm_source
+[4] REJ 5x mono_other      fotopola.pl                    link_not_found: no call to action #3
+[0] REJ 5x mono_other      grumetti.pl                    link_not_found: no call to action #3
+[1] REJ 5x mono_other      glosujodpowiedzialnie.pl       link_not_found: no call to action #3
+[3] REJ 4x mono_other      tdedsportpool.com              clicked_stayed
+[5] REJ 4x mono_other      gorkabravobarreiro.com         link_not_found: no call to action #3
+[5] REJ 4x mono_other      marisena.pl                    link_not_found: no call to action #3
+[4] REJ 4x mono_other      incheonholdem.net              link_not_found: no call to action #3
+[1] REJ 4x mono_other      kwwkukiz-15.pl                 link_not_found: no call to action #3
+[0] REJ 2x mono_mixed      iraqihealthnow.org             landed on non_gambling Cierpliwości...
+[5] OK  2x mono_other      mostbet-pl.click               
+[0] OK  2x mono_other      mostbetkasino.pl               
+[2] REJ 5x mono_other      imperial-cinepix.com.pl        clicked_stayed
+[3] REJ 4x mono_other      leszeksamborski.pl             clicked_stayed
+[4] REJ 2x mono_other      mostbet-troopsocial.it.com     open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
+[1] REJ 4x mono_other      mostbet2pl.com                 landed on non_gambling
+[0] OK  2x mono_other      piosad.com.pl                  
+[2] OK  3x mono_other      podokregzabrze.org             
+[3] OK  2x mono_other      podtrzemarozami.pl             
+[5] OK  4x mono_other      mostbetp1.ink                  
+[1] REJ 4x mono_other      seoprotect.pl                  link_not_found: no call to action #3
+[0] OK  3x mono_other      technikadiamentowa.net.pl      
+[5] OK  3x mono_other      webowiec.pl                    
+[3] REJ 4x mono_other      warsawdesignlab.pl             link_not_found: no call to action #3
+[4] REJ 2x mono_mixed      rossanamitchell.com            open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[2] REJ 4x mono_other      treeremovaljolietil.com        link_not_found: no call to action #3
+[1] REJ 5x mb_page_other   witchyaromas.pl                link_not_found: no element with https://playlink.ink/vulkanvegas?keywo
+[0] REJ 4x mono_other      wonam.pl                       landed on non_gambling Cierpliwości...

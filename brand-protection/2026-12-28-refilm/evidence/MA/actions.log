@@ -136,3 +136,98 @@
        8.9s call to action #3: 'Application Mostbet'
       16.9s click at 334,544
       56.1s stayed on the site: https://marocmatchs.com/fr-ma/application/
+== ma-mostbet.com [mono_other] → REJECTED: landed on non_gambling
+  -- attempt link0: link_not_found
+      15.7s open https://ma-mostbet.com/ → HTTP 200, https://ma-mostbet.com/
+      38.5s link https://ma-mostbet.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Casino Maroc 2026: Jouez Gagnez Réel'
+  -- attempt cta0: clicked_stayed
+       5.6s open https://ma-mostbet.com/ → HTTP 200, https://ma-mostbet.com/
+       8.3s call to action #1: 'Casino En Ligne'
+      12.5s click at 641,41
+      51.7s stayed on the site: https://ma-mostbet.com/casino
+  -- attempt cta1: clicked_stayed
+       5.3s open https://ma-mostbet.com/ → HTTP 200, https://ma-mostbet.com/
+       8.0s call to action #2: 'Bonus'
+      12.2s click at 315,41
+      51.4s stayed on the site: https://ma-mostbet.com/bonus
+  -- attempt cta2: landed
+       6.5s open https://ma-mostbet.com/ → HTTP 200, https://ma-mostbet.com/
+       9.3s call to action #3: 'Profitez du Bonus 2026'
+      14.8s click at 640,187
+      21.8s left the site → https://oxkhpu.com/jE6U=1siddg8.5.d8qj?sub1=1siddg8.5.d8qj
+      29.8s landing: non_gambling  (no_gambling_words)
+== mostbetmaroc-ma.com [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      31.1s open https://mostbetmaroc-ma.com/ → HTTP 200, https://mostbetmaroc-ma.com/
+      34.3s link https://pingoosplash.fr/qWg2xT (scan: 1win) found: "S'INSCRIRE →"
+      38.6s click at 1176,48
+      65.7s left the site → https://1wzpdo.life/?p=9hmt
+      73.8s landing: other_gambling 1win (fields:1wzpdo)
+== mostbet-apk-ma.com [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      31.2s open https://mostbet-apk-ma.com/ → HTTP 200, https://mostbet-apk-ma.com/
+      34.4s link https://pingoosplash.fr/YOs1vT (scan: 1win) found: 'TÉLÉCHARGER →'
+      38.8s click at 1166,48
+      76.0s left the site → https://1wzpdo.life/?p=9hmt
+      76.0s landing: other_gambling 1win (fields:1wzpdo)
+== crashbooster.com [mono_other] → REJECTED: landed on non_gambling
+  -- attempt link0: landed
+      35.6s open https://crashbooster.com/ → HTTP 200, https://crashbooster.com/fr-ma/
+      38.3s link https://ddoner.com/jTYzJj (scan: AzimutBet) found: ''
+      42.8s click at 131,39
+      49.3s left the site → https://ddoner.com/jTYzJj?sub_id_1=crashbooster.com
+      57.3s landing: non_gambling  (no_gambling_words)
+  -- attempt link0: landed
+       5.6s open https://crashbooster.com/ → HTTP 200, https://crashbooster.com/fr-ma/
+       8.4s link https://ddoner.com/jTYzJj (scan: AzimutBet) found: ''
+      12.9s click at 131,39
+      19.4s left the site → https://ddoner.com/jTYzJj?sub_id_1=crashbooster.com
+      27.4s landing: non_gambling  (no_gambling_words)
+  -- attempt cta0: landed
+      36.0s open https://crashbooster.com/ → HTTP 200, https://crashbooster.com/fr-ma/
+      38.7s call to action #1: 'JOUER MAINTENANT'
+      42.3s click at 226,350
+      48.9s left the site → https://ddoner.com/jTYzJj?sub_id_1=crashbooster.com
+      57.0s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: landed
+       6.3s open https://crashbooster.com/ → HTTP 200, https://crashbooster.com/fr-ma/
+       9.1s call to action #2: 'BONUS DE BIENVENUE\n100 % + 40 FS\n\nJusqu’à 4 000 MAD'
+      13.1s click at 194,361
+      19.6s left the site → https://ddoner.com/jTYzJj?sub_id_1=crashbooster.com
+      27.7s landing: non_gambling  (no_gambling_words)
+  -- attempt cta2: landed
+       6.7s open https://crashbooster.com/ → HTTP 200, https://crashbooster.com/fr-ma/
+       9.5s call to action #3: 'APP MOSTBET\nAndroid et web\n\nCasino sur mobile'
+      13.5s click at 788,169
+      20.0s left the site → https://ddoner.com/jTYzJj?sub_id_1=crashbooster.com
+      35.3s landing: non_gambling  (no_gambling_words)
+== marocmatchs.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: landed
+      38.4s open https://marocmatchs.com/ → HTTP 200, https://marocmatchs.com/fr-ma/
+      41.1s link https://ddoner.com/jTYzJj (scan: AzimutBet) found: ''
+      45.6s click at 131,39
+      52.1s left the site → https://ddoner.com/jTYzJj?sub_id_1=marocmatchs.com
+      60.2s landing: non_gambling  (no_gambling_words)
+  -- attempt link0: landed
+       7.1s open https://marocmatchs.com/ → HTTP 200, https://marocmatchs.com/fr-ma/
+       9.6s link https://ddoner.com/jTYzJj (scan: AzimutBet) found: ''
+      14.2s click at 131,39
+      20.7s left the site → https://ddoner.com/jTYzJj?sub_id_1=marocmatchs.com
+      28.8s landing: non_gambling  (no_gambling_words)
+  -- attempt cta0: landed
+      20.6s open https://marocmatchs.com/ → HTTP 200, https://marocmatchs.com/fr-ma/
+      23.2s call to action #1: 'BONUS SPORT\nOffres sport\n\nDécouvrir les conditions'
+      27.1s click at 194,339
+      33.6s left the site → https://ddoner.com/jTYzJj?sub_id_1=marocmatchs.com
+      41.6s landing: non_gambling  (no_gambling_words)
+  -- attempt cta1: landed
+       5.6s open https://marocmatchs.com/ → HTTP 200, https://marocmatchs.com/fr-ma/
+       8.3s call to action #2: 'APP MOSTBET\nAndroid et web\n\nLe sport sur mobile'
+      12.5s click at 788,135
+      46.1s left the site → https://ddoner.com/jTYzJj?sub_id_1=marocmatchs.com
+      46.2s landing: non_gambling مشكلة في تحميل الصفحة (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       6.8s open https://marocmatchs.com/ → HTTP 200, https://marocmatchs.com/fr-ma/
+       9.4s call to action #3: 'Application Mostbet'
+      17.3s click at 334,544
+      56.4s stayed on the site: https://marocmatchs.com/fr-ma/application/

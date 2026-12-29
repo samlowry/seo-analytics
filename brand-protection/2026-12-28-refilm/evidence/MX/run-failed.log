@@ -9,3 +9,14 @@ exit IP for geoip: 84.252.113.34
 [1] REJ 4x mono_other      mxmostbet.com                  clicked_stayed
 [0] REJ 4x mono_other      mxmostbetmexico.com            error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
 [1] REJ 4x mono_other      opmostbet.net                  landed on non_gambling Un momento…
+6 to record, 2 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 84.252.113.34
+[3] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[2] OK  2x mono_other      mostbet-mex.com                
+[5] REJ 4x mono_other      mx-mostbet.com                 clicked_stayed
+[1] REJ 4x bait            mostbetcasino.info             clicked_stayed
+[4] REJ 4x mono_other      mxmostbet.com                  landed on non_gambling Un momento…
+[0] REJ 4x mono_other      mostbetapp.info                clicked_stayed
+[3] REJ 4x mono_other      mxmostbetmexico.com            clicked_stayed

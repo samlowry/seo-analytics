@@ -41,3 +41,25 @@ exit IP for geoip: 72.251.222.11
 [1] REJ 4x mono_other      mostbets.pro                   link_not_found: no call to action #3
 [1] REJ 2x mono_other      mpshikshaportal.in             open_failed: Error: Page.goto: NS_BINDING_ABORTED
 [0] REJ 4x mono_other      mostbets.ws                    link_not_found: no call to action #3
+16 to record, 102 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 72.251.222.11
+[0] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[3] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[0] REJ 2x mono_other      lewandowskirobert.com          error page: about:neterror serverError
+[5] REJ 4x mono_other      bdmostbet.org                  clicked_stayed
+[4] REJ 4x mono_other      bdmostbetapp.com               clicked_stayed
+[1] REJ 4x mono_other      bdmostbetappdownload.com       clicked_stayed
+[2] REJ 4x mono_other      bdmostbetbd2.com               clicked_stayed
+[3] REJ 4x mono_other      mostbet-mostbet.app            clicked_stayed
+[0] REJ 4x mono_other      mostbet-play.club              clicked_stayed
+[5] REJ 4x mono_other      mostbet2.vip                   clicked_stayed
+[2] REJ 4x mono_other      mostbetappdownloadapk.info     clicked_stayed
+[1] REJ 4x mono_other      mostbet3.vip                   clicked_stayed
+[4] REJ 4x mono_other      mostbet3.org                   clicked_stayed
+[1] REJ 2x mono_other      mpshikshaportal.in             open_failed: Error: Page.goto: Navigation to "http://mpshikshaportal.i
+[0] OK  4x bait            mostbetbd2login.net            
+[3] REJ 4x mono_other      mostbetbd2.app                 clicked_stayed
+[5] REJ 4x mono_other      mostbetbd3.app                 clicked_stayed
+[2] REJ 4x bait            mostbetbdlogin.net             clicked_stayed

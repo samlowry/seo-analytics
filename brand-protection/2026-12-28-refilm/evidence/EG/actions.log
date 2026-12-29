@@ -89,3 +89,43 @@
   -- attempt cta2: link_not_found
        6.0s open http://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/ → HTTP 200, https://xn--igbhb6b1ejmbcpbuh.com/platform/mostbet/
        9.1s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet الاردن - Mostbet العاب ربح المال في الأردن'
+== aviator-eg.com [mb_page_other] → ACCEPTED
+  -- attempt link0: landed
+      43.2s open https://aviator-eg.com/platform/mostbet/ → HTTP 200, https://aviator-eg.com/platform/mostbet/
+      46.4s link https://aviator-eg.com/go/Melbet (scan: Melbet) found: 'العب الان'
+      50.7s click at 790,333
+      74.3s left the site → https://melbetegypt.com/en?tag=d_4799696m_53523c_
+      74.3s landing: other_gambling Melbet (fields:MelBet)
+== mightytips.tv [mb_page_other] → REJECTED: link_not_found: no element with https://redchips.co/affiliates/?btag=2729952
+  -- attempt link0: link_not_found
+      35.0s open https://mightytips.tv/ → HTTP 200, https://mightytips.tv/
+      46.5s link https://refpa96317.com/L?tag=d_3843862m_64485c_&site=3843862&ad=64485 (scan: WinWinBet) not on the page now; page now: other_gambling MightyTips, title 'أفضل مواقع مراهنات عالمية وبرنامج المراهنات 2026'
+  -- attempt link1: link_not_found
+      23.9s open https://mightytips.tv/ → HTTP 200, https://mightytips.tv/
+      35.7s link https://coldb2.com/HrKrDX5G (scan: coldbet1f.com) not on the page now; page now: other_gambling MightyTips, title 'أفضل مواقع مراهنات عالمية وبرنامج المراهنات 2026'
+  -- attempt link2: link_not_found
+      17.7s open https://mightytips.tv/ → HTTP 200, https://mightytips.tv/
+      29.5s link https://redirspinner.com/2o5w?extid={subid}&p=%2Fregistration%3Ftype%3Dfast%26bonus%3DSPORT (scan: Spinbetter) not on the page now; page now: other_gambling MightyTips, title 'أفضل مواقع مراهنات عالمية وبرنامج المراهنات 2026'
+  -- attempt link3: link_not_found
+      20.8s open https://mightytips.tv/ → HTTP 200, https://mightytips.tv/
+      32.6s link https://partner.10betaffiliates.com/visit/?bta=85&nci=5382&utm_campaign=Egypttracking (scan: via partner.10betaffiliates.com) not on the page now; page now: other_gambling MightyTips, title 'أفضل مواقع مراهنات عالمية وبرنامج المراهنات 2026'
+  -- attempt link4: link_not_found
+       5.8s open https://mightytips.tv/ → HTTP 200, https://mightytips.tv/
+      17.6s link https://redchips.co/affiliates/?btag=2729952 (scan: redchips.info) not on the page now; page now: other_gambling MightyTips, title 'أفضل مواقع مراهنات عالمية وبرنامج المراهنات 2026'
+== topcasinoegypt.com [mb_page_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: link_not_found
+      24.8s open https://topcasinoegypt.com/ → HTTP 200, https://topcasinoegypt.com/
+      36.3s link https://betandwin.best/kFFwBm (scan: Vavada) not on the page now; page now: other_gambling كازينو مصر أونلاين, title 'كازينو مصر أونلاين | التراخيص ومراجعة المدفوعات'
+  -- attempt cta0: clicked_stayed
+      32.0s open https://topcasinoegypt.com/ → HTTP 200, https://topcasinoegypt.com/
+      34.7s call to action #1: 'TopCasinoEgypt 🇪🇬'
+      39.3s click at 1151,34
+      78.5s stayed on the site: https://topcasinoegypt.com/
+  -- attempt cta1: clicked_stayed
+      10.7s open https://topcasinoegypt.com/ → HTTP 200, https://topcasinoegypt.com/
+      13.4s call to action #2: 'PlayOJO مصر'
+      20.8s click at 468,316
+      60.0s stayed on the site: https://topcasinoegypt.com/playojo/index.html
+  -- attempt cta2: link_not_found
+       7.2s open https://topcasinoegypt.com/ → HTTP 200, https://topcasinoegypt.com/
+      10.0s no call to action #3 on the page; page now: other_gambling كازينو مصر أونلاين, title 'كازينو مصر أونلاين | التراخيص ومراجعة المدفوعات'

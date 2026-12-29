@@ -33,3 +33,23 @@
       13.4s click at 640,179
       51.0s left the site → https://tot-bet24.com/?stag=189171_6b32b711face2f29bc9c64a8&cmp=516992&prm=583371&tr_src=seo&tracking_link=http://totbet
       51.1s landing: other_gambling THOTH BET (gambling_words_unrecognized)
+== mostbet-tajik.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      24.6s open https://mostbet-tajik.com/ → HTTP 200, https://mostbet-tajik.com/
+      35.3s link https://mostbet-tajik.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet Точикистон: Казино & Бонус 2026'
+  -- attempt cta0: clicked_stayed
+       5.7s open https://mostbet-tajik.com/ → HTTP 200, https://mostbet-tajik.com/
+       8.4s call to action #1: 'Казинои Онлайн'
+      12.5s click at 570,35
+      51.8s stayed on the site: https://mostbet-tajik.com/casino
+  -- attempt cta1: clicked_stayed
+       6.3s open https://mostbet-tajik.com/ → HTTP 200, https://mostbet-tajik.com/
+       9.0s call to action #2: 'Бонусҳои'
+      13.2s click at 302,35
+      52.4s stayed on the site: https://mostbet-tajik.com/bonus
+  -- attempt cta2: landed
+       6.8s open https://mostbet-tajik.com/ → HTTP 200, https://mostbet-tajik.com/
+       9.6s call to action #3: 'Ба бонус ҳамроҳ шавед'
+      15.1s click at 640,203
+      27.1s left the site → https://tot-bet24.com/?stag=189171_6b3326b24f8d7bf2ec0ba4bd&cmp=516992&prm=583371&tr_src=seo&tracking_link=http://totbet
+      27.2s landing: other_gambling THOTH BET (gambling_words_unrecognized)

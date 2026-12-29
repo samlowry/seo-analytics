@@ -3,3 +3,7 @@
   alias(globals(), "camoucore.camoucat")
 exit IP for geoip: 102.218.103.10
 [1] REJ 4x mono_other      ng-mostbet.com                 landed on non_gambling
+0 to record, 5 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 102.218.103.10

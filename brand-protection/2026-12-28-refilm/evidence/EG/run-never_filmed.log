@@ -9,3 +9,11 @@ exit IP for geoip: 188.214.122.92
 [1] REJ 4x mb_page_other   mightytips.tv                  open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [0] REJ 4x mb_page_other   topcasinoegypt.com             open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [1] REJ 6x mb_page_other   xn--igbhb6b1ejmbcpbuh.com      link_not_found: no call to action #3
+3 to record, 4 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 188.214.122.88
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[5] OK  1x mb_page_other   aviator-eg.com                 
+[2] REJ 5x mb_page_other   mightytips.tv                  link_not_found: no element with https://redchips.co/affiliates/?btag=2
+[3] REJ 4x mb_page_other   topcasinoegypt.com             link_not_found: no call to action #3

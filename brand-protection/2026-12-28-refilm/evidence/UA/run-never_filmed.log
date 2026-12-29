@@ -12,3 +12,15 @@ exit IP for geoip: 149.88.110.43
 [0] REJ 4x mono_other      porohobot.net                  open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [1] REJ 4x mono_other      stilnaya-svadba.com.ua         open_failed: Error: Page.goto: NS_ERROR_NET_RESET
 [0] REJ 4x mono_other      webtelegram.net                open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+7 to record, 5 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 149.88.110.43
+[2] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[5] OK  4x mono_other      freeprogs.kiev.ua              
+[3] OK  3x mono_other      multiplaz.com.ua               
+[4] OK  3x mono_other      oknatop.com.ua                 
+[0] OK  3x mono_other      porohobot.net                  
+[2] OK  3x mono_other      stilnaya-svadba.com.ua         
+[1] REJ 6x mb_page_other   kasino128.com                  link_not_found: no element with https://kasino128.com/play/first
+[5] OK  3x mono_other      webtelegram.net                

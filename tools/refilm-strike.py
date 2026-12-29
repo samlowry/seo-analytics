@@ -24,6 +24,7 @@ for f in sorted((S / 'evidence').glob('[A-Z][A-Z]/results.jsonl')):
           rows.append(dict(target=target, level='url' if page or d in pages else 'domain', domain=d, geo=f.parent.name, category=r['category'],
                            brand_at_end=(r.get('landing') or {}).get('brand') or '', final_url=r.get('final_url') or '',
                            video=f"{f.parent.name}/{r['files'].get('mp4', '')}", note=info.get(d, {}).get('checker_note', '')))
+rows = list({x['target']: x for x in rows}.values())
 rows.sort(key=lambda x: (x['level'], x['target']))
 with open(S / 'strike-draft.csv', 'w', newline='') as fh:
     w = csv.DictWriter(fh, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)

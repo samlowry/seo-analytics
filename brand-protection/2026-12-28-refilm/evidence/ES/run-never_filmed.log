@@ -6,3 +6,9 @@ exit IP for geoip: 149.102.236.198
 [1] OK  3x mono_other      mostbet-casino.it.com          
 [0] OK  1x mono_other      estetiplan.es                  
 [1] REJ 5x mono_other      mostbet-online-play.org        open_failed: Error: Page.goto: NS_ERROR_NET_RESET
+1 to record, 4 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 149.102.236.198
+[0] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[4] REJ 5x mono_other      mostbet-online-play.org        clicked_stayed

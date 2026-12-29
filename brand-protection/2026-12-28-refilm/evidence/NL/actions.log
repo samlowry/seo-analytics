@@ -53,3 +53,32 @@
       53.8s stayed on the site: https://mostbetnederland.net/register/
   -- attempt cta2: open_failed
        7.7s open http://mostbetnederland.net/ → failed: Error: Page.goto: NS_ERROR_NET_RESET
+== casino-mostbet-nl.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      15.0s open https://casino-mostbet-nl.com/ → HTTP 200, https://casino-mostbet-nl.com/
+      29.6s link https://luckylinktraff.com/oaodwfbad (scan: Luckygans) not on the page now; page now: mostbet Mostbet, title 'Mostbet Nederland: Casino, Bonussen, Sport & Snelle Crypto P'
+  -- attempt link1: link_not_found
+       7.4s open https://casino-mostbet-nl.com/ → HTTP 200, https://casino-mostbet-nl.com/
+      18.9s link https://gameingnews.com/SfPcBVV7 (scan: 🎰 Top Online Casino & Sports Betting) not on the page now; page now: mostbet Mostbet, title 'Mostbet Nederland: Casino, Bonussen, Sport & Snelle Crypto P'
+  -- attempt cta0: clicked_stayed
+       5.7s open https://casino-mostbet-nl.com/ → HTTP 200, https://casino-mostbet-nl.com/
+       9.1s call to action #1: 'Registreren'
+      13.4s click at 1190,69
+      52.5s stayed on the site: https://casino-mostbet-nl.com/registreren/
+  -- attempt cta1: landed
+       6.5s open https://casino-mostbet-nl.com/ → HTTP 200, https://casino-mostbet-nl.com/
+       9.9s call to action #2: 'CLAIM AANBOD\n→'
+      24.8s click at 933,663
+      52.0s new tab https://luckygans.com/nl/?stag=155393_6b33511a003e2061b3f9a07a&bt-path=/&http_referrer=https://casino-mostbet-nl.com/&tr → opened in the recorded page
+      62.5s left the site → https://luckygans.com/nl/?stag=155393_6b33511a003e2061b3f9a07a&bt-path=%2F&http_referrer=https%3A%2F%2Fcasino-mostbet-nl
+      62.6s landing: other_gambling Luckygans (gambling_words_unrecognized)
+== mostbetnederland.net [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      17.7s open https://mostbetnederland.net/ → HTTP 200, https://mostbetnederland.net/
+      29.7s link https://mostbetnederland.net/go/register (scan: Baxterbet) not on the page now; page now: mostbet Mostbet, title 'Mostbet: Online Casino & Sportweddenschappen NL'
+  -- attempt cta0: landed
+       6.6s open https://mostbetnederland.net/ → HTTP 200, https://mostbetnederland.net/
+       9.7s call to action #1: 'REGISTREREN'
+      14.0s click at 1175,40
+      23.9s left the site → https://www.foxslots2.com/?sign-up=modal
+      24.0s landing: other_gambling FoxSlots Casino: Play Best Online Crypto Casino with Bitcoin (gambling_words_unrecognized)

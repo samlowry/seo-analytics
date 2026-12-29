@@ -61,3 +61,13 @@
       19.0s click at 965,84
       44.3s left the site → https://1xlite-3074.pro/ta?tag=d_5333101m_97c_&utm_source=prizechiplk2026.top&utm_medium=organic&utm_campaign=LK-bonus
       44.4s landing: other_gambling 1xBet (fields:1xBet)
+== mostbet-srilank.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      18.1s open https://mostbet-srilank.com/ → HTTP 200, https://mostbet-srilank.com/
+      30.9s link https://mostbet-srilank.com/go/login (scan: Bine ați venit în Lobby-ul Cazinoului Online de la Winairlin) not on the page now; page now: mostbet Mostbet, title 'Mostbet Sri Lanka: Real Money Casino Gaming'
+  -- attempt cta0: landed
+      27.5s open https://mostbet-srilank.com/ → HTTP 200, https://mostbet-srilank.com/
+      30.0s call to action #1: 'SIGN UP'
+      34.2s click at 1167,35
+      78.8s left the site → https://tk45--tikitaka.com/en/registration?mid=235202_2195627&fluid=978725fc-3cd2-4486-94b7-8469de00d871&clickid=01MB08D
+      78.8s landing: other_gambling Tikitaka (gambling_words_unrecognized)

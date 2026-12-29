@@ -160,3 +160,118 @@
       26.6s click at 170,368
       37.1s left the site → https://luckyfvst.life/es-419/casino?sub1=e19s7l.10.r3vi
       37.2s landing: other_gambling Lucky Star (gambling_words_unrecognized)
+== mostbet-mex.com [mono_other] → ACCEPTED
+  -- attempt link0: link_not_found
+      31.6s open https://mostbet-mex.com/ → HTTP 200, https://mostbet-mex.com/
+      55.5s link https://mostbet-mex.com/go/register (scan: Bine ați venit în Lobby-ul Cazinoului Online de la Winairlin) not on the page now; page now: mostbet Mostbet, title 'Mostbet México: Casino y Apuestas en Línea'
+  -- attempt cta0: landed
+      25.8s open https://mostbet-mex.com/ → HTTP 200, https://mostbet-mex.com/
+      28.6s call to action #1: 'REGISTRARSE'
+      32.8s click at 1158,41
+      48.6s left the site → https://www.cafecasino.lv/login
+      56.7s landing: other_gambling Cafe Casino (gambling_words_unrecognized)
+== mx-mostbet.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      35.1s open https://mx-mostbet.com/ → HTTP 200, https://mx-mostbet.com/
+      46.0s link https://mx-mostbet.com/go/register (scan: Dobrodošli u Online Casino Lobby u Winairlines ✅) not on the page now; page now: mostbet Mostbet, title 'Mostbet México: Casino y Apuestas Online 2026'
+  -- attempt cta0: landed
+      25.0s open https://mx-mostbet.com/ → HTTP 200, https://mx-mostbet.com/
+      27.8s call to action #1: 'REGISTRARSE'
+      32.0s click at 1142,35
+      44.2s left the site → https://www.google.com/
+      52.2s landing: non_gambling Google (no_gambling_words)
+  -- attempt cta1: landed
+      22.8s open https://mx-mostbet.com/ → HTTP 200, https://mx-mostbet.com/
+      25.5s call to action #2: '¡Registra y Gana Bonos!'
+      31.6s click at 640,274
+      67.5s left the site → https://www.google.com/
+      75.6s landing: non_gambling Google (no_gambling_words)
+  -- attempt cta2: clicked_stayed
+       7.3s open https://mx-mostbet.com/ → HTTP 200, https://mx-mostbet.com/
+      10.1s call to action #3: 'Online Casino'
+      14.2s click at 503,35
+      53.3s stayed on the site: https://mx-mostbet.com/casino
+== mostbetcasino.info [bait] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      36.6s open https://mostbetcasino.info/ → HTTP 200, https://cn77casino.mx/
+      48.0s link https://c4.maxcloudlink.com/?ch=4CVQH&wid=11737 (scan: 17JL) not on the page now; page now: other_gambling CN77CASINO, title 'CN77CASINO - PLATAFORMA OFICIAL - 💲 - CN77CASINO.COM'
+  -- attempt cta0: clicked_stayed
+      24.4s open https://mostbetcasino.info/ → HTTP 200, https://cn77casino.mx/
+      27.3s call to action #1: 'Beautiful Bones\nPlay Now'
+      33.1s click at 525,678
+      72.5s stayed on the site: https://cn77casino.mx/download.html
+  -- attempt cta1: clicked_stayed
+       8.9s open https://mostbetcasino.info/ → HTTP 200, https://cn77casino.mx/
+      11.7s call to action #2: 'De Nueve a Cinco\nPlay Now'
+      18.5s click at 755,486
+      57.8s stayed on the site: https://cn77casino.mx/de_nueve_a_cinco.html
+  -- attempt cta2: clicked_stayed
+      24.8s open https://mostbetcasino.info/ → HTTP 200, https://cn77casino.mx/
+      27.6s call to action #3: 'PLAY NOW'
+      32.3s click at 789,360
+      71.5s stayed on the site: https://cn77casino.mx/play_game.html
+== mxmostbet.com [mono_other] → REJECTED: landed on non_gambling Un momento…
+  -- attempt link0: link_not_found
+      37.8s open https://mxmostbet.com/ → HTTP 200, https://www.mxmostbet.com/
+      49.3s link https://gy51p82.com/main/inicio?ch=5154 (scan: chido55.mx) not on the page now; page now: mostbet Mostbet, title 'Mostbet Login Oficial | Descarga la APK y las Mejores Slots'
+  -- attempt cta0: landed
+      23.6s open https://mxmostbet.com/ → HTTP 200, https://www.mxmostbet.com/
+      26.2s call to action #1: 'Registro'
+      30.4s click at 1195,34
+      30.9s new tab https://www.mxmostbet.com/tracking?action=click&flag=register&domain=www.mxmostbet.com&page=%2F&referrer= → opened in the recorded page
+      67.3s left the site → https://jugario.com/?ch=120002
+      75.3s landing: non_gambling Un momento… (no_gambling_words)
+  -- attempt cta1: landed
+       8.2s open https://mxmostbet.com/ → HTTP 200, https://www.mxmostbet.com/
+      10.9s call to action #2: '¡Únete y Comienza a Jugar!'
+      14.8s click at 640,310
+      15.2s new tab https://www.mxmostbet.com/tracking?action=click&flag=register&domain=www.mxmostbet.com&page=%2F&referrer= → opened in the recorded page
+      50.4s left the site → https://jugario.com/?ch=120002
+      58.5s landing: non_gambling Un momento… (no_gambling_words)
+  -- attempt cta2: landed
+      21.0s open https://mxmostbet.com/ → HTTP 200, https://www.mxmostbet.com/
+      23.7s call to action #3: 'Registrarse'
+      30.3s click at 488,403
+      30.7s new tab https://www.mxmostbet.com/tracking?action=click&flag=register&domain=www.mxmostbet.com&page=%2F&referrer= → opened in the recorded page
+      65.9s left the site → https://jugario.com/?ch=120002
+      74.0s landing: non_gambling Un momento… (no_gambling_words)
+== mostbetapp.info [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      38.2s open https://mostbetapp.info/ → HTTP 200, https://cn77casino.mx/
+      49.8s link https://c4.maxcloudlink.com/?ch=4CVQH&wid=11738 (scan: 17JL) not on the page now; page now: other_gambling CN77CASINO, title 'CN77CASINO - PLATAFORMA OFICIAL - 💲 - CN77CASINO.COM'
+  -- attempt cta0: clicked_stayed
+      26.9s open https://mostbetapp.info/ → HTTP 200, https://cn77casino.mx/
+      29.9s call to action #1: 'Beautiful Bones\nPlay Now'
+      35.3s click at 525,360
+      74.6s stayed on the site: https://cn77casino.mx/beautiful_bones.html
+  -- attempt cta1: clicked_stayed
+       8.9s open https://mostbetapp.info/ → HTTP 200, https://cn77casino.mx/
+      11.8s call to action #2: 'De Nueve a Cinco\nPlay Now'
+      16.9s click at 755,102
+      56.1s stayed on the site: https://cn77casino.mx/
+  -- attempt cta2: clicked_stayed
+      35.4s open https://mostbetapp.info/ → HTTP 200, https://cn77casino.mx/
+      38.3s call to action #3: 'PLAY NOW'
+      46.4s click at 789,35
+      85.6s stayed on the site: https://cn77casino.mx/
+== mxmostbetmexico.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: link_not_found
+      14.7s open https://mxmostbetmexico.com/ → HTTP 200, https://mxmostbetmexico.com/
+      26.3s link https://c1.maxcloudlink.com/?ch=2NGS6&wid=43182 (scan: 17JL) not on the page now; page now: mostbet Mostbet, title 'MXMOSTBETMEXICO - PLATAFORMA OFICIAL - 💰️ - MXMOSTBETMEXICO.'
+  -- attempt cta0: landed
+       7.7s open https://mxmostbetmexico.com/ → HTTP 200, https://mxmostbetmexico.com/
+      10.4s call to action #1: 'Registrarse'
+      15.6s click at 848,65
+      19.9s new tab https://jugario.com/?ch=120001&wid=43182 → opened in the recorded page
+      71.8s left the site → https://jugario.com/?ch=120001&wid=43182
+      79.9s landing: non_gambling Un momento… (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       7.6s open https://mxmostbetmexico.com/ → HTTP 200, https://mxmostbetmexico.com/
+      10.4s call to action #2: '📝\nREGISTRO'
+      24.5s click at 387,684
+      63.7s stayed on the site: https://mxmostbetmexico.com/
+  -- attempt cta2: clicked_stayed
+       7.2s open https://mxmostbetmexico.com/ → HTTP 200, https://mxmostbetmexico.com/
+       9.9s call to action #3: 'Lady of Avalon\nPlay Now'
+      16.8s click at 508,-33
+      56.1s stayed on the site: https://mxmostbetmexico.com/

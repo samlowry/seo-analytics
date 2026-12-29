@@ -107,3 +107,36 @@ exit IP for geoip: 72.251.222.11
 [1] OK  1x bait            tasptrio.org                   
 [0] REJ 6x mono_other      slotsmostbet-casino.com        link_not_found: no call to action #3
 [1] REJ 5x mono_other      zoomostbet.com                 link_not_found: no call to action #3
+27 to record, 118 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 72.251.222.11
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[2] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[5] OK  1x bait            mostbet-nepal.net              
+[1] REJ 5x mono_other      bd-mostbet-bangladesh.com      link_not_found: no call to action #3
+[3] REJ 5x mono_other      bd-mostbet-play.com            link_not_found: no call to action #3
+[4] REJ 6x mono_other      bet-mostbet-app.com            link_not_found: no call to action #3
+[0] REJ 5x mono_other      bd-mostbetcasino.com           clicked_stayed
+[2] REJ 4x mono_other      most-bet.pro                   clicked_stayed
+[5] REJ 4x mono_other      most-bet.vip                   clicked_stayed
+[1] REJ 4x mono_other      mostbet-app.app                clicked_stayed
+[3] REJ 4x mono_other      mostbet-app.club               clicked_stayed
+[2] REJ 4x mono_other      mostbet-bd.one                 clicked_stayed
+[0] REJ 4x mono_other      mostbet-bd-login.org           clicked_stayed
+[4] REJ 4x mono_other      mostbet-bd-1.app               clicked_stayed
+[5] REJ 4x mono_other      mostbet-bd2.vip                clicked_stayed
+[1] REJ 4x mono_other      mostbet-com-login.com          clicked_stayed
+[3] REJ 4x mono_other      mostbet-com-login.net          clicked_stayed
+[2] REJ 4x mono_other      mostbet.ws                     clicked_stayed
+[0] REJ 4x mono_other      mostbet1.bid                   clicked_stayed
+[4] REJ 4x mono_other      mostbet2.club                  clicked_stayed
+[1] REJ 4x mono_other      mostbetapp.bid                 clicked_stayed
+[5] REJ 4x mono_other      mostbet3.club                  clicked_stayed
+[3] REJ 4x mono_other      mostbetapp.co                  clicked_stayed
+[1] OK  2x mono_other      mostbetbet-bd.com              
+[2] REJ 4x mono_other      mostbetapp.pro                 clicked_stayed
+[0] REJ 4x mono_other      mostbetbd.bid                  clicked_stayed
+[4] REJ 4x mono_other      mostbetbd.vip                  clicked_stayed
+[5] REJ 4x mono_other      mostbetloginbd.net             clicked_stayed
+[3] REJ 5x mono_other      oasiseth.org                   clicked_stayed

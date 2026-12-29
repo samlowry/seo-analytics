@@ -32,3 +32,19 @@ exit IP for geoip: 146.70.142.131
 [1] REJ 2x mono_mixed      nukkadwala.co.in               open_failed: TimeoutError: Page.goto: Timeout 45000ms exceeded.
 [0] OK  1x mb_page_other   online-aviator-game-india.ink  
 [1] REJ 5x mono_other      opiomgallery.com               clicked_stayed
+11 to record, 29 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.142.131
+[5] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[0] OK  1x mb_page_other   onlinemarriageregistration.com 
+[3] OK  1x mb_page_other   online-aviator-game.ink        
+[5] REJ 1x bait            mostbet-et.com                 no other brand recognised on the page (mostbet Mostbet)
+[4] REJ 4x mono_other      mostbetwagering.com            clicked_stayed
+[1] OK  5x mono_other      angolaembassyindia.com         
+[3] REJ 4x mono_other      mostbetindia.info              clicked_stayed
+[5] REJ 2x mono_mixed      nukkadwala.co.in               landed on mostbet Mostbet
+[2] REJ 5x mb_page_other   aviatorgamecrash.com           clicked_stayed
+[4] OK  1x mb_page_other   online-aviator-game-india.ink  
+[0] REJ 5x mono_other      bengalistories.in              landed on non_gambling Loading https://ofoyru.com/xHzF?sub1=dcpmh0o790
+[1] REJ 5x mono_other      opiomgallery.com               clicked_stayed
