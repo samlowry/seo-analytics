@@ -226,6 +226,8 @@ def attempts(p: dict) -> list:
     """What to try, in order, until one recording passes the check."""
     if p["kind"] == "click":
         out = [("link", i) for i in range(len(p["targets"])) for _ in range(LINK_TRIES)]
+        if p.get("cta_text"):
+            out += [("text", 0)] * 2
         if p["cta_ok"]:
             out += [("cta", k) for k in range(CTA_TRIES)]
         return out[:MAX_ATTEMPTS]
@@ -275,6 +277,90 @@ async def bot_check(page):
 
 def own(h: str, sites) -> bool:
     return any(h == x or h.endswith("." + x) for x in sites)
+
+
+COVER = r"""
+() => {  // what lies over the picked button; if it is a window of the site (18+, cookies, promo), find its way out
+  const el = document.querySelector('[data-ev-pick]'); if (!el) return { free: true };
+  const r = el.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2;
+  const h = document.elementFromPoint(x, y);
+  if (h && (h === el || el.contains(h) || h.contains(el) && !/fixed|sticky/.test(getComputedStyle(h).position))) return { free: true };
+  if (!h) return { free: false, off: true };
+  let box = h;
+  for (let e = h; e && e !== document.body && e !== document.documentElement; e = e.parentElement)
+    if (/fixed|sticky|absolute/.test(getComputedStyle(e).position) || e.matches('dialog, [role=dialog], [aria-modal=true]')) box = e;
+  const vis = b => { const q = b.getBoundingClientRect(); if (q.width < 6 || q.height < 6) return false;
+    const t = document.elementFromPoint(q.x + q.width / 2, q.y + q.height / 2); return t && (t === b || b.contains(t) || t.contains(b)) };
+  const say = b => (b.innerText || b.value || '').trim();
+  const lab = b => [b.getAttribute('aria-label'), b.title, b.id, typeof b.className === 'string' ? b.className : ''].join(' ');
+  const yes = /^(yes|да|ja|sí|si|sim|oui|evet|ha|tak|ano)(?![\p{L}\p{N}])|18|^(i agree|agree|accept|allow|ok|okay|got it|enter|confirm|соглас|принять|принимаю|хорошо|понятно|подтвер|aceptar|acepto|entendido|aceitar|accepter|akzeptieren|alle akzeptieren|zustimmen|elfogad|kabul|qabul|akceptuj|zgadzam|souhlas)/iu;
+  const no = /^(×|✕|✖|x|close|закрыть|cerrar|fermer|schließen|schliessen|fechar|kapat|zamknij|no thanks|later|not now|skip|нет, спасибо|позже|decline|reject|отклонить)$/i;
+  const all = [...document.querySelectorAll('button, a, [role=button], [onclick], input[type=button], input[type=submit], [class*=close i], [id*=close i], [aria-label*=close i], svg')]
+    .filter(b => vis(b) && (box.contains(b) || b.closest('dialog, [role=dialog], [aria-modal=true]')))
+    .filter(b => !(b.tagName === 'A' && b.hostname && b.hostname !== location.hostname));
+  const b = all.find(b => yes.test(say(b)) && say(b).length < 40) || all.find(b => no.test(say(b))) ||
+    all.find(b => /close|dismiss|закры/i.test(lab(b)) && say(b).length < 15);
+  if (!b) return { free: false };
+  document.querySelectorAll('[data-ev-cover]').forEach(e => e.removeAttribute('data-ev-cover'));
+  b.setAttribute('data-ev-cover', '1');
+  const q = b.getBoundingClientRect();
+  return { free: false, text: say(b).slice(0, 30) || 'close', x: q.x + q.width / 2, y: q.y + q.height / 2 };
+}
+"""
+
+BYTEXT = r"""
+(text) => {  // a script button with no address of its own: find it by its words
+  const n = s => (s || '').replace(/\s+/g, ' ').trim().toLowerCase(), t = n(text);
+  const vis = el => { const r = el.getBoundingClientRect(); return r.width > 20 && r.height > 10 && getComputedStyle(el).visibility !== 'hidden' };
+  const els = [...document.querySelectorAll('a, button, [role=button], [onclick], [class*=btn i], [class*=button i]')].filter(vis);
+  const el = els.find(e => n(e.innerText || e.value) === t) || els.find(e => n(e.innerText).includes(t) && e.innerText.length < 80);
+  if (!el) return null;
+  document.querySelectorAll('[data-ev-pick]').forEach(e => e.removeAttribute('data-ev-pick'));
+  el.setAttribute('data-ev-pick', '1');
+  return { visible: true, n: 1, text: (el.innerText || '').trim().slice(0, 60), how: 'text' };
+}
+"""
+
+
+async def press(page, st, vp, log, tag=""):
+    """Click the picked button the way a visitor does: close the site's own window over it (18+, cookies, promo) first."""
+    el = page.locator("[data-ev-pick]").first
+    for _ in range(4):
+        await wheel_to(page, el, vp)
+        await page.wait_for_timeout(1200)
+        c = await page.evaluate(COVER)
+        if c["free"] or not c.get("text"):
+            break
+        log(f"{tag}a window of the site covers the button; press {c['text']!r}")
+        await glide(page, st, c["x"], c["y"], 600)
+        await page.mouse.click(c["x"], c["y"])
+        await page.wait_for_timeout(1500)
+    box = await el.bounding_box()
+    if c["free"] and box and box["width"] > 0:
+        x, y = box["x"] + box["width"] / 2, box["y"] + box["height"] / 2
+        await glide(page, st, x, y)
+        await page.wait_for_timeout(900)
+        await page.mouse.click(x, y)
+        log(f"{tag}click at {x:.0f},{y:.0f}")
+    else:
+        await el.evaluate("e => e.click()")
+        log(f"{tag}click by script (the button is covered or off the screen)")
+
+
+async def press_and_leave(page, st, vp, sites, log, tag="", ms=20_000) -> bool:
+    """press(); if the page stayed (the first click opened a window: age check, promo), close it and press once more."""
+    url = page.url
+    await press(page, st, vp, log, tag)
+    if await left_site(page, sites, 7000):
+        return True
+    try:
+        if page.url == url and await page.locator("[data-ev-pick]").count():
+            if not (await page.evaluate(LEAVE)):
+                log(f"{tag}the page stayed; second press")
+                await press(page, st, vp, log, tag)
+    except Exception:  # noqa: BLE001
+        pass  # the page is on its way out
+    return await confirm_leave(page, st, sites, log, ms)
 
 
 LEAVE = r"""
@@ -537,6 +623,8 @@ async def landing(page, sites) -> dict:
             if b and b != "Mostbet":
                 d = {**d, "brand": b, "evidence": (d.get("evidence") or "") + " brand_from_contacts"}
                 break
+    if d["kind"] == "non_gambling" and re.fullmatch(r"1win|1xbet|melbet|megapari|linebet|betwinner|pin-?up|parimatch|glory casino|22bet|bc\.game", (d.get("brand") or ""), re.I):
+        d = {**d, "kind": "other_gambling"}  # a known casino whose page has no word of the dictionary (Arabic 1win)
     if d["kind"] != "mostbet" and lb.brand_of_host(host(page.url)) == "Mostbet":
         d = {**d, "kind": "mostbet", "brand": "Mostbet"}
     return {"kind": d["kind"], "brand": d.get("brand", ""), "evidence": d.get("evidence", ""), "pid": d.get("pid", "")}
@@ -549,6 +637,8 @@ def verdict(res: dict) -> str:
         return "error page: " + res["error_page"]
     st = res["status"]
     L = res.get("landing") or {}
+    if re.search(r"attention required|just a moment", res.get("final_title") or "", re.I):
+        return "landed on a block page (Cloudflare), the brand is not on the frame"
     if st in ("landed",):
         if L.get("kind") == "other_gambling" and L.get("brand") != "Mostbet":
             return ""
@@ -749,6 +839,13 @@ async def record(browser, p, att, tmp: Path, start: str):
                     return res
                 log(f"link {tg['url'][:100]} (scan: {tg['brand']}) found: {info['text']!r}"
                     + ("" if info["visible"] else ", not visible"))
+            elif how == "text":
+                info = await page.evaluate(BYTEXT, p["cta_text"])
+                if not info:
+                    res.update(status="link_not_found", note=f"no button {p['cta_text']!r}")
+                    log(f"no button {p['cta_text']!r} on the page; {await page_now(page)}")
+                    return res
+                log(f"button {info['text']!r}")
             else:
                 info = await page.evaluate(CTA, idx)
                 if not info:
@@ -759,19 +856,7 @@ async def record(browser, p, att, tmp: Path, start: str):
             el = page.locator("[data-ev-pick]").first
             await el.evaluate("e => { e.removeAttribute('target'); e.style.outline = '3px solid #e11d48';"
                               " e.style.outlineOffset = '2px' }")
-            await wheel_to(page, el, vp)
-            await page.wait_for_timeout(1200)
-            box = await el.bounding_box()
-            if box and box["width"] > 0:
-                x, y = box["x"] + box["width"] / 2, box["y"] + box["height"] / 2
-                await glide(page, st, x, y)
-                await page.wait_for_timeout(900)
-                await page.mouse.click(x, y)
-                log(f"click at {x:.0f},{y:.0f}")
-            else:
-                await el.evaluate("e => e.click()")
-                log("click by script (element has no box)")
-            moved = await confirm_leave(page, st, sites, log)
+            moved = await press_and_leave(page, st, vp, sites, log)
             if moved:
                 await bot_check(page)
             await settle(page, 6000)
@@ -800,19 +885,7 @@ async def record(browser, p, att, tmp: Path, start: str):
                     el = page.locator("[data-ev-pick]").first
                     await el.evaluate("e => { e.removeAttribute('target'); e.style.outline = '3px solid #e11d48';"
                                       " e.style.outlineOffset = '2px' }")
-                    await wheel_to(page, el, vp)
-                    await page.wait_for_timeout(1200)
-                    box = await el.bounding_box()
-                    if box and box["width"] > 0:
-                        x, y = box["x"] + box["width"] / 2, box["y"] + box["height"] / 2
-                        await glide(page, st, x, y)
-                        await page.wait_for_timeout(900)
-                        await page.mouse.click(x, y)
-                        log(f"second step: click at {x:.0f},{y:.0f}")
-                    else:
-                        await el.evaluate("e => e.click()")
-                        log("second step: click by script")
-                    moved2 = await confirm_leave(page, st, sites2, log, 15_000)
+                    moved2 = await press_and_leave(page, st, vp, sites2, log, "second step: ", 15_000)
                     if moved2:
                         break
                     log(f"second step: stayed on {mid}: {page.url[:100]}")
@@ -868,7 +941,7 @@ async def record(browser, p, att, tmp: Path, start: str):
 
 
 PROXY = None  # (host, port) of the SOCKS proxy, set in main()
-STALL_S = 600
+STALL_S = 1500
 PROGRESS = Path("/tmp/evidence-progress.txt")  # readable without root: sites done, accepted, rejected, requeued
 
 
