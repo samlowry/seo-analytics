@@ -3084,3 +3084,1419 @@
       24.3s new tab https://ddd7dj.org/MPNB4gYP?p=cros&z=SEO&a=DAFF → opened in the recorded page
       34.6s left the site → https://glory.casino/?b=1&lang=EN&currency=SGD&clid=01a2c391-11a7-7717-8775-157e90458ee0&utm_source=9987&utm_medium=ab&u
       43.0s landing: other_gambling Glory (fields:Glory Casino)
+== cricketworld.com [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      36.4s open https://www.cricketworld.com/betting-reviews/mostbet.htm (referer Google) → HTTP 200, https://www.cricketworld.com/betting-reviews/mostbet.htm
+      41.3s link https://www.cricketworld.com/site/switch/7577/ (scan: bet365) found: ''
+      45.8s click at 52,101
+      85.2s stayed on the site: https://www.cricketworld.com/betting-reviews/mostbet.htm
+  -- attempt link0: clicked_stayed
+      16.5s open https://www.cricketworld.com/betting-reviews/mostbet.htm (referer Google) → HTTP 200, https://www.cricketworld.com/betting-reviews/mostbet.htm
+      20.7s link https://www.cricketworld.com/site/switch/7577/ (scan: bet365) found: ''
+      25.4s click at 52,101
+      64.7s stayed on the site: https://www.cricketworld.com/betting-reviews/mostbet.htm
+  -- attempt link1: clicked_stayed
+      27.0s open https://www.cricketworld.com/betting-reviews/mostbet.htm (referer Google) → HTTP 200, https://www.cricketworld.com/betting-reviews/mostbet.htm
+      31.9s link /site/switch/7577/ (scan: bet365) found: ''
+      36.5s click at 52,101
+      76.6s stayed on the site: https://www.cricketworld.com/betting-reviews/mostbet.htm
+  -- attempt link1: clicked_stayed
+      29.4s open https://www.cricketworld.com/betting-reviews/mostbet.htm (referer Google) → HTTP 200, https://www.cricketworld.com/betting-reviews/mostbet.htm
+      34.3s link /site/switch/7577/ (scan: bet365) found: ''
+      39.0s click at 52,101
+      78.2s stayed on the site: https://www.cricketworld.com/betting-reviews/mostbet.htm
+== dust2.in [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: landed
+      28.1s open https://www.dust2.in/betting/sites/mostbet (referer Google) → HTTP 200, https://www.dust2.in/betting/sites/mostbet
+      32.1s link https://goto.dust2.in/goto/stake-com (scan: Stake, stake.ac; рядом PariPesa (paripesa-ind.com), 1xBet, 4) found: ''
+      36.2s click at 955,84
+      78.6s left the site → https://stake.ac/?c=DXqZ7Lrs&offer=stkdst&__cf_chl_rt_tk=CiY94-OTHrjvQYCWwvSbL2UdDv5xRzvduYu_Uvs64L4aaAFNLthTVNUehMY2cAr
+      86.7s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt link0: landed
+      11.9s open https://www.dust2.in/betting/sites/mostbet (referer Google) → HTTP 200, https://www.dust2.in/betting/sites/mostbet
+      16.1s link https://goto.dust2.in/goto/stake-com (scan: Stake, stake.ac; рядом PariPesa (paripesa-ind.com), 1xBet, 4) found: ''
+      20.3s click at 955,84
+      83.5s left the site → https://stake.ac/?c=DXqZ7Lrs&offer=stkdst
+      91.5s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt link1: landed
+       6.4s open https://www.dust2.in/betting/sites/mostbet (referer Google) → HTTP 200, https://www.dust2.in/betting/sites/mostbet
+      10.9s link /goto/stake-com (scan: Stake, stake.ac; рядом PariPesa (paripesa-ind.com), 1xBet, 4) found: ''
+      14.5s click at 955,84
+      76.7s left the site → https://stake.ac/?c=DXqZ7Lrs&offer=stkdst
+      84.8s landing: non_gambling Just a moment... (no_gambling_words)
+  -- attempt link1: clicked_stayed
+       6.0s open https://www.dust2.in/betting/sites/mostbet (referer Google) → HTTP 200, https://www.dust2.in/betting/sites/mostbet
+      10.4s link /goto/stake-com (scan: Stake, stake.ac; рядом PariPesa (paripesa-ind.com), 1xBet, 4) found: ''
+      14.8s click at 955,234
+      54.2s stayed on the site: https://www.dust2.in/betting/sites/mostbet
+== electroncart.in [url_page] → REJECTED: landed on non_gambling SOLIDUS. Solidarity in European Societies
+  -- attempt link0: landed
+      18.1s open https://electroncart.in/mostbet-deposit-methods-limits-bonus-how-to-make-step-by-step-guide/ (referer Google) → HTTP 200, https://electroncart.in/mostbet-deposit-methods-limits-bonus-how-to-make-step-by-step-guide/
+      23.6s link https://solidush2020.eu/ (scan: Glory Casino (по подписи), solidush2020.eu) found: 'ক্যাসিনো গ্লোরি'
+      29.8s click at 106,698
+      63.8s left the site → https://solidush2020.eu/
+      63.9s landing: non_gambling SOLIDUS. Solidarity in European Societies (no_gambling_words)
+  -- attempt link0: landed
+      35.9s open https://electroncart.in/mostbet-deposit-methods-limits-bonus-how-to-make-step-by-step-guide/ (referer Google) → HTTP 200, https://electroncart.in/mostbet-deposit-methods-limits-bonus-how-to-make-step-by-step-guide/
+      41.4s link https://solidush2020.eu/ (scan: Glory Casino (по подписи), solidush2020.eu) found: 'ক্যাসিনো গ্লোরি'
+      47.6s click at 106,698
+      81.3s left the site → https://solidush2020.eu/
+      81.4s landing: non_gambling SOLIDUS. Solidarity in European Societies (no_gambling_words)
+  -- attempt link1: landed
+      30.3s open https://electroncart.in/mostbet-deposit-methods-limits-bonus-how-to-make-step-by-step-guide/ (referer Google) → HTTP 200, https://electroncart.in/mostbet-deposit-methods-limits-bonus-how-to-make-step-by-step-guide/
+      36.6s link solidush2020.eu (scan: Glory Casino (по подписи), solidush2020.eu) found: 'ক্যাসিনো গ্লোরি'
+      43.3s click at 106,698
+      66.3s left the site → https://solidush2020.eu/
+      66.3s landing: non_gambling SOLIDUS. Solidarity in European Societies (no_gambling_words)
+  -- attempt link1: landed
+       8.8s open https://electroncart.in/mostbet-deposit-methods-limits-bonus-how-to-make-step-by-step-guide/ (referer Google) → HTTP 200, https://electroncart.in/mostbet-deposit-methods-limits-bonus-how-to-make-step-by-step-guide/
+      14.5s link solidush2020.eu (scan: Glory Casino (по подписи), solidush2020.eu) found: 'ক্যাসিনো গ্লোরি'
+      20.8s click at 106,698
+      51.7s left the site → https://solidush2020.eu/
+      51.8s landing: non_gambling SOLIDUS. Solidarity in European Societies (no_gambling_words)
+== mostbet-apks.com [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt cta0: clicked_stayed
+      11.1s open https://mostbet-apks.com/ (referer Google) → HTTP 200, https://mostbet-apks.com/
+      15.3s call to action #1: 'Registration'
+      19.6s click at 143,347
+      57.1s new tab https://tzcwzdmb.com/casino?registration=1&cid=8585208321&pid=496223&sip=0 → opened in the recorded page
+      59.5s stayed on the site: https://tzcwzdmb.com/casino?registration=1&cid=8585208321&pid=496223&sip=0
+  -- attempt cta1: clicked_stayed
+      37.3s open https://mostbet-apks.com/ (referer Google) → HTTP 200, https://mostbet-apks.com/
+      41.8s call to action #2: 'Registration'
+      47.2s click at 313,36
+      86.6s stayed on the site: https://mostbet-apks.com/registration/
+  -- attempt cta2: landed
+      21.4s open https://mostbet-apks.com/ (referer Google) → HTTP 200, https://mostbet-apks.com/
+      24.9s call to action #3: 'Download Mostbet APK\nfor Android'
+      29.0s click at 197,285
+      35.1s new tab https://tzcwzdmb.com/casino?registration=1&cid=8585215605&pid=496223&sip=0 → opened in the recorded page
+      44.5s left the site → https://tzcwzdmb.com/casino?registration=1&cid=8585215605&pid=496223&sip=0
+      52.7s landing: mostbet Mostbet (name_only_weak)
+== bookmaker-mostbet.in [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      37.1s open https://bookmaker-mostbet.in/register/ (referer Google) → HTTP 200, https://bookmaker-mostbet.in/register/
+      43.2s link https://bookmaker-mostbet.in/145/yxvm (scan: ) found: ''
+      47.8s click at 894,83
+      87.1s stayed on the site: https://bookmaker-mostbet.in/register/
+  -- attempt link0: clicked_stayed
+      12.9s open https://bookmaker-mostbet.in/register/ (referer Google) → HTTP 200, https://bookmaker-mostbet.in/register/
+      19.7s link https://bookmaker-mostbet.in/145/yxvm (scan: ) found: ''
+      24.4s click at 894,83
+      64.7s stayed on the site: https://bookmaker-mostbet.in/register/
+  -- attempt link1: clicked_stayed
+      24.8s open https://bookmaker-mostbet.in/register/ (referer Google) → HTTP 200, https://bookmaker-mostbet.in/register/
+      31.4s link /145/yxvm (scan: ) found: ''
+      36.0s click at 894,83
+      76.1s stayed on the site: https://ccdnti.com/?registration=1&cid=8585209761&pid=35818&sip=0
+  -- attempt link1: landed
+      28.5s open https://bookmaker-mostbet.in/register/ (referer Google) → HTTP 200, https://bookmaker-mostbet.in/register/
+      35.1s link /145/yxvm (scan: ) found: ''
+      39.9s click at 894,83
+      51.1s left the site → https://ccdnti.com/?registration=1&cid=8585212153&pid=35818&sip=0
+      59.2s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta0: clicked_stayed
+      12.5s open https://bookmaker-mostbet.in/register/ (referer Google) → HTTP 200, https://bookmaker-mostbet.in/register/
+      19.2s call to action #1: 'How to register'
+      23.9s click at 325,158
+      63.2s stayed on the site: https://bookmaker-mostbet.in/register/
+  -- attempt cta1: clicked_stayed
+      10.8s open https://bookmaker-mostbet.in/register/ (referer Google) → HTTP 200, https://bookmaker-mostbet.in/register/
+      17.0s call to action #2: 'Mobile applications'
+      21.5s click at 476,158
+      60.7s stayed on the site: https://bookmaker-mostbet.in/mobile-applications-mostbet/
+  -- attempt cta2: clicked_stayed
+       9.8s open https://bookmaker-mostbet.in/register/ (referer Google) → HTTP 200, https://bookmaker-mostbet.in/register/
+      16.6s call to action #3: 'Bonus system'
+      21.2s click at 621,158
+      60.7s stayed on the site: https://bookmaker-mostbet.in/bonus/
+== mostbet-bd.us.com [mono_other] → REJECTED: error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt cta0: landed
+      27.0s open https://www.mostbet-bd.us.com/ (referer Google) → HTTP 200, https://www.mostbet-bd.us.com/
+      30.3s call to action #1: 'REGISTER AT MOSTBET'
+      34.5s click at 1117,302
+      48.3s left the site → https://tzcwzdmb.com/?registration=1&cid=8585215535&pid=37776&sip=0
+      56.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta1: landed
+      12.0s open https://www.mostbet-bd.us.com/ (referer Google) → HTTP 200, https://www.mostbet-bd.us.com/
+      15.0s call to action #2: 'SIGN UP'
+      19.9s click at 967,30
+      46.2s left the site → https://tzcwzdmb.com/?registration=1&cid=8585218195&pid=37776&sip=0
+      54.3s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta2: error
+      10.9s open https://www.mostbet-bd.us.com/ (referer Google) → HTTP 200, https://www.mostbet-bd.us.com/
+      13.7s call to action #3: 'PLAY NOW'
+      20.5s click at 640,121
+      47.2s left the site → https://tzcwzdmb.com/?registration=1&cid=8585220421&pid=37776&sip=0
+      55.3s landing: mostbet Mostbet (name_only_weak)
+      70.4s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+== arcarrierpoint.net [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      38.4s open https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/ (referer Google) → HTTP 200, https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+      42.4s link https://ufabet.forsale/ (scan: UFABET, ufabet.forsale) found: 'ufa login'
+      47.0s click at 1148,2818
+      86.3s stayed on the site: https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+  -- attempt link0: clicked_stayed
+      14.5s open https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/ (referer Google) → HTTP 200, https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+      18.4s link https://ufabet.forsale/ (scan: UFABET, ufabet.forsale) found: 'ufa login'
+      23.7s click at 1148,379
+      63.0s stayed on the site: https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+  -- attempt link1: clicked_stayed
+      25.9s open https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/ (referer Google) → HTTP 200, https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+      30.1s link ufabet.forsale (scan: UFABET, ufabet.forsale) found: 'ufa login'
+      34.7s click at 1148,2801
+      75.1s stayed on the site: https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+  -- attempt link1: clicked_stayed
+      28.9s open https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/ (referer Google) → HTTP 200, https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+      32.4s link ufabet.forsale (scan: UFABET, ufabet.forsale) found: 'ufa login'
+      37.0s click at 1148,2683
+      76.2s stayed on the site: https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+  -- attempt cta0: clicked_stayed
+      28.3s open https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/ (referer Google) → HTTP 200, https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+      32.3s call to action #1: 'The Evolution of Game Testing and Quality Assurance in Onlin'
+      36.8s click at 365,2753
+      76.1s stayed on the site: https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+  -- attempt cta1: clicked_stayed
+      17.1s open https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/ (referer Google) → HTTP 200, https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+      20.8s call to action #2: 'AUDI108 Login Aman: Tips Melindungi Akun Game Online'
+      26.3s click at 293,2811
+      65.7s stayed on the site: https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+  -- attempt cta2: clicked_stayed
+      17.7s open https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/ (referer Google) → HTTP 200, https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+      21.6s call to action #3: 'Why Casinos Release Seasonal Slots'
+      26.2s click at 224,2762
+      65.6s stayed on the site: https://arcarrierpoint.net/mostbet-promo-codes-bangladesh/
+== mostbethub.com [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      20.6s open https://mostbethub.com/ (referer Google) → HTTP 200, https://mostbethub.com/
+      26.4s link https://refpa27053.com/L?tag=d_5808236m_103301c_&site=5808236&ad=103301 (scan: LILBET, lil.bet) found: 'Win up to 175,000!\nFree bonus!'
+      30.7s click at 434,38
+      44.7s left the site → https://lil.bet/bg/registration?type=fast&bonus=SPORT&tag=d_5808236m_103301c_
+      52.8s landing: other_gambling lilbet (gambling_words_unrecognized)
+== mostbet-bonus.in [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: landed
+      10.4s open https://mostbet-bonus.in/registration/ (referer Google) → HTTP 200, https://mostbet-bonus.in/registration/
+      15.5s link https://jwqp816kmst.com/MTKS (scan: ) found: ''
+      20.6s click at 1065,332
+      42.6s left the site → https://jwqp816kmst.com/MTKS
+      42.6s landing: non_gambling Problem loading page (no_gambling_words)
+  -- attempt link0: landed
+      11.8s open https://mostbet-bonus.in/registration/ (referer Google) → HTTP 200, https://mostbet-bonus.in/registration/
+      17.0s link https://jwqp816kmst.com/MTKS (scan: ) found: ''
+      21.6s click at 1065,332
+      43.7s left the site → https://jwqp816kmst.com/MTKS
+      43.7s landing: non_gambling Problem loading page (no_gambling_words)
+  -- attempt link1: landed
+       8.6s open https://mostbet-bonus.in/registration/ (referer Google) → HTTP 200, https://mostbet-bonus.in/registration/
+      13.6s link /MTKS (scan: ) found: ''
+      17.7s click at 1065,332
+      39.6s left the site → https://jwqp816kmst.com/MTKS
+      39.6s landing: non_gambling Problem loading page (no_gambling_words)
+  -- attempt link1: landed
+      41.1s open https://mostbet-bonus.in/registration/ (referer Google) → HTTP 200, https://mostbet-bonus.in/registration/
+      45.7s link /MTKS (scan: ) found: ''
+      51.9s click at 1065,332
+      73.4s left the site → https://jwqp816kmst.com/MTKS
+      73.5s landing: non_gambling Problem loading page (no_gambling_words)
+  -- attempt cta0: clicked_stayed
+      10.2s open https://mostbet-bonus.in/registration/ (referer Google) → HTTP 200, https://mostbet-bonus.in/registration/
+      14.6s call to action #1: 'MostBet Bonus'
+      19.0s click at 146,38
+      58.3s stayed on the site: https://mostbet-bonus.in/
+  -- attempt cta1: link_not_found
+      18.6s open https://mostbet-bonus.in/registration/ (referer Google) → HTTP 200, https://mostbet-bonus.in/registration/
+      23.6s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet registration in India - 3 ways to create an account'
+  -- attempt cta2: link_not_found
+       9.6s open https://mostbet-bonus.in/registration/ (referer Google) → HTTP 200, https://mostbet-bonus.in/registration/
+      14.4s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet registration in India - 3 ways to create an account'
+== mostbet1.in [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt cta0: landed
+      26.9s open https://mostbet1.in/ (referer Google) → HTTP 200, https://www.mostbet1-indian.com/
+      30.6s call to action #1: 'REGISTRATION'
+      34.9s click at 640,211
+      64.0s left the site → https://tzcwzdmb.com/casino?registration=1&cid=8585224047&pid=496223&sip=0
+      72.1s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta1: landed
+       9.7s open https://mostbet1.in/ (referer Google) → HTTP 200, https://www.mostbet1-indian.com/
+      13.3s call to action #2: 'JOIN MOSTBET'
+      16.8s click at 890,338
+      31.7s left the site → https://tzcwzdmb.com/casino?registration=1&cid=8585226895&pid=496223&sip=0
+      39.8s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta2: landed
+      13.1s open https://mostbet1.in/ (referer Google) → HTTP 200, https://www.mostbet1-indian.com/
+      15.7s call to action #3: 'DOWNLOAD'
+      19.9s click at 1162,36
+      45.5s left the site → https://tzcwzdmb.com/casino?registration=1&cid=8585229451&pid=496223&sip=0
+      53.9s landing: mostbet Mostbet (name_only_weak)
+== mostbetapp.bet [mono_other] → REJECTED: clicked_stayed
+  -- attempt cta0: clicked_stayed
+      12.5s open https://mostbetapp.bet/ (referer Google) → HTTP 200, https://mostbetapp.bet/
+      15.5s call to action #1: 'SIGN UP'
+      19.7s click at 1072,38
+      59.4s stayed on the site: https://mostbetapp.bet/#
+  -- attempt cta1: clicked_stayed
+       9.1s open https://mostbetapp.bet/ (referer Google) → HTTP 200, https://mostbetapp.bet/
+      12.0s call to action #2: 'Registration'
+      16.1s click at 108,87
+      55.5s stayed on the site: https://mostbetapp.bet/registration/
+  -- attempt cta2: clicked_stayed
+      17.4s open https://mostbetapp.bet/ (referer Google) → HTTP 200, https://mostbetapp.bet/
+      20.1s call to action #3: 'Download for Android'
+      23.6s click at 212,326
+      62.8s stayed on the site: https://mostbetapp.bet/#
+== mostbet-online.in [mono_other] → REJECTED: error page: about:neterror netReset
+  -- attempt link0: landed
+      12.2s open https://mostbet-online.in/ (referer Google) → HTTP 200, https://mostbet-online.in/
+      14.8s link https://casinorealmoneyonline.su/topfs.php?key=uuppyvhpdt0uqsbilnb5 (scan: ) found: 'DOWNLOAD:'
+      19.2s click at 155,53
+      40.8s left the site → https://casinorealmoneyonline.su/topfs.php?key=uuppyvhpdt0uqsbilnb5
+      40.8s landing: other_gambling পাতা লোড করতে সমস্যা (gambling_words_unrecognized)
+  -- attempt link0: landed
+      13.3s open https://mostbet-online.in/ (referer Google) → HTTP 200, https://mostbet-online.in/
+      16.0s link https://casinorealmoneyonline.su/topfs.php?key=uuppyvhpdt0uqsbilnb5 (scan: ) found: 'DOWNLOAD:'
+      20.3s click at 155,53
+      41.8s left the site → https://casinorealmoneyonline.su/topfs.php?key=uuppyvhpdt0uqsbilnb5
+      41.8s landing: other_gambling পাতা লোড করতে সমস্যা (gambling_words_unrecognized)
+  -- attempt link1: landed
+      19.8s open https://mostbet-online.in/ (referer Google) → HTTP 200, https://mostbet-online.in/
+      22.5s link /topfs.php (scan: ) found: 'DOWNLOAD:'
+      27.1s click at 155,53
+      48.6s left the site → https://casinorealmoneyonline.su/topfs.php?key=uuppyvhpdt0uqsbilnb5
+      48.6s landing: other_gambling পাতা লোড করতে সমস্যা (gambling_words_unrecognized)
+  -- attempt link1: landed
+      13.9s open https://mostbet-online.in/ (referer Google) → HTTP 200, https://mostbet-online.in/
+      16.5s link /topfs.php (scan: ) found: 'DOWNLOAD:'
+      23.1s click at 155,53
+      44.7s left the site → https://casinorealmoneyonline.su/topfs.php?key=uuppyvhpdt0uqsbilnb5
+      44.7s landing: other_gambling পাতা লোড করতে সমস্যা (gambling_words_unrecognized)
+  -- attempt cta0: landed
+      11.1s open https://mostbet-online.in/ (referer Google) → HTTP 200, https://mostbet-online.in/
+      13.7s call to action #1: 'SIGN UP'
+      18.1s click at 1018,53
+      39.7s left the site → https://casinorealmoneyonline.su/topfs.php?key=uuppyvhpdt0uqsbilnb5
+      39.7s landing: other_gambling পাতা লোড করতে সমস্যা (gambling_words_unrecognized)
+  -- attempt cta1: clicked_stayed
+      11.4s open https://mostbet-online.in/ (referer Google) → HTTP 200, https://mostbet-online.in/
+      14.3s call to action #2: 'Registration'
+      18.8s click at 1108,160
+      58.0s stayed on the site: https://mostbet-online.in/registration/
+  -- attempt cta2: landed
+      14.5s open https://mostbet-online.in/ (referer Google) → HTTP 200, https://mostbet-online.in/
+      17.2s call to action #3: 'CLAIM BONUS'
+      21.9s click at 484,350
+      43.4s left the site → https://casinorealmoneyonline.su/topfs.php?key=uuppyvhpdt0uqsbilnb5
+      43.5s landing: other_gambling পাতা লোড করতে সমস্যা (gambling_words_unrecognized)
+== mostbet-blog.in [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: landed
+      18.0s open https://mostbet-blog.in/deposits/ (referer Google) → HTTP 200, https://mostbet-blog.in/deposits/
+      24.4s link https://mostbet-blog.in/vjuu (scan: ) found: ''
+      29.2s click at 894,83
+      40.2s left the site → https://ccdnti.com/?registration=1&cid=8585215675&pid=35818&sip=0
+      48.3s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: clicked_stayed
+       6.5s open https://mostbet-blog.in/deposits/ (referer Google) → HTTP 200, https://mostbet-blog.in/deposits/
+      13.0s link https://mostbet-blog.in/vjuu (scan: ) found: ''
+      18.2s click at 894,83
+      57.5s stayed on the site: https://mostbet-blog.in/deposits/
+  -- attempt link1: landed
+       6.2s open https://mostbet-blog.in/deposits/ (referer Google) → HTTP 200, https://mostbet-blog.in/deposits/
+      12.9s link /vjuu (scan: ) found: ''
+      17.3s click at 894,83
+      41.3s left the site → https://ccdnti.com/?registration=1&cid=8585220431&pid=35818&sip=0
+      49.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+       6.3s open https://mostbet-blog.in/deposits/ (referer Google) → HTTP 200, https://mostbet-blog.in/deposits/
+      24.0s link /vjuu (scan: ) found: ''
+      28.8s click at 894,83
+      41.5s left the site → https://ccdnti.com/?registration=1&cid=8585223517&pid=35818&sip=0
+      50.8s landing: mostbet Mostbet (name_only_weak)
+  -- attempt cta0: clicked_stayed
+      15.7s open https://mostbet-blog.in/deposits/ (referer Google) → HTTP 200, https://mostbet-blog.in/deposits/
+      21.3s call to action #1: 'Registering'
+      26.1s click at 670,158
+      65.6s stayed on the site: https://mostbet-blog.in/registering/
+  -- attempt cta1: clicked_stayed
+       6.8s open https://mostbet-blog.in/deposits/ (referer Google) → HTTP 200, https://mostbet-blog.in/deposits/
+      13.1s call to action #2: 'Mobile apps'
+      17.5s click at 479,158
+      56.8s stayed on the site: https://mostbet-blog.in/mobile/
+  -- attempt cta2: clicked_stayed
+       6.2s open https://mostbet-blog.in/deposits/ (referer Google) → HTTP 200, https://mostbet-blog.in/deposits/
+      12.6s call to action #3: 'Bonuses'
+      17.0s click at 308,158
+      56.3s stayed on the site: https://mostbet-blog.in/bonusy/
+== petknots.org.hk [url_page] → REJECTED: error page: about:neterror netReset
+  -- attempt link0: landed
+      15.6s open https://petknots.org.hk/mostbet-login-india-2022-registration/ (referer Google) → HTTP 200, https://petknots.org.hk/mostbet-login-india-2022-registration/
+      22.4s link https://mostbet24.in/ (scan: ) found: 'https://mostbet24.in/'
+      26.9s click at 666,220
+      48.4s left the site → https://mostbet24.in/
+      48.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+      23.4s open https://petknots.org.hk/mostbet-login-india-2022-registration/ (referer Google) → HTTP 200, https://petknots.org.hk/mostbet-login-india-2022-registration/
+      30.5s link https://mostbet24.in/ (scan: ) found: 'https://mostbet24.in/'
+      35.8s click at 666,220
+      57.3s left the site → https://mostbet24.in/
+      57.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+      17.8s open https://petknots.org.hk/mostbet-login-india-2022-registration/ (referer Google) → HTTP 200, https://petknots.org.hk/mostbet-login-india-2022-registration/
+      26.6s link mostbet24.in (scan: ) found: 'https://mostbet24.in/'
+      31.8s click at 666,220
+      53.5s left the site → https://mostbet24.in/
+      53.6s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+      16.2s open https://petknots.org.hk/mostbet-login-india-2022-registration/ (referer Google) → HTTP 200, https://petknots.org.hk/mostbet-login-india-2022-registration/
+      24.5s link mostbet24.in (scan: ) found: 'https://mostbet24.in/'
+      29.3s click at 666,220
+      50.8s left the site → https://mostbet24.in/
+      50.9s landing: mostbet Mostbet (name_only_weak)
+== possible11.com [url_page] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+       9.8s open https://possible11.com/blog/mostbet-cricket-betting-review-2022/ (referer Google) → HTTP 200, https://possible11.com/blog/mostbet-cricket-betting-review-2022/
+      20.4s link https://bettingsitebangladesh.com/mostbet/ (scan: 1xBet, 1xlite-88560.pro) found: 'https://bettingsitebangladesh.com/mostbet/'
+      24.3s click at 585,441
+      32.4s left the site → https://bettingsitebangladesh.com/mostbet/
+      32.5s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: clicked_stayed
+      20.4s open https://possible11.com/blog/mostbet-cricket-betting-review-2022/ (referer Google) → HTTP 200, https://possible11.com/blog/mostbet-cricket-betting-review-2022/
+      32.7s link https://bettingsitebangladesh.com/mostbet/ (scan: 1xBet, 1xlite-88560.pro) found: 'https://bettingsitebangladesh.com/mostbet/'
+      37.6s click at 585,253
+      78.2s stayed on the site: https://possible11.com/blog/mostbet-cricket-betting-review-2022/
+  -- attempt link1: landed
+      28.8s open https://possible11.com/blog/mostbet-cricket-betting-review-2022/ (referer Google) → HTTP 200, https://possible11.com/blog/mostbet-cricket-betting-review-2022/
+      44.4s link /mostbet/ (scan: 1xBet, 1xlite-88560.pro) found: 'https://bettingsitebangladesh.com/mostbet/'
+      49.6s click at 585,457
+      59.1s left the site → https://bettingsitebangladesh.com/mostbet/
+      59.1s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+      43.3s open https://possible11.com/blog/mostbet-cricket-betting-review-2022/ (referer Google) → HTTP 200, https://possible11.com/blog/mostbet-cricket-betting-review-2022/
+      58.7s link /mostbet/ (scan: 1xBet, 1xlite-88560.pro) found: 'https://bettingsitebangladesh.com/mostbet/'
+      65.1s click at 585,441
+      73.4s left the site → https://bettingsitebangladesh.com/mostbet/
+      73.4s landing: mostbet Mostbet (name_only_weak)
+== mostbookie.com [mb_page_other] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      13.1s open https://www.mostbookie.com/ (referer Google) → HTTP 200, https://www.mostbookie.com/
+      18.6s link https://mostebet.com/promo/ (scan: ) found: 'Link #4'
+      22.2s click at 741,285
+      61.4s stayed on the site: https://www.mostbookie.com/
+  -- attempt link0: clicked_stayed
+      10.6s open https://www.mostbookie.com/ (referer Google) → HTTP 200, https://www.mostbookie.com/
+      28.2s link https://mostebet.com/promo/ (scan: ) found: 'Link #4'
+      32.3s click at 741,285
+      87.1s stayed on the site: https://www.mostbookie.com/
+  -- attempt link1: clicked_stayed
+      14.3s open https://www.mostbookie.com/ (referer Google) → HTTP 200, https://www.mostbookie.com/
+      19.3s link /promo/ (scan: ) found: 'Link #4'
+      26.8s click at 741,285
+      67.3s stayed on the site: https://www.mostbookie.com/
+  -- attempt link1: clicked_stayed
+      15.1s open https://www.mostbookie.com/ (referer Google) → HTTP 200, https://www.mostbookie.com/
+      23.7s link /promo/ (scan: ) found: 'Link #4'
+      27.9s click at 741,285
+      67.8s stayed on the site: https://www.mostbookie.com/
+== precyclingsa.ch [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+       8.6s open https://precyclingsa.ch/casa-de-apostas-mostbet-com-apostas-esportivas-onlin/ (referer Google) → HTTP 200, https://precyclingsa.ch/casa-de-apostas-mostbet-com-apostas-esportivas-onlin/
+      12.7s link https://mostbet-brasil-win.com/ (scan: 789BET, mostbet-brasil-win.com) found: 'mostbet-brasil-win.com'
+      17.6s click at 445,384
+      57.2s stayed on the site: https://precyclingsa.ch/casa-de-apostas-mostbet-com-apostas-esportivas-onlin/
+  -- attempt link0: clicked_stayed
+       7.2s open https://precyclingsa.ch/casa-de-apostas-mostbet-com-apostas-esportivas-onlin/ (referer Google) → HTTP 200, https://precyclingsa.ch/casa-de-apostas-mostbet-com-apostas-esportivas-onlin/
+      24.8s link https://mostbet-brasil-win.com/ (scan: 789BET, mostbet-brasil-win.com) found: 'mostbet-brasil-win.com'
+      29.6s click at 445,490
+      81.6s stayed on the site: https://precyclingsa.ch/casa-de-apostas-mostbet-com-apostas-esportivas-onlin/
+  -- attempt link1: clicked_stayed
+       9.7s open https://precyclingsa.ch/casa-de-apostas-mostbet-com-apostas-esportivas-onlin/ (referer Google) → HTTP 200, https://precyclingsa.ch/casa-de-apostas-mostbet-com-apostas-esportivas-onlin/
+      13.8s link mostbet-brasil-win.com (scan: 789BET, mostbet-brasil-win.com) found: 'mostbet-brasil-win.com'
+      18.1s click at 445,353
+      57.6s stayed on the site: https://precyclingsa.ch/casa-de-apostas-mostbet-com-apostas-esportivas-onlin/
+  -- attempt link1: clicked_stayed
+      10.0s open https://precyclingsa.ch/casa-de-apostas-mostbet-com-apostas-esportivas-onlin/ (referer Google) → HTTP 200, https://precyclingsa.ch/casa-de-apostas-mostbet-com-apostas-esportivas-onlin/
+      15.1s link mostbet-brasil-win.com (scan: 789BET, mostbet-brasil-win.com) found: 'mostbet-brasil-win.com'
+      20.8s click at 445,545
+      60.6s stayed on the site: https://precyclingsa.ch/casa-de-apostas-mostbet-com-apostas-esportivas-onlin/
+== mostbetmirror.org [mono_other] → REJECTED: landed on non_gambling
+  -- attempt link0: landed
+       6.7s open https://mostbetmirror.org/ (referer Google) → HTTP 200, https://mostbetmirror.org/
+      13.3s link https://mostbetmirror.org/go/play/?b=menu_open_mirror (scan: JW8, jw8sgd.online) found: 'Open mirror', not visible
+      17.0s click by script (element has no box)
+      32.2s left the site → https://www.aw8games1.com/en-sg?aff=c9fab1b5e5&signup=1&click_id=01MB1SGC0TM8GRRN4QFX0MKMB9&pub_id=23514
+      40.3s landing: non_gambling  (no_gambling_words)
+  -- attempt link0: landed
+       8.0s open https://mostbetmirror.org/ (referer Google) → HTTP 200, https://mostbetmirror.org/
+      13.6s link https://mostbetmirror.org/go/play/?b=menu_open_mirror (scan: JW8, jw8sgd.online) found: 'Open mirror', not visible
+      16.8s click by script (element has no box)
+      31.9s left the site → https://www.aw8games1.com/en-sg?aff=c9fab1b5e5&signup=1&click_id=01MB1SHNP98CTZF6P0CHF9N39G&pub_id=23514
+      40.0s landing: non_gambling  (no_gambling_words)
+  -- attempt link1: landed
+       9.7s open https://mostbetmirror.org/ (referer Google) → HTTP 200, https://mostbetmirror.org/
+      15.2s link /go/play/ (scan: JW8, jw8sgd.online) found: 'Open mirror'
+      22.0s click at 1136,34
+      36.6s left the site → https://www.aw8games1.com/en-sg?aff=c9fab1b5e5&signup=1&click_id=01MB1SK5ZC3BVKV1AAXTT0XGVN&pub_id=23514
+      44.6s landing: non_gambling  (no_gambling_words)
+  -- attempt link1: clicked_stayed
+       8.1s open https://mostbetmirror.org/ (referer Google) → HTTP 200, https://mostbetmirror.org/
+      13.1s link /go/play/ (scan: JW8, jw8sgd.online) found: 'Open mirror'
+      21.3s click at 1136,34
+      61.7s stayed on the site: https://mostbetmirror.org/
+  -- attempt cta0: clicked_stayed
+      18.9s open https://mostbetmirror.org/ (referer Google) → HTTP 200, https://mostbetmirror.org/
+      27.1s call to action #1: 'Login'
+      35.5s click at 654,34
+      77.5s stayed on the site: https://mostbetmirror.org/login/
+  -- attempt cta1: clicked_stayed
+       8.8s open https://mostbetmirror.org/ (referer Google) → HTTP 200, https://mostbetmirror.org/
+      14.2s call to action #2: 'Go to login guide'
+      24.0s click at 1038,360
+      63.9s stayed on the site: https://mostbetmirror.org/login/
+  -- attempt cta2: landed
+       9.7s open https://mostbetmirror.org/ (referer Google) → HTTP 200, https://mostbetmirror.org/
+      15.7s call to action #3: 'Open the casino'
+      23.2s click at 640,334
+      37.5s left the site → https://www.jw8sgd.online/en-sg/register?aff=38038dc52e&click_id=01MB1SVD8FGNNW15HVTFS1XBRH&pub_id=23514
+      45.7s landing: non_gambling  (no_gambling_words)
+== sportsboom.com [mb_page_other] → ACCEPTED
+  -- attempt link0: landed
+      10.9s open https://www.sportsboom.com/betting/reviews/mostbet/deposits/ (referer Google) → HTTP 200, https://www.sportsboom.com/betting/reviews/mostbet/deposits/
+      18.2s link https://www.sportsboom.com/trk/melbet/sportsbook/default/136fe638/ (scan: Melbet, BetAndYou, Megapari по логотипу и адресу; конечный х) found: ''
+      21.8s click at 457,394
+      34.4s left the site → https://melbet-77465.pro/bn/registration?tag=d_2567271m_66329c_&pb=c26fff9bddd14d8ca826f593e5a62f68&click_id=da064307-83
+      42.5s landing: other_gambling Melbet (fields:MelBet)
+== sites.google.com [url_page] → REJECTED: landed on non_gambling Hi77
+  -- attempt link0: landed
+      11.2s open https://sites.google.com/view/023-mostbet-mir-f485f8e80a6e4f (referer Google) → HTTP 200, https://sites.google.com/view/023-mostbet-mir-f485f8e80a6e4f
+      15.7s link https://www.google.com/url?q=https%3A%2F%2Fwww.f999.download%2Fad.html&sa=D&sntz=1&usg=AOvVaw3sW_8kv (scan: не виден, хост f999.download) found: ''
+      20.0s click at 640,302
+      27.5s left the site → https://www.61hi77.com/?affiliateCode=seo01
+      29.4s landing: non_gambling Hi77 (no_gambling_words)
+  -- attempt link0: landed
+      13.6s open https://sites.google.com/view/023-mostbet-mir-f485f8e80a6e4f (referer Google) → HTTP 200, https://sites.google.com/view/023-mostbet-mir-f485f8e80a6e4f
+      18.4s link https://www.google.com/url?q=https%3A%2F%2Fwww.f999.download%2Fad.html&sa=D&sntz=1&usg=AOvVaw3sW_8kv (scan: не виден, хост f999.download) found: ''
+      23.6s click at 640,294
+      31.9s left the site → https://www.61hi77.com/?affiliateCode=seo01
+      32.3s landing: non_gambling Hi77 (no_gambling_words)
+  -- attempt link1: landed
+      11.0s open https://sites.google.com/view/023-mostbet-mir-f485f8e80a6e4f (referer Google) → HTTP 200, https://sites.google.com/view/023-mostbet-mir-f485f8e80a6e4f
+      15.2s link /url (scan: не виден, хост f999.download) found: ''
+      19.2s click at 640,98
+      27.0s left the site → https://www.61hi77.com/?affiliateCode=seo01
+      27.4s landing: non_gambling Hi77 (no_gambling_words)
+  -- attempt link1: landed
+       9.5s open https://sites.google.com/view/023-mostbet-mir-f485f8e80a6e4f (referer Google) → HTTP 200, https://sites.google.com/view/023-mostbet-mir-f485f8e80a6e4f
+      14.0s link /url (scan: не виден, хост f999.download) found: ''
+      17.8s click at 640,302
+      24.9s left the site → https://www.61hi77.com/?affiliateCode=seo01
+      25.0s landing: non_gambling Hi77 (no_gambling_words)
+== swifthawksports.com [url_page] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+      12.0s open https://swifthawksports.com/fast-access-to-the-mostbet-casino-what-to-know-about-login-and-mirrors/ (referer Google) → HTTP 200, https://swifthawksports.com/fast-access-to-the-mostbet-casino-what-to-know-about-login-and-mirrors/
+      16.4s link https://mostbet-today.com/terms-and-conditions/ (scan: ) found: 'https://mostbet-today.com/terms-and-conditions/'
+      19.9s click at 620,293
+      28.5s left the site → https://mostbet-today.com/terms-and-conditions/
+      36.6s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+      10.9s open https://swifthawksports.com/fast-access-to-the-mostbet-casino-what-to-know-about-login-and-mirrors/ (referer Google) → HTTP 200, https://swifthawksports.com/fast-access-to-the-mostbet-casino-what-to-know-about-login-and-mirrors/
+      14.6s link https://mostbet-today.com/terms-and-conditions/ (scan: ) found: 'https://mostbet-today.com/terms-and-conditions/'
+      18.2s click at 620,293
+      26.2s left the site → https://mostbet-today.com/terms-and-conditions/
+      34.2s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+       8.5s open https://swifthawksports.com/fast-access-to-the-mostbet-casino-what-to-know-about-login-and-mirrors/ (referer Google) → HTTP 200, https://swifthawksports.com/fast-access-to-the-mostbet-casino-what-to-know-about-login-and-mirrors/
+      12.4s link /terms-and-conditions/ (scan: ) found: 'https://mostbet-today.com/terms-and-conditions/'
+      15.9s click at 620,293
+      23.8s left the site → https://mostbet-today.com/terms-and-conditions/
+      31.9s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+       7.3s open https://swifthawksports.com/fast-access-to-the-mostbet-casino-what-to-know-about-login-and-mirrors/ (referer Google) → HTTP 200, https://swifthawksports.com/fast-access-to-the-mostbet-casino-what-to-know-about-login-and-mirrors/
+      11.5s link /terms-and-conditions/ (scan: ) found: 'https://mostbet-today.com/terms-and-conditions/'
+      15.0s click at 620,293
+      23.2s left the site → https://mostbet-today.com/terms-and-conditions/
+      31.2s landing: mostbet Mostbet (name_only_weak)
+== mostbetz2.in [mono_other] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      12.3s open https://mostbetz2.in/ (referer Google) → HTTP 200, https://mostbetz2.in/
+      15.0s link https://mostbetz2.in/goto/mostbet/ (scan: ) found: ''
+      20.4s click at 210,32
+      59.7s stayed on the site: https://mostbetz2.in/
+  -- attempt link0: clicked_stayed
+      12.2s open https://mostbetz2.in/ (referer Google) → HTTP 200, https://mostbetz2.in/
+      14.8s link https://mostbetz2.in/goto/mostbet/ (scan: ) found: ''
+      19.4s click at 210,32
+      59.2s stayed on the site: https://mostbetz2.in/
+  -- attempt link1: clicked_stayed
+      32.0s open https://mostbetz2.in/ (referer Google) → HTTP 200, https://mostbetz2.in/
+      35.3s link /goto/mostbet/ (scan: ) found: ''
+      40.6s click at 210,32
+      81.7s stayed on the site: https://mostbetz2.in/
+  -- attempt link1: clicked_stayed
+      14.4s open https://mostbetz2.in/ (referer Google) → HTTP 200, https://mostbetz2.in/
+      17.1s link /goto/mostbet/ (scan: ) found: ''
+      21.5s click at 210,32
+      61.1s stayed on the site: https://mostbetz2.in/
+  -- attempt cta0: clicked_stayed
+      20.0s open https://mostbetz2.in/ (referer Google) → HTTP 200, https://mostbetz2.in/
+      22.9s call to action #1: 'Register'
+      28.9s click at 1041,33
+      68.3s stayed on the site: https://mostbetz2.in/
+  -- attempt cta1: clicked_stayed
+      10.8s open https://mostbetz2.in/ (referer Google) → HTTP 200, https://mostbetz2.in/
+      13.4s call to action #2: 'Registration'
+      17.1s click at 640,190
+      56.2s stayed on the site: https://mostbetz2.in/
+  -- attempt cta2: clicked_stayed
+       8.1s open https://mostbetz2.in/ (referer Google) → HTTP 200, https://mostbetz2.in/
+      10.7s call to action #3: 'Play Now!'
+      18.0s click at 640,278
+      57.2s stayed on the site: https://mostbetz2.in/
+== tunuyan.gov.ar [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+       7.5s open https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registration-verification-logi/ (referer Google) → HTTP 200, https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registration-verification-logi/
+      12.6s link https://mostbeter.com/ (scan: ) found: 'http://mostbeter.com/'
+      17.2s click at 322,116
+      56.4s stayed on the site: https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registration-verification-logi/
+  -- attempt link0: clicked_stayed
+       6.8s open https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registration-verification-logi/ (referer Google) → HTTP 200, https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registration-verification-logi/
+      12.0s link https://mostbeter.com/ (scan: ) found: 'http://mostbeter.com/'
+      16.3s click at 322,116
+      55.4s stayed on the site: https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registration-verification-logi/
+  -- attempt link1: clicked_stayed
+       6.6s open https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registration-verification-logi/ (referer Google) → HTTP 200, https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registration-verification-logi/
+      11.9s link mostbeter.com (scan: ) found: 'http://mostbeter.com/'
+      16.2s click at 322,116
+      55.4s stayed on the site: https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registration-verification-logi/
+  -- attempt link1: clicked_stayed
+       7.6s open https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registration-verification-logi/ (referer Google) → HTTP 200, https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registration-verification-logi/
+      12.5s link mostbeter.com (scan: ) found: 'http://mostbeter.com/'
+      16.9s click at 322,116
+      56.1s stayed on the site: https://www.tunuyan.gov.ar/site/mostbet-bangladesh-account-registration-verification-logi/
+== bookmaker-ratings-az.com [mono_other] → ACCEPTED
+  -- attempt link0: landed
+      39.8s open https://bookmaker-ratings-az.com/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obhoda-blokirovki-zarubezhnogo-sajta-bk/ (referer Google) → HTTP 403, https://bookmaker-ratings-az.com/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-
+      90.7s link https://bookmaker-ratings-az.com/ru/getbonus/melbetDeskOtherRewiewBr/ (scan: вероятно Melbet (по адресу редиректа); запасные кнопки — вер) found: 'Зеркало БК Мостбет'
+      96.6s click at 309,363
+     107.6s left the site → https://melbet-10426.pro/kz/block?tag=d_5361678m_45415c_&pb=e5b945de867745c08e685c57ef5710e7&click_id=w7t3ta9pci8mv5pnj8
+     115.6s landing: other_gambling Melbet (fields:MelBet)
+== d3mxr7ovsq5s2o.cloudfront.net [url_page] → REJECTED: link_not_found: no call to action #3
+  -- attempt text0: link_not_found
+      18.0s open https://d3mxr7ovsq5s2o.cloudfront.net/by-tribuna-com/amp/casino/casino-reviews/mostbet/ (referer Google) → HTTP 202, https://d3mxr7ovsq5s2o.cloudfront.net/by-tribuna-com/amp/casino/casino-reviews/mostbet/
+      21.1s no button 'Играть' on the page; page now: non_gambling , title ''
+  -- attempt text0: link_not_found
+      19.5s open https://d3mxr7ovsq5s2o.cloudfront.net/by-tribuna-com/amp/casino/casino-reviews/mostbet/ (referer Google) → HTTP 202, https://d3mxr7ovsq5s2o.cloudfront.net/by-tribuna-com/amp/casino/casino-reviews/mostbet/
+      22.1s no button 'Играть' on the page; page now: non_gambling , title ''
+  -- attempt cta0: link_not_found
+       7.8s open https://d3mxr7ovsq5s2o.cloudfront.net/by-tribuna-com/amp/casino/casino-reviews/mostbet/ (referer Google) → HTTP 202, https://d3mxr7ovsq5s2o.cloudfront.net/by-tribuna-com/amp/casino/casino-reviews/mostbet/
+      10.4s no call to action #1 on the page; page now: non_gambling , title ''
+  -- attempt cta1: link_not_found
+       8.0s open https://d3mxr7ovsq5s2o.cloudfront.net/by-tribuna-com/amp/casino/casino-reviews/mostbet/ (referer Google) → HTTP 202, https://d3mxr7ovsq5s2o.cloudfront.net/by-tribuna-com/amp/casino/casino-reviews/mostbet/
+      10.5s no call to action #2 on the page; page now: non_gambling , title ''
+  -- attempt cta2: link_not_found
+       8.9s open https://d3mxr7ovsq5s2o.cloudfront.net/by-tribuna-com/amp/casino/casino-reviews/mostbet/ (referer Google) → HTTP 202, https://d3mxr7ovsq5s2o.cloudfront.net/by-tribuna-com/amp/casino/casino-reviews/mostbet/
+      11.4s no call to action #3 on the page; page now: non_gambling , title ''
+== bookmaker-ratings.lv [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: clicked_stayed
+      39.7s open https://bookmaker-ratings.lv/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obhoda-blokirovki-zarubezhnogo-sajta-bk/ (referer Google) → HTTP 403, https://bookmaker-ratings.lv/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obho
+      74.7s link https://bookmaker-ratings.lv/ru/getbonus/melbetDeskOtherRewiewBr/ (scan: Melbet (по адресу редиректа); рядом 1win) found: 'Зеркало БК Мостбет'
+      80.1s click at 309,176
+      87.1s the page stayed; second press
+     141.3s stayed on the site: https://bookmaker-ratings.lv/ru/getbonus/melbetDeskOtherRewiewBr/
+  -- attempt link0: bot_check
+      11.2s open https://bookmaker-ratings.lv/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obhoda-blokirovki-zarubezhnogo-sajta-bk/ (referer Google) → HTTP 403, https://bookmaker-ratings.lv/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obho
+      36.4s bot check did not clear; stop
+== bookmaker-ratings.am [mono_other] → REJECTED: bot_check: bot check did not clear by itself; not clicked
+  -- attempt link0: landed
+      39.8s open https://bookmaker-ratings.am/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obhoda-blokirovki-zarubezhnogo-sajta-bk/ (referer Google) → HTTP 403, https://bookmaker-ratings.am/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obho
+      75.0s link https://bookmaker-ratings.am/ru/getbonus/melbetDeskOtherRewiewBr/ (scan: вероятно Melbet (по адресу редиректа); запасные кнопки — вер) found: 'Зеркало БК Мостбет'
+      80.4s click at 309,256
+      87.5s the page stayed; second press
+     108.5s left the site → https://v.trackthis.click/d8e716aa-66ed-402d-a4b6-6b36ed63e340?domain=refpa57118.top
+     116.5s landing: non_gambling  (no_gambling_words)
+  -- attempt link0: landed
+       9.6s open https://bookmaker-ratings.am/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obhoda-blokirovki-zarubezhnogo-sajta-bk/ (referer Google) → HTTP 403, https://bookmaker-ratings.am/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obho
+      34.3s link https://bookmaker-ratings.am/ru/getbonus/melbetDeskOtherRewiewBr/ (scan: вероятно Melbet (по адресу редиректа); запасные кнопки — вер) found: 'Зеркало БК Мостбет'
+      39.6s click at 309,175
+      46.6s the page stayed; second press
+      79.2s left the site → https://v.trackthis.click/d8e716aa-66ed-402d-a4b6-6b36ed63e340?domain=refpa57118.top
+      87.2s landing: non_gambling  (no_gambling_words)
+  -- attempt link1: bot_check
+       9.9s open https://bookmaker-ratings.am/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obhoda-blokirovki-zarubezhnogo-sajta-bk/ (referer Google) → HTTP 403, https://bookmaker-ratings.am/ru/wiki/mostbet-rabochee-zerkalo-vhod-v-lichny-j-kabinet-i-sposoby-obho
+      35.2s bot check did not clear; stop
+== betonmobile.ru [mb_page_other] → ACCEPTED
+  -- attempt link0: clicked_stayed
+      19.7s open https://betonmobile.ru/promokod-bk-mostbet (referer Google) → HTTP 200, https://betonmobile.ru/promokod-bk-mostbet
+      25.2s link https://betonmobile.ru/link_to_pari (scan: Pari; рядом Leon, Winline, Fonbet, Melbet, Betboom) found: ''
+      33.7s click at 137,327
+      40.8s the page stayed; second press
+      44.5s click at 137,327
+      57.6s the click did not move the page; the button's own address (data-href) https://betonmobile.ru/link_to_pari opened as its script does
+      83.8s stayed on the site: https://betonmobile.ru/promokod-bk-mostbet
+  -- attempt link0: error
+      20.2s open https://betonmobile.ru/promokod-bk-mostbet (referer Google) → HTTP 200, https://betonmobile.ru/promokod-bk-mostbet
+      25.2s link https://betonmobile.ru/link_to_pari (scan: Pari; рядом Leon, Winline, Fonbet, Melbet, Betboom) found: ''
+      28.7s click at 137,347
+      35.7s the page stayed; second press
+      36.9s new tab https://pari.ru/authProcess/registration?promoAlias=BETON_20k&promocode=BETON20k&affijet-click=u24756fd32b2e478aa593eeb8 → opened in the recorded page
+      73.1s left the site → https://pari.ru/authProcess/registration?promoAlias=BETON_20k&promocode=BETON20k&affijet-click=u24756fd32b2e478aa593eeb8
+      73.2s landing: other_gambling ? (gambling_words_unrecognized)
+      91.2s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt link1: landed
+      12.5s open https://betonmobile.ru/promokod-bk-mostbet (referer Google) → HTTP 200, https://betonmobile.ru/promokod-bk-mostbet
+      17.0s link /link_to_pari (scan: Pari; рядом Leon, Winline, Fonbet, Melbet, Betboom) found: ''
+      20.6s click at 137,347
+      27.4s new tab https://pari.ru/authProcess/registration?promoAlias=BETON_20k&promocode=BETON20k&affijet-click=u87e859ea035c4e00a162f187 → opened in the recorded page
+      27.6s the page stayed; second press
+      63.6s left the site → https://pari.ru/authProcess/registration?promoAlias=BETON_20k&promocode=BETON20k&affijet-click=u87e859ea035c4e00a162f187
+      63.6s landing: other_gambling ? (gambling_words_unrecognized)
+== guidebook-mostbet-amp-ru.xyz [mono_other] → REJECTED: clicked_stayed
+  -- attempt text0: landed
+      56.0s open https://guidebook-mostbet-amp-ru.xyz/ (referer Google) → HTTP 200, https://guidebook-mostbet-amp-ru.xyz/
+      61.0s button 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      65.2s click at 1140,37
+      72.1s new tab https://beiuldmb.com/kk/registration?cid=8585266377&pid=145039&sip=0&pr=MOSTBETKZ24 → opened in the recorded page
+      72.2s the page stayed; second press
+      93.2s left the site → https://beiuldmb.com/kk/registration?pr=MOSTBETKZ24&type=one-click&bonus=casino
+      93.3s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt text0: landed
+      26.4s open https://guidebook-mostbet-amp-ru.xyz/ (referer Google) → HTTP 200, https://guidebook-mostbet-amp-ru.xyz/
+      31.4s button 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      35.6s click at 1140,37
+      41.6s new tab https://beiuldmb.com/kk/registration?cid=8585269761&pid=145039&sip=0&pr=MOSTBETKZ24 → opened in the recorded page
+      56.6s left the site → https://beiuldmb.com/kk/registration?pr=MOSTBETKZ24&type=one-click&bonus=casino
+      56.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: landed
+      23.2s open https://guidebook-mostbet-amp-ru.xyz/ (referer Google) → HTTP 200, https://guidebook-mostbet-amp-ru.xyz/
+      28.6s call to action #1: 'ЗАРЕГИСТРИРУЙТЕСЬ СЕЙЧАС'
+      32.0s click at 160,424
+      36.5s new tab https://beiuldmb.com/?cid=8585272365&pid=145039&sip=0&pr=MOSTBETKZ24 → opened in the recorded page
+      46.0s left the site → https://beiuldmb.com/?cid=8585272365&pid=145039&sip=0&pr=MOSTBETKZ24
+      46.0s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: landed
+       6.8s open https://guidebook-mostbet-amp-ru.xyz/ (referer Google) → HTTP 200, https://guidebook-mostbet-amp-ru.xyz/
+      11.8s call to action #2: 'ЗАРЕГИСТРИРОВАТЬСЯ'
+      16.1s click at 1140,37
+      21.7s new tab https://beiuldmb.com/kk/registration?cid=8585273883&pid=145039&sip=0&pr=MOSTBETKZ24 → opened in the recorded page
+      23.1s the page stayed; second press
+      71.4s left the site → https://beiuldmb.com/kk/registration?pr=MOSTBETKZ24&type=one-click&bonus=casino
+      71.4s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta2: clicked_stayed
+      17.1s open https://guidebook-mostbet-amp-ru.xyz/ (referer Google) → HTTP 200, https://guidebook-mostbet-amp-ru.xyz/
+      22.1s call to action #3: 'Регистрация'
+      26.3s click at 289,95
+      72.4s stayed on the site: https://guidebook-mostbet-amp-ru.xyz/registration-ru/
+== grand-market.kz [mb_page_other] → REJECTED: error page: about:neterror netTimeout
+  -- attempt text0: landed
+      27.4s open https://grand-market.kz/ (referer Google) → HTTP 200, https://grand-market.kz/
+      30.9s button 'ЗАБРАТЬ БОНУС'
+      32.2s click by script (the button is covered or off the screen)
+      39.2s the page stayed; second press
+      79.9s left the site → https://bvsqmvmb.com/de/casino/registration?cid=8585264117&pid=5870&sip=0
+      81.9s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt text0: landed
+      27.4s open https://grand-market.kz/ (referer Google) → HTTP 200, https://grand-market.kz/
+      30.9s button 'ЗАБРАТЬ БОНУС'
+      32.2s click by script (the button is covered or off the screen)
+      39.2s the page stayed; second press
+      60.2s left the site → https://bvsqmvmb.com/casino?registration=1&cid=8585267291&pid=5870&sip=0
+      62.3s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: landed
+      40.0s open https://grand-market.kz/ (referer Google) → HTTP 200, https://grand-market.kz/
+      43.3s call to action #1: 'РЕГИСТРАЦИЯ'
+      47.7s click at 1194,34
+      54.7s the page stayed; second press
+     120.0s left the site → https://link-mind-space.com/click?key=a4b13fb7bbc94e0d98a5e07ca41addbe&split=main
+     128.0s landing: non_gambling Seiten-Ladefehler (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+      21.2s open https://grand-market.kz/ (referer Google) → HTTP 200, https://grand-market.kz/
+      24.6s call to action #2: 'РЕГИСТРАЦИЯ'
+      28.8s click at 597,34
+      75.0s stayed on the site: https://grand-market.kz/registratsiya/
+  -- attempt cta2: landed
+       7.6s open https://grand-market.kz/ (referer Google) → HTTP 200, https://grand-market.kz/
+      11.1s call to action #3: 'ВХОДИ И ИГРАЙ!'
+      14.5s click at 640,462
+      21.5s the page stayed; second press
+      80.1s left the site → https://link-mind-space.com/click?key=a4b13fb7bbc94e0d98a5e07ca41addbe&split=main
+      88.1s landing: non_gambling Seiten-Ladefehler (no_gambling_words)
+== igrat.kz [mb_page_other] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+       8.4s open https://igrat.kz/mostbet/registraciya/ (referer Google) → HTTP 200, https://igrat.kz/mostbet/registraciya/
+      11.3s link https://igrat.kz/dep6/cactus/?pog2=casino-mostbetregistraciya&cak7=mid (scan: вероятно Cactus Casino (по подписи и адресу), рядом 1xBet; к) found: 'Теңгемен ойнау'
+      15.2s click at 900,191
+      61.7s stayed on the site: https://igrat.kz/
+  -- attempt link0: clicked_stayed
+       7.0s open https://igrat.kz/mostbet/registraciya/ (referer Google) → HTTP 200, https://igrat.kz/mostbet/registraciya/
+       9.8s link https://igrat.kz/dep6/cactus/?pog2=casino-mostbetregistraciya&cak7=mid (scan: вероятно Cactus Casino (по подписи и адресу), рядом 1xBet; к) found: 'Теңгемен ойнау'
+      13.7s click at 900,191
+      59.9s stayed on the site: https://igrat.kz/
+  -- attempt link1: clicked_stayed
+       7.2s open https://igrat.kz/mostbet/registraciya/ (referer Google) → HTTP 200, https://igrat.kz/mostbet/registraciya/
+       9.8s link /dep6/cactus/ (scan: вероятно Cactus Casino (по подписи и адресу), рядом 1xBet; к) found: 'Теңгемен ойнау'
+      13.7s click at 900,287
+      60.0s stayed on the site: https://igrat.kz/
+  -- attempt link1: clicked_stayed
+       8.1s open https://igrat.kz/mostbet/registraciya/ (referer Google) → HTTP 200, https://igrat.kz/mostbet/registraciya/
+      10.6s link /dep6/cactus/ (scan: вероятно Cactus Casino (по подписи и адресу), рядом 1xBet; к) found: 'Теңгемен ойнау'
+      14.4s click at 900,95
+      60.6s stayed on the site: https://igrat.kz/
+  -- attempt text0: clicked_stayed
+       7.0s open https://igrat.kz/mostbet/registraciya/ (referer Google) → HTTP 200, https://igrat.kz/mostbet/registraciya/
+       9.6s button 'Теңгемен ойнау'
+      13.4s click at 900,191
+      74.6s stayed on the site: https://igrat.kz/
+  -- attempt text0: clicked_stayed
+      16.4s open https://igrat.kz/mostbet/registraciya/ (referer Google) → HTTP 200, https://igrat.kz/mostbet/registraciya/
+      19.0s button 'Теңгемен ойнау'
+      22.8s click at 900,191
+      69.0s stayed on the site: https://igrat.kz/
+== mostbet-casino.kz [mono_other] → ACCEPTED
+  -- attempt link0: landed
+       8.9s open https://mostbet-casino.kz/ru-kz/ (referer Google) → HTTP 200, https://mostbet-casino.kz/ru-kz/
+      12.7s link https://adminclick.org/C1RsF6 (scan: не снят; на заглушке crisprc.com бот PincoLiveSupportBot, ве) found: 'Регистрация'
+      16.8s click at 965,46
+      26.8s left the site → https://prodv2.kdasrvdmnfor678.com/crossdomain/v1/getTokenPage/empty/SG/empty/empty/empty/empty/false?uri=%2Fsign-up%3Ff
+      34.9s landing: other_gambling Pinco (fields:PINCO)
+== jpost.kz [mono_other] → REJECTED: landed on non_gambling Redirecting...
+  -- attempt text0: landed
+       7.6s open https://jpost.kz/ (referer Google) → HTTP 200, https://jpost.kz/
+      11.1s button 'ЗАБРАТЬ БОНУС'
+      12.4s click by script (the button is covered or off the screen)
+      19.4s the page stayed; second press
+      40.4s left the site → https://link-mind-space.com/click?key=a4b13fb7bbc94e0d98a5e07ca41addbe&split=main
+      48.6s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: landed
+      10.5s open https://jpost.kz/ (referer Google) → HTTP 200, https://jpost.kz/
+      14.0s button 'ЗАБРАТЬ БОНУС'
+      15.3s click by script (the button is covered or off the screen)
+      17.1s new tab https://link-mind-space.com/click?key=a4b13fb7bbc94e0d98a5e07ca41addbe&split=push → opened in the recorded page
+      23.8s left the site → https://crisprc.com/Ped/?form_email=%7Bform_email%7D&form_phone=%7Bform_phone%7D&landing_id=4676&lang=lang&pc=30&s1=6b34
+      32.0s landing: non_gambling PINCO (no_gambling_words)
+  -- attempt cta0: landed
+       7.5s open https://jpost.kz/ (referer Google) → HTTP 200, https://jpost.kz/
+      11.0s call to action #1: 'РЕГИСТРАЦИЯ'
+      15.1s click at 1188,34
+      22.2s the page stayed; second press
+      67.3s left the site → https://link-mind-space.com/click?key=a4b13fb7bbc94e0d98a5e07ca41addbe&split=main
+      75.3s landing: non_gambling Парақты жүктегенде қате кетті (no_gambling_words)
+  -- attempt cta1: clicked_stayed
+       8.5s open https://jpost.kz/ (referer Google) → HTTP 200, https://jpost.kz/
+      11.9s call to action #2: 'РЕГИСТРАЦИЯ'
+      16.0s click at 589,34
+      62.2s stayed on the site: https://jpost.kz/registratsiya/
+  -- attempt cta2: landed
+       7.8s open https://jpost.kz/ (referer Google) → HTTP 200, https://jpost.kz/
+      11.2s call to action #3: 'ВХОДИ И ИГРАЙ!'
+      14.6s click at 640,459
+      21.7s the page stayed; second press
+      87.2s new tab https://link-mind-space.com/click?key=a4b13fb7bbc94e0d98a5e07ca41addbe&split=push → opened in the recorded page
+      87.8s left the site → https://link-mind-space.com/click?key=a4b13fb7bbc94e0d98a5e07ca41addbe&split=push
+      95.8s landing: non_gambling Redirecting... (no_gambling_words)
+== lhenriques.com [url_page] → REJECTED: landed on a block page (Cloudflare), the brand is not on the frame
+  -- attempt link0: landed
+       8.0s open https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompanij-petropavlovska/ (referer Google) → HTTP 200, https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompani
+      11.0s link https://mostbetsport.kz/ (scan: ) found: 'мостбет'
+      15.1s click at 590,183
+      47.3s left the site → https://mostbetsport.kz/
+      47.3s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+      10.3s open https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompanij-petropavlovska/ (referer Google) → HTTP 200, https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompani
+      13.4s link https://mostbetsport.kz/ (scan: ) found: 'мостбет'
+      17.4s click at 590,183
+      49.7s left the site → https://mostbetsport.kz/
+      49.8s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+      21.0s open https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompanij-petropavlovska/ (referer Google) → HTTP 200, https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompani
+      24.0s link mostbetsport.kz (scan: ) found: 'мостбет'
+      29.1s click at 590,173
+      61.3s left the site → https://mostbetsport.kz/
+      61.3s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+       8.1s open https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompanij-petropavlovska/ (referer Google) → HTTP 200, https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompani
+      11.0s link mostbetsport.kz (scan: ) found: 'мостбет'
+      15.0s click at 590,269
+      47.1s left the site → https://mostbetsport.kz/
+      47.1s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: landed
+      13.4s open https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompanij-petropavlovska/ (referer Google) → HTTP 200, https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompani
+      16.4s button 'мостбет'
+      20.4s click at 590,183
+      52.4s left the site → https://mostbetsport.kz/
+      52.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: landed
+      15.4s open https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompanij-petropavlovska/ (referer Google) → HTTP 200, https://www.lhenriques.com/gates/2022/03/08/otzyvy-o-bk-mostbet-v-kazahstane-informatsija-ot-kompani
+      18.3s button 'мостбет'
+      22.3s click at 590,183
+      54.4s left the site → https://mostbetsport.kz/
+      54.4s landing: mostbet Mostbet (name_only_weak)
+== itp-forum.ru [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: landed
+      10.9s open https://itp-forum.ru/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      15.1s link https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide (scan: 1win, one-vv6074.com (из RU)) found: '', not visible
+      17.2s click by script (the button is covered or off the screen)
+      24.2s the page stayed; second press
+      26.2s click by script (the button is covered or off the screen)
+      39.3s the click did not move the page; the button's own address (data-href) https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide opened as its script does
+      46.8s left the site → https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide
+      54.8s landing: non_gambling Loading https://tl.xeltrino.com/click?pid=2&offer_id=390&l=1 (no_gambling_words)
+  -- attempt link0: landed
+       9.3s open https://itp-forum.ru/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      12.3s link https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide (scan: 1win, one-vv6074.com (из RU)) found: '', not visible
+      14.3s click by script (the button is covered or off the screen)
+      21.3s the page stayed; second press
+      23.3s click by script (the button is covered or off the screen)
+      36.4s the click did not move the page; the button's own address (data-href) https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide opened as its script does
+      44.1s left the site → https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide
+      52.1s landing: non_gambling Loading https://crisprc.com/Ped/?form_email=%7Bform_email%7D (no_gambling_words)
+  -- attempt link1: error
+      16.3s open https://itp-forum.ru/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      19.7s link /click (scan: 1win, one-vv6074.com (из RU)) found: '', not visible
+      21.7s click by script (the button is covered or off the screen)
+      28.7s the page stayed; second press
+      30.7s click by script (the button is covered or off the screen)
+      43.8s the click did not move the page; the button's own address (data-href) https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide opened as its script does
+      51.3s left the site → https://crisprc.com/Ped/?form_email=%7Bform_email%7D&form_phone=%7Bform_phone%7D&landing_id=4676&lang=lang&pc=30&s1=6b34
+      59.3s landing: non_gambling Redirecting... (no_gambling_words)
+      74.3s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt link1: landed
+      10.7s open https://itp-forum.ru/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      14.5s link /click (scan: 1win, one-vv6074.com (из RU)) found: '', not visible
+      16.5s click by script (the button is covered or off the screen)
+      23.6s the page stayed; second press
+      25.6s click by script (the button is covered or off the screen)
+      38.6s the click did not move the page; the button's own address (data-href) https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide opened as its script does
+      62.3s left the site → https://crisprc.com/Ped/?form_email=%7Bform_email%7D&form_phone=%7Bform_phone%7D&landing_id=4676&lang=lang&pc=30&s1=6b34
+      70.4s landing: non_gambling PINCO (no_gambling_words)
+  -- attempt cta0: error
+      47.6s open https://itp-forum.ru/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      51.5s call to action #1: 'Регистрация'
+      55.6s click at 1059,40
+      63.2s left the site → https://crisprc.com/Ped/?form_email=%7Bform_email%7D&form_phone=%7Bform_phone%7D&landing_id=4676&lang=lang&pc=30&s1=6b34
+      71.2s landing: non_gambling Redirecting... (no_gambling_words)
+      86.2s error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+  -- attempt cta1: landed
+      10.0s open https://itp-forum.ru/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      13.0s call to action #2: 'Войти'
+      17.1s click at 1206,40
+      24.6s left the site → https://crisprc.com/Ped/?form_email=%7Bform_email%7D&form_phone=%7Bform_phone%7D&landing_id=4676&lang=lang&pc=30&s1=6b34
+      32.9s landing: non_gambling PINCO (no_gambling_words)
+  -- attempt cta2: link_not_found
+      12.0s open https://itp-forum.ru/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      14.9s no call to action #3 on the page; page now: mostbet Mostbet, title 'Мостбет (Mostbet) — вход, мобильная версия, ставки и казино'
+== mostbets-uzbekistan.com [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt text0: landed
+       9.3s open https://mostbets-uzbekistan.com/ (referer Google) → HTTP 200, https://mostbets-uzbekistan.com/
+      11.8s button "Ro'yxatdan o'tish"
+      16.0s click at 1036,33
+      29.5s left the site → https://anweadmb.com/casino?registration=1&cid=8585285009&pid=263382&sip=0
+      29.5s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt text0: landed
+      10.7s open https://mostbets-uzbekistan.com/ (referer Google) → HTTP 200, https://mostbets-uzbekistan.com/
+      13.3s button "Ro'yxatdan o'tish"
+      17.5s click at 1036,33
+      30.1s left the site → https://anweadmb.com/casino?registration=1&cid=8585286415&pid=263382&sip=0
+      30.1s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: clicked_stayed
+       7.1s open https://mostbets-uzbekistan.com/ (referer Google) → HTTP 200, https://mostbets-uzbekistan.com/
+       9.7s call to action #1: 'Mostbet UZ – O‘zbekistondagi rasmiy sayt ⎸kirish, bonuslar, '
+      17.3s click at 219,400
+      63.5s stayed on the site: https://mostbets-uzbekistan.com/
+  -- attempt cta1: link_not_found
+       7.7s open https://mostbets-uzbekistan.com/ (referer Google) → HTTP 200, https://mostbets-uzbekistan.com/
+      10.3s no call to action #2 on the page; page now: mostbet Mostbet, title 'Mostbet UZ – O‘zbekistondagi rasmiy sayt ⎸kirish, bonuslar, '
+  -- attempt cta2: link_not_found
+       7.3s open https://mostbets-uzbekistan.com/ (referer Google) → HTTP 200, https://mostbets-uzbekistan.com/
+       9.9s no call to action #3 on the page; page now: mostbet Mostbet, title 'Mostbet UZ – O‘zbekistondagi rasmiy sayt ⎸kirish, bonuslar, '
+== microteknik.com [url_page] → REJECTED: landed on non_gambling Access denied
+  -- attempt link0: landed
+      15.7s open http://www.microteknik.com/mostbahis-oyna-online-mostbet-casino-guncel-giris-tr-2024/ (referer Google) → HTTP 200, https://www.microteknik.com/mostbahis-oyna-online-mostbet-casino-guncel-giris-tr-2024/
+      20.2s link https://adenbt.com.tr/ (scan: ) found: 'Mostbet giriş'
+      23.9s click at 276,168
+      31.9s left the site → https://adenbt.com.tr/
+      39.9s landing: non_gambling Access denied (no_gambling_words)
+  -- attempt link0: landed
+       8.0s open http://www.microteknik.com/mostbahis-oyna-online-mostbet-casino-guncel-giris-tr-2024/ (referer Google) → HTTP 200, https://www.microteknik.com/mostbahis-oyna-online-mostbet-casino-guncel-giris-tr-2024/
+      12.3s link https://adenbt.com.tr/ (scan: ) found: 'Mostbet giriş'
+      16.6s click at 276,72
+      24.7s left the site → https://adenbt.com.tr/
+      32.7s landing: non_gambling Access denied (no_gambling_words)
+  -- attempt link1: landed
+       9.2s open http://www.microteknik.com/mostbahis-oyna-online-mostbet-casino-guncel-giris-tr-2024/ (referer Google) → HTTP 200, https://www.microteknik.com/mostbahis-oyna-online-mostbet-casino-guncel-giris-tr-2024/
+      14.4s link adenbt.com.tr (scan: ) found: 'Mostbet giriş'
+      18.4s click at 276,168
+      26.0s left the site → https://adenbt.com.tr/
+      34.0s landing: non_gambling Access denied (no_gambling_words)
+  -- attempt link1: landed
+       9.9s open http://www.microteknik.com/mostbahis-oyna-online-mostbet-casino-guncel-giris-tr-2024/ (referer Google) → HTTP 200, https://www.microteknik.com/mostbahis-oyna-online-mostbet-casino-guncel-giris-tr-2024/
+      14.4s link adenbt.com.tr (scan: ) found: 'Mostbet giriş'
+      18.1s click at 276,168
+      26.1s left the site → https://adenbt.com.tr/
+      34.2s landing: non_gambling Access denied (no_gambling_words)
+  -- attempt text0: landed
+       9.2s open http://www.microteknik.com/mostbahis-oyna-online-mostbet-casino-guncel-giris-tr-2024/ (referer Google) → HTTP 200, https://www.microteknik.com/mostbahis-oyna-online-mostbet-casino-guncel-giris-tr-2024/
+      13.8s button 'Mostbet giriş'
+      17.5s click at 276,264
+      25.5s left the site → https://adenbt.com.tr/
+      33.5s landing: non_gambling Access denied (no_gambling_words)
+  -- attempt text0: landed
+       8.7s open http://www.microteknik.com/mostbahis-oyna-online-mostbet-casino-guncel-giris-tr-2024/ (referer Google) → HTTP 200, https://www.microteknik.com/mostbahis-oyna-online-mostbet-casino-guncel-giris-tr-2024/
+      13.0s button 'Mostbet giriş'
+      16.7s click at 276,72
+      24.7s left the site → https://adenbt.com.tr/
+      32.8s landing: non_gambling Access denied (no_gambling_words)
+== norierosenrealty.com [url_page] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+      10.2s open https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/ (referer Google) → HTTP 200, https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/
+      13.1s link https://mostbetz2.in/ (scan: ) found: 'mostbetz2.in'
+      17.2s click at 129,236
+      26.2s left the site → https://mostbetz2.in/
+      26.3s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+      12.1s open https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/ (referer Google) → HTTP 200, https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/
+      15.7s link https://mostbetz2.in/ (scan: ) found: 'mostbetz2.in'
+      19.6s click at 129,140
+      28.7s left the site → https://mostbetz2.in/
+      28.8s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+       9.3s open https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/ (referer Google) → HTTP 200, https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/
+      11.9s link mostbetz2.in (scan: ) found: 'mostbetz2.in'
+      15.9s click at 129,236
+      25.0s left the site → https://mostbetz2.in/
+      25.0s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+       7.6s open https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/ (referer Google) → HTTP 200, https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/
+      10.2s link mostbetz2.in (scan: ) found: 'mostbetz2.in'
+      14.3s click at 129,332
+      23.4s left the site → https://mostbetz2.in/
+      23.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: landed
+       9.4s open https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/ (referer Google) → HTTP 200, https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/
+      12.3s button 'mostbetz2.in'
+      16.2s click at 129,140
+      25.4s left the site → https://mostbetz2.in/
+      25.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: landed
+       7.5s open https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/ (referer Google) → HTTP 200, https://norierosenrealty.com/igra-aviator-mostbet-na-dengi-i-besplatno-aviator-mostbet-103/
+      10.1s button 'mostbetz2.in'
+      14.2s click at 129,236
+      23.4s left the site → https://mostbetz2.in/
+      23.4s landing: mostbet Mostbet (name_only_weak)
+== melbournecabservice.com [url_page] → REJECTED: landed on a block page (Cloudflare), the brand is not on the frame
+  -- attempt link0: landed
+       6.7s open https://www.melbournecabservice.com/otzyv-o-bukmekerskoi-kontore-mostbet-mneniia-o-vyvode-nesnizhaemykh-spasas-igrokov/ (referer Google) → HTTP 200, https://www.melbournecabservice.com/otzyv-o-bukmekerskoi-kontore-mostbet-mneniia-o-vyvode-nesnizhaem
+      11.6s link https://fox-calculator.ru/ (scan: ) found: 'мостбет'
+      15.6s click at 712,227
+      48.2s left the site → https://fox-calculator.ru/
+      48.2s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt link0: landed
+       7.1s open https://www.melbournecabservice.com/otzyv-o-bukmekerskoi-kontore-mostbet-mneniia-o-vyvode-nesnizhaemykh-spasas-igrokov/ (referer Google) → HTTP 200, https://www.melbournecabservice.com/otzyv-o-bukmekerskoi-kontore-mostbet-mneniia-o-vyvode-nesnizhaem
+      12.0s link https://fox-calculator.ru/ (scan: ) found: 'мостбет'
+      15.9s click at 712,35
+      48.6s left the site → https://fox-calculator.ru/
+      48.6s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt link1: landed
+       8.0s open https://www.melbournecabservice.com/otzyv-o-bukmekerskoi-kontore-mostbet-mneniia-o-vyvode-nesnizhaemykh-spasas-igrokov/ (referer Google) → HTTP 200, https://www.melbournecabservice.com/otzyv-o-bukmekerskoi-kontore-mostbet-mneniia-o-vyvode-nesnizhaem
+      12.8s link fox-calculator.ru (scan: ) found: 'мостбет'
+      16.8s click at 712,131
+      49.0s left the site → https://fox-calculator.ru/
+      49.0s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt link1: landed
+       8.1s open https://www.melbournecabservice.com/otzyv-o-bukmekerskoi-kontore-mostbet-mneniia-o-vyvode-nesnizhaemykh-spasas-igrokov/ (referer Google) → HTTP 200, https://www.melbournecabservice.com/otzyv-o-bukmekerskoi-kontore-mostbet-mneniia-o-vyvode-nesnizhaem
+      13.2s link fox-calculator.ru (scan: ) found: 'мостбет'
+      17.2s click at 712,131
+      49.8s left the site → https://fox-calculator.ru/
+      49.8s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt text0: landed
+       6.5s open https://www.melbournecabservice.com/otzyv-o-bukmekerskoi-kontore-mostbet-mneniia-o-vyvode-nesnizhaemykh-spasas-igrokov/ (referer Google) → HTTP 200, https://www.melbournecabservice.com/otzyv-o-bukmekerskoi-kontore-mostbet-mneniia-o-vyvode-nesnizhaem
+      11.4s button 'мостбет'
+      15.4s click at 712,131
+      48.0s left the site → https://fox-calculator.ru/
+      48.0s landing: non_gambling Attention Required! (no_gambling_words)
+  -- attempt text0: landed
+       6.5s open https://www.melbournecabservice.com/otzyv-o-bukmekerskoi-kontore-mostbet-mneniia-o-vyvode-nesnizhaemykh-spasas-igrokov/ (referer Google) → HTTP 200, https://www.melbournecabservice.com/otzyv-o-bukmekerskoi-kontore-mostbet-mneniia-o-vyvode-nesnizhaem
+      11.4s button 'мостбет'
+      15.5s click at 712,227
+      48.1s left the site → https://fox-calculator.ru/
+      48.1s landing: non_gambling Attention Required! (no_gambling_words)
+== passalacte.com [url_page] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+       9.2s open https://www.passalacte.com/mostbet-pakistan-sholu-eң-үlken-oyyn-baғdarlamasy/ (referer Google) → HTTP 200, https://www.passalacte.com/mostbet-pakistan-sholu-e%D2%A3-%D2%AFlken-oyyn-ba%D2%93darlamasy/
+      16.4s link https://mostbet-casino.kz/ (scan: вероятно Pinco: на заглушке бот PincoLiveSupportBot) found: 'https://mostbet-casino.kz'
+      20.9s click at 556,141
+      31.9s left the site → https://mostbet-casino.kz/ru-kz/
+      32.0s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+       8.1s open https://www.passalacte.com/mostbet-pakistan-sholu-eң-үlken-oyyn-baғdarlamasy/ (referer Google) → HTTP 200, https://www.passalacte.com/mostbet-pakistan-sholu-e%D2%A3-%D2%AFlken-oyyn-ba%D2%93darlamasy/
+      15.3s link https://mostbet-casino.kz/ (scan: вероятно Pinco: на заглушке бот PincoLiveSupportBot) found: 'https://mostbet-casino.kz'
+      19.4s click at 556,237
+      30.6s left the site → https://mostbet-casino.kz/ru-kz/
+      30.6s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+       8.8s open https://www.passalacte.com/mostbet-pakistan-sholu-eң-үlken-oyyn-baғdarlamasy/ (referer Google) → HTTP 200, https://www.passalacte.com/mostbet-pakistan-sholu-e%D2%A3-%D2%AFlken-oyyn-ba%D2%93darlamasy/
+      17.1s link mostbet-casino.kz (scan: вероятно Pinco: на заглушке бот PincoLiveSupportBot) found: 'https://mostbet-casino.kz'
+      21.1s click at 556,141
+      32.7s left the site → https://mostbet-casino.kz/ru-kz/
+      32.7s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+       9.7s open https://www.passalacte.com/mostbet-pakistan-sholu-eң-үlken-oyyn-baғdarlamasy/ (referer Google) → HTTP 200, https://www.passalacte.com/mostbet-pakistan-sholu-e%D2%A3-%D2%AFlken-oyyn-ba%D2%93darlamasy/
+      17.0s link mostbet-casino.kz (scan: вероятно Pinco: на заглушке бот PincoLiveSupportBot) found: 'https://mostbet-casino.kz'
+      21.1s click at 556,237
+      32.5s left the site → https://mostbet-casino.kz/ru-kz/
+      32.5s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: landed
+       7.8s open https://www.passalacte.com/mostbet-pakistan-sholu-eң-үlken-oyyn-baғdarlamasy/ (referer Google) → HTTP 200, https://www.passalacte.com/mostbet-pakistan-sholu-e%D2%A3-%D2%AFlken-oyyn-ba%D2%93darlamasy/
+      15.1s button 'https://mostbet-casino.kz'
+      19.2s click at 556,237
+      30.5s left the site → https://mostbet-casino.kz/ru-kz/
+      30.6s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: landed
+       9.7s open https://www.passalacte.com/mostbet-pakistan-sholu-eң-үlken-oyyn-baғdarlamasy/ (referer Google) → HTTP 200, https://www.passalacte.com/mostbet-pakistan-sholu-e%D2%A3-%D2%AFlken-oyyn-ba%D2%93darlamasy/
+      16.9s button 'https://mostbet-casino.kz'
+      20.9s click at 556,141
+      32.6s left the site → https://mostbet-casino.kz/ru-kz/
+      32.7s landing: mostbet Mostbet (name_only_weak)
+== mostbetazer.com [mono_other] → REJECTED: landed on mostbet Mostbet
+  -- attempt text0: landed
+      10.2s open https://mostbetazer.com/aviator/ (referer Google) → HTTP 200, https://mostbetazer.com/aviator/
+      25.1s button 'QEYDİYYAT'
+      29.3s click at 1025,42
+      36.3s the page stayed; second press
+      57.4s left the site → https://mnvohomb.com/kk/casino/registration?type=one-click&bonus=casino
+      57.5s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt text0: landed
+       9.5s open https://mostbetazer.com/aviator/ (referer Google) → HTTP 200, https://mostbetazer.com/aviator/
+      13.0s button 'QEYDİYYAT'
+      17.1s click at 1025,42
+      32.4s left the site → https://mnvohomb.com/casino?registration=1&cid=8585287731&pid=496223&sip=0
+      32.4s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta0: landed
+       8.2s open https://mostbetazer.com/aviator/ (referer Google) → HTTP 200, https://mostbetazer.com/aviator/
+      11.5s call to action #1: 'REAL PUL ÜÇÜN OYNAYIN'
+      14.9s click at 640,297
+      36.3s left the site → https://mnvohomb.com/kk/casino/registration?type=one-click&bonus=casino
+      36.4s landing: mostbet Mostbet (mostbet_assets)
+  -- attempt cta1: landed
+      10.3s open https://mostbetazer.com/aviator/ (referer Google) → HTTP 200, https://mostbetazer.com/aviator/
+      12.8s call to action #2: 'DEMO OYNAYIN'
+      16.3s click at 640,308
+      23.5s the page stayed; second press
+      24.7s click by script (the button is covered or off the screen)
+      37.8s the click did not move the page; the button's own address (data-href) https://demo.spribe.io/launch/aviator?currency=USD&lang=EN&return_url=https://spribe.co/games opened as its script does
+      46.7s left the site → https://aviator-demo.spribegaming.com/?currency=USD&operator=demo&jurisdiction=CW&lang=EN&return_url=https%3A%2F%2Fsprib
+      54.8s landing: non_gambling Game (no_gambling_words)
+  -- attempt cta2: landed
+       9.2s open https://mostbetazer.com/aviator/ (referer Google) → HTTP 200, https://mostbetazer.com/aviator/
+      11.7s call to action #3: 'AVİATOR OYNAYIN'
+      15.7s click at 640,244
+      37.3s left the site → https://mnvohomb.com/kk/casino/registration?type=one-click&bonus=casino
+      37.4s landing: mostbet Mostbet (mostbet_assets)
+== porta3.mk [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: landed
+       9.2s open https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stavk/ (referer Google) → HTTP 200, https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stav
+      12.0s link https://zerkalo-mostbet.com/ (scan: ) found: 'мостбет зеркало'
+      16.2s click at 435,302
+      25.6s left the site → https://zerkalo-mostbet.com/
+      25.7s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+       9.6s open https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stavk/ (referer Google) → HTTP 200, https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stav
+      12.3s link https://zerkalo-mostbet.com/ (scan: ) found: 'мостбет зеркало'
+      16.5s click at 435,302
+      24.9s left the site → https://zerkalo-mostbet.com/
+      24.9s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+      10.9s open https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stavk/ (referer Google) → HTTP 200, https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stav
+      13.7s link zerkalo-mostbet.com (scan: ) found: 'мостбет зеркало'
+      18.0s click at 435,292
+      26.4s left the site → https://zerkalo-mostbet.com/
+      26.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+       8.9s open https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stavk/ (referer Google) → HTTP 200, https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stav
+      11.8s link zerkalo-mostbet.com (scan: ) found: 'мостбет зеркало'
+      15.7s click at 435,206
+      24.1s left the site → https://zerkalo-mostbet.com/
+      24.2s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: clicked_stayed
+       8.1s open https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stavk/ (referer Google) → HTTP 200, https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stav
+      11.2s button 'Мостбет Зеркало'
+      14.9s click at 249,135
+      61.1s stayed on the site: https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stavk/#toc-6
+  -- attempt text0: clicked_stayed
+       9.2s open https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stavk/ (referer Google) → HTTP 200, https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stav
+      11.8s button 'Мостбет Зеркало'
+      15.4s click at 249,135
+      61.6s stayed on the site: https://www.porta3.mk/aktualnyj-zerkalo-mostbet-prohod-i-dostup-i-segodnja-novosti-polzovatelej-stavk/#toc-6
+== tumba.kz [url_page] → REJECTED: landed on mostbet Mostbet
+  -- attempt link0: landed
+       9.1s open https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html (referer Google) → HTTP 200, https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html
+      26.6s link https://mostbetazer.com/aviator/ (scan: ) found: 'https://mostbetazer.com/aviator/'
+      30.3s click at 252,167
+      40.1s left the site → https://mostbetazer.com/aviator/
+      40.1s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+       8.7s open https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html (referer Google) → HTTP 200, https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html
+      17.4s link https://mostbetazer.com/aviator/ (scan: ) found: 'https://mostbetazer.com/aviator/'
+      21.1s click at 252,167
+      30.4s left the site → https://mostbetazer.com/aviator/
+      30.5s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+      11.1s open https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html (referer Google) → HTTP 200, https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html
+      19.5s link /aviator/ (scan: ) found: 'https://mostbetazer.com/aviator/'
+      23.7s click at 252,263
+      33.3s left the site → https://mostbetazer.com/aviator/
+      33.3s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+       9.8s open https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html (referer Google) → HTTP 200, https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html
+      27.3s link /aviator/ (scan: ) found: 'https://mostbetazer.com/aviator/'
+      31.0s click at 252,167
+      40.6s left the site → https://mostbetazer.com/aviator/
+      40.6s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: landed
+      10.4s open https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html (referer Google) → HTTP 200, https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html
+      18.8s button 'https://mostbetazer.com/aviator/'
+      22.5s click at 252,167
+      32.0s left the site → https://mostbetazer.com/aviator/
+      32.0s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: landed
+      11.3s open https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html (referer Google) → HTTP 200, https://tumba.kz/sport/15-sport/69348-polnuiobzorigruaviatornamostbetspoleznumisovetami.html
+      19.9s button 'https://mostbetazer.com/aviator/'
+      23.7s click at 252,167
+      33.3s left the site → https://mostbetazer.com/aviator/
+      33.3s landing: mostbet Mostbet (name_only_weak)
+== vprognoze.kz [mb_page_other] → ACCEPTED
+  -- attempt link0: landed
+      12.7s open https://vprognoze.kz/feedbacks/mostbet-com-kz/ (referer Google) → HTTP 200, https://vprognoze.kz/feedbacks/mostbet-com-kz/
+      18.6s link https://vprognoze.kz/go/fonbet/bonus-sidebar/ (scan: Fonbet, Winline, Ubet, Parimatch, Olimpbet по адресам ссылок) found: '50\xa0000\xa0₸'
+      22.7s click at 1200,246
+      29.8s the page stayed; second press
+      55.8s left the site → https://fonbet.kz/authProcess/registration?affijet-click=u88b7e6cc95e3470cb99a75b496928505&partner_id=27807&utm_medium=a
+      55.8s landing: other_gambling Fonbet (fields:Fonbet)
+== seismiccc.com [url_page] → REJECTED: landed on a block page (Cloudflare), the brand is not on the frame
+  -- attempt link0: landed
+       9.4s open https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-dl-kshrmes-bonustar/ (referer Google) → HTTP 200, https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-d
+      19.2s link https://mostbetsport.kz/ (scan: ) found: 'сайты ставок в реальном времени'
+      23.2s click at 1017,346
+      55.3s left the site → https://mostbetsport.kz/
+      55.3s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+      10.3s open https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-dl-kshrmes-bonustar/ (referer Google) → HTTP 200, https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-d
+      19.5s link https://mostbetsport.kz/ (scan: ) found: 'сайты ставок в реальном времени'
+      23.4s click at 1017,346
+      55.5s left the site → https://mostbetsport.kz/
+      55.5s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+       8.5s open https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-dl-kshrmes-bonustar/ (referer Google) → HTTP 200, https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-d
+      16.9s link mostbetsport.kz (scan: ) found: 'сайты ставок в реальном времени'
+      21.0s click at 1017,346
+      53.2s left the site → https://mostbetsport.kz/
+      53.2s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+       8.9s open https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-dl-kshrmes-bonustar/ (referer Google) → HTTP 200, https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-d
+      17.4s link mostbetsport.kz (scan: ) found: 'сайты ставок в реальном времени'
+      21.5s click at 1017,346
+      53.6s left the site → https://mostbetsport.kz/
+      53.6s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: landed
+       9.8s open https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-dl-kshrmes-bonustar/ (referer Google) → HTTP 200, https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-d
+      18.8s button 'сайты ставок в реальном времени'
+      23.2s click at 1017,346
+      55.3s left the site → https://mostbetsport.kz/
+      55.3s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: landed
+       9.8s open https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-dl-kshrmes-bonustar/ (referer Google) → HTTP 200, https://seismiccc.com/2021/10/08/mostbet-kz-bukmekerlk-kese-mostbet-azastan-resmi-sajta-kru-sajtty-d
+      18.3s button 'сайты ставок в реальном времени'
+      22.4s click at 1017,346
+      57.6s left the site → https://mostbetsport.kz/
+      57.6s landing: mostbet Mostbet (name_only_weak)
+== vitalise.com.br [url_page] → REJECTED: landed on a block page (Cloudflare), the brand is not on the frame
+  -- attempt link0: landed
+      13.1s open https://vitalise.com.br/category/mostbet-kz-онлайн-казино-ресми-сайты-слоттар-250-fs/ (referer Google) → HTTP 200, https://vitalise.com.br/category/mostbet-kz-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BA%D0%B0%D0%B7%
+      20.4s link https://mostbettopz.com/ (scan: ) found: 'mostbet что это'
+      23.8s click at 1001,214
+      55.9s left the site → https://mostbettopz.com/
+      55.9s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link0: landed
+      14.9s open https://vitalise.com.br/category/mostbet-kz-онлайн-казино-ресми-сайты-слоттар-250-fs/ (referer Google) → HTTP 200, https://vitalise.com.br/category/mostbet-kz-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BA%D0%B0%D0%B7%
+      21.5s link https://mostbettopz.com/ (scan: ) found: 'mostbet что это'
+      25.1s click at 1001,214
+      57.3s left the site → https://mostbettopz.com/
+      57.3s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+      12.6s open https://vitalise.com.br/category/mostbet-kz-онлайн-казино-ресми-сайты-слоттар-250-fs/ (referer Google) → HTTP 200, https://vitalise.com.br/category/mostbet-kz-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BA%D0%B0%D0%B7%
+      19.1s link mostbettopz.com (scan: ) found: 'mostbet что это'
+      22.5s click at 1001,214
+      54.8s left the site → https://mostbettopz.com/
+      54.9s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+      14.6s open https://vitalise.com.br/category/mostbet-kz-онлайн-казино-ресми-сайты-слоттар-250-fs/ (referer Google) → HTTP 200, https://vitalise.com.br/category/mostbet-kz-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BA%D0%B0%D0%B7%
+      21.4s link mostbettopz.com (scan: ) found: 'mostbet что это'
+      24.8s click at 1001,214
+      56.9s left the site → https://mostbettopz.com/
+      56.9s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: landed
+      12.9s open https://vitalise.com.br/category/mostbet-kz-онлайн-казино-ресми-сайты-слоттар-250-fs/ (referer Google) → HTTP 200, https://vitalise.com.br/category/mostbet-kz-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BA%D0%B0%D0%B7%
+      19.4s button 'mostbet что это'
+      22.7s click at 1001,214
+      55.9s left the site → https://mostbettopz.com/
+      55.9s landing: mostbet Mostbet (name_only_weak)
+  -- attempt text0: landed
+      14.8s open https://vitalise.com.br/category/mostbet-kz-онлайн-казино-ресми-сайты-слоттар-250-fs/ (referer Google) → HTTP 200, https://vitalise.com.br/category/mostbet-kz-%D0%BE%D0%BD%D0%BB%D0%B0%D0%B9%D0%BD-%D0%BA%D0%B0%D0%B7%
+      21.4s button 'mostbet что это'
+      25.4s click at 1001,214
+      57.5s left the site → https://mostbettopz.com/
+      57.5s landing: mostbet Mostbet (name_only_weak)
+== szabadpecs.hu [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      11.8s open https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualnyj-zerkalo-ofitsialnogo-sajta-bk-mostbet3/ (referer Google) → HTTP 200, https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualny
+      21.0s link https://itp-forum.ru/ (scan: 1win, one-vv6074.com (снято из RU в другой цепочке); из KZ з) found: 'мостбет вход'
+      28.0s click at 257,254
+      74.1s stayed on the site: https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualnyj-zerkalo-ofitsialno
+  -- attempt link0: landed
+      13.0s open https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualnyj-zerkalo-ofitsialnogo-sajta-bk-mostbet3/ (referer Google) → HTTP 200, https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualny
+      23.3s link https://itp-forum.ru/ (scan: 1win, one-vv6074.com (снято из RU в другой цепочке); из KZ з) found: 'мостбет вход'
+      30.0s click at 257,254
+      42.4s left the site → https://xn--80aakddprjetwc0akm.xn--p1ai/
+      42.4s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: landed
+      10.2s open https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualnyj-zerkalo-ofitsialnogo-sajta-bk-mostbet3/ (referer Google) → HTTP 200, https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualny
+      19.4s link itp-forum.ru (scan: 1win, one-vv6074.com (снято из RU в другой цепочке); из KZ з) found: 'мостбет вход'
+      22.7s click by script (the button is covered or off the screen)
+      33.9s left the site → https://xn--80aakddprjetwc0akm.xn--p1ai/
+      33.9s landing: mostbet Mostbet (name_only_weak)
+  -- attempt link1: clicked_stayed
+      10.9s open https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualnyj-zerkalo-ofitsialnogo-sajta-bk-mostbet3/ (referer Google) → HTTP 200, https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualny
+      20.5s link itp-forum.ru (scan: 1win, one-vv6074.com (снято из RU в другой цепочке); из KZ з) found: 'мостбет вход'
+      27.6s click at 257,363
+      74.1s stayed on the site: https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualnyj-zerkalo-ofitsialno
+  -- attempt text0: clicked_stayed
+      11.9s open https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualnyj-zerkalo-ofitsialnogo-sajta-bk-mostbet3/ (referer Google) → HTTP 200, https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualny
+      20.3s button 'мостбет вход'
+      27.5s click at 257,348
+      75.8s stayed on the site: https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualnyj-zerkalo-ofitsialno
+  -- attempt text0: clicked_stayed
+      11.0s open https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualnyj-zerkalo-ofitsialnogo-sajta-bk-mostbet3/ (referer Google) → HTTP 200, https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualny
+      20.6s button 'мостбет вход'
+      29.6s click at 257,306
+      76.0s stayed on the site: https://szabadpecs.hu/2023/05/zerkalo-mostbet-rabochee-na-sledujuschij-i-sejchas-a-zajti-na-aktualnyj-zerkalo-ofitsialno
+== prosports.kz [url_page] → REJECTED: clicked_stayed
+  -- attempt link0: clicked_stayed
+      10.6s open https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/ (referer Google) → HTTP 200, https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/
+      18.8s link http://www.mostbets-uzbekistan.com/ (scan: ) found: '<span style="font-weight: 400;">www.mostbets-uzbekistan.com<'
+      22.6s click at 473,128
+      29.6s the page stayed; second press
+      33.1s click at 473,320
+      72.3s stayed on the site: https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/
+  -- attempt link0: clicked_stayed
+       9.5s open https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/ (referer Google) → HTTP 200, https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/
+      21.7s link http://www.mostbets-uzbekistan.com/ (scan: ) found: '<span style="font-weight: 400;">www.mostbets-uzbekistan.com<'
+      25.4s click at 473,128
+      32.4s the page stayed; second press
+      35.9s click at 473,320
+      75.1s stayed on the site: https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/
+  -- attempt link1: clicked_stayed
+      11.8s open https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/ (referer Google) → HTTP 200, https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/
+      20.0s link www.mostbets-uzbekistan.com (scan: ) found: '<span style="font-weight: 400;">www.mostbets-uzbekistan.com<'
+      23.7s click at 473,128
+      30.8s the page stayed; second press
+      34.2s click at 473,320
+      73.4s stayed on the site: https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/
+  -- attempt link1: clicked_stayed
+      10.2s open https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/ (referer Google) → HTTP 200, https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/
+      18.5s link www.mostbets-uzbekistan.com (scan: ) found: '<span style="font-weight: 400;">www.mostbets-uzbekistan.com<'
+      22.3s click at 473,128
+      29.3s the page stayed; second press
+      32.8s click at 473,320
+      72.0s stayed on the site: https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/
+  -- attempt text0: clicked_stayed
+       9.5s open https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/ (referer Google) → HTTP 200, https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/
+      17.5s button '<span style="font-weight: 400;">www.mostbets-uzbekistan.com<'
+      21.2s click at 473,128
+      30.3s the page stayed; second press
+      34.2s click at 473,320
+      73.3s stayed on the site: https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/
+  -- attempt text0: clicked_stayed
+      12.7s open https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/ (referer Google) → HTTP 200, https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/
+      20.9s button '<span style="font-weight: 400;">www.mostbets-uzbekistan.com<'
+      24.9s click at 473,128
+      31.9s the page stayed; second press
+      35.6s click at 473,320
+      74.9s stayed on the site: https://prosports.kz/news/615846-poetapnaya-instruktsiya-kak-zaregistrirovatsya-v-bk-mostbet/
+== xn--80aakddprjetwc0akm.xn--p1ai [mono_other] → REJECTED: link_not_found: no call to action #3
+  -- attempt link0: landed
+      11.1s open https://xn--80aakddprjetwc0akm.xn--p1ai/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      14.8s link https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide (scan: 1win, one-vv6074.com (из RU)) found: '', not visible
+      16.9s click by script (the button is covered or off the screen)
+      23.9s the page stayed; second press
+      25.9s click by script (the button is covered or off the screen)
+      39.0s the click did not move the page; the button's own address (data-href) https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide opened as its script does
+      46.5s left the site → https://crisprc.com/Ped/?form_email=%7Bform_email%7D&form_phone=%7Bform_phone%7D&landing_id=4676&lang=lang&pc=30&s1=6b34
+      54.6s landing: non_gambling PINCO (no_gambling_words)
+  -- attempt link0: landed
+      11.3s open https://xn--80aakddprjetwc0akm.xn--p1ai/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      14.6s link https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide (scan: 1win, one-vv6074.com (из RU)) found: '', not visible
+      16.6s click by script (the button is covered or off the screen)
+      23.7s the page stayed; second press
+      25.7s click by script (the button is covered or off the screen)
+      38.7s the click did not move the page; the button's own address (data-href) https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide opened as its script does
+      46.3s left the site → https://crisprc.com/Ped/?form_email=%7Bform_email%7D&form_phone=%7Bform_phone%7D&landing_id=4676&lang=lang&pc=30&s1=6b34
+      54.9s landing: non_gambling PINCO (no_gambling_words)
+  -- attempt link1: landed
+      11.2s open https://xn--80aakddprjetwc0akm.xn--p1ai/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      14.1s link /click (scan: 1win, one-vv6074.com (из RU)) found: '', not visible
+      16.2s click by script (the button is covered or off the screen)
+      23.4s the page stayed; second press
+      25.4s click by script (the button is covered or off the screen)
+      38.5s the click did not move the page; the button's own address (data-href) https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide opened as its script does
+      46.0s left the site → https://crisprc.com/Ped/?form_email=%7Bform_email%7D&form_phone=%7Bform_phone%7D&landing_id=4676&lang=lang&pc=30&s1=6b34
+      54.3s landing: non_gambling PINCO (no_gambling_words)
+  -- attempt link1: landed
+       9.2s open https://xn--80aakddprjetwc0akm.xn--p1ai/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      12.2s link /click (scan: 1win, one-vv6074.com (из RU)) found: '', not visible
+      14.1s click by script (the button is covered or off the screen)
+      21.2s the page stayed; second press
+      23.1s click by script (the button is covered or off the screen)
+      36.2s the click did not move the page; the button's own address (data-href) https://hustle-every-day.top/click?key=4b638c1712d04b10a2963f831162d4f8&orbit=sitewide opened as its script does
+      43.7s left the site → https://www.kugep6udxk.com/sign-up?form_email=%7Bform_email%7D&form_key=%7B_form_key%7D&form_phone=%7Bform_phone%7D&land
+      51.7s landing: non_gambling PINCO (no_gambling_words)
+  -- attempt cta0: landed
+       8.1s open https://xn--80aakddprjetwc0akm.xn--p1ai/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      11.0s call to action #1: 'Регистрация'
+      15.1s click at 1059,40
+      22.6s left the site → https://www.kugep6udxk.com/sign-up?form_email=%7Bform_email%7D&form_key=%7B_form_key%7D&form_phone=%7Bform_phone%7D&land
+      30.7s landing: non_gambling PINCO (no_gambling_words)
+  -- attempt cta1: landed
+       9.0s open https://xn--80aakddprjetwc0akm.xn--p1ai/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      12.1s call to action #2: 'Войти'
+      16.2s click at 1206,40
+      23.7s left the site → https://crisprc.com/Ped/?form_email=%7Bform_email%7D&form_phone=%7Bform_phone%7D&landing_id=4676&lang=lang&pc=30&s1=6b34
+      33.4s landing: non_gambling PINCO (no_gambling_words)
+  -- attempt cta2: link_not_found
+       9.9s open https://xn--80aakddprjetwc0akm.xn--p1ai/ (referer Google) → HTTP 200, https://xn--80aakddprjetwc0akm.xn--p1ai/
+      13.0s no call to action #3 on the page; page now: mostbet Mostbet, title 'Мостбет (Mostbet) — вход, мобильная версия, ставки и казино'
+== zerkalo-mostbet.com [mono_other] → REJECTED: clicked_stayed
+  -- attempt text0: clicked_stayed
+       8.7s open https://zerkalo-mostbet.com/ (referer Google) → HTTP 200, https://zerkalo-mostbet.com/
+      12.0s button 'Регистрация'
+      16.3s click at 1193,30
+      23.4s the page stayed; second press
+      79.6s stayed on the site: https://zerkalo-mostbet.com/
+  -- attempt text0: clicked_stayed
+       8.0s open https://zerkalo-mostbet.com/ (referer Google) → HTTP 200, https://zerkalo-mostbet.com/
+      11.1s button 'Регистрация'
+      15.8s click at 1193,30
+      22.9s the page stayed; second press
+      77.1s stayed on the site: https://zerkalo-mostbet.com/
+  -- attempt cta0: clicked_stayed
+       8.0s open https://zerkalo-mostbet.com/ (referer Google) → HTTP 200, https://zerkalo-mostbet.com/
+      11.1s call to action #1: 'Регистрация'
+      15.2s click at 1193,30
+      22.2s the page stayed; second press
+      76.4s stayed on the site: https://zerkalo-mostbet.com/
+  -- attempt cta1: clicked_stayed
+       8.0s open https://zerkalo-mostbet.com/ (referer Google) → HTTP 200, https://zerkalo-mostbet.com/
+      11.3s call to action #2: 'Войти'
+      15.4s click at 1066,30
+      22.5s the page stayed; second press
+      76.7s stayed on the site: https://zerkalo-mostbet.com/
+  -- attempt cta2: clicked_stayed
+       9.6s open https://zerkalo-mostbet.com/ (referer Google) → HTTP 200, https://zerkalo-mostbet.com/
+      12.9s call to action #3: 'Бонусы'
+      14.9s click by script (the button is covered or off the screen)
+      61.1s stayed on the site: https://zerkalo-mostbet.com/bonus/

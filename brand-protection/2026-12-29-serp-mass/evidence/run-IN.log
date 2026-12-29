@@ -7,3 +7,25 @@ exit IP for geoip: 146.70.142.131
 [2] OK  1x redirect_other  influencesbeauty.fr            
 [2] OK  1x mono_other      most-bet.online                
 [4] REJ 4x url_page        cricketworld.com               clicked_stayed
+[5] REJ 4x url_page        dust2.in                       clicked_stayed
+[1] REJ 4x url_page        electroncart.in                landed on non_gambling SOLIDUS. Solidarity in European Societies
+[2] REJ 3x mono_other      mostbet-apks.com               landed on mostbet Mostbet
+[3] REJ 7x mono_other      bookmaker-mostbet.in           clicked_stayed
+[4] REJ 3x mono_other      mostbet-bd.us.com              error: TimeoutError: Page.screenshot: Timeout 15000ms exceeded.
+[0] REJ 7x mono_other      arcarrierpoint.net             clicked_stayed
+[0] OK  1x mono_other      mostbethub.com                 
+[1] REJ 7x mono_other      mostbet-bonus.in               link_not_found: no call to action #3
+[3] REJ 3x mono_other      mostbet1.in                    landed on mostbet Mostbet
+[4] REJ 3x mono_other      mostbetapp.bet                 clicked_stayed
+[2] REJ 7x mono_other      mostbet-online.in              error page: about:neterror netReset
+[5] REJ 7x mono_other      mostbet-blog.in                clicked_stayed
+[4] REJ 4x url_page        petknots.org.hk                error page: about:neterror netReset
+[2] REJ 4x url_page        possible11.com                 landed on mostbet Mostbet
+[3] REJ 4x mb_page_other   mostbookie.com                 clicked_stayed
+[5] REJ 4x url_page        precyclingsa.ch                clicked_stayed
+[0] REJ 7x mono_other      mostbetmirror.org              landed on non_gambling
+[2] OK  1x mb_page_other   sportsboom.com                 
+[4] REJ 4x url_page        sites.google.com               landed on non_gambling Hi77
+[3] REJ 4x url_page        swifthawksports.com            landed on mostbet Mostbet
+[1] REJ 7x mono_other      mostbetz2.in                   clicked_stayed
+[5] REJ 4x url_page        tunuyan.gov.ar                 clicked_stayed

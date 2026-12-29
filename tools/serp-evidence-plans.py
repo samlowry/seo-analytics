@@ -45,11 +45,15 @@ def crossed(host, url=None):
     return out
 REDIRECT = set()  # hosts whose own page throws the visitor away with no button; none now
 BY_BUTTON = {"yeewu.net", "promow.in", "it-khas.ru", "mostbetuztop.com", "mostbetmostbet.com"}  # script buttons with no address: press by the words
-THEN = {"spectaris-trendforum.de": ["one-vv", "/registr"]}  # its link opens another Mostbet-named site, whose button leads to 1win
+# the page's link opens another Mostbet-named site, whose button leads to the other brand
+THEN = {"spectaris-trendforum.de": ["one-vv", "/registr"], "szabadpecs.hu": ["hustle-every-day.top"], "possible11.com": ["1xlite", "/go/"],
+        "passalacte.com": ["adminclick.org"]}
+GEO = {"itp-forum.ru": "RU", "xn--80aakddprjetwc0akm.xn--p1ai": "RU", "szabadpecs.hu": "RU"}  # the casino opens only from RU
 skip = []
 def finish(p, x):
     if p["domain"] in BY_BUTTON: p.update(kind="click", targets=[], cta_ok=True, category="mono_other")
     if x.get("link_text") and p["kind"] == "click": p["cta_text"] = x["link_text"].split(" (")[0].strip()[:60]
+    if p["domain"] in GEO: p["geo"] = GEO[p["domain"]]
     if p["domain"] in THEN: p["then"] = THEN[p["domain"]]
 for host, x in sorted(final.items()):
     if x["verdict"] == "not_violator": continue

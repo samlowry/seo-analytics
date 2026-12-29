@@ -1,0 +1,33 @@
+27 to record, 177 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.138.11.12
+[5] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[1] OK  1x mono_other      bookmaker-ratings-az.com       
+[5] REJ 5x url_page        d3mxr7ovsq5s2o.cloudfront.net  link_not_found: no call to action #3
+[2] REJ 2x mono_other      bookmaker-ratings.lv           bot_check: bot check did not clear by itself; not clicked
+[3] REJ 3x mono_other      bookmaker-ratings.am           bot_check: bot check did not clear by itself; not clicked
+[0] OK  3x mb_page_other   betonmobile.ru                 
+[1] REJ 5x mono_other      guidebook-mostbet-amp-ru.xyz   clicked_stayed
+[4] REJ 5x mb_page_other   grand-market.kz                error page: about:neterror netTimeout
+[5] REJ 6x mb_page_other   igrat.kz                       clicked_stayed
+[5] OK  1x mono_other      mostbet-casino.kz              
+[3] REJ 5x mono_other      jpost.kz                       landed on non_gambling Redirecting...
+[0] REJ 6x url_page        lhenriques.com                 landed on a block page (Cloudflare), the brand is not on the frame
+[2] REJ 7x mono_other      itp-forum.ru                   link_not_found: no call to action #3
+[3] REJ 5x mono_other      mostbets-uzbekistan.com        link_not_found: no call to action #3
+[4] REJ 6x url_page        microteknik.com                landed on non_gambling Access denied
+[0] REJ 6x url_page        norierosenrealty.com           landed on mostbet Mostbet
+[1] REJ 6x url_page        melbournecabservice.com        landed on a block page (Cloudflare), the brand is not on the frame
+[2] REJ 6x url_page        passalacte.com                 landed on mostbet Mostbet
+[5] REJ 5x mono_other      mostbetazer.com                landed on mostbet Mostbet
+[3] REJ 6x url_page        porta3.mk                      clicked_stayed
+[2] REJ 6x url_page        tumba.kz                       landed on mostbet Mostbet
+[3] OK  1x mb_page_other   vprognoze.kz                   
+[0] REJ 6x url_page        seismiccc.com                  landed on a block page (Cloudflare), the brand is not on the frame
+[5] REJ 6x url_page        vitalise.com.br                landed on a block page (Cloudflare), the brand is not on the frame
+[1] REJ 6x url_page        szabadpecs.hu                  clicked_stayed
+[4] REJ 6x url_page        prosports.kz                   clicked_stayed
+[2] REJ 7x mono_other      xn--80aakddprjetwc0akm.xn--p1ai link_not_found: no call to action #3
+[3] REJ 5x mono_other      zerkalo-mostbet.com            clicked_stayed
