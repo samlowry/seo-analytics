@@ -16,6 +16,10 @@ def reg(h):
 OFFICIAL = re.compile(r'(^|\.)mostbet\.com$')
 PLATFORM = re.compile(r'(^|\.)(youtube\.com|youtu\.be|facebook\.com|instagram\.com|tiktok\.com|x\.com|twitter\.com|t\.me|'
                       r'wikipedia\.org|play\.google\.com|apps\.apple\.com|apkpure\.com|uptodown\.com|linkedin\.com|reddit\.com|quora\.com|pinterest\.com)$')
+# магазины и каталоги приложений, служебные сайты: кросса там не бывает, открывать незачем
+STORE = re.compile(r'(^|\.)(apkpure\.(net|com)|softonic[\w-]*\.\w+|aptoide\.com|malavida\.com|divxland\.org|apkcombo\.com|softportal\.com|microsoft\.com|adobe\.com|'
+                   r'google\.\w+|whatsapp\.com|yandex\.\w+|cambridge\.org|pgyer\.com|apkmirror\.com|similarweb\.com|appbrain\.com|ya\.ru|vk\.com|threads\.\w+)$')
+UGC = re.compile(r'(behance\.net|medium\.com|blogspot\.com|telegra\.ph|teletype\.in|trustpilot\.com|github\.io|sites\.google\.com|dzen\.ru|issuu\.com|scribd\.com|pages\.dev|vercel\.app|netlify\.app)$')
 ours = {l.strip().lower() for l in open(f'{A}/../our-domains.txt') if l.strip() and not l.startswith('#')}
 try:
     for e in json.load(open(REG))['entries']:
@@ -36,7 +40,7 @@ for r in rows:
 out = []
 for a in agg.values():
     h = a['host']; rh = reg(h)
-    ex = 'official' if OFFICIAL.search(h) else 'ours' if (h in ours or rh in ours) else 'platform' if PLATFORM.search(h) else ''
+    ex = 'official' if OFFICIAL.search(h) else 'ours' if (h in ours or rh in ours) else 'platform' if PLATFORM.search(h) else 'store' if STORE.search(h) and not UGC.search(h) else ''
     out.append(dict(cc=a['cc'], url=a['url'], host=h, best_pos=a['best_pos'], n_queries=len(a['queries']), queries=' | '.join(sorted(a['queries']))[:600],
                     snaps=''.join(sorted(a['snaps'])), title=a['title'][:150], excluded=ex,
                     in_corsearch=int(h in base or rh in base), scanned_class=cls.get(h) or cls.get(rh) or '', in_takedown=int(h in ts or rh in ts)))
@@ -47,7 +51,6 @@ for cc in sorted({o['cc'] for o in out}):
           f"to check {len(k)} urls / {len({x['host'] for x in k})} hosts; known to Corsearch {len({x['host'] for x in k if x['in_corsearch']})} hosts, in takedown {len({x['host'] for x in k if x['in_takedown']})}")
 
 SITE_LIMIT = 3
-UGC = re.compile(r'(behance\.net|medium\.com|blogspot\.com|telegra\.ph|teletype\.in|trustpilot\.com|github\.io|sites\.google\.com|dzen\.ru|issuu\.com|scribd\.com|pages\.dev|vercel\.app|netlify\.app)$')
 import os
 best, per, plan = {}, collections.Counter(), collections.defaultdict(list)
 for x in out:
