@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Цепочки от адресов выдачи по странам: <папка>/<CC>/urls.txt → <папка>/<CC>/chain/ через пул geo-pool.
-  python3 tools/serp-chain-run.py <папка> [--lanes 3] [--concurrency 2] [--only UZ,KZ]
+  python3 tools/serp-chain-run.py <папка> [--lanes 1] [--concurrency 6] [--only UZ,KZ]
+Страны строго по одной (lanes 1): ключ WireGuard один, на трёх странах сразу обрывалось до 3/4 соединений (замер 29.12.2026).
 Выход каждой страны проверяется по ip-api, при ошибке берётся второй сервер. Прерванный прогон продолжается тем же вызовом."""
 import argparse, importlib.util, json, queue, subprocess, threading, time, urllib.request
 from pathlib import Path
@@ -9,7 +10,7 @@ _s = importlib.util.spec_from_file_location("geo_pool", HERE / "geo-pool.py")
 gp = importlib.util.module_from_spec(_s); _s.loader.exec_module(gp)
 UV = ["uv", "run", "-q", "--with", "camoufox[geoip]", "--with", "selectolax<1", "python"]
 ap = argparse.ArgumentParser()
-ap.add_argument("dir"); ap.add_argument("--lanes", type=int, default=3); ap.add_argument("--concurrency", type=int, default=2)
+ap.add_argument("dir"); ap.add_argument("--lanes", type=int, default=1); ap.add_argument("--concurrency", type=int, default=6)
 ap.add_argument("--only", default=""); a = ap.parse_args()
 D = Path(a.dir)
 only = {x for x in a.only.upper().split(",") if x}

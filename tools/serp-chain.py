@@ -118,12 +118,26 @@ async def settle(page, wait=20):
     return await page.title()
 
 
+TUNNEL = re.compile(r"NS_ERROR_NET_|NS_BINDING_ABORTED|NS_ERROR_PROXY|NS_ERROR_UNKNOWN_HOST|Timeout \d+ms", re.I)
+
+
+async def goto_retry(page, url, tries=3, **kw):
+    """Open a page; a dropped connection of the VPN exit (reset, timeout) is not the site's answer: try again."""
+    for k in range(tries):
+        try:
+            return await page.goto(url, **kw)
+        except Exception as e:  # noqa: BLE001
+            if k == tries - 1 or not TUNNEL.search(str(e)):
+                raise
+            await asyncio.sleep(3 + 4 * k)
+
+
 async def visit(ctx, url, referer, scroll=True):
     p = await ctx.new_page()
     hops = []
     p.on("framenavigated", lambda f: hops.append(f.url) if f == p.main_frame and f.url != "about:blank" else None)
     try:
-        r = await p.goto(url, referer=referer, wait_until="domcontentloaded", timeout=40000)
+        r = await goto_retry(p, url, referer=referer, wait_until="domcontentloaded", timeout=40000)
         await asyncio.sleep(3)
         title = (await settle(p)) or ""
         if scroll:
@@ -155,7 +169,7 @@ async def click_through(ctx, url, ref, fanout):
     click it, and take whatever leaves the site, in the same tab or a new one. Mostbet-named calls to action first."""
     out, p0 = [], await ctx.new_page()
     try:
-        await p0.goto(url, referer=ref, wait_until="domcontentloaded", timeout=40000)
+        await goto_retry(p0, url, referer=ref, wait_until="domcontentloaded", timeout=40000)
         await asyncio.sleep(3); await settle(p0)
         cands = await p0.evaluate(CANDS_JS)
     except Exception:
@@ -172,7 +186,7 @@ async def click_through(ctx, url, ref, fanout):
         p = await ctx.new_page()
         before = set(ctx.pages)
         try:
-            await p.goto(url, referer=ref, wait_until="domcontentloaded", timeout=40000)
+            await goto_retry(p, url, referer=ref, wait_until="domcontentloaded", timeout=40000)
             await asyncio.sleep(3); await settle(p)
             h = (await p.evaluate_handle("i => [...document.querySelectorAll('%s')][i]" % SEL, i)).as_element()
             if not h:
