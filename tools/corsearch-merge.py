@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Сводит черновики для Corsearch в одно письмо: corsearch-merge.py <выход.txt> <отправленное.txt> <черновик.txt>...
+"""Сводит черновики для Corsearch в одно письмо: corsearch-merge.py <выход.txt> <отправленное.txt> <черновик.txt>... [--reviewers <папка>]
 
+--reviewers: обзорники по правилу Сэма от 30.12.2026 — одна или несколько страниц про Mostbet с кроссом → страницы,
+массово (verdict.csv, level site) → домен целиком. Страницы берутся из crosses.csv плюс снятая на видео (sites.tsv).
 Страница домена, который сносится целиком, отпадает. Совпадение с отправленным письмом — ошибка.
 """
-import re, sys
+import csv, re, sys
 from urllib.parse import urlsplit
 
 HEAD = """Subject: Mostbet - takedown request, 30.12.2026
@@ -27,7 +29,29 @@ def parse(path):
 def host(u):
     return re.sub(r"^www\.", "", (urlsplit(u).hostname or u).lower())
 
+def reviewers(tot, d):
+    ver = {r["site"]: r["level"] for r in csv.DictReader(open(f"{d}/verdict.csv"))}
+    pages = {}
+    for r in csv.DictReader(open(f"{d}/crosses.csv")):
+        pages.setdefault(r["site"], set()).add(r["url"])
+    for line in open(f"{d}/sites.tsv"):
+        h, u = line.rstrip("\n").split("\t")
+        mine = {p for p in tot[2] if host(p) == h or host(p).endswith("." + h)}
+        was = "домен" if h in tot[1] else f"{len(mine)} стр."
+        tot[1].discard(h)
+        if ver[h] == "site":
+            tot[2] -= mine
+            tot[1].add(h)
+        else:
+            tot[2] |= pages.get(h, set()) | {u}
+        now = "домен" if h in tot[1] else f"{len({p for p in tot[2] if host(p) == h or host(p).endswith('.' + h)})} стр."
+        if was != now:
+            print(f"  {h}: {was} → {now}")
+
 def main():
+    rev = None
+    if "--reviewers" in sys.argv:
+        i = sys.argv.index("--reviewers"); rev = sys.argv[i + 1]; del sys.argv[i:i + 2]
     dst, sent, *drafts = sys.argv[1:]
     old = parse(sent)
     old = set().union(*old.values())
@@ -37,6 +61,8 @@ def main():
         print(d, {k: len(v) for k, v in p.items()})
         for k in p:
             tot[k] |= p[k]
+    if rev:
+        reviewers(tot, rev)
     doms = tot[1] | tot[3]
     covered = {u for u in tot[2] if any(host(u) == d or host(u).endswith("." + d) for d in doms)}
     sub = {d for d in doms if any(d.endswith("." + x) for x in doms)}

@@ -25,5 +25,14 @@ mostbett.co.in жив, но подан письмом от 24.12.2026, поэт�
 
 Сборка: `python3 tools/serp-adopt.py <срез>`, затем `python3 tools/serp-slice.py <срез>`.
 
-`corsearch-2026-12-30.txt` — общее письмо для Corsearch по обеим фазам (этот срез и `2026-12-28-refilm`): 444 домена, 38 страниц,
-3 повторно. **Не отправлено.** Сборка: `tools/corsearch-merge.py`.
+`corsearch-2026-12-30.txt` — общее письмо для Corsearch по обеим фазам (этот срез и `2026-12-28-refilm`). **Не отправлено.**
+Сборка: `tools/corsearch-merge.py … --reviewers reviewers`.
+
+## Обзорники: страница или сайт
+
+Правило Сэма от 30.12.2026: у обзорника сносим страницы; если кросс на страницах Mostbet массовый — сайт. Порог — 5 разных страниц,
+языковые версии одной страницы считаются одной. Порог и решения заменяют уровни в `strike-draft.csv` обеих фаз.
+
+- `reviewers/pages.csv` — страницы про Mostbet: карты сайта, ссылки, `site:` в Google. `reviewers/verdict.csv` — итог по 49 сайтам.
+- `reviewers/crosses.csv` — страницы, где кнопка уводит на чужой бренд, и какой. На крупных сайтах проверена выборка (столбец `checked`).
+- Сборка: `tools/reviewer-pages.py` → `reviewer-cross.py` → `reviewer-browser.py` (из страны сайта) → `reviewer-verdict.py`.
