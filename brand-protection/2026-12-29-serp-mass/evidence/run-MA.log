@@ -40,3 +40,22 @@ exit IP for geoip: 74.118.126.138
   alias(globals(), "camoucore.camoucat")
 exit IP for geoip: 74.118.126.137
 [3] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[3] OK  1x url_page        fr.revieweek.com               
+[3] OK  1x mb_page_other   gamblerslab.com                
+[0] REJ 6x url_page        africatopsports.com            link_not_found: no button '1xBet bonus XXL'
+[1] REJ 6x url_page        artysoul.net                   error page: about:neterror netReset
+[1] OK  1x redirect_other  howtofight.fr                  
+[1] OK  1x redirect_other  les1001creas.fr                
+[2] REJ 6x mb_page_other   aicloud.com.tr                 error page: about:neterror netReset
+[4] REJ 5x mb_page_other   betbrain.com                   clicked_stayed
+[3] REJ 6x url_page        grenoblefoot.info              landed on mostbet Mostbet
+[1] REJ 4x mb_page_other   m.johnnybetru.com              clicked_stayed
+[3] REJ 5x mono_other      mostbet-mobile.app             link_not_found: no call to action #3
+[2] REJ 5x mono_other      mostbet-app.world              clicked_stayed
+[2] OK  1x mono_other      promow.in                      
+[3] REJ 7x mono_other      mostbetmorocco.net             link_not_found: no call to action #3
+[3] OK  1x mono_other      yeewu.net                      
+[2] OK  1x mb_page_other   revieweek.com                  
+[1] REJ 5x mono_other      mostbet-nepal.org              clicked_stayed
+[0] REJ 6x url_page        hitxgh.com                     error page: about:neterror netReset
+[4] REJ 5x mono_other      mostbet-aviator.ink            error page: about:neterror netReset

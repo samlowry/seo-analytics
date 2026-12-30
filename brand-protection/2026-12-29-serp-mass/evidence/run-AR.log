@@ -16,3 +16,22 @@ exit IP for geoip: 84.252.114.6
 [1] REJ 4x url_page        mundodeportivo.com             clicked_stayed
 [4] REJ 4x mb_page_other   trucos.mx                      clicked_stayed
 [0] REJ 8x url_page        bolavip.com                    clicked_stayed
+8 to record, 157 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 84.252.114.7
+[1] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[3] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[1] REJ 5x mb_page_other   estafa.info                    clicked_stayed
+[3] REJ 5x mono_other      india-mostbets.com             clicked_stayed
+[4] REJ 6x mb_page_other   casinoalpha.com                clicked_stayed
+[0] REJ 6x url_page        bolavip.com                    link_not_found: no button 'Mostbet casa de apuestas cuotas y mercados 
+[4] OK  1x mb_page_other   trucos.mx                      
+[1] REJ 6x url_page        luveck.com                     error page: about:neterror netReset
+[3] REJ 6x url_page        mundodeportivo.com             clicked_stayed
+[2] REJ 9x url_page        bolavip.com                    clicked_stayed
+1 to record, 199 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 84.252.114.1
+[0] REJ 6x url_page        bolavip.com                    link_not_found: no button 'Mostbet casa de apuestas cuotas y mercados 

@@ -14,3 +14,14 @@ exit IP for geoip: 217.113.171.12
 [3] REJ 7x mono_other      mostbets-cz.it.com             landed on mostbet Mostbet
 [2] REJ 7x mono_other      wwwmostbet.com                 link_not_found: no call to action #3
 [0] OK  6x mono_other      pkmostbetapp.com               
+6 to record, 165 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.113.171.12
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[2] OK  1x mono_other      mostbet-pak.com                
+[4] OK  1x url_page        mxg.com.pk                     
+[3] REJ 5x mono_other      mostbetcze.cz                  clicked_stayed
+[1] REJ 6x url_page        bigdaddysmokehouse.com         landed on a block page (Cloudflare), the brand is not on the frame
+[2] REJ 9x mono_other      wwwmostbet.com                 link_not_found: no call to action #3
+[0] REJ 6x url_page        beam.pk                        clicked_stayed

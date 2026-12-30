@@ -11,3 +11,19 @@ exit IP for geoip: 45.83.126.10
 [5] REJ 7x mono_other      faboosh.in                     landed on mostbet Mostbet
 [4] REJ 7x mono_other      mostbetpartners.pro            clicked_stayed
 [2] REJ 7x mono_other      mostbet-malaysia1.com          clicked_stayed
+6 to record, 186 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 45.83.126.10
+[0] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[4] REJ 3x mono_other      mostbet-malaysia-casino.com    link_not_found: no call to action #3
+[2] REJ 6x url_page        croatian.wine                  clicked_stayed
+[1] REJ 6x url_page        bellyupsports.com              clicked_stayed
+[3] REJ 6x mb_page_other   isport.in                      error page: about:neterror netReset
+[4] REJ 9x mono_other      mostbetpartners.pro            clicked_stayed
+[0] REJ 9x mono_other      mostbet-malaysia1.com          error page: about:neterror netReset
+1 to record, 202 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 45.83.126.10
+[2] REJ 4x mono_other      mostbetmirror.org              error page: about:neterror netReset

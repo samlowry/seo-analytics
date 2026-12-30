@@ -26,3 +26,23 @@ exit IP for geoip: 72.251.222.11
 [2] REJ 7x mono_other      mostbets-hungr.com             clicked_stayed
 [1] REJ 4x mb_page_other   sagdcorp.com                   clicked_stayed
 [4] REJ 4x mb_page_other   topbettingbd.com               clicked_stayed
+12 to record, 131 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 72.251.222.11
+Downloading fpgen model model-2/2026: https://github.com/scrapfly/fingerprint-generator/releases/download/model-2/2026/model-release.zip
+[3] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[1] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[0] REJ 6x url_page        amcoa.org                      error page: about:neterror netReset
+[1] REJ 5x mono_other      guidebook-mostbet-amp.net      clicked_stayed
+[3] REJ 5x mono_other      mostbet-chili.com              link_not_found: no call to action #3
+[2] REJ 6x url_page        cje-ndg.com                    landed on mostbet Mostbet
+[4] REJ 9x mono_other      mostbet.ws                     clicked_stayed
+[2] REJ 9x mono_other      mostbetm.com                   link_not_found: no call to action #3
+[0] REJ 9x mono_other      mostbete.net                   clicked_stayed
+[3] REJ 9x mono_other      mostbetitalian.it              clicked_stayed
+[0] OK  1x mb_page_other   topbettingbd.com               
+[4] REJ 9x mono_other      mostbets-hungr.com             clicked_stayed
+[1] REJ 9x mono_other      mostbeter.com                  landed on non_gambling 404 Not Found
+[2] REJ 6x mb_page_other   sagdcorp.com                   clicked_stayed

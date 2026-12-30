@@ -10,3 +10,26 @@ exit IP for geoip: 146.70.231.12
 [4] REJ 3x mb_page_other   bookmaker-ratings.ru           clicked_stayed
 [2] REJ 4x mb_page_other   online-bookmakers.com          clicked_stayed
 [3] REJ 4x mb_page_other   wvstavke.ru                    clicked_stayed
+3 to record, 198 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.231.12
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[3] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[0] REJ 5x mb_page_other   bookmaker-ratings.ru           clicked_stayed
+[1] REJ 6x mb_page_other   wvstavke.ru                    link_not_found: no button 'баннер bonus-melbet-25-000.jpg'
+[2] REJ 6x mb_page_other   online-bookmakers.com          landed on non_gambling promolinkstrack.com
+3 to record, 201 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.231.12
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[1] OK  1x mono_other      itp-forum.ru                   
+[0] OK  2x url_page        szabadpecs.hu                  
+[2] OK  4x mono_other      xn--80aakddprjetwc0akm.xn--p1ai 
+2 to record, 202 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.231.31
+[1] OK  2x mb_page_other   betonmobile.ru                 
+[0] OK  2x mb_page_other   gipsyteam.ru                   

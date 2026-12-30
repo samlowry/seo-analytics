@@ -29,3 +29,35 @@ exit IP for geoip: 146.70.142.131
 [3] REJ 4x url_page        swifthawksports.com            landed on mostbet Mostbet
 [1] REJ 7x mono_other      mostbetz2.in                   clicked_stayed
 [5] REJ 4x url_page        tunuyan.gov.ar                 clicked_stayed
+15 to record, 100 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.142.131
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[0] OK  2x mono_other      arcarrierpoint.net             
+[0] REJ 6x url_page        electroncart.in                landed on non_gambling SOLIDUS. Solidarity in European Societies
+[1] REJ 6x url_page        cricketworld.com               link_not_found: no button 'баннер bet365'
+[2] REJ 6x url_page        dust2.in                       landed on non_gambling बस कुछ पल प्रतीक्षा करें...
+[3] REJ 9x mono_other      bookmaker-mostbet.in           clicked_stayed
+[4] REJ 9x mono_other      mostbet-blog.in                clicked_stayed
+[0] REJ 9x mono_other      mostbet-bonus.in               link_not_found: no call to action #3
+[1] REJ 9x mono_other      mostbet-online.in              error page: about:neterror netReset
+[2] REJ 5x mono_other      mostbetapp.bet                 clicked_stayed
+[2] REJ 6x url_page        sites.google.com               link_not_found: no button 'две картинки-баннера, вверху и внизу страни
+[3] REJ 9x mono_other      mostbetmirror.org              landed on non_gambling
+[4] REJ 9x mono_other      mostbetz2.in                   clicked_stayed
+[1] REJ 6x url_page        precyclingsa.ch                clicked_stayed
+[2] REJ 6x url_page        tunuyan.gov.ar                 landed on a block page (Cloudflare), the brand is not on the frame
+[0] REJ 6x mb_page_other   mostbookie.com                 error page: about:neterror netReset
+3 to record, 196 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.142.131
+[1] OK  1x redirect_other  influencesbeauty.fr            
+[3] OK  1x mono_other      bettingsitebangladesh.com      
+[2] OK  2x url_page        possible11.com                 
+1 to record, 197 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 146.70.142.131
+[1] OK  1x url_page        sites.google.com               

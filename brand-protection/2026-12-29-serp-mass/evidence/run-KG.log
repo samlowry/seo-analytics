@@ -11,3 +11,14 @@ exit IP for geoip: 66.234.157.12
 [4] REJ 4x url_page        marabella.net                  landed on non_gambling Attention Required!
 [3] OK  2x mb_page_other   vprognoze.by                   
 [0] REJ 7x mono_other      superbets.guru                 clicked_stayed
+6 to record, 192 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 66.234.157.12
+[3] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[0] REJ 5x mono_other      mostbet-install.com            clicked_stayed
+[1] REJ 6x url_page        marabella.net                  landed on a block page (Cloudflare), the brand is not on the frame
+[4] REJ 5x mb_page_other   footballwhispers.com           clicked_stayed
+[3] REJ 7x url_page        training-center.bg             landed on non_gambling Everything Inc.
+[2] REJ 9x mono_other      superbets.guru                 clicked_stayed
+[0] REJ 6x mb_page_other   vprognoze.by                   open_failed: Error: Page.goto: NS_BINDING_ABORTED

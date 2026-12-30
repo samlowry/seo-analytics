@@ -18,3 +18,19 @@ exit IP for geoip: 45.83.124.17
 [1] REJ 3x mono_other      mostbet-oyuny.com              clicked_stayed
 [5] REJ 3x mono_other      mostbet.football               clicked_stayed
 [4] OK  3x mb_page_other   topuaecasinos.com              
+7 to record, 179 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 45.83.124.10
+[2] REJ 5x mono_other      mostbet-bets.com               clicked_stayed
+[1] REJ 5x mono_other      mostbet-oyuny.com              clicked_stayed
+[0] REJ 5x mono_other      mosbet-onlayn.com              clicked_stayed
+[3] REJ 5x mono_other      mostbet-official.beauty        clicked_stayed
+[4] REJ 5x mono_other      mostbet-azn-casino.com         clicked_stayed
+[1] REJ 6x mb_page_other   topuaecasinos.com              link_not_found: no button 'Play Now at Mostbet'
+[2] REJ 5x mono_other      mostbet.football               clicked_stayed
+1 to record, 203 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 45.83.124.10
+[1] OK  1x mb_page_other   topuaecasinos.com              

@@ -31,3 +31,36 @@ exit IP for geoip: 217.138.11.12
 [4] REJ 6x url_page        prosports.kz                   clicked_stayed
 [2] REJ 7x mono_other      xn--80aakddprjetwc0akm.xn--p1ai link_not_found: no call to action #3
 [3] REJ 5x mono_other      zerkalo-mostbet.com            clicked_stayed
+16 to record, 115 done before
+/Users/samlowry/.cache/uv/archive-v0/oYoosOb4txEvEwcbH1vXX/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.138.11.3
+[4] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[2] OK  1x mono_other      bookmaker-ratings.lv           
+[1] OK  1x mono_other      bookmaker-ratings.am           
+[0] REJ 5x url_page        d3mxr7ovsq5s2o.cloudfront.net  link_not_found: no call to action #3
+[3] REJ 5x mb_page_other   grand-market.kz                clicked_stayed
+[4] REJ 5x mono_other      guidebook-mostbet-amp-ru.xyz   clicked_stayed
+[0] REJ 5x mono_other      jpost.kz                       landed on non_gambling PINCO
+[1] REJ 7x mono_other      itp-forum.ru                   link_not_found: no call to action #3
+[3] REJ 2x url_page        melbournecabservice.com        open_failed: Error: Page.goto: NS_BINDING_ABORTED
+[2] REJ 6x mb_page_other   igrat.kz                       clicked_stayed
+[4] REJ 6x url_page        microteknik.com                landed on non_gambling Access denied
+[0] REJ 5x mono_other      mostbets-uzbekistan.com        link_not_found: no call to action #3
+[1] REJ 6x url_page        porta3.mk                      clicked_stayed
+[0] REJ 5x mono_other      zerkalo-mostbet.com            clicked_stayed
+[4] REJ 7x mono_other      xn--80aakddprjetwc0akm.xn--p1ai link_not_found: no call to action #3
+[3] REJ 6x url_page        prosports.kz                   clicked_stayed
+[2] REJ 6x url_page        szabadpecs.hu                  landed on non_gambling PINCO
+2 to record, 199 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.138.11.12
+[1] browser launch failed: TimeoutError: Host GPU probe timed out after 30 s while launching /Users/samlowry/Library/Caches/camoucat/browsers/official/159.0-beta.48-262d445e/Camoucat.app/Contents/MacOS/camoucat. The browser did not answer th; retry in 30 s
+[2] OK  1x url_page        passalacte.com                 
+[0] OK  1x mb_page_other   betonmobile.ru                 
+1 to record, 198 done before
+/Users/samlowry/.cache/uv/archive-v0/e3YMFBOooa7G1PIji9I_w/lib/python3.13/site-packages/camoucore/camoufox/__init__.py:6: FutureWarning: Camoufox is now Camoucat. Install the `camoucat` package and use `camoucat` where you used `camoufox`: `import camoucat`, the `camoucat` command and CAMOUCAT_* environment variables. The `camoufox` name still works for now.
+  alias(globals(), "camoucore.camoucat")
+exit IP for geoip: 217.138.11.12
+[0] OK  5x mono_other      jpost.kz                       
