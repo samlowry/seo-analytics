@@ -612,6 +612,13 @@ async def landing(page, sites) -> dict:
         text = await page.evaluate("() => document.body ? document.body.innerText : ''")
     except Exception:  # noqa: BLE001
         return {"kind": "", "brand": ""}
+    if len(text) < 300 and re.search(r"pinco|hi77|jw8|yyy|\bpari\b", title + " " + page.url, re.I):
+        await page.wait_for_timeout(25_000)  # a slow casino app: the frame needs its page, not the spinner
+        try:
+            html, title = await page.content(), await page.title()
+            text = await page.evaluate("() => document.body ? document.body.innerText : ''")
+        except Exception:  # noqa: BLE001
+            pass
     d = lb.identify(page.url, title, html, text)
     if d["kind"] == "other_gambling" and re.fullmatch(r"\d{3}|forbidden|access denied|", (d.get("brand") or "").lower()):
         # a geo-blocked casino page: its name is an error code; take the brand from its own e-mail and link hosts
@@ -623,7 +630,7 @@ async def landing(page, sites) -> dict:
             if b and b != "Mostbet":
                 d = {**d, "brand": b, "evidence": (d.get("evidence") or "") + " brand_from_contacts"}
                 break
-    if d["kind"] == "non_gambling" and re.fullmatch(r"1win|1xbet|melbet|megapari|linebet|betwinner|pin-?up|parimatch|glory casino|22bet|bc\.game", (d.get("brand") or ""), re.I):
+    if d["kind"] == "non_gambling" and re.fullmatch(r"1win|1xbet|melbet|megapari|linebet|betwinner|pin-?up|parimatch|glory casino|22bet|bc\.game|pinco|hi77|jw8|yyy™?|pari", (d.get("brand") or ""), re.I):
         d = {**d, "kind": "other_gambling"}  # a known casino whose page has no word of the dictionary (Arabic 1win)
     if d["kind"] != "mostbet" and lb.brand_of_host(host(page.url)) == "Mostbet":
         d = {**d, "kind": "mostbet", "brand": "Mostbet"}
@@ -1003,6 +1010,8 @@ async def run_site(browser, p, out: Path) -> dict:
     res = {}
     while i < len(queue):
         att = queue[i]
+        if att[0] in ("text", "cta") and any(t["status"] == "landed" and t["attempt"].startswith("link") for t in tries):
+            break  # the judged link did lead out: pressing by words would only overwrite that recording
         shutil.rmtree(tmp, ignore_errors=True)
         tmp.mkdir(parents=True)
         if not browser.is_connected():

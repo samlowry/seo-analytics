@@ -48,7 +48,8 @@ BY_BUTTON = {"yeewu.net", "promow.in", "it-khas.ru", "mostbetuztop.com", "mostbe
 # the page's link opens another Mostbet-named site, whose button leads to the other brand
 THEN = {"spectaris-trendforum.de": ["one-vv", "/registr"], "szabadpecs.hu": ["hustle-every-day.top"], "possible11.com": ["1xlite", "/go/"],
         "passalacte.com": ["adminclick.org"]}
-GEO = {"itp-forum.ru": "RU", "xn--80aakddprjetwc0akm.xn--p1ai": "RU", "szabadpecs.hu": "RU"}  # the casino opens only from RU
+GEO = {"itp-forum.ru": "RU", "xn--80aakddprjetwc0akm.xn--p1ai": "RU", "szabadpecs.hu": "RU",
+       "mostbetmirror.org": "MY"}  # the casino opens only from RU
 skip = []
 def finish(p, x):
     if p["domain"] in BY_BUTTON: p.update(kind="click", targets=[], cta_ok=True, category="mono_other")
